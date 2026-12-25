@@ -75,7 +75,10 @@ def isoformat_utc(dt: datetime | None = None) -> str:
         target = target.replace(tzinfo=timezone.utc)
     else:
         target = target.astimezone(timezone.utc)
-    return target.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return (
+        f"{target.year:04d}-{target.month:02d}-{target.day:02d}"
+        f"T{target.hour:02d}:{target.minute:02d}:{target.second:02d}Z"
+    )
 
 
 def strip_xml_hazards(raw: bytes | str) -> str:
