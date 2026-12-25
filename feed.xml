@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Signal Tracker — All Lanes</title>
+    <link>https://samirdamadi.github.io/AiNews/</link>
+    <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
+    <lastBuildDate>Fri, 25 Dec 2026 17:47:21 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using the Anthropic API | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/anthropic_api/</link>
+      <guid isPermaLink="false">8ae5fb8c0024b131</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>To meet the demand for using the Anthropic API ecosystem, our API has added support for the Anthropic API format, with the base_url being https://api.deepseek.com/anthropic.</p>]]></description>
+    </item>
+    <item>
+      <title>Speech to Text | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/asr/</link>
+      <guid isPermaLink="false">ce4372d25cd5ce65</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>Transcribe an audio file into text, for example for voice input in a chatbot.</p>]]></description>
+    </item>
+    <item>
+      <title>Build a Chatbot | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/build_a_chatbot/</link>
+      <guid isPermaLink="false">79818bf89e68542d</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>The DeepSeek API offers the same conversation features as DeepSeek Chat on the web and in the app: web search, deep thinking search, file input and URL reading, plus basic risk control for model content safety. You can use them to build your own chatbot.</p>]]></description>
+    </item>
+    <item>
+      <title>Chat Prefix Completion (Beta) | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/chat_prefix_completion/</link>
+      <guid isPermaLink="false">aa5a8b1667b64f88</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>The chat prefix completion follows the Chat Completion API, where users provide an assistant&#x27;s prefix message for the model to complete the rest of the message.</p>]]></description>
+    </item>
+    <item>
+      <title>Computer Use | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/computer_use/</link>
+      <guid isPermaLink="false">767b95b73c543372</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>Computer Use lets the model follow your instructions to complete tasks in desktop apps.</p>]]></description>
+    </item>
+    <item>
+      <title>Conversation Title | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/conversation_title/</link>
+      <guid isPermaLink="false">1388dba3342e1413</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>Set &quot;title&quot; true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed.</p>]]></description>
+    </item>
+    <item>
+      <title>File Parsing | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/document_parsing/</link>
+      <guid isPermaLink="false">48356cd32134001a</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps:</p>]]></description>
+    </item>
+    <item>
+      <title>Web Fetch | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/guides/fetch/</link>
+      <guid isPermaLink="false">9745ea68cf3bbae5</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
+<p>The Fetch API retrieves a single web page and returns its title and content as Markdown.</p>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI: Vibe and Vibe Studio: one unified platform</title>
+      <link>https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md</link>
+      <guid isPermaLink="false">0edcf458bdac9819</guid>
+      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Mistral AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Mistral AI · Score 70 · Tags: API_SDK</strong></p>
+<p>2027-02-02 · What&#x27;s new · Major release, Studio, Vibe Work, Vibe Code</p>]]></description>
+    </item>
+    <item>
+      <title>The Grug Brained AI-Developer: An LLM appendix</title>
+      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+      <guid isPermaLink="false">71beacbcc71d3cac</guid>
+      <pubDate>Fri, 25 Dec 2026 15:10:08 +0000</pubDate>
+      <category>community</category>
+      <category>Lobste.rs</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Lobste.rs · Score 38</strong></p>
+<p>Comments</p>]]></description>
+    </item>
+    <item>
+      <title>vLLM Inference Engine: v0.36.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
+      <guid isPermaLink="false">d6732dde95c0d923</guid>
+      <pubDate>Fri, 25 Dec 2026 10:21:27 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>vLLM</category>
+      <category>API_SDK</category>
+      <category>OPEN_WEIGHTS</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] vLLM · Score 70 · Tags: API_SDK, OPEN_WEIGHTS</strong></p>
+<p># v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models &amp; multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused…</p>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek: Search API now supports image search</title>
+      <link>https://api-docs.deepseek.com/updates.md#search-api-now-supports-image-search</link>
+      <guid isPermaLink="false">f40001fc269c7d42</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>DeepSeek</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70 · Tags: API_SDK</strong></p>
+<p>The Search API now supports image search, powered by DeepSeek&#x27;s in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the [Web Search…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
+      <link>https://github.com/openai/codex/issues/70477</link>
+      <guid isPermaLink="false">39864d5a51a4be1e</guid>
+      <pubDate>Thu, 24 Dec 2026 20:02:13 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (507 pts, 228 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
+    </item>
+    <item>
+      <title>Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5</title>
+      <link>https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html</link>
+      <guid isPermaLink="false">15ac7568d22a5aaf</guid>
+      <pubDate>Thu, 24 Dec 2026 14:15:00 +0000</pubDate>
+      <category>voices</category>
+      <category>Sebastian Raschka</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[VOICES] Sebastian Raschka · Score 64 · Tags: RESEARCH</strong></p>
+<p>I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory use and speculative decoding speed for up to 1M tokens.</p>]]></description>
+    </item>
+    <item>
+      <title>AI #200: Inside the OODA Loop</title>
+      <link>https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop</link>
+      <guid isPermaLink="false">21e60a3486e263fb</guid>
+      <pubDate>Thu, 24 Dec 2026 13:58:27 +0000</pubDate>
+      <category>voices</category>
+      <category>Zvi Mowshowitz</category>
+      <description><![CDATA[<p><strong>[VOICES] Zvi Mowshowitz · Score 52</strong></p>
+<p>Things are even faster and more out of control.</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: SDK TypeScript Release v0.1.61 (sdk-typescript-v0.1.61)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61</link>
+      <guid isPermaLink="false">e0ceed4efe37f0c9</guid>
+      <pubDate>Thu, 24 Dec 2026 12:50:27 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK)…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Qwen Code Desktop v0.31.1 (desktop-v0.31.1)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1</link>
+      <guid isPermaLink="false">dd8fc3ba095c3345</guid>
+      <pubDate>Thu, 24 Dec 2026 12:50:08 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## What&#x27;s Changed * fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/21645 * feat(managed-local): add MySQL database support for qwen serve --managed by @wenshao in https://github.com/QwenLM/qwen-code/pull/21277 * feat(channels): support extension…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI has banned composing music in Codex</title>
+      <link>https://www.reddit.com/r/codex/s/Tgrc4tzo4a</link>
+      <guid isPermaLink="false">72a16ba7f1f0c26b</guid>
+      <pubDate>Thu, 24 Dec 2026 12:47:51 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
+<p>Hacker News (350 pts, 219 comments) — https://news.ycombinator.com/item?id=51036911</p>
+<p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51033607">Hacker News (150+ pts AI)</a></p>]]></description>
+    </item>
+    <item>
+      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
+      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+      <guid isPermaLink="false">4d06ddeb1d962249</guid>
+      <pubDate>Thu, 24 Dec 2026 11:33:09 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (1257 pts, 748 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Release v0.31.1</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1</link>
+      <guid isPermaLink="false">fa903435cf581ead</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:07 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - feat(serve): support --channel in local managed mode via shared managed channel runtime ([#21668](https://github.com/QwenLM/qwen-code/pull/21668)) by @wenshao - feat(acp): Deliver MCP Events in ACP sessions…</p>]]></description>
+    </item>
+    <item>
+      <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
+      <link>https://latent.space/p/ainews-agent-oversight/</link>
+      <guid isPermaLink="false">4640062fd0454576</guid>
+      <pubDate>Thu, 24 Dec 2026 08:09:05 +0000</pubDate>
+      <category>community</category>
+      <category>Latent Space</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
+<p>December 23, 2026 — How three labs supervise the agents helping build their next models.</p>]]></description>
+    </item>
+    <item>
+      <title>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
+      <link>https://www.fermionresearch.com/research/neutrino-2/</link>
+      <guid isPermaLink="false">51205e4b4a57ebbb</guid>
+      <pubDate>Thu, 24 Dec 2026 06:01:58 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (742 pts, 345 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
+    </item>
+    <item>
+      <title>Ollama: v0.40.26</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
+      <guid isPermaLink="false">03d0127893709be2</guid>
+      <pubDate>Thu, 24 Dec 2026 04:43:37 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Ollama</category>
+      <category>API_SDK</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>OPEN_WEIGHTS</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Ollama · Score 135 · Tags: API_SDK, COST_CACHE_BILLING, OPEN_WEIGHTS</strong></p>
+<p>## What&#x27;s Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no…</p>]]></description>
+    </item>
+    <item>
+      <title>Claude Code CLI: v2.1.358</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
+      <guid isPermaLink="false">5043a30fb4842aa9</guid>
+      <pubDate>Thu, 24 Dec 2026 03:55:01 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Anthropic · Score 50 · Tags: API_SDK</strong></p>
+<p>## What&#x27;s changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn&#x27;t written out, such as `cd out &amp;&amp; rm -rf *`, instead of asking or refusing</p>]]></description>
+    </item>
+    <item>
+      <title>Sound generation in ChatGPT and Codex</title>
+      <link>https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015</link>
+      <guid isPermaLink="false">473736ad93bc2ab4</guid>
+      <pubDate>Thu, 24 Dec 2026 03:31:04 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
+<p>Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works…</p>]]></description>
+    </item>
+    <item>
+      <title>Brake before reaching the cliff</title>
+      <link>https://blog.aifutures.org/p/brake-before-reaching-the-cliff</link>
+      <guid isPermaLink="false">adbb602fd83770c3</guid>
+      <pubDate>Wed, 23 Dec 2026 22:32:56 +0000</pubDate>
+      <category>papers</category>
+      <category>AI Futures</category>
+      <category>RESEARCH</category>
+      <category>POLICY</category>
+      <description><![CDATA[<p><strong>[PAPERS] AI Futures · Score 57 · Tags: RESEARCH, POLICY</strong></p>
+<p>High-level thoughts on AI policy priorities</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@6.0.353</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%406.0.353</link>
+      <guid isPermaLink="false">d90156f0f4ca8c06</guid>
+      <pubDate>Wed, 23 Dec 2026 22:16:52 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/workflow@2.0.142</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.142</link>
+      <guid isPermaLink="false">f9550f63d71af5af</guid>
+      <pubDate>Wed, 23 Dec 2026 22:10:13 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@7.1.20</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.20</link>
+      <guid isPermaLink="false">e96724a5cd893a7e</guid>
+      <pubDate>Wed, 23 Dec 2026 22:08:43 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Require pagination fields in list models and fine-tuning jobs responses</title>
+      <link>https://github.com/openai/openai-openapi/commit/62d7cac5fbb5ed2cc44ebe113812ed4b490a18a4</link>
+      <guid isPermaLink="false">6e432664d82dc25c</guid>
+      <pubDate>Wed, 23 Dec 2026 21:36:39 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Require pagination fields in list models and fine-tuning jobs responses The API now mandates the presence of pagination fields (`first_id`, `last_id`, and `has_more`) in the responses for listing models and paginated fine-tuning jobs. The description for listing models has been simplified, removing details about pagination behavior when disabled.…</p>]]></description>
+    </item>
+    <item>
+      <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">dc265be687491325</guid>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (216 pts, 108 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/zai@3.0.76</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.76</link>
+      <guid isPermaLink="false">901b94bba576990f</guid>
+      <pubDate>Wed, 23 Dec 2026 19:46:59 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/openai-compatible@3.0.112</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/xai@5.0.70</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.70</link>
+      <guid isPermaLink="false">59f23515950a9ea1</guid>
+      <pubDate>Wed, 23 Dec 2026 19:46:56 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@7.1.19</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.19</link>
+      <guid isPermaLink="false">2fa89a4da1e9e925</guid>
+      <pubDate>Wed, 23 Dec 2026 19:42:32 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - 58718c8: chore: fix declaration types for TypeScript 7.1 compatibility - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/gateway@4.0.180</p>]]></description>
+    </item>
+    <item>
+      <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+      <link>https://news.ycombinator.com/item?id=51027707</link>
+      <guid isPermaLink="false">d1f4cbf5054a3fd9</guid>
+      <pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (571 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
+      <link>https://github.com/openai/openai-openapi/commit/28ff5a9527865fc093d1ba747fe47c11fbcb3952</link>
+      <guid isPermaLink="false">6fc9ba2c1610a1cb</guid>
+      <pubDate>Wed, 23 Dec 2026 19:14:55 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Fix last_id field in models list response example Correct the last_id value in the models list response example to accurately reflect the last model in the data array. This ensures consistency between the first_id, last_id, and the listed models. OpenAI-API-Ref-Source-Revision: 1777941</p>]]></description>
+    </item>
+    <item>
+      <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
+      <link>https://huggingface.co/papers/2612.41291</link>
+      <guid isPermaLink="false">79b37c58bd2863de</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>Hugging Face Papers</category>
+      <category>RESEARCH</category>
+      <category>EVAL_BENCHMARK</category>
+      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 53 · Tags: RESEARCH, EVAL_BENCHMARK</strong></p>
+<p>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65…</p>]]></description>
+    </item>
+    <item>
+      <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
+      <link>https://huggingface.co/papers/2612.31967</link>
+      <guid isPermaLink="false">6c669c18f2c0cd0e</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>Hugging Face Papers</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 38 · Tags: RESEARCH</strong></p>
+<p>Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add optional Safety-Identifier header to create client secret endpoint</title>
+      <link>https://github.com/openai/openai-openapi/commit/ac5c8796636cee8324592851eecf5337d8b704cd</link>
+      <guid isPermaLink="false">e326cff6ee980c79</guid>
+      <pubDate>Wed, 23 Dec 2026 18:24:50 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add optional Safety-Identifier header to create client secret endpoint The /realtime/client_secrets POST endpoint now supports an optional `OpenAI-Safety-Identifier` header. This header allows clients to associate a privacy-preserving safety identifier with the created client secret, improving tracking without requiring the client to send the identifier…</p>]]></description>
+    </item>
+    <item>
+      <title>[Paper] Chain-of-Thought Controllability Evaluations are Underelicited</title>
+      <link>https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability</link>
+      <guid isPermaLink="false">0251ff588663a6b4</guid>
+      <pubDate>Wed, 23 Dec 2026 18:22:52 +0000</pubDate>
+      <category>papers</category>
+      <category>Redwood Research</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Redwood Research · Score 61 · Tags: RESEARCH</strong></p>
+<p>Developers should apply and report elicitation procedures for CoT controllability.</p>]]></description>
+    </item>
+    <item>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="false">f3dfcdffe110479f</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (491 pts, 242 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
+    </item>
+    <item>
+      <title>Tell HN: Anthropic doesn't need you forever</title>
+      <link>https://news.ycombinator.com/item?id=51025030</link>
+      <guid isPermaLink="false">ca1e54eeaf646c49</guid>
+      <pubDate>Wed, 23 Dec 2026 16:13:27 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
+<p>Hacker News (261 pts, 363 comments) — https://news.ycombinator.com/item?id=51025030</p>]]></description>
+    </item>
+    <item>
+      <title>GLM-5.4 Weights Released</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid isPermaLink="false">05cd39a18110e705</guid>
+      <pubDate>Wed, 23 Dec 2026 14:42:01 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 89 · Tags: NEW_MODEL</strong></p>
+<p>Hacker News (350 pts, 70 comments) — https://news.ycombinator.com/item?id=51023701</p>]]></description>
+    </item>
+    <item>
+      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">d1ffbd5669ae375e</guid>
+      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (336 pts, 108 comments) — https://news.ycombinator.com/item?id=51022963</p>]]></description>
+    </item>
+    <item>
+      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+      <guid isPermaLink="false">57d06a5425618e2f</guid>
+      <pubDate>Wed, 23 Dec 2026 13:19:20 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (599 pts, 188 comments) — https://news.ycombinator.com/item?id=51022703</p>]]></description>
+    </item>
+    <item>
+      <title>Ask HN: What is your experience with DeepSeek harness?</title>
+      <link>https://news.ycombinator.com/item?id=51021542</link>
+      <guid isPermaLink="false">fc94c8b3a876d64b</guid>
+      <pubDate>Wed, 23 Dec 2026 11:29:39 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (228 pts, 132 comments) — https://news.ycombinator.com/item?id=51021542</p>]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
+      <link>https://news.ycombinator.com/item?id=51020354</link>
+      <guid isPermaLink="false">ee20d5d4521edc84</guid>
+      <pubDate>Wed, 23 Dec 2026 08:57:45 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (537 pts, 441 comments) — https://news.ycombinator.com/item?id=51020354</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Clarify model listing response and adjust pagination fields</title>
+      <link>https://github.com/openai/openai-openapi/commit/80fd06ea638580c71d989b4b3e34b09613080dcd</link>
+      <guid isPermaLink="false">5c28050a863d8327</guid>
+      <pubDate>Wed, 23 Dec 2026 08:37:51 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Clarify model listing response and adjust pagination fields The List Models endpoint now clearly differentiates responses when pagination is enabled or disabled. The response schema has been updated to make pagination fields optional, reflecting that they are only present when pagination is active. OpenAI-API-Ref-Source-Revision: 1774301</p>]]></description>
+    </item>
+    <item>
+      <title>Tell HN: Claude is stopping my everything</title>
+      <link>https://news.ycombinator.com/item?id=51019938</link>
+      <guid isPermaLink="false">ebbdc076254ec28e</guid>
+      <pubDate>Wed, 23 Dec 2026 08:07:08 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (1642 pts, 740 comments) — https://news.ycombinator.com/item?id=51019938</p>]]></description>
+    </item>
+    <item>
+      <title>[AINews] The $100M market for your company's data</title>
+      <link>https://latent.space/p/ainews-openhands-micro1/</link>
+      <guid isPermaLink="false">9801e2bbb74ee42f</guid>
+      <pubDate>Wed, 23 Dec 2026 07:44:11 +0000</pubDate>
+      <category>community</category>
+      <category>Latent Space</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
+<p>December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add gain control to Live session audio output settings</title>
+      <link>https://github.com/openai/openai-openapi/commit/9792b2e3c11c9ce810d30be527b2058e84111d94</link>
+      <guid isPermaLink="false">7c7b7f71945ab739</guid>
+      <pubDate>Wed, 23 Dec 2026 07:09:56 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add gain control to Live session audio output settings Users can now specify output gain (in dB) along with voice selection before starting a Live session. Gain adjustments range from -12 to +12 dB and are immutable after session startup. Documentation clarifies that voice, gain, and audio format are all fixed after startup. OpenAI-API-Ref-Source-Revision:…</p>]]></description>
+    </item>
+    <item>
+      <title>Moonshot Kimi 3.2 Flash</title>
+      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
+      <guid isPermaLink="false">c2ca78ee228ce205</guid>
+      <pubDate>Wed, 23 Dec 2026 06:27:34 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (532 pts, 194 comments) — https://news.ycombinator.com/item?id=51019176</p>]]></description>
+    </item>
+    <item>
+      <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
+      <link>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</link>
+      <guid isPermaLink="false">ffbe82595741ba4e</guid>
+      <pubDate>Wed, 23 Dec 2026 03:38:26 +0000</pubDate>
+      <category>papers</category>
+      <category>Redwood Research</category>
+      <category>RESEARCH</category>
+      <category>EVAL_BENCHMARK</category>
+      <description><![CDATA[<p><strong>[PAPERS] Redwood Research · Score 64 · Tags: RESEARCH, EVAL_BENCHMARK</strong></p>
+<p>Today, METR released their reports on the state of alignment and control at Anthropic.</p>]]></description>
+    </item>
+    <item>
+      <title>openai-python SDK: v3.76.1</title>
+      <link>https://github.com/openai/openai-python/releases/tag/v3.76.1</link>
+      <guid isPermaLink="false">2174f6b0bd004cc4</guid>
+      <pubDate>Wed, 23 Dec 2026 03:12:19 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
+<p>## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))</p>]]></description>
+    </item>
+    <item>
+      <title>Claude Code CLI: v2.1.357</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
+      <guid isPermaLink="false">28f68eeba1c3a606</guid>
+      <pubDate>Wed, 23 Dec 2026 03:05:04 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Anthropic · Score 50 · Tags: API_SDK</strong></p>
+<p>## What&#x27;s changed - Bug fixes and reliability improvements</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add access_programs field and related schemas for project access control</title>
+      <link>https://github.com/openai/openai-openapi/commit/ea1e685ee9a50ac22f0e4789d74ff07bb9a2ee5a</link>
+      <guid isPermaLink="false">d51e24f04bfb0be6</guid>
+      <pubDate>Wed, 23 Dec 2026 02:54:42 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add access_programs field and related schemas for project access control Introduce a new access_programs property in project representations and update requests to manage Cyber access settings. Added new enums and schemas to represent Cyber access states, including standard, Daybreak Blue, Daybreak Red, and organization managed, with guidance on how to…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Simplify project rate limit update API and remove source metadata</title>
+      <link>https://github.com/openai/openai-openapi/commit/b7b41b89affec178221a1c4d40e9af13c2ad7e7f</link>
+      <guid isPermaLink="false">23f1a2ff9bb2d295</guid>
+      <pubDate>Wed, 23 Dec 2026 02:21:45 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 190 · Tags: API_SDK, COST_CACHE_BILLING</strong></p>
+<p>Simplify project rate limit update API and remove source metadata The project rate limit update endpoint no longer accepts or returns the `source` field, simplifying request and response schemas. Descriptions for the endpoint and error responses are clarified. Fields and schemas related to rate limit source tracking have been removed from the API…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Codex CLI: 0.180.0 (rust-v0.180.0)</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
+      <guid isPermaLink="false">66a481d8b6cc1bf7</guid>
+      <pubDate>Wed, 23 Dec 2026 01:47:07 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] OpenAI · Score 50 · Tags: API_SDK</strong></p>
+<p>## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write`…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Require pagination metadata in fine-tuning jobs list response</title>
+      <link>https://github.com/openai/openai-openapi/commit/9c0c935fd59caca88a4a039e282f238fd558eed8</link>
+      <guid isPermaLink="false">deb5d17f37b1a1f7</guid>
+      <pubDate>Wed, 23 Dec 2026 01:13:37 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Require pagination metadata in fine-tuning jobs list response The ListPaginatedFineTuningJobsResponse now mandates the presence of pagination fields first_id, last_id, and has_more in addition to object and data. The description for listing models has been simplified and no longer mentions pagination details. OpenAI-API-Ref-Source-Revision: 1770463</p>]]></description>
+    </item>
+    <item>
+      <title>openai-python SDK: v3.76.0</title>
+      <link>https://github.com/openai/openai-python/releases/tag/v3.76.0</link>
+      <guid isPermaLink="false">f8b8723fb9613654</guid>
+      <pubDate>Wed, 23 Dec 2026 00:37:11 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
+<p>## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))</p>]]></description>
+    </item>
+    <item>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid isPermaLink="false">02510d10dc7e5194</guid>
+      <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (839 pts, 114 comments) — https://news.ycombinator.com/item?id=51016411</p>]]></description>
+    </item>
+    <item>
+      <title>Will Nvidia’s Rubin accelerate the AI compute buildout?</title>
+      <link>https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout</link>
+      <guid isPermaLink="false">5ab998d0d4274e36</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>Epoch AI</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Epoch AI · Score 61 · Tags: RESEARCH</strong></p>
+<p>Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.</p>]]></description>
+    </item>
+    <item>
+      <title>Taming Reward Seeking in Inkling 2 Small and Mini</title>
+      <link>https://thinkingmachines.ai/blog/taming-reward-seeking/</link>
+      <guid isPermaLink="false">9c30d413ce153c39</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Thinking Machines Lab</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Thinking Machines Lab · Score 59</strong></p>
+<p>How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.</p>]]></description>
+    </item>
+    <item>
+      <title>Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="false">ad3b1e03a9f6c296</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
+<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>]]></description>
+    </item>
+    <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="false">c4cc8f1ab983e246</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
+<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>]]></description>
+    </item>
+    <item>
+      <title>Tools for building a golden library for all of mathematics</title>
+      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+      <guid isPermaLink="false">7d89d144fac44513</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Anthropic</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Anthropic · Score 57</strong></p>
+<p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</p>]]></description>
+    </item>
+    <item>
+      <title>AWS Bedrock: Added EU geographic cross-Region inference for Claude Fable 5.2 and Claude Mythos 5.2</title>
+      <link>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html</link>
+      <guid isPermaLink="false">bbe22daeeae0b9f7</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>AWS Bedrock</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] AWS Bedrock · Score 50 · Tags: API_SDK</strong></p>
+<p>Claude Fable 5.2 and Claude Mythos 5.2 are now available through EU geographic cross-Region inference (the eu.anthropic.claude-fable-5-2 and eu.anthropic.claude-mythos-5-2 inference profiles), so inference requests are processed within the EU. Updated the Claude Fable 5.2 and Claude Mythos 5.2 model cards and the model Region availability reference.</p>]]></description>
+    </item>
+    <item>
+      <title>How US adults used AI for the 2026 midterms</title>
+      <link>https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms</link>
+      <guid isPermaLink="false">90d0e808fbca669e</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>Epoch AI</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Epoch AI · Score 49 · Tags: RESEARCH</strong></p>
+<p>Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.</p>]]></description>
+    </item>
+    <item>
+      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
+      <link>https://mistral.ai/pricing/</link>
+      <guid isPermaLink="false">6b08460486e702a8</guid>
+      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (417 pts, 128 comments) — https://news.ycombinator.com/item?id=51014479</p>]]></description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
+      <link>https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the</link>
+      <guid isPermaLink="false">7ecc94bd4e7b8e29</guid>
+      <pubDate>Tue, 22 Dec 2026 21:29:01 +0000</pubDate>
+      <category>voices</category>
+      <category>Zvi Mowshowitz</category>
+      <category>NEW_MODEL</category>
+      <category>EVAL_BENCHMARK</category>
+      <description><![CDATA[<p><strong>[VOICES] Zvi Mowshowitz · Score 97 · Tags: NEW_MODEL, EVAL_BENCHMARK</strong></p>
+<p>From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.</p>]]></description>
+    </item>
+    <item>
+      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
+      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
+      <guid isPermaLink="false">0678115782000292</guid>
+      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (197 pts, 7 comments) — https://news.ycombinator.com/item?id=51012583</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic's Crypto-Notes</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid isPermaLink="false">40e39c9d9920f2ee</guid>
+      <pubDate>Tue, 22 Dec 2026 19:56:29 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (226 pts, 88 comments) — https://news.ycombinator.com/item?id=51012335</p>]]></description>
+    </item>
+    <item>
+      <title>Google got Gemini back to the frontier</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid isPermaLink="false">4b287e333a5972e8</guid>
+      <pubDate>Tue, 22 Dec 2026 19:47:35 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (490 pts, 255 comments) — https://news.ycombinator.com/item?id=51012173</p>]]></description>
+    </item>
+    <item>
+      <title>openai-python SDK: v3.75.0</title>
+      <link>https://github.com/openai/openai-python/releases/tag/v3.75.0</link>
+      <guid isPermaLink="false">2cc5761fe7efd6c3</guid>
+      <pubDate>Tue, 22 Dec 2026 19:29:29 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
+<p>## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https://github.com/openai/openai-python/issues/4434)) ([0f1856b](https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5)) * **api:** support image edits by…</p>]]></description>
+    </item>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">042d11c1f0b22f06</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
+<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>]]></description>
+    </item>
+    <item>
+      <title>Claude Code CLI: v2.1.356</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.356</link>
+      <guid isPermaLink="false">02f56a4f696838cd</guid>
+      <pubDate>Tue, 22 Dec 2026 18:45:18 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Anthropic · Score 50 · Tags: API_SDK</strong></p>
+<p>## What&#x27;s changed - Bug fixes and reliability improvements</p>]]></description>
+    </item>
+    <item>
+      <title>anthropic-sdk-python: v2.25.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0</link>
+      <guid isPermaLink="false">b2f3836243d775c2</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:11 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Anthropic · Score 57 · Tags: API_SDK</strong></p>
+<p>### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts Send the `resumption-2026-10-08` beta and enable `resumption` to continue a…</p>]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Are you going to stop using Claude at work?</title>
+      <link>https://news.ycombinator.com/item?id=51010756</link>
+      <guid isPermaLink="false">fffab2b015b7e49d</guid>
+      <pubDate>Tue, 22 Dec 2026 18:13:58 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (535 pts, 538 comments) — https://news.ycombinator.com/item?id=51010756</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic is speedrunning the "trust" problem</title>
+      <link>https://news.ycombinator.com/item?id=51010557</link>
+      <guid isPermaLink="false">ae05680c3179d995</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
+<p>Hacker News (355 pts, 186 comments) — https://news.ycombinator.com/item?id=51010557</p>]]></description>
+    </item>
+    <item>
+      <title>Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?</title>
+      <link>https://www.garygitton.com/notes/rattle-lineage-audit</link>
+      <guid isPermaLink="false">d2a8dff799b546aa</guid>
+      <pubDate>Tue, 22 Dec 2026 17:56:45 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (238 pts, 103 comments) — https://news.ycombinator.com/item?id=51010508</p>]]></description>
+    </item>
+  </channel>
+</rss>

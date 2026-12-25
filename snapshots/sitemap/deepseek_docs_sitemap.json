@@ -1,0 +1,403 @@
+{
+  "pages": {
+    "https://api-docs.deepseek.com/guides/anthropic_api/": {
+      "title": "Using the Anthropic API | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "To meet the demand for using the Anthropic API ecosystem, our API has added support for the Anthropic API format, with the base_url being https://api.deepseek.com/anthropic.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Using the Anthropic API To meet the demand for using the Anthropic API ecosystem, our API has added support for the Anthropic API format, with the base_url being https://api.deepseek.com/anthropic . With simple configuration, you can integrate the capabilities of DeepSeek into the Anthropic API ecosystem. For request parameters, response fields, and complete HTTP examples, see the Messages API reference . Use DeepSeek in Claude Code ​ Please refer to Integrate with Claude Code . Invoke DeepSeek Model via Anthropic API ​ Install Anthropic SDK pip install anthropic Config Environment Variables export ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic export ANTHROPIC_API_KEY=${YOUR_API_KEY} Invoke the API import anthropic client = anthropic.Anthropic() message = client.messages.create( model=\"deepseek-flash\", max_tokens=1000, system=\"You are a helpful assistant.\", messages=[ { \"role\": \"user\", \"content\": [ { \"type\": \"text\", \"text\": \"Hi, how are you?\" } ] } ] ) print(message.content) Note: Unsupported model names that start with claude are still accepted: claude-opus* names are mapped to deepseek-v4-pro , and other claude* names are mapped to deepseek-flash . Unsupported model names that do not start with claude return a 400 error. Anthropic Model Mapping ​ When you use the Anthropic API, we map the Claude model names you pass in: Models starting with claude-opus are mapped to deepseek-v4-pro Models starting with claude-haiku or claude-sonnet are mapped to deepseek-flash The claude-opus mapping points to deepseek-v4-pro , which is billed at the V4 Pro price. With this mapping, when using the developer mode of the new Claude Desktop APP, you can bypass the APP's model name restrictions by simply changing the base_url and api_key to connect to DeepSeek models. Anthropic API Compatibility Details ​ This section lists the compatibility details of the DeepSeek API with the Anthropic API. For the full Anthropic API format definition, please refer to the official Anthropic API reference . HTTP Header ​ Authenticate with either x-api-key: <API_KEY> or Authorization: Bearer <API_KEY> . Field Support Status anthropic-beta Ignored for /messages , except that an image with source.type of file requires files-api-2025-04-14 ; required for Files API endpoints — see Files API anthropic-version Ignored x-api-key Fully Supported Authorization Supports Bearer <API_KEY> as an alternative to x-api-key Simple Fields ​ Field Support Status model Use DeepSeek Model Instead max_tokens Supported. Optional in HTTP requests; the default and effective limit depend on the model, thinking mode, and effort. The Anthropic SDK requires this argument, so SDK examples set it explicitly. See the compatibility exception below container Ignored mcp_servers Ignored metadata user_id is supported, others are ignored Please refer to Rate Limit & Isolation for more information about user_id parameter. service_tier Ignored stop_sequences Fully Supported. Up to 16 sequences; each non-empty string must be at most 512 bytes (UTF-8 encoded) stream Fully Supported system Fully Supported temperature Valid range: [0.0 ~ 2.0]. Takes effect in non-thinking mode; fixed at 1.0 in thinking mode thinking Supports type: \"enabled\" and type: \"disabled\" ; adaptive is treated as enabled . budget_tokens is ignored output_config Only effort is supported top_k Ignored top_p Depends on the model: deepseek-flash : takes effect in thinking mode (lower bound 0.95 ); fixed at 1.0 in non-thinking mode. deepseek-v4-pro : ignored in thinking mode (fixed at 0.95 when tool calling is enabled, otherwise 1.0 ); takes effect in non-thinking mode. Setting tool_choice to {\"type\": \"none\"} disables tool calling even when tools is provided safety_check DeepSeek extension. {\"level\": \"high\"} turns on model content safety; low or omitting it leaves it off. See Model Content Safety title DeepSeek extension. {\"enabled\": true} returns a conversation title; see Conversation Title For certain main-agent requests from Claude Code or OpenCode in thinking mode, compatibility handling can increase the effective max_tokens above the requested value. In these cases, this parameter does not provide a strict output-token limit. Tool Fields ​ tools ​ For client-defined tools, provide name , input_schema , and an optional description , and omit type . Set defer_loading to keep a tool out of the prompt until it is loaded. The type field selects a server tool; passing type: \"custom\" for a client tool returns a 422 error. Field Support Status name Fully Supported input_schema Fully Supported description Fully Supported cache_control Ignored defer_loading Supported with deepseek-flash ; ignored with deepseek-v4-pro . Keeps the tool definition out of the prompt until it is loaded. See Deferred Tool Loading To use the web tools, declare the server tools deepseek_web_search and deepseek_read_url . See Web Tools . No other server tools can be declared together with them. Loading deferred tools ​ When defer_loading is set to true , the tool is declared but not shown to the model until the conversation loads it. At least one tool in the request must not be deferred. A deferred tool is loaded when a tool_reference names it, either in a tool_result content block or as the tool of a tool_addition block in a mid-conversation system message. The tool must be declared in the request's top-level tools . Loading is addition-only: tool_removal and inline tool_definition blocks are not supported. Deferred loading cannot be combined with deepseek_web_search or deepseek_read_url . See Deferred Tool Loading for the complete request flow. tool_choice ​ Value Support Status none Fully Supported auto Supported ( disable_parallel_tool_use is ignored) any Forces a tool call in non-thinking mode; in thinking mode, treated as auto when a server tool is declared, and returns a 400 error when only client tools are declared ( disable_parallel_tool_use is ignored) tool Selects a named client tool in non-thinking mode; returns a 400 error in thinking mode ( disable_parallel_tool_use is ignored) Returning tool results ​ For multi-turn conversations, send the conversation history in messages on every request. After an assistant message containing client tool_use blocks, the immediately following message must have the user role and include a tool_result for every tool call, with matching tool_use_id values. Place all tool_result blocks before any text in that user message. When continuing tool calls in thinking mode, preserve and pass back the assistant's complete content array, including thinking and tool-use blocks. If thinking content is omitted, the service may recover it using the tool-call IDs; if recovery is required but fails, the request returns a 400 error. Do not rely on automatic recovery. Loading deferred tools from a tool result ​ A tool_result may contain tool_reference blocks in its content array. Each tool_reference names a client tool declared in the request's tools , and the referenced tool becomes available from that point in the conversation. This is how the client returns the results of a tool-search call. See Deferred Tool Loading . Mid-conversation system messages ​ A system message may appear between turns in messages . Besides text, its content may contain tool_addition blocks that load deferred tools. A system message cannot appear between an assistant tool_use block and its tool_result . On models whose system_prompt_update is in-history (see the List Models API ), the latest system message updates the effective system prompt; when instructions conflict, later system messages take precedence over earlier ones (earlier messages remain in the history, and non-conflicting instructions can still apply). Message Fields ​ Field Variant Sub-Field Support Status content string Fully Supported array, type=\"text\" text Fully Supported cache_control Ignored citations Ignored array, type=\"image\" source deepseek-flash ",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/asr/": {
+      "title": "Speech to Text | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "Transcribe an audio file into text, for example for voice input in a chatbot.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Speech to Text Transcribe an audio file into text, for example for voice input in a chatbot. POST https://api.deepseek.com/v1/tools/asr The whole audio file is sent in one request and the complete transcript is returned. Streaming recognition is not supported. Languages ​ Chinese ( zh ), Cantonese ( yue ), English ( en ), Japanese ( ja ), Korean ( ko ), German ( de ), French ( fr ), Spanish ( es ), Portuguese ( pt ), Italian ( it ), Russian ( ru ), Arabic ( ar ), Hindi ( hi ), Indonesian ( id ), Vietnamese ( vi ), Thai ( th ), Turkish ( tr ), Malay ( ms ), Filipino ( fil ), Polish ( pl ) and Hungarian ( hu ). There is no language parameter: the language is detected from the audio. Request ​ Send the audio in the file field of a multipart/form-data request: Format: 16-bit PCM WAV or Ogg Opus, detected from the file content. WAV supports sample rates of 8000, 16000, 22050, 24000, 32000, 44100 and 48000 Hz. Channels: mono or stereo. For stereo audio, only the left channel is recognized. Size: at most 8 MiB. The upload must finish within 10 minutes. Duration: at most 120 seconds. curl https://api.deepseek.com/v1/tools/asr \\ -H \"Authorization: Bearer <DeepSeek API Key>\" \\ -F file=\"@speech.wav\" Response ​ Field Description request_id The request ID text The transcript duration_ms The duration of the audio, in milliseconds { \"request_id\": \"...\", \"text\": \"What is the weather like in Shanghai today?\", \"duration_ms\": 3200 } Errors ​ Status Cause 400 The audio is not 16-bit PCM WAV or Ogg Opus, or the file field is missing 408 The upload did not finish within 10 minutes 413 The file is larger than 8 MiB 429 Your account has too many requests in progress 503 The service is busy. Retry later 504 Recognition timed out Billing ​ Billing unit List price Limited-time price (50% off) Per hour of audio $0.116 $0.058 Billed by audio duration to the second; a fraction of a second counts as 1 second. Rate Limits ​ An account can have at most 50 requests in progress; beyond that a request returns 429 .",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/build_a_chatbot/": {
+      "title": "Build a Chatbot | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "The DeepSeek API offers the same conversation features as DeepSeek Chat on the web and in the app: web search, deep thinking search, file input and URL reading, plus basic risk control for model content safety. You can use them to build your own chatbot.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Build a Chatbot The DeepSeek API offers the same conversation features as DeepSeek Chat on the web and in the app: web search, deep thinking search, file input and URL reading, plus basic risk control for model content safety. You can use them to build your own chatbot. The service runs the searches and URL reading. Your client only shows the returned blocks and passes them back unchanged in the next round. Feature Map ​ Chatbot feature Description Guide Web search With thinking disabled and the deepseek_web_search tool enabled, the model runs web or image searches as the question requires and answers with citations Web Search Deep thinking search With thinking enabled and the deepseek_web_search tool enabled, the model searches the web and reads links on its own over multiple reasoning steps Deep Thinking Search File input Upload files such as PDF, Word, PowerPoint and image files; after plain-text extraction or rich-layout parsing, they are added to the conversation context for the model to answer from File Parsing URL reading With the deepseek_read_url tool enabled, the model detects links in the user message, fetches the pages and answers with them in context URL Reading Model content safety With the safety check parameter enabled, we provide basic risk control: the model input and output are reviewed, and a refusal marker is returned when a risk is found. If you provide a service to the public, enable this parameter and fulfill obligations such as content safety review, large model registration and AI labeling Model Content Safety User metadata marker Tell the model the current date and the user's location and language, so that answers fit the user's situation User Metadata Marker Conversation title Generates a short title from the conversation when the answer ends Conversation Title Read aloud Turns the model's answer into speech Text to Speech Voice input Transcribes the user's speech into text to send as a message Speech to Text Demo ​ DeepSeek provides an open-source demo chat client that shows how to build a chatbot with these APIs. Enter your API key to start. You can also import the chat history you exported from DeepSeek Chat and continue your conversations. Try the demo: https://cdn.deepseek.com/chat-demo Source code: https://github.com/deepseek-ai/chat-demo Your API key, conversations and uploaded images are stored only in your browser. The demo is for demonstration only. The demo shows: Web search, deep thinking search and URL reading Uploading images and documents Model content safety, including image review Conversation titles, and renaming and deleting conversations Editing a message, regenerating, and continuing a reply Reading answers aloud, and voice input Choosing a language and location in the settings, which are passed to the model as the user metadata marker Importing and exporting chat history (an import replaces the existing history) Markdown rendering, including Mermaid diagrams A Chinese and English interface, with light and dark themes Choose a Protocol ​ The chat features are available in the Messages API, the Responses API and the Chat Completions API. Protocol Endpoint Messages POST https://api.deepseek.com/anthropic/v1/messages Responses POST https://api.deepseek.com/responses Chat Completions POST https://api.deepseek.com/chat/completions Use the deepseek-flash model. Quick Example ​ A streaming request with the web tools, safety review and the conversation title enabled: Messages Responses Chat Completions curl https://api.deepseek.com/anthropic/v1/messages \\ -H \"Content-Type: application/json\" \\ -H \"x-api-key: ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"thinking\": {\"type\": \"enabled\"}, \"tools\": [ {\"type\": \"deepseek_web_search\", \"name\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\", \"name\": \"deepseek_read_url\"} ], \"safety_check\": {\"level\": \"high\"}, \"title\": {\"enabled\": true}, \"messages\": [{\"role\": \"user\", \"content\": \"What is new in DeepSeek V4.1?\"}], \"stream\": true }' The stream of this request, shortened: event: message_start data: {\"type\":\"message_start\",\"message\":{\"id\":\"b161a9be-...\",\"type\":\"message\",\"role\":\"assistant\",\"model\":\"deepseek-flash\",\"content\":[],\"stop_reason\":null,\"stop_sequence\":null,\"usage\":{\"input_tokens\":40,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"service_tier\":\"standard\"}}} event: content_block_start data: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}} event: content_block_delta data: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"...\"}} event: content_block_delta data: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"b161a9be-...\"}} event: content_block_stop data: {\"type\":\"content_block_stop\",\"index\":0} event: content_block_start data: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"server_tool_use\",\"id\":\"srvtoolu_ds_00_b2baebaf...\",\"name\":\"deepseek_web_search\",\"input\":{\"action\":\"search\",\"queries\":[\"DeepSeek V4.1 new features\",\"DeepSeek V4.1 release notes\"]},\"caller\":{\"type\":\"direct\"},\"kind\":\"deep_search\"}} event: content_block_stop data: {\"type\":\"content_block_stop\",\"index\":1} event: content_block_start data: {\"type\":\"content_block_start\",\"index\":2,\"content_block\":{\"type\":\"web_search_tool_result\",\"tool_use_id\":\"srvtoolu_ds_00_b2baebaf...\",\"content\":[{\"type\":\"web_search_result\",\"title\":\"...\",\"url\":\"https://api-docs.deepseek.com/news/news261017/\",\"encrypted_content\":\"...\",\"page_age\":\"2026-10-16T16:00:00+00:00\",\"snippet\":\"...\",\"site_name\":\"DeepSeek\",\"site_icon\":\"https://cdn.deepseek.com/site-icons/deepseek.com\"}],\"kind\":\"deep_search\"}} ... event: content_block_start data: {\"type\":\"content_block_start\",\"index\":15,\"content_block\":{\"type\":\"text\",\"text\":\"\"}} event: content_block_delta data: {\"type\":\"content_block_delta\",\"index\":15,\"delta\":{\"type\":\"text_delta\",\"text\":\"Deep\"}} event: content_block_delta data: {\"type\":\"content_block_delta\",\"index\":15,\"delta\":{\"type\":\"citations_delta\",\"citation\":{\"type\":\"web_search_result_location\",\"url\":\"https://api-docs.deepseek.com/news/news261017/\",\"title\":\"...\",\"encrypted_index\":\"\",\"cited_text\":\"...\"}}} ... event: message_delta data: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"title\":\"...\"},\"usage\":{\"input_tokens\":9078,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":4096,\"output_tokens\":1686,\"service_tier\":\"standard\",\"server_tool_use\":{\"web_search_requests\":1,\"web_fetch_requests\":0,\"tool_search\":2,\"tool_fetch\":0,\"tool_image_search\":0}}} event: message_stop data: {\"type\":\"message_stop\"} curl https://api.deepseek.com/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"reasoning\": {\"effort\": \"high\"}, \"tools\": [ {\"type\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\"} ], \"safety_check\": {\"level\": \"high\"}, \"title\": {\"enabled\": true}, \"input\": \"What is new in DeepSeek V4.1?\", \"stream\": true }' curl https://api.deepseek.com/chat/completions \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"thinking\": {\"type\": \"enabled\"}, \"tools\": [ {\"type\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\"} ], \"safety_check\": {\"level\": \"high\"}, \"title\": {\"enabled\": true}, \"messages\": [{\"role\": \"user\", \"content\": \"What is new in DeepSeek V4.1?\"}], \"stream\": true }' Render a Response ​ A chatbot response contains several kinds of content blocks. The screenshot below marks where each block appears in DeepSeek Chat. Block What to show thinking The collapsible thinking panel server_tool_use + web_search_tool_result A search step with result cards (title, site name, icon) server_tool_use + web_fetch_tool_result A page that was opened or a link that was read text with citations The answer, with citation markers that link to the so",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/chat_prefix_completion/": {
+      "title": "Chat Prefix Completion (Beta) | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "The chat prefix completion follows the Chat Completion API, where users provide an assistant's prefix message for the model to complete the rest of the message.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Chat Prefix Completion (Beta) The chat prefix completion follows the Chat Completion API , where users provide an assistant's prefix message for the model to complete the rest of the message. For requests that use the web tools or model content safety , see Web Tools - Continue Generation . Notice ​ When using chat prefix completion, users must ensure that the role of the last message in the messages list is assistant and set the prefix parameter of the last message to True . The user needs to set base_url=\"https://api.deepseek.com/beta\" to enable the Beta feature. Sample Code ​ Below is a complete Python code example for chat prefix completion. In this example, we set the prefix message of the assistant to \"```python\\n\" to force the model to output Python code, and set the stop parameter to ['```'] to prevent additional explanations from the model. from openai import OpenAI client = OpenAI ( api_key = \"<your api key>\" , base_url = \"https://api.deepseek.com/beta\" , ) messages = [ { \"role\" : \"user\" , \"content\" : \"Please write quick sort code\" } , { \"role\" : \"assistant\" , \"content\" : \"```python\\n\" , \"prefix\" : True } , ] response = client . chat . completions . create ( model = \"deepseek-flash\" , messages = messages , stop = [ \"```\" ] , ) print ( response . choices [ 0 ] . message . content )",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/computer_use/": {
+      "title": "Computer Use | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "Computer Use lets the model follow your instructions to complete tasks in desktop apps.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Computer Use Computer Use lets the model follow your instructions to complete tasks in desktop apps. Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step. Supported Models ​ DeepSeek-V4.1-Flash-1214 and later models support Computer Use. Older models, including DeepSeek-V4.1-Flash-1017 and DeepSeek-V4-Pro, were not specifically trained for computer use tasks and are not recommended. DeepSeek Platform — Continue to use deepseek-flash as the model ID. Third-party providers — Check that your provider serves DeepSeek-V4.1-Flash-1214 or later. Computer Use in DeepSeek Harness ​ DeepSeek Harness (DSH) includes built-in support for Computer Use. Set Up Computer Use ​ Windows macOS Starting with DSH 0.3.0-rc.3, Computer Use is on by default. To turn it on or off, open Plugins in the sidebar and use the Computer use switch under Built-in plugin settings . Starting with DSH 0.3.0-rc.3, Computer Use is on by default. To turn it on or off, open Plugins in the sidebar and use the Computer use switch under Built-in plugin settings . On macOS, you also need to grant two additional system permissions: Accessibility and Screen Recording . Open the Computer use plugin page, click Request permission for both permissions, then allow the helper in System Settings (drag it into the list if it isn’t listed). Return to the page and check that both show Allowed . Give the Agent a Task ​ Tell the agent what you want to do in plain language. When DSH asks for access, check the app name and click Allow to continue. The agent can only control apps you approve. Usage Tips ​ Before granting access, check that the app supports automated control and that its terms of use allow you to automate the task. We recommend using PTC mode . If a task requires precise timing or rapid input, turn off animations in settings. To minimize interruptions, the agent simulates keystrokes and clicks in the background whenever possible. Some apps need to be in the foreground, and some require direct control of the mouse and keyboard. If an app you need genuinely requires this access, turn on Allow requests to use the system mouse and keyboard in the Computer use plugin settings so the agent can ask for your permission when needed. Limitations ​ Computer Use supports macOS 14 or later and Windows 11 x64. WSL is not supported. Some system apps on macOS and Windows don’t support Computer Use. On Windows, a locked screen or a User Account Control (UAC) prompt can block the agent. Unlock your computer or respond to the prompt to continue. If you build DSH from source, see the DeepSeek Harness documentation for helper signing instructions to avoid repeated permission prompts on macOS or Windows blocking the helper. Other Computer Use Apps ​ DeepSeek-V4.1-Flash-1214 works out of the box in other apps with built-in computer use, such as Codex and Cua Driver ( trycua ). These apps execute desktop actions directly—no DeepSeek Harness installation required. Simply configure the app to use the new deepseek-flash model. Example: Codex ​ Follow the Codex configuration guide to connect Codex to DeepSeek. If you configured Codex with an older version of the setup script, run the latest script again and select option 1 to refresh models.json ; this enables Computer Use. Restart Codex and select deepseek-flash . Type @computer in the Codex message box and press Enter to select Computer . Describe your task and send the message. Adding Computer Use via MCP in Other Apps ​ Apps such as Claude Code and Cursor don’t have built-in computer use capabilities and need an MCP server to gain them. DSH also includes a built-in Computer Use MCP server: the client communicates with it over stdio , and when the model calls a tool, DSH runs the action on your computer. If you already use DeepSeek Harness or other apps with built-in computer use , you can skip this section. Install the dsh Command ​ Download and install the latest DeepSeek Harness desktop app . Open the app and select Manage dsh Command… from the DeepSeek Harness menu on macOS or the Application menu on Windows. Click Install and authenticate as an administrator if prompted. Open a new terminal and verify the installation. macOS — Run which dsh and note the absolute path (usually /usr/local/bin/dsh ). Windows — Run dsh --version and check that it prints a version number. Grant System Permissions ​ Follow Set Up Computer Use in the DeepSeek Harness section above to grant system permissions. If you have already done so, you don’t need to repeat this step. Connect Your MCP Client ​ By default, DSH_CUA_CONSENT is set to elicit . The client asks you to approve access to each app. For unattended runs such as claude -p , set DSH_CUA_CONSENT to allow only if you want to approve all app access requests automatically for that connection. Claude Code ​ Windows macOS Run this command in Command Prompt ( cmd.exe ): claude mcp add-json dsh_cua \"{\\\"type\\\":\\\"stdio\\\",\\\"command\\\":\\\"cmd\\\",\\\"args\\\":[\\\"/c\\\",\\\"dsh\\\",\\\"--profile\\\",\\\"cua-mcp\\\"],\\\"env\\\":{\\\"DSH_CUA_CONSENT\\\":\\\"elicit\\\"},\\\"timeout\\\":600000,\\\"alwaysLoad\\\":true}\" Replace /absolute/path/to/dsh with the path returned by which dsh above, then run: claude mcp add-json dsh_cua '{\"type\":\"stdio\",\"command\":\"/absolute/path/to/dsh\",\"args\":[\"--profile\",\"cua-mcp\"],\"env\":{\"DSH_CUA_CONSENT\":\"elicit\"},\"timeout\":600000,\"alwaysLoad\":true}' By default, the configuration is private to you and applies only to the current project. To use it across all your projects, add --scope user after add-json . Run claude mcp list and check that dsh_cua shows ✔ Connected . Other MCP Clients ​ For MCP-compatible clients such as Cursor and VS Code, add the dsh_cua entry below to your configuration file. In VS Code’s .vscode/mcp.json , change the top-level key from mcpServers to servers . Windows macOS { \"mcpServers\": { \"dsh_cua\": { \"type\": \"stdio\", \"command\": \"cmd\", \"args\": [\"/c\", \"dsh\", \"--profile\", \"cua-mcp\"], \"env\": { \"DSH_CUA_CONSENT\": \"elicit\" } } } } Replace /absolute/path/to/dsh with the path returned by which dsh above: { \"mcpServers\": { \"dsh_cua\": { \"type\": \"stdio\", \"command\": \"/absolute/path/to/dsh\", \"args\": [\"--profile\", \"cua-mcp\"], \"env\": { \"DSH_CUA_CONSENT\": \"elicit\" } } } }",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/conversation_title/": {
+      "title": "Conversation Title | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "Set \"title\" true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed.",
+      "body_text": "Copy Markdown Copy Markdown Open Markdown Conversation Title Set \"title\": {\"enabled\": true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed. Messages Responses Chat Completions curl https://api.deepseek.com/anthropic/v1/messages \\ -H \"Content-Type: application/json\" \\ -H \"x-api-key: ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"tools\": [ {\"type\": \"deepseek_web_search\", \"name\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\", \"name\": \"deepseek_read_url\"} ], \"title\": {\"enabled\": true}, \"messages\": [{\"role\": \"user\", \"content\": \"Will it rain in Beijing tomorrow?\"}], \"stream\": true }' curl https://api.deepseek.com/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"tools\": [ {\"type\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\"} ], \"title\": {\"enabled\": true}, \"input\": \"Will it rain in Beijing tomorrow?\", \"stream\": true }' curl https://api.deepseek.com/chat/completions \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"tools\": [ {\"type\": \"deepseek_web_search\"}, {\"type\": \"deepseek_read_url\"} ], \"title\": {\"enabled\": true}, \"messages\": [{\"role\": \"user\", \"content\": \"Will it rain in Beijing tomorrow?\"}], \"stream\": true }' Where the title appears in the response: Protocol Non-streaming Streaming Messages Top-level title delta.title of the message_delta event Responses Top-level title response.title of the final event Chat Completions message.title delta.title of the last chunk event: message_delta data: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"title\":\"Beijing weather tomorrow\"},\"usage\":{...}} After the answer ends, the response waits up to 5 seconds for the title before it finishes. Enable title only on the first request of a conversation, and stop enabling it once you have a title. A response may come without a title, for example after a refusal or an error. Fall back to something like the first characters of the user's message. The title is not billed.",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/document_parsing/": {
+      "title": "File Parsing | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps:",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown File Parsing Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps: Upload a file such as a PDF, a Word or PowerPoint document or an image to the Files API, choosing how it is parsed. Reference the returned file_id in a chat request. The file is parsed during the upload, and a file_id is returned only after parsing succeeds. Choose a Parsing Purpose ​ The two purposes differ in whether the model can see the figures in the document: purpose What the model gets Suitable documents text_recognition Text only. Charts, photos and diagrams in the document are dropped Documents that are mostly text, such as contracts, papers and scanned text rich_layout_recognition Text plus the figures in the document: charts, photos and diagrams are cropped out and given to the model at their original positions in the text Documents that need their figures to be understood, such as reports with charts, slides and manuals with diagrams For example, a financial report contains a revenue trend chart, and the user asks \"What does this chart show?\": Parsed with text_recognition , the model reads only the body text. It cannot see the chart and can answer only from the text. Parsed with rich_layout_recognition , the model sees the chart and can answer using it together with the text. Figures are detected and cropped automatically during parsing, and not every figure is guaranteed to be detected. The model still cannot see a figure that was not cropped out. Figures cropped by rich_layout_recognition use input tokens and count towards the limit on images per request. If the model does not need to see figures, use text_recognition . Step 1: Upload and Parse a Document ​ Upload with POST /files , or with the Anthropic-compatible endpoint . Send the purpose field before the file field . The OpenAI Python SDK sends form fields before files, so it needs no change. curl https://api.deepseek.com/files \\ -H \"Authorization: Bearer <DeepSeek API Key>\" \\ -F purpose=\"text_recognition\" \\ -F file=\"@report.pdf\" { \"id\": \"file-api-xxxxxxxxxxxxxxxx\", \"object\": \"file\", \"bytes\": 1048576, \"created_at\": 1762790000, \"filename\": \"report.pdf\", \"purpose\": \"text_recognition\" } The response arrives only after parsing, and nothing is sent while the file is being parsed. Set the timeout of your client, and of any proxy in between, to cover the upload time plus the parsing time. If the client disconnects, parsing still runs to the end. If it succeeds, the file is stored and billed, and it appears in GET /files . A failed upload is not stored and not billed. Neither the uploaded original file nor the parsing result can be downloaded. Step 2: Reference a Document in Chat ​ Reference the returned file_id in a user message of a chat request with deepseek-flash , and the model answers questions based on the document. All three protocols support it: Messages Responses Chat Completions curl https://api.deepseek.com/anthropic/v1/messages \\ -H \"Content-Type: application/json\" \\ -H \"x-api-key: ${DEEPSEEK_API_KEY}\" \\ -H \"anthropic-beta: files-api-2025-04-14\" \\ -d '{ \"model\": \"deepseek-flash\", \"messages\": [ { \"role\": \"user\", \"content\": [ {\"type\": \"document\", \"source\": {\"type\": \"file\", \"file_id\": \"file-api-xxxxxxxxxxxxxxxx\"}}, {\"type\": \"text\", \"text\": \"Summarize the key points of this document.\"} ] } ] }' The Messages API requires the header anthropic-beta: files-api-2025-04-14 . curl https://api.deepseek.com/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"input\": [ { \"role\": \"user\", \"content\": [ {\"type\": \"input_file\", \"file_id\": \"file-api-xxxxxxxxxxxxxxxx\"}, {\"type\": \"input_text\", \"text\": \"Summarize the key points of this document.\"} ] } ] }' curl https://api.deepseek.com/chat/completions \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\ -d '{ \"model\": \"deepseek-flash\", \"messages\": [ { \"role\": \"user\", \"content\": [ {\"type\": \"file\", \"file_id\": \"file-api-xxxxxxxxxxxxxxxx\"}, {\"type\": \"text\", \"text\": \"Summarize the key points of this document.\"} ] } ] }' A document uploaded with either of these purposes cannot be used as an image: referencing it in an image block returns 400 . A document that needs parsing can be referenced only by file_id . Passing the file content or a file URL in the request is not supported. Images cropped by rich_layout_recognition are given to the model at their original positions, and count towards the limit on images per request. A request may reference at most 20 documents, and their text may total at most 8 MiB. Repeated references to the same file_id count separately. Beyond these limits the request returns 400 . Across turns in a conversation, the full parsed content of referenced file_id documents is kept in context. If the context is too long, the request returns 400 ; documents are not truncated silently. With model content safety enabled, the images cropped from documents ( rich_layout_recognition ) are reviewed like other images in the request. Plain Text, Spreadsheets and Ebooks ​ The following files need no parsing. Upload them with purpose set to user_data and reference them as described above: Plain-text files, such as txt, md, csv, json and source code files. Spreadsheets (XLSX, XLS) and ebooks (EPUB, MOBI), which are converted to Markdown during the upload. AZW3 and DRM-protected ebooks are not supported. The original file may be at most 32 MiB, and its text at most 8 MiB. These uploads are not billed. In the Messages API, you can also pass text directly in a document block without uploading a file: {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"The document text\"}} Limits and Errors ​ Limit Value File format PDF, Word (DOC, DOCX), PowerPoint (PPT, PPTX), and images such as PNG, JPEG, WebP, GIF, BMP and TIFF. The format is detected from the actual file content File size 100 MiB. A larger file returns 413 Pages 1,000 pages Upload The upload must finish within 120 seconds; otherwise the request returns 408 Parsing time 120 seconds after the file has been submitted; beyond that the request returns 504 Document uploads in progress per account 15, counted separately from the OCR API Status Cause 400 The file cannot be parsed or its format is not supported, the file is password-protected, or purpose was sent after file 408 The upload was too slow 413 The file is too large 429 Your account has too many document uploads in progress 500 The parsing result is incomplete 503 The service is busy. Retry later 504 Parsing took longer than the time limit Billing ​ At upload : billed once per page of the document, only when parsing succeeds, at the price in Models & Pricing . In chat : parsing is not billed again. Each chat request that references the document is billed for its input tokens at the model's input price.",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/fetch/": {
+      "title": "Web Fetch | DeepSeek API Docs",
+      "published_raw": "",
+      "summary": "The Fetch API retrieves a single web page and returns its title and content as Markdown.",
+      "body_text": "On this page Copy Markdown Copy Markdown Open Markdown Web Fetch The Fetch API retrieves a single web page and returns its title and content as Markdown. The Fetch API is a raw JSON API and uses the same bearer authentication as the DeepSeek API. POST https://api.deepseek.com/v1/tools/fetch See the Fetch API Reference for the complete request and response schemas. Authentication ​ Send your API key and the JSON content type in the request headers: Header Required Value Authorization Yes Bearer <DeepSeek API Key> Content-Type Yes application/json Request ​ Request fields: Field Type Required Description url string Yes The page URL to fetch, which must be at most 8192 characters, an HTTP or HTTPS URL with a host, and must not contain a username or password. curl python curl https://api.deepseek.com/v1/tools/fetch \\ -H \"Authorization: Bearer <DeepSeek API Key>\" \\ -H \"Content-Type: application/json\" \\ -d '{ \"url\": \"https://example.com/\" }' import requests response = requests . post ( \"https://api.deepseek.com/v1/tools/fetch\" , headers = { \"Authorization\" : \"Bearer <DeepSeek API Key>\" , } , json = { \"url\" : \"https://example.com/\" } , ) response . raise_for_status ( ) page = response . json ( ) print ( page [ \"title\" ] ) print ( page [ \"content\" ] ) Response ​ Field Type Description title string The title of the page, empty when the title is unavailable. content string The fetched page content as Markdown text. { \"title\": \"Example article\", \"content\": \"# Example article\\n\\nArticle content.\" } Fetching is subject to the target site's availability and access policies. Errors ​ Errors follow the OpenAI-compatible error format. The param field is always null . { \"error\": { \"message\": \"failed to fetch URL\", \"type\": \"not_found_error\", \"param\": null, \"code\": \"not_found_error\" } } HTTP Status Description 400 The request headers or body are invalid, including malformed JSON or an invalid field value. 401 The API key is missing or invalid. 402 The account has insufficient balance. 403 The Fetch request was rejected by the security policy. 404 Fetch could not retrieve usable page content, for example due to an unavailable URL, a URL blocked by site policy, an error from the target site, an unsupported content type, or a page with no extractable Markdown content. 408 Reading the request body timed out. 413 The request body is too large. 429 The Fetch QPS limit was exceeded. 500 An internal server error occurred. 504 A downstream request timed out. The Fetch API is read-only. For HTTP 408, 429, or 5xx errors, wait and retry. For HTTP 402, top up your account before retrying. Do not retry other 4xx errors without changing the request. Billing ​ The Fetch API is billed per successful request, not by tokens or by page size: API Unit Price Fetch API Per 1,000 successful requests $0.75 A request is billable only when it returns HTTP 200 and page content. Failed requests and timeouts are not billed. For billing of searches and server-side tool calls, see Web Search . Rate Limits ​ For each account, the Fetch QPS limit is: API QPS Limit Fetch 25 The QPS (requests per second) limit is calculated at the account level, regardless of which API key is used, and is separate from the model concurrency limits. Requests above the account-level QPS limit receive HTTP 429. In addition to the account-level limit, Fetch is also subject to a per-domain QPS limit, and requests above that limit also receive HTTP 429.",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/files_api/": {
+      "title": "Files Api",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/fim_completion/": {
+      "title": "Fim Completion",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/json_mode/": {
+      "title": "Json Mode",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/kv_cache/": {
+      "title": "Kv Cache",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/latest_reminder/": {
+      "title": "Latest Reminder",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/multi_round_chat/": {
+      "title": "Multi Round Chat",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/ocr/": {
+      "title": "Ocr",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/responses_api/": {
+      "title": "Responses Api",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/safety/": {
+      "title": "Safety",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/search/": {
+      "title": "Search",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/thinking_mode/": {
+      "title": "Thinking Mode",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/tool_calls/": {
+      "title": "Tool Calls",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/tts/": {
+      "title": "Tts",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/vision/": {
+      "title": "Vision",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/guides/web_tools/": {
+      "title": "Web Tools",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news0725/": {
+      "title": "News0725",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news0802/": {
+      "title": "News0802",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news0905/": {
+      "title": "News0905",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news1120/": {
+      "title": "News1120",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news1210/": {
+      "title": "News1210",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news1226/": {
+      "title": "News1226",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250115/": {
+      "title": "News250115",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250120/": {
+      "title": "News250120",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250325/": {
+      "title": "News250325",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250528/": {
+      "title": "News250528",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250821/": {
+      "title": "News250821",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250922/": {
+      "title": "News250922",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news250929/": {
+      "title": "News250929",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news251201/": {
+      "title": "News251201",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news260424/": {
+      "title": "News260424",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news260813/": {
+      "title": "News260813",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news260821/": {
+      "title": "News260821",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news260910/": {
+      "title": "News260910",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news261017/": {
+      "title": "News261017",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news261113/": {
+      "title": "News261113",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/news/news261214/": {
+      "title": "News261214",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code/": {
+      "title": "Claude Code",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/": {
+      "title": "Codex",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/hermes/": {
+      "title": "Hermes",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/openclaw/": {
+      "title": "Openclaw",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/opencode/": {
+      "title": "Opencode",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/qoder/": {
+      "title": "Qoder",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/reasonix/": {
+      "title": "Reasonix",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/agent_integrations/workbuddy/": {
+      "title": "Workbuddy",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/error_codes/": {
+      "title": "Error Codes",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/pricing/": {
+      "title": "Pricing",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/rate_limit/": {
+      "title": "Rate Limit",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/quick_start/token_usage/": {
+      "title": "Token Usage",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://api-docs.deepseek.com/updates/": {
+      "title": "Updates",
+      "published_raw": "",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    }
+  }
+}

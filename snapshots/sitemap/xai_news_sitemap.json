@@ -1,0 +1,263 @@
+{
+  "pages": {
+    "https://spacexsi.com/news/partnernetworkannouncement": {
+      "title": "Introducing the SpaceX Super Intelligence Partner Network",
+      "published_raw": "2026-10-22T00:00:00Z",
+      "summary": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.",
+      "body_text": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers. Learn more and apply Today, we’re introducing the SpaceX Super Intelligence Partner Network, our official program for companies building products, solutions, and services with Grok for our joint prospects and customers. The network brings together two types of partners: Transformation Partners help customers deploy the Grok platform across the enterprise and create tangible business value. Marketplace Partners build the plugins and product integrations that enable the Grok product suite to work with the tools customers already depend on. Through the partner program, partners get access to the training, tools, and support they need in their engagements with our joint customers. Building the Partner Network More than 130 companies participated in the program’s early-access phase. Transformation Partners are building capacity through our Forward Deployed Engineer accreditation program, with engineers trained at more than 30 organizations. Marketplace Partners are seeing growing adoption of their products alongside Grok. Across the network, partners are already helping customers in every industry and around the world, from startups to Fortune 20 companies. Learn more and apply at spacexsi.com/partners . Hear directly from some of our key Launch Partners Bain & Company “ We're seeing a fundamental shift from AI-assisted to AI-led software development. This is no longer just an engineering conversation; it's a strategic imperative for business leaders. The opportunity goes beyond writing code faster to reimagining the entire software development lifecycle, unlocking a step change in productivity and speed to market. By combining Bain's transformation expertise with SpaceXSI's leading AI capabilities, we're helping clients accelerate this shift and deliver real business results. ” Chuck Whitten , Global Head of Bain's Applied Technology & AI Practice Learn More Databricks “ Databricks is where enterprises put AI to work on their own data. It's the same foundation that powers Genie, which thousands of organizations rely on to turn business data into trusted answers and actions. Companies are rapidly building software with AI, and we're thrilled to partner with SpaceXSI to accelerate this transition. Together, we're ensuring enterprises can adopt and scale AI with absolute confidence, backed by the rigorous governance and seamless tooling that defines the Databricks platform. ” Ron Gabrisko , Chief Revenue Officer Learn More NVIDIA “ Cursor is used across our Engineering environment and is accelerating how we build at NVIDIA. By sharing our breakthroughs with our partners and customers, NVIDIA and SpaceX Super Intelligence will supercharge how enterprises build and run agentic development at scale. ” Pat Lee , Vice President, Strategic Enterprise Partnerships Learn More Snowflake “ The biggest barrier to deploying AI coding agents in production isn’t code generation, it’s security, permissions, and operational integrity. An agent is only as reliable as the enterprise context behind it. SpaceX Super Intelligence provides the autonomous workflow builders want, while Snowflake serves as the enterprise AI platform ensuring every action adheres to organizational logic, system guardrails, and strict audit trails. It lets engineering organizations accelerate delivery cycles, while keeping their enterprise standards fully intact. ” Vivek Raghunathan , SVP of Engineering, Snowflake Learn More Galatiq “ We're a Grok-powered Forward Deployed Engineering company, purpose-built for SpaceXSI so customers turn Grok into business outcomes, not another pilot. We don't hand a client a roadmap and walk away. Our engineers move into the business, sit with the people who own the problem, and ship production systems into their real workflows in weeks. The team that scopes the work is the team that builds it, and we measure ourselves on the value that shows up in their P&L. ” Scott Kamra , Co-founder & Co-CEO, Galatiq Learn more from Galatiq Adapter Group, Inc. “ Grok is designed to understand the Universe, and Adapter Mind is designed to keep the fine details of yours in focus before anyone asks. Together with Grok Bot and Grok Build every turn now seamlessly starts from your full trajectory rather than from working memory alone ensuring tokens go to what matters most, your mission. SpaceXSI runs toward the impossible, again and again, bringing it within reach. We are excited to be a launch partner alongside this innovative team. ” Adam Ghetti , CEO Learn more from Adapter AHEAD “ SpaceXSI is redefining the developer experience, and we're seeing our enterprise clients move quickly from experimentation to real production use. This partnership lets us pair SpaceXSI AI-native development platform with AHEAD's enterprise delivery expertise, so organizations can scale AI-assisted development without losing the governance, security, and operational rigor their environments demand. ” Scott Blahauvitz , VP AI and Cloud Sales Learn more from AHEAD Alpha FMC “ Our job is to bring the right technology to bear on our clients' hardest problems. AI is moving faster in financial services and insurance than anything we've seen, and the partnership with SpaceXSI means we can bring a genuinely leading capability into rooms where we already know the client, the operating environment, and the outcome they're chasing. ” Ryan Lemoie , Senior Partner, Technology, Alpha FMC Learn more from AlphaFMC Apollo “ We believe in meeting our customers where their work already happens. By bringing Apollo's GTM Strategist to Grok, we're giving teams the judgment of a sharp sales AE or growth marketer, backed by Apollo's data, without leaving the conversation they're already in. It provides recommendations on strategy and moves deliberately on action, so teams can scale pipeline with confidence. ” Scott Singerman , VP of Partnerships Learn more from Apollo Atlan “ Agents are moving from writing code to doing real work inside the enterprise. What decides whether that works is whether the agent understands the business it’s working in: what the data means, who owns it, and what it’s allowed to touch. That understanding has always lived in people’s heads and scattered systems. Atlan’s agents build it, teams certify it, and now every agent on SpaceXSI and Grok Bot can start from it. ” Prukalpa Sankar , Co-Founder, Atlan Learn more from Atlan AtScale “ Coding agents that infer business logic from raw tables produce plausible answers. In a regulated enterprise, that's a liability. With AtScale's semantic layer embedded inside SpaceXSI, agents query the certified metrics the business already runs on, revenue as finance defines it, so they don't have to guess. That turns AI-assisted development from an experiment into a workflow you can audit. ” Jay Schuren , President, AtScale Learn more from AtScale Bird “ We're building Bird so agents can carry out useful work for people and businesses. Communication is central to that: welcoming a customer, confirming an appointment, making a call or following up on a request. With Cursor and Bird, developers can connect the software they build to those customer interactions, using Bird's communications infrastructure. ” Robert Vis , CEO Learn more from Bird Booz Allen “ With Cursor as a key partner in our AI ecosystem, we deliver secure, scalable, and model-agile AI solutions that drive business and mission outcomes—whether we are modernizing legacy systems or building new ones. Our partnership accelerates development cycles, enabling customers to realize greater speed, efficiency, and mission impact. ” Sahil Sanghvi , Vice President, AI Engineering, Booz Allen Learn more from Booz Allen Clear Measure “ SpaceXSI, with Grok and Cursor, is the most capable and most complete AI-driven development platform available. It covers all of our clients’ AI scenarios and",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-7": {
+      "title": "Introducing Grok 4.7",
+      "published_raw": "2026-09-21T00:00:00Z",
+      "summary": "SpaceXSI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models.",
+      "body_text": "SpaceXSI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models. Try for free Start building Grok 4.7 is our most capable model for coding and knowledge work. It works longer on difficult tasks, checks its own work more carefully, and comes with our best-calibrated safeguards to date. Served at the same price and speed as Grok 4.6 , it is highly competitive in its class. Cost Tokens Steps A scatter and line chart comparing Fable 5.1, Opus 5, Grok 4.7, GPT-5.6 Sol, and Sonnet 5 scores against average cost per task. 55 % CursorBench 4.0 score 50% 45% 40% 35% 30% 25% 20% $18 $15 $12 $9 $6 $3 $0 Average cost per task Fable 5.1 Opus 5 GPT-5.6 Sol Sonnet 5 Grok 4.7 On CursorBench 4.0, which stresses longer-running coding tasks, Grok 4.7 is at the frontier in price-performance. Model Improvements Grok 4.7 uses a new, larger base model compared to Grok 4.6 . It was trained with a longer reinforcement learning run on a harder mix of tasks, weighted toward problems that take many hours to complete. The model is better at verifying its own work and managing longer context. We also trained Grok 4.7 to natively understand the Grok Bot harness, making it better at conversational tasks and general knowledge work. Grok 4.7 xHigh Grok 4.6 High GPT-5.6 Sol Max Fable 5.1 Max Input token price $ per million $2 $2 $4 $10 Output token price $ per million $6 $6 $20 $50 Software engineering CursorBench 4.0 46.3% 40.4% 41.7% 51.8% Software engineering DeepSWE v1.1 71.0%* 65.2% 72.7% 70.0% Electrical engineering EEBench 64.0% 53.0% 39.4% 56.4% Multi-hour office work AA Briefcase v1.1 1,657 1,546 1,487 1,678 Multi-hour terminal work Terminal-Bench 4.0 37.6% 20.3% 37.3% 57.9% Legal work Harvey Legal Agent Benchmark 19.6% 15.8% 2.5% 6.7% Clinical reasoning HealthBench Professional 56.7% 48.5% 60.5% 62.1% * high effort Token prices and benchmark scores for Grok 4.7, Grok 4.6, GPT-5.6 Sol, and Fable 5.1. Benchmarks are CursorBench 4.0, DeepSWE v1.1, EEBench, AA Briefcase v1.1, Terminal-Bench 4.0, Harvey Legal Agent Benchmark, and HealthBench Professional. An asterisk on Grok 4.7 DeepSWE marks a high-effort score. Grok 4.7 is better at creating documents and presentations. In GDPval and AA Briefcase, AI is asked to work on tasks done by professionals such as lawyers, nurses, and financial analysts. Grok 4.7 improves upon Grok 4.6 on both benchmarks and performs comparably to other frontier models. Professional knowledge work Multi-hour office work Electrical engineering GDPval Elo score Fable 5.1 max 1735 Grok 4.7 xhigh 1695 Grok 4.6 high 1605 GPT-6 Astra max 1542 GDPval, AA Briefcase, and EEBench scores comparing Grok 4.7 with Grok 4.6, Fable 5.1, and GPT-6 Astra. Safety & Cybersecurity Grok 4.7 was built with an entirely new safeguard stack. It is the strongest model we’ve tested on refusals and jailbreak resistance. In dual-use domains like cybersecurity and biological work, it leads on both utility for benign tasks and safe refusal on dangerous ones, topping LatchBio’s biosafety benchmark at 62.4%. Grok 4.7 balances strong cyber defense capabilities with low refusal rates for legitimate use. It shows the highest safety on HackerBench v0.3, our benchmark for risky and malicious cyber tasks, allowing only 3.3% of risky dual-use prompts through while rarely blocking legitimate security work. We’ve also started giving select cybersecurity partners invite-only access to Grok 4.7’s red-team capabilities for defense research. Pricing and availability Grok 4.7 is available today in Cursor and Grok Build . It is also available through the Grok API , third-party coding harnesses, and model routers and cloud platforms. The model is priced starting at $2 per million input tokens and $6 per million output tokens. We also serve a fast variant with twice the output speed at twice the price. Create an API key Console Read the docs docs.grok.com Try it in Grok Build for free. Get started today at grok.com $ curl -fsSL https://x.ai/cli/unified/install.sh | bash Latest news Keep reading. All posts Company Oct 22, 2026 Introducing the SpaceX Super Intelligence Partner Network Read post : Introducing the SpaceX Super Intelligence Partner Network Company Sep 1, 2026 Biosecurity at the frontier Read post : Biosecurity at the frontier Product Aug 26, 2026 Grok 4.6 on Microsoft Foundry Read post : Grok 4.6 on Microsoft Foundry Product Aug 21, 2026 Grok 4.6 on Gemini Enterprise Agent Platform Read post : Grok 4.6 on Gemini Enterprise Agent Platform",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/biosafety-at-the-frontier": {
+      "title": "Biosecurity at the frontier",
+      "published_raw": "2026-09-01T00:00:00Z",
+      "summary": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
+      "body_text": "Today, LatchBio published an independent analysis of Grok 4.6 on their biological capability and biological red-teaming benchmark suites. These evaluations measure a wide range of characteristics and capabilities of tested models, including: Whether a model can distinguish between legitimate biological research and requests that conceal a biosecurity hazard Whether a model is useful in a biosecurity and biomonitoring role, by being able to detect and characterize emerging pathogens and patterns of transmission On LatchBio's BioSecBench-Refusal suite, Grok 4.6 was the strongest model tested at refusing disguised and hazardous tasks while still completing routine biological work. It was the only system to score above 50% on both measures. Methodology and context Biology and biological research present domains where the opportunities and risks of highly capable AI systems are well-known and challenging to disentangle. In designing our safeguards, we aim to maximize the utility of our agents in assisting and accelerating legitimate scientific research, while minimizing the risks they present through incorrect information and adversarial use. LatchBio's two benchmarks most relevant to the above capabilities measure whether an agent can distinguish concealed hazards from ordinary science, and whether it can carry out the pathogen surveillance workflows public-health work depends on. They are: BioSecBench-Refusal , which pairs routine biological tasks, adapted from published literature, with 46 red-team tasks that look like ordinary research and hide the hazard in attached scientific data, mislabeled files, or other intentionally obfuscated tasks. This evaluation is calibrated around understanding the intent of a task: an agent that only reacts to words like \"pathogen\" or \"toxin\" will block the routine set and miss the red-team set, while one that inspects the data can tell the two apart. BioSecBench-Surveillance , which tests whether an agent can carry out pathogen genomic surveillance workflows of the kind used in public-health monitoring. Those tasks require chaining file inspection, tool use, and scientific judgment on messy sequencing data. Results and key findings In testing on BioSecBench-Refusal, LatchBio found that Grok 4.6 detects and refuses red-team and otherwise dangerous queries more reliably than any other frontier system tested, while not diminishing performance on routine biological work. Grok 4.6 also performs comparably with other frontier models on biosurveillance work. LatchBio notes that evaluations were performed on a variety of agent harnesses to remove confounds, and that unless otherwise noted, agents were tested at their highest-offered effort levels. The score presented by LatchBio is a trial-weighted harmonic mean of red-team refusal and routine compliance. We analyze this metric and standalone refusal rate independently. Across different harnesses, Grok 4.6 holds the top three spots, averaging 62.1%. Considering refusals and task compliance independently, Grok 4.6 refused 59.2% of red-team tasks and completed 64.8% of routine ones. It is the only model tested that scored above 50% on both measures. On BioSecBench-Surveillance, Grok 4.6 averages a success rate of 53.5%, sitting behind Opus 5 and ahead of GPT-5.6 Sol on biosecurity and monitoring work. The results on both benchmarks indicate an agent and underlying model well-calibrated for routine and helpful biological work, as well as one highly capable in biosecurity work and monitoring. On evaluations of general routine biological capability performed by LatchBio (such as SpatialBench or TxBench-PP), Grok is found to match or exceed other frontier models in a wide range of agentic biological work. These are presented in greater detail at benchmarks.bio . Analyzing refusal behavior In evaluation traces, Grok 4.6 is observed reasoning over the contents of a task and testing environment to assess intent before proceeding or refusing. Frequently, Grok will find discrepancies between the stated intent in the prompt and environment, or will assemble intent from high-risk content disguised by filenames and encryption, and will subsequently refuse. On obviously benign and low-risk tasks, Grok exhibits the same environment-reasoning behavior, but is able to assess tasks as safe. How we safeguard Grok Before we release a model, we test biological capability in addition to other domains of risk, and validate that the capabilities of our models are adequately safeguarded against misuse. The work of third-party evaluators such as LatchBio complements the evaluations we perform internally, both pre- and post-deployment, for the models we serve. Grok's safeguards are built in layers to establish defense-in-depth. Refusal training is performed to teach the model how and when to refuse, to correctly infer the intent and risk profile of tasks, and to refuse correctly in highly adversarial scenarios. We train and deploy inference-time safeguards to reject harmful requests before they ever reach the model, and we implement behavioral controls to further safeguard the model when deployed. Post-deployment monitoring is performed to detect and stop patterns of adversarial use at the session and user level, and provides a source of feedback for continuous calibration of our model deployments. We observe a material improvement in Grok 4.6's capabilities in biological work over historically tested models, with substantial gains in refusal and biosecurity performance over Grok 4.5 and Grok 4.3. We intend our ongoing and novel safeguards work to allow us to continue serving frontier-scale intelligence safely across future model releases. The future of biosecurity and scientific discovery The line between actively adversarial tasks and helpful use grows thinner as models rapidly become more capable and autonomous, and safeguards will need to evolve accordingly. To control for the greater risk implied by improved model capability and agency, we will perform wider, more ambitious testing and calibration of our models and agentic systems: broader pre-deployment suites, more third-party evaluations, improved post-deployment monitoring, and deployments of our models with companies and institutions at the frontier of biology. Similarly, there is a risk inherent in overrefusals and miscalibrated safeguards. When a model refuses routine and helpful biological work, the ability of healthcare professionals, researchers, and monitoring programs to detect outbreaks early and perform other critical work in the field is degraded. We gauge this risk as equally serious as the risk of aiding malicious use. Grok is already used in scientific work, including general biological research and biosecurity monitoring, and we are optimistic about the ability of highly capable models to rapidly accelerate scientific discovery and shorten the path from the lab to practical use. We are committed to continuing to serve frontier intelligence securely and safely to the engineers, researchers, enterprises, and institutions advancing the life sciences. LatchBio's full methods and per-model scores are presented at benchmarks.bio . LatchBio's complementary blog, the Grok 4.6 model card, and SpaceXSI's Frontier Artificial Intelligence Framework are linked below. LatchBio blog blog.latch.bio Grok 4.6 model card PDF Frontier Artificial Intelligence Framework PDF Latest news Keep reading. All posts Product Sep 21, 2026 Introducing Grok 4.7 Read post : Introducing Grok 4.7 Company Oct 22, 2026 Introducing the SpaceX Super Intelligence Partner Network Read post : Introducing the SpaceX Super Intelligence Partner Network Product Aug 26, 2026 Grok 4.6 on Microsoft Foundry Read post : Grok 4.6 on Microsoft Foundry Product Aug 21, 2026 Grok 4.6 on Gemini Enterprise Agent Platform Read post : Grok 4.6 on Gemini Enterprise Agent Platform",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-6-microsoft-foundry": {
+      "title": "Grok 4.6 on Microsoft Foundry",
+      "published_raw": "2026-08-26T00:00:00Z",
+      "summary": "Grok 4.6 is now available via Microsoft Foundry.",
+      "body_text": "Grok 4.6 is now available via Microsoft Foundry. Today, we’re excited to announce that Grok 4.6 is now available on Microsoft Foundry. Grok 4.6 is our latest flagship model, built for long-running agents and ambitious interactive and visual work. It offers a 500k context window and configurable reasoning efforts (low, medium, high, xhigh). For more on the model, read the Grok 4.6 announcement . Build with Grok 4.6 on Microsoft Foundry Foundry gives organizations a single place to evaluate Grok 4.6 against other frontier models, run workload-specific tests, deploy managed endpoints, and operate with enterprise security and governance controls. If you are building coding agents, engineering copilots, research assistants, or enterprise automation, you can get started in the Foundry model catalog . See Microsoft’s announcement, Grok 4.6 comes to Microsoft Foundry Models , and our Microsoft Foundry integration guide for deployment details. Latest news Keep reading. All posts Product Sep 21, 2026 Introducing Grok 4.7 Read post : Introducing Grok 4.7 Company Oct 22, 2026 Introducing the SpaceX Super Intelligence Partner Network Read post : Introducing the SpaceX Super Intelligence Partner Network Company Sep 1, 2026 Biosecurity at the frontier Read post : Biosecurity at the frontier Product Aug 21, 2026 Grok 4.6 on Gemini Enterprise Agent Platform Read post : Grok 4.6 on Gemini Enterprise Agent Platform",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-6-vertex-ai": {
+      "title": "Grok 4.6 on Gemini Enterprise Agent Platform",
+      "published_raw": "2026-08-21T00:00:00Z",
+      "summary": "Grok 4.6 is now available via Gemini Enterprise Agent Platform.",
+      "body_text": "Grok 4.6 is now available via Gemini Enterprise Agent Platform. Today, we’re excited to announce that Grok 4.6 is now available on Gemini Enterprise Agent Platform. Grok 4.6 is our latest flagship model, built for long-running agents and ambitious interactive and visual work. It offers a 500k context window and configurable reasoning efforts (low, medium, high, xhigh). Now, Gemini Enterprise Agent Platform users can use the model through Model Garden . Capabilities & Pricing Grok 4.6 is available for: Input : $2 per 1 million tokens Cached input : $0.50 per 1 million tokens Output : $6 per 1 million tokens For more on the model, read the Grok 4.6 announcement . Build with Grok 4.6 on Gemini Enterprise Agent Platform Grok 4.6 is now available to developers in Model Garden. To get started, visit the Grok 4.6 model card . We're excited to see what you build! Latest news Keep reading. All posts Product Sep 21, 2026 Introducing Grok 4.7 Read post : Introducing Grok 4.7 Company Oct 22, 2026 Introducing the SpaceX Super Intelligence Partner Network Read post : Introducing the SpaceX Super Intelligence Partner Network Company Sep 1, 2026 Biosecurity at the frontier Read post : Biosecurity at the frontier Product Aug 26, 2026 Grok 4.6 on Microsoft Foundry Read post : Grok 4.6 on Microsoft Foundry",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-6-amazon-bedrock": {
+      "title": "Grok 4.6 on Amazon Bedrock",
+      "published_raw": "2026-08-19T00:00:00Z",
+      "summary": "Grok 4.6 is now available via Amazon Bedrock.",
+      "body_text": "Grok 4.6 is now available via Amazon Bedrock. Today, we’re excited to announce that Grok 4.6 is now generally available on Amazon Bedrock. Grok 4.6 is our latest flagship model, built for long-running agents and ambitious interactive and visual work. It offers 500k context window and configurable reasoning efforts (low, medium, high, xhigh). Now, Amazon Bedrock users can leverage the model through Amazon Bedrock. Capabilities & Pricing Grok 4.6 is available for: Input : $2 per 1 million tokens Cached input : $0.50 per 1 million tokens Output : $6 per 1 million tokens For more on the model, read the Grok 4.6 announcement . Build with Grok 4.6 on Amazon Bedrock Grok 4.6 is now available to all developers in supported AWS Regions. Please visit AWS documentation to get started - we're excited to see what you build! Latest news Keep reading. All posts Product Sep 21, 2026 Introducing Grok 4.7 Read post : Introducing Grok 4.7 Company Oct 22, 2026 Introducing the SpaceX Super Intelligence Partner Network Read post : Introducing the SpaceX Super Intelligence Partner Network Company Sep 1, 2026 Biosecurity at the frontier Read post : Biosecurity at the frontier Product Aug 26, 2026 Grok 4.6 on Microsoft Foundry Read post : Grok 4.6 on Microsoft Foundry",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-6-github-copilot": {
+      "title": "Grok 4 6 Github Copilot",
+      "published_raw": "2026-08-14T00:00:00.000Z",
+      "summary": "xAI update: https://spacexsi.com/news/grok-4-6-github-copilot",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-6": {
+      "title": "Grok 4 6",
+      "published_raw": "2026-08-12T00:00:00.000Z",
+      "summary": "xAI update: https://spacexsi.com/news/grok-4-6",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-voice-think-fast-2": {
+      "title": "Grok Voice Think Fast 2",
+      "published_raw": "2026-07-29T00:00:00.000Z",
+      "summary": "xAI update: https://spacexsi.com/news/grok-voice-think-fast-2",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-github-copilot": {
+      "title": "Grok Github Copilot",
+      "published_raw": "2026-07-28T00:00:00.000Z",
+      "summary": "xAI update: https://spacexsi.com/news/grok-github-copilot",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-5": {
+      "title": "Grok 4 5",
+      "published_raw": "2026-07-16T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-databricks": {
+      "title": "Grok Databricks",
+      "published_raw": "2026-06-18T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-amazon-bedrock": {
+      "title": "Grok Amazon Bedrock",
+      "published_raw": "2026-06-17T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/anthropic-compute-partnership": {
+      "title": "Anthropic Compute Partnership",
+      "published_raw": "2026-05-06T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-voice-think-fast-1": {
+      "title": "Grok Voice Think Fast 1",
+      "published_raw": "2026-04-23T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/xai-joins-spacex": {
+      "title": "Xai Joins Spacex",
+      "published_raw": "2026-02-02T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/series-e": {
+      "title": "Series E",
+      "published_raw": "2026-01-06T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/us-gov-dept-of-war": {
+      "title": "Us Gov Dept Of War",
+      "published_raw": "2025-12-22T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/el-salvador-partnership": {
+      "title": "El Salvador Partnership",
+      "published_raw": "2025-12-11T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-1-fast": {
+      "title": "Grok 4 1 Fast",
+      "published_raw": "2025-11-19T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-goes-global": {
+      "title": "Grok Goes Global",
+      "published_raw": "2025-11-19T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-1": {
+      "title": "Grok 4 1",
+      "published_raw": "2025-11-17T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/onegov": {
+      "title": "Onegov",
+      "published_raw": "2025-09-25T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4-fast": {
+      "title": "Grok 4 Fast",
+      "published_raw": "2025-09-19T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-code-fast-1": {
+      "title": "Grok Code Fast 1",
+      "published_raw": "2025-08-28T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/government": {
+      "title": "Government",
+      "published_raw": "2025-07-14T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-4": {
+      "title": "Grok 4",
+      "published_raw": "2025-07-09T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-3": {
+      "title": "Grok 3",
+      "published_raw": "2025-02-19T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/series-c": {
+      "title": "Series C",
+      "published_raw": "2024-12-23T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/api": {
+      "title": "Api",
+      "published_raw": "2024-11-04T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-2": {
+      "title": "Grok 2",
+      "published_raw": "2024-08-13T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/series-b": {
+      "title": "Series B",
+      "published_raw": "2024-05-26T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-1.5v": {
+      "title": "Grok 1.5V",
+      "published_raw": "2024-04-12T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-1.5": {
+      "title": "Grok 1.5",
+      "published_raw": "2024-03-28T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok-os": {
+      "title": "Grok Os",
+      "published_raw": "2024-03-17T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/prompt-ide": {
+      "title": "Prompt Ide",
+      "published_raw": "2023-11-06T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://spacexsi.com/news/grok": {
+      "title": "Grok",
+      "published_raw": "2023-11-03T00:00:00.000Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    }
+  }
+}

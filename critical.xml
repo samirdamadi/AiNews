@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
+    <link>https://samirdamadi.github.io/AiNews/</link>
+    <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
+    <lastBuildDate>Fri, 25 Dec 2026 17:47:21 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Require pagination fields in list models and fine-tuning jobs responses</title>
+      <link>https://github.com/openai/openai-openapi/commit/62d7cac5fbb5ed2cc44ebe113812ed4b490a18a4</link>
+      <guid isPermaLink="false">6e432664d82dc25c</guid>
+      <pubDate>Wed, 23 Dec 2026 21:36:39 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Require pagination fields in list models and fine-tuning jobs responses The API now mandates the presence of pagination fields (`first_id`, `last_id`, and `has_more`) in the responses for listing models and paginated fine-tuning jobs. The description for listing models has been simplified, removing details about pagination behavior when disabled.…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
+      <link>https://github.com/openai/openai-openapi/commit/28ff5a9527865fc093d1ba747fe47c11fbcb3952</link>
+      <guid isPermaLink="false">6fc9ba2c1610a1cb</guid>
+      <pubDate>Wed, 23 Dec 2026 19:14:55 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Fix last_id field in models list response example Correct the last_id value in the models list response example to accurately reflect the last model in the data array. This ensures consistency between the first_id, last_id, and the listed models. OpenAI-API-Ref-Source-Revision: 1777941</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add optional Safety-Identifier header to create client secret endpoint</title>
+      <link>https://github.com/openai/openai-openapi/commit/ac5c8796636cee8324592851eecf5337d8b704cd</link>
+      <guid isPermaLink="false">e326cff6ee980c79</guid>
+      <pubDate>Wed, 23 Dec 2026 18:24:50 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add optional Safety-Identifier header to create client secret endpoint The /realtime/client_secrets POST endpoint now supports an optional `OpenAI-Safety-Identifier` header. This header allows clients to associate a privacy-preserving safety identifier with the created client secret, improving tracking without requiring the client to send the identifier…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Clarify model listing response and adjust pagination fields</title>
+      <link>https://github.com/openai/openai-openapi/commit/80fd06ea638580c71d989b4b3e34b09613080dcd</link>
+      <guid isPermaLink="false">5c28050a863d8327</guid>
+      <pubDate>Wed, 23 Dec 2026 08:37:51 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Clarify model listing response and adjust pagination fields The List Models endpoint now clearly differentiates responses when pagination is enabled or disabled. The response schema has been updated to make pagination fields optional, reflecting that they are only present when pagination is active. OpenAI-API-Ref-Source-Revision: 1774301</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add gain control to Live session audio output settings</title>
+      <link>https://github.com/openai/openai-openapi/commit/9792b2e3c11c9ce810d30be527b2058e84111d94</link>
+      <guid isPermaLink="false">7c7b7f71945ab739</guid>
+      <pubDate>Wed, 23 Dec 2026 07:09:56 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add gain control to Live session audio output settings Users can now specify output gain (in dB) along with voice selection before starting a Live session. Gain adjustments range from -12 to +12 dB and are immutable after session startup. Documentation clarifies that voice, gain, and audio format are all fixed after startup. OpenAI-API-Ref-Source-Revision:…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add access_programs field and related schemas for project access control</title>
+      <link>https://github.com/openai/openai-openapi/commit/ea1e685ee9a50ac22f0e4789d74ff07bb9a2ee5a</link>
+      <guid isPermaLink="false">d51e24f04bfb0be6</guid>
+      <pubDate>Wed, 23 Dec 2026 02:54:42 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add access_programs field and related schemas for project access control Introduce a new access_programs property in project representations and update requests to manage Cyber access settings. Added new enums and schemas to represent Cyber access states, including standard, Daybreak Blue, Daybreak Red, and organization managed, with guidance on how to…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Simplify project rate limit update API and remove source metadata</title>
+      <link>https://github.com/openai/openai-openapi/commit/b7b41b89affec178221a1c4d40e9af13c2ad7e7f</link>
+      <guid isPermaLink="false">23f1a2ff9bb2d295</guid>
+      <pubDate>Wed, 23 Dec 2026 02:21:45 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 190 · Tags: API_SDK, COST_CACHE_BILLING</strong></p>
+<p>Simplify project rate limit update API and remove source metadata The project rate limit update endpoint no longer accepts or returns the `source` field, simplifying request and response schemas. Descriptions for the endpoint and error responses are clarified. Fields and schemas related to rate limit source tracking have been removed from the API…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Require pagination metadata in fine-tuning jobs list response</title>
+      <link>https://github.com/openai/openai-openapi/commit/9c0c935fd59caca88a4a039e282f238fd558eed8</link>
+      <guid isPermaLink="false">deb5d17f37b1a1f7</guid>
+      <pubDate>Wed, 23 Dec 2026 01:13:37 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Require pagination metadata in fine-tuning jobs list response The ListPaginatedFineTuningJobsResponse now mandates the presence of pagination fields first_id, last_id, and has_more in addition to object and data. The description for listing models has been simplified and no longer mentions pagination details. OpenAI-API-Ref-Source-Revision: 1770463</p>]]></description>
+    </item>
+    <item>
+      <title>anthropic-sdk-python: v2.23.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0</link>
+      <guid isPermaLink="false">fe5251309971f39e</guid>
+      <pubDate>Fri, 18 Dec 2026 18:43:12 +0000</pubDate>
+      <category>critical</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Anthropic · Score 112 · Tags: API_SDK, BREAKING_DEPRECATION</strong></p>
+<p>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP tool results Send `mcp-client-2026-11-21` in place of earlier MCP beta headers.…</p>]]></description>
+    </item>
+    <item>
+      <title>anthropic-sdk-python: v2.22.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0</link>
+      <guid isPermaLink="false">6eda35620ccd355d</guid>
+      <pubDate>Wed, 16 Dec 2026 16:42:17 +0000</pubDate>
+      <category>critical</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Anthropic · Score 157 · Tags: API_SDK, BREAKING_DEPRECATION</strong></p>
+<p>### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no longer sends a beta value by default and…</p>]]></description>
+    </item>
+    <item>
+      <title>anthropic-sdk-python: v2.20.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0</link>
+      <guid isPermaLink="false">15024aa3fbae2057</guid>
+      <pubDate>Thu, 10 Dec 2026 18:10:09 +0000</pubDate>
+      <category>critical</category>
+      <category>Anthropic</category>
+      <category>API_SDK</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Anthropic · Score 112 · Tags: API_SDK, BREAKING_DEPRECATION</strong></p>
+<p>### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Project tags in the Admin API ### Bug Fixes * **client:** record the created…</p>]]></description>
+    </item>
+    <item>
+      <title>Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)</title>
+      <link>https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/</link>
+      <guid isPermaLink="false">8dd042f67382c42c</guid>
+      <pubDate>Tue, 13 Oct 2026 22:00:40 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>A . is all you need! Today Microsoft shipped the patch for a vulnerability in Visual Studio Copilot that I reported in August. Microsoft classified it as Important severity Remote Code Execution vulnerability. At the root cause it allows Copilot in Visual Studio or SQL Server Management Studio to bypass a path validation check and write to its own settings…</p>]]></description>
+    </item>
+    <item>
+      <title>From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)</title>
+      <link>https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/</link>
+      <guid isPermaLink="false">b6091fffe3799c62</guid>
+      <pubDate>Wed, 30 Sep 2026 21:00:40 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>Two weeks back I presented at BlueHat Asia 2026 about my research on Microsoft’s Copilot in SSMS, the SQL Server Management Studio. This post is a write up about the talk, which covered CVE-2026-65669 , a SQL Server Elevation of Privilege Vulnerability rated critical by Microsoft. So, make sure your installations are up-to-date. The slides of the…</p>]]></description>
+    </item>
+    <item>
+      <title>Escaping Linux Sandboxes via PipeWire (CVE-2026-5674)</title>
+      <link>https://embracethered.com/blog/posts/2026/pipewire-flatpak-linux-sandbox-escape-cve-2026-5674/</link>
+      <guid isPermaLink="false">0a9e90a5e2e8ebcc</guid>
+      <pubDate>Thu, 30 Jul 2026 16:00:00 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>This post walks through a sandbox escape from a Flatpak application via PipeWire. The vulnerability was discovered using my automated research pipeline with Claude Code and Opus 4.6 back in April 2026. It was an exciting find, as this was the first bug I submitted to Red Hat. Claude Code was also excited finding this: Once discovered, I repro’d it manually…</p>]]></description>
+    </item>
+    <item>
+      <title>The Bug Bounty Singularity: Our Hackbot</title>
+      <link>https://josephthacker.com/hacking/2026/07/01/we-built-a-hackbot.html</link>
+      <guid isPermaLink="false">97cc14e7eb9ac0cd</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <category>critical</category>
+      <category>Joseph Thacker</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Joseph Thacker · Score 145 · Tags: SECURITY</strong></p>
+<p>This past December, it became feasible for any skilled hacker to scale up a hacking agent, spending hundreds in token cost to find thousands in bounties. I call this the “Bug Bounty Singularity”. This is the story of JD (xssdoctor) and I building a hackbot which found 126 bugs in the last 5 months.</p>]]></description>
+    </item>
+    <item>
+      <title>Computer-Use and TOCTOU: What You Click Is Not What You Get!</title>
+      <link>https://embracethered.com/blog/posts/2026/toctou-agent-what-you-click-is-not-what-you-get/</link>
+      <guid isPermaLink="false">1c0f01f9a3fb7c66</guid>
+      <pubDate>Thu, 25 Jun 2026 12:20:58 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 145 · Tags: SECURITY</strong></p>
+<p>Last year, Jun Kokatsu disclosed an interesting vulnerability with ChatGPT Operator by exploiting a race condition. I was wondering if I could reproduce this attack chain, and this post describes the results of that research. I had this post drafted for months, and yesterday at the Real-world AI security conference I included a video demo of this attack in…</p>]]></description>
+    </item>
+    <item>
+      <title>Copirate 365 at DEF CON: Plundering in the Depths of Microsoft Copilot (CVE-2026-24299)</title>
+      <link>https://embracethered.com/blog/posts/2026/defcon-talk-copirate-365/</link>
+      <guid isPermaLink="false">2cc0dec907bc9327</guid>
+      <pubDate>Mon, 04 May 2026 13:00:00 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>This is a writeup of my DEF CON Singapore talk that walks through vulnerabilities and exploits in M365 Copilot and Consumer Copilot. I disclosed these to Microsoft last year. MSRC assigned CVE-2026-24299 and the issues are now patched. Contents This turned out to be a long post, covering the 45 minute talk. I added an index page, so you know what’s in…</p>]]></description>
+    </item>
+    <item>
+      <title>Scary Agent Skills: Hidden Unicode Instructions in Skills ...And How To Catch Them</title>
+      <link>https://embracethered.com/blog/posts/2026/scary-agent-skills/</link>
+      <guid isPermaLink="false">1720a64f58244419</guid>
+      <pubDate>Wed, 11 Feb 2026 13:00:00 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>There is a lot of talk about Skills recently, both in terms of capabilities and security concerns. However, so far I haven’t seen anyone bring up hidden prompt injection. So, I figured to demo a Skills supply chain backdoor that survives human review. Additionally, I also built a basic scanner , and had my agent propose updates to OpenClaw to catch such…</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Explains URL-Based Data Exfiltration Mitigations in New Paper</title>
+      <link>https://embracethered.com/blog/posts/2026/data-exfiltration-mitigation-paper-by-openai/</link>
+      <guid isPermaLink="false">7ba49a0211ee1d53</guid>
+      <pubDate>Thu, 05 Feb 2026 06:59:30 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 197 · Tags: SECURITY, RESEARCH</strong></p>
+<p>Last week I saw this paper from OpenAI called “Preventing URL-Based Data Exfiltration in Language-Model Agents”, which goes into detail on new mitigations they’ve added. This is a great read. I like this transparency. Initial Disclosure in 2023 Nearly three years ago I reported the zero-click data exfiltration exploit to OpenAI. Back in early 2023 OpenAI…</p>]]></description>
+    </item>
+  </channel>
+</rss>

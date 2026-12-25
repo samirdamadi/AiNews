@@ -1,0 +1,711 @@
+{
+  "pages": {
+    "https://mistral.ai/news/mistral-discovery/": {
+      "title": "Mistral Discovery: Open Science Research Team | Mistral",
+      "published_raw": "2026-12-22T12:00:42.000Z",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "body_text": "Q1 Q2 Q3 Q4 Mistral Discovery: Frontier AI in the hands of scientists Back to Blog 8 min read December 22, 2026 By Mistral Share this post Copy url to clipboard Copied Thinking Summary Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists. Recent months have brought extraordinary advances in mathematics and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery. Science is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models. Today, we are announcing Mistral Discovery , a new research team and partnership inside Mistral dedicated to scientific discovery. We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon. The team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our recent models. It numbers a dozen scientists and will grow significantly in the coming year, backed by the full weight of Mistral’s research, engineering and compute resources. How we think differently Tools: new computational instruments beyond plain automation. Many recent announcements focus on automating the narrow, repetitive technical tasks that make up much of scientific work. However, science moves forward when new instruments and tools expand the boundaries of what we can measure, simulate and therefore understand. Machine learning has already shown this, driving the inspiring acceleration of protein folding, molecular dynamics and weather forecasting. In Discovery, we will build novel simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, and use them for applications in clean energy, chemical engineering, and drug discovery. Frontier Reasoning within everyone’s reach. Alongside physical simulations, we work on scientific reasoning and LLM workflows directly with Mistral's model teams. The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop. That work is already paying off: Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench. Our models are 7x smaller than our open weights competitor Kimi K3.1, so small that Nano can even brings research-grade mathematical reasoning to a single laptop. Openness is the bedrock of science. True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI tools, workflows and systems would benefit science as a whole. We are also hiring scientists and AI researchers who want to make Mistral their scientific home: people who will not just use our models, but challenge them, improve them and help decide what we build next . New ambitions for the physical world Raising our ambition for science means building new instruments, beyond automating old tasks. Simulating atoms, molecules, materials and proteins is often prohibitively expensive, which limits what scientists can test and understand. Our goal is to give scientists new instruments for the physical world, not only better language models: computational tools that predict the properties of these systems and expand what is computationally accessible through ML-powered simulations, bridging quantum physics to macroscopic behavior. Physics-aware transformers for quantum matter. Predicting the properties of materials with strong quantum effects is challenging, but important in our quest to design new materials. Our team, in a collaborative effort with Ecole Polytechnique, has recently released a pair of preprints ( arXiv:2612.08449 , arXiv:2612.15105 ) that introduce new neural-network architectures that can better predict dynamical properties of materials or gases of atoms used to build quantum simulators. Helping scientists play directly with the physics. Frontier models can also compress the distance between a paper and a live scientific instrument. Starting from a paper describing a stochastic hydrodynamics algorithm and a teammate's CUDA implementation, a statistical physics PhD student used Mistral 5 Flash through vibe-cli to build an interactive WebGPU visualizer , complete with its own Fast Fourier Transform, simulating hundreds of thousands of particles in real time. Bridging the gap from science to industrial applications. Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung, we lay the groundwork for new research tools across science and industry, while letting their hardest problems feed back into our research. With CERN, Mistral signed a statement of intent to build a specialized physical model trained on billions of simulated LHC collisions to help drive particle physics and the design of the next detector [ CERN's announcement , Mistral's post on X ]. With ASML, our Applied Science team recently built a transformer that forecasts behavior of pressure and velocity fields based on material properties while cutting computational cost ( arXiv:2610.14687 ). And our AI for Engineering team recently introduced Crashtral , a physics foundation model which predicts, with millimeter accuracy and at a small cost, how cars deform when crashing. This is only our starting point: as more scientists join us, we will expand the problems we tackle and the disciplines we work in, and put what we learn into tools others can build on. Open, accessible & frontier AI for every researcher Discovery scientists directly shape how our general-purpose models reason about scientific research, and drive the development of smaller, specialised models for specific applications. Frontier intelligence on a budget. Over the last three months, our models’ performances have substantially improved on research-grade questions. We have gone from trailing on research-level physics and mathematics to leading the open-weight field on CritPt, RiemannBench, BrokenArXiv and the general leaderboard MathArena , ahead of Claude Fable 5.1 in CritPt and RiemannBench. But these advances would mean little if researchers could not afford them, and both Mistral 5 models change that. The cheaper it becomes to be wrong, the more adventurous we can afford to be. Our smallest model, Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3. For this year’s International Mathematical Olympiad (IMO), Mistral 5 Flash and ",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-5/": {
+      "title": "Mistral 5. Nano and Flash",
+      "published_raw": "2026-12-17T12:00:06.000Z",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "body_text": "Research Mistral 5. Nano and Flash December 17, 2026 By Mistral Back to Blog 10 min read Share this post Copy url to clipboard Copied Thinking Summary Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license. Introducing the NemoChonks Worth the weight. We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition. Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API . Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir. Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index , it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller. These are preview releases; more improvement coming soon. Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral. Raising the bar, pound for pound The current leaders in general intelligence are behemoths at sizes over 1 trillion parameters. In a world where every token matters, efficiency is critical to scale. This is especially true if you want to host it in your own datacenter or VPC. The two Mistral 5 models shift the pareto curve for open intelligence on the Artificial Analysis Intelligence Index by achieving the results of frontier open models more efficiently. Intelligence vs cost for open models Download PNG Download SVG Mistral 5 Pareto frontier 10 20 30 40 50 $200 $500 $1k $2k Artificial Analysis Intelligence Index Total cost to run Intelligence Index (USD, log scale) Kimi K3.1 Pro GLM-5.4 (max) DeepSeek V4.1 Flash 1214 (max) Amazon Ergo Tencent Hy4 DeepSeek V4.1 Flash 1017 (max) Inkling 2 Small Mistral Large 4 (high) Qwen4 35B A3B (xhigh) Beam 1.0 MiMo-V2.6-Pro Mistral 5 Flash (max) Mistral 5 Nano (max) Looking at general intelligence alone, Flash and Nano take 2 out of the top 5 spots among open weight models on the Artificial Analysis Intelligence Index which is a composite of evaluations for real world use, spanning knowledge work, coding, science and general intelligence. Artificial Analysis - Intelligence Index v5.0.2 Download PNG Download SVG 20.0 25.0 30.0 35.0 40.0 45.0 35.6 40.4 30.7 34.6 35.4 36.5 38.0 40.6 46.5 Mistral 5 Nano (95B) Mistral 5 Flash (422B) Inkling 2 Small (594B) Tencent Hy4 (774B) Grok 4.7 Claude Haiku 5.5 Amazon Ergo (1.1T) DeepSeek V4.1 Flash 1214 (763B) Kimi K3.1 Pro (2.8T) When enterprises need to connect AI with their IP and sensitive data, evaluations, workflows, and production feedback to create custom and optimized models that give them Sovereign AI, we make it happen with Mistral Forge . Start building with NemoChonk Download the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform . Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens. Mistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe . Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted. Mistral would like to sincerely thank NVIDIA, Bryan Catanzaro, Mohammed Shoeybi, and all the NVIDIA team for the collaboration and on this journey to build Mistral 5. Accelerating Mistral with Mistral We built Mistral 5 to speed up real-world knowledge work, including the coding tasks that fill an engineer’s day: navigating large codebases, shipping features end to end, and maintaining production code. While Mistral 5 scores well on public agentic benchmarks, these saturate quickly and capture only part of that work. So we’ve been' testing it on our own work. We turned 200 merged PRs from our monorepo, all held out from training, into verifiable coding tasks to create an uncontaminated real-world coding evaluation. Over the past twelve months, our models went from solving 6% of these tasks (Devstral 2) to 60% (Mistral Large 4 in October) to 77% (Mistral 5 Flash). At less than half the size of Mistral Large 4, NemoChonk Flash now matches DeepSeek V4.1 Flash and comes close to Claude Opus 5.5. Our 95B Mistral 5 Nano outperforms Mistral Large 4 while running over 15x faster! As our coding models became good enough to handle real tasks in our monorepo, weekly contributions grew more than 5x in November alone. Faster engineering means faster iteration on evals, data and RL. That's a big part of how we were able to ship Mistral 5 just ten weeks after ML4. Contributions on our monorepo Mistral Monorepo PRs (Pass@1) We wanted to see how well agents hold up over broader knowledge-work tasks. In day-to-day work, an agent might claim it ran tests it skipped, ignore a correction, forget a constraint, make up a detail, or get stuck retrying a failed tool call. To measure these failures, we also built an internal benchmark with 301 multi-turn tasks drawn from common coding and knowledge-work scenarios. We graded each run against a strict rubric tailored to the task. On this benchmark, Mistral 5 Flash scores 45 percentage points higher than Mistral Large 4. It outperforms DeepSeek and Kimi’s latest models, approaching frontier closed models. Mistral 5 Nano comes close to Flash and beats DeepSeek at a fraction of its size. Beyond standard benchmarks: hard real-world agentic tasks Download PNG Download SVG 0% 20% 40% 60% 80% 27.6% 66.7% 72.1% 59.3% 69.7% 74.3% 75.5% 82.9% Mistral Large 4 Mistral 5 Nano (Preview) Mistral 5 Flash (Preview) DeepSeek V4.1 Flash 1214 Kimi K3.1 Pro Gemini 4 Neon Claude Opus 5.5 GPT-6.1 Sol Code Mistral 5 Flash outperforms leading open models on agentic coding tasks. In third-party evaluations conducted by Surge AI, it achieved win rates of 68% against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214. On FrontierCode 2.0, Mistral 5 Flash is competitive with its open-weight peers. Surge AI Blind Win Rate Download PNG Download SVG Mistral 5 Flash Other model Kimi K3.1 Pro DeepSeek V4.1 Flash 1214 Claude Opus 5.5 50% 68% 32% 64% 36% 28% 72% Share of final reviewer rankings where Mistral was placed above the compared model. Surge AI agentic coding evaluation FrontierCode 2.0 Download PNG Download SVG 0% 5% 10% 15% 20% 25% 30% 15.0% 28.2% 26.7% 7.6% 25.4% 25.5% 28.4% 28.8% Mistral Large 4 Mistral 5 Nano (Preview) Mistral 5 Flash (Preview) Muse Spark",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-crash-dynamics/": {
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+      "published_raw": "[launch date]",
+      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "body_text": "Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. Back to Blog 13 min read Share this post Copy url to clipboard Copied Thinking Summary Mistral Crash Dynamics, aka Crashtral, is a physics foundation model. It predicts in seconds how a vehicle structure deforms in a frontal impact and generalizes crash physics across vehicles. Crashtral is part of Mistral’s specialized ‘Forged models’ and is available as an early preview. Weights will be released in January 2027. Companies that really build things - the engineering and manufacturing leaders of the world - want AI at the core of how they design and build complex products, with control over every layer: data, models, infrastructure, and governance. In 2026 alone, ten leaders across automotive, aerospace, semiconductors, and manufacturing, including five of Europe's top ten industrials, chose Mistral as their partner for Sovereign AI in engineering . Increasingly, they ask for AI that understands the physics of their products and protects their IP. Today we're announcing Mistral Crash Dynamics, aka Crashtral , our first physics foundation model and the next model in our Forged family. Like Timestral and Clipstral , it is built to solve hard, real-world challenges for enterprises in deeply technical domains. Crashtral predicts a vehicle's full crash trajectory in a frontal impact scenario and generalizes crash physics across vehicles . Beyond the model itself, our research brings scaling laws to full-vehicle crash simulation. This model preview will be released with open weights on Hugging Face in January 2027. Our research started from what made large language models (LLMs) transform software. Code is language, and LLMs learned it by scaling, growing predictably more accurate with more data. But for physical products, AI has to learn the physics that shapes them. So our scientists set out to test two hypotheses: first, that a single pre-trained model can generalize across vehicles and simulation fidelities, just as LLMs generalize across tasks; and second, that this generalization improves with scale , following trends similar to LLM scaling laws. The paper's findings support both hypotheses. In our evaluations, the model predicts structural deformation with millimeter-scale accuracy and carries what it learns from one vehicle to the next, with an architecture that scales to production-vehicle requirements. Most importantly, it provides crash predictions in seconds , so engineers could start from one pre-trained model and explore many more designs before committing to high-fidelity simulations and physical prototypes for validation. Customers and partners are starting to evaluate the model on their own crash data. After the open-weights release, organizations will be able to work with our team to fine-tune it through Mistral Forge , retaining control of their data. Adapted to their own vehicles, Crashtral will help automakers shorten time to market and turn faster R&D into a market advantage. Try Crashtral below Choose one of two modes, then toggle between plastic strain, stress, and deformation as the crash unfolds. Compare with classical simulations: pick a vehicle and compare Crashtral's prediction with the reference finite element simulation. Customize a vehicle: adjust its design and explore Crashtral's prediction for your variant. Highlights Learns across vehicles, improves with scale. Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles, Crashtral keeps improving with more data and larger models. Its largest version, at 1.5 billion parameters, learns crash physics across vehicles and is the most accurate. Far fewer simulations for new tasks. To adapt to new vehicles or finer meshes, Crashtral needs far fewer simulations than a model trained from scratch. For instance it took 18 times less data on a mesh finer than any in its pre-training corpus. Millimeter-scale accuracy in seconds. Crashtral predicts in seconds how a vehicle deforms in a crash, closely matching full simulations. Built for industrial scale. Crashtral’s highly efficient architecture handles production-vehicle meshes (over 20 million nodes) and scales to even larger meshes across multiple NVIDIA GPUs. Crash insight earlier in development . With accurate predictions in seconds, engineers can explore more variants and design spaces early in product development and run high-fidelity simulations and physical tests on the most promising ones. The problem: why engineers can't simulate every design To understand what Crashtral changes, start with how vehicles are designed today. Designing a new car or truck takes thousands of iterations, each with small changes to geometry and material properties. At various stages of development, engineers evaluate safety metrics that assess how much risk a collision poses to the occupants inside the vehicle. These metrics are assessed in two ways. Physical crash tests are the final reference, but each requires a single-use prototype, so they are reserved for a small number of designs. Before that, finite element analysis (FEA) simulations evaluate the same metrics across thousands of variants. Each full-vehicle run takes hours on hundreds or thousands of CPU cores of a high-performance computing (HPC) cluster, and up to 24 hours for the most detailed models. Even with thousands of runs across a multi-year program, engineers can simulate only the designs their compute budget allows, and the bottleneck returns with every new vehicle. How Crashtral works As an AI model trained on 40,000 of these FEA simulations , Crashtral removes this bottleneck from the vehicle development cycle. Instead of starting over for each new vehicle, it transfers its learned physics to unseen geometries and higher-fidelity simulations, and its architecture accommodates industrial-scale meshes. Crashtral reads a vehicle as several thousand tokens. Inspired by the structure of FEA simulations, Crashtral organizes information into a hierarchy of nodes, elements, and parts in a transformer architecture, reducing a vehicle mesh of millions of nodes to a few thousand tokens . Crashtral groups a vehicle mesh into patches of neighboring elements and into parts, and represents each, as well as every weld and joint, as a token. Patch and part tokens attend across the whole vehicle, and connector tokens exchange information with the patches they hold together. A motion decoder predicts how each part and patch moves; an element decoder and a node decoder then predict the stress and strain of every element and the displacement of every node. These tokens pass through transformer blocks, where self-attention allows different parts of the vehicle to exchange information and learn how local structural behavior affects the wider crash response. Connectors are particularly important. If an engine mount fails, for example, the engine can break loose and push into the firewall, changing how the cabin deforms.. We therefore introduced specialized tokens for welds, joints and other connectors that exchange information with the rest of the vehicle. The decoder block then reconstructs the crash response across multiple scales, from meter-scale motion at the part level to millimeter-scale deformation at individual nodes. Separately, its element-based representation allows engineers to query von Mises stress and plastic strain, showing where the material is most loaded and where it has permanently deformed, at any deformable shell element and every 5 ms of the crash. With more data and capacity, Crashtral grows more accurate. Our first question was whether a single pre-trained model could generalize across vehicles, the way large language models generalize across tasks. To test it, we generated more than 40,000 full-vehicle crash simulations across eight vehicle designs and trained Crashtral in three sizes, from 29 million to 1.5 billion p",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/about-mistral-ai/": {
+      "title": "Bringing open AI models to the frontier",
+      "published_raw": "2023-09-27T08:00:00.000Z",
+      "summary": "Why we're building Mistral AI.",
+      "body_text": "Company Bringing open AI models to the frontier September 27, 2023 By Mistral team Back to Blog 5 min read Share this post Copy url to clipboard Copied Generative AI, particularly large language models, is revolutionising content creation, knowledge retrieval, and problem-solving by generating human-quality text, content and commands based on human instructions. In the coming years, generative AI will completely redefine our culture and our lives, the way we interact with machines and with fellows. As in the previous ages of software, proprietary solutions were developed first—and we’re grateful they revealed the power of generative models to the world. Yet, as with the Web, with web browsers ( Webkit ), with operating systems ( Linux ), with cloud orchestration ( Kubernetes ), open solutions will quickly outperform proprietary solutions for most use cases. They will be driven by the power of community and the requirement for technical excellence that successful open-source projects have always promoted. At Mistral AI, we believe that an open approach to generative AI is necessary. Community-backed model development is the surest path to fight censorship and bias in a technology shaping our future. We strongly believe that by training our own models, releasing them openly, and fostering community contributions, we can build a credible alternative to the emerging AI oligopoly. Open-weight generative models will play a pivotal role in the upcoming AI revolution. Mistral AI’s mission is to spearhead the revolution of open models. Generative AI needs open models Working with open models is the best way for both vendors and users to build a sustainable business around AI solutions. Open models can be finely adapted to solve many new core business problems, in all industry verticals—in ways unmatched by black-box models. The future will be made of many different specialised models, each adapted to specific tasks, compressed as much as possible, and connected to specific modalities. In the open model paradigm, the developer has full control over the engine that powers their application. Model sizes and costs can be adapted to fit specific task difficulty, to put costs and latency under control. For enterprises, deploying open models on one’s infrastructure using well-packaged solutions simplifies dependencies and preserves data privacy. Closed and opaque APIs introduce well-known technical liabilities, in particular IP leakage risks; in the case of generative AI, it introduces a cultural liability, since the generated content is fully under the control of the API provider, with limited customization capacities. With model weights at hand, end-user application developers can customise the guardrails and the editorial tone they desire, instead of depending on the choices and biases of black-box model providers. Open models will also be precious safeguards against the misuse of generative AI. They will allow public institutions and private companies to audit generative systems for flaws, and to detect bad usage of generative models. They are our strongest bet for efficiently detecting misinformation content, whose quantity will increase unavoidably in the coming years. Mistral AI first steps Our ambition is to become the leading supporter of the open generative AI community, and bring open models to state-of-the-art performance. We will make them the go-to solutions for most of the generative AI applications. Many of us played pivotal roles in important episodes in the development of LLMs; we’re thrilled to be working together on new frontier models with a community-oriented mindset. In the coming months, Mistral AI will progressively and methodically release new models that close the performance gap between black-box and open solutions – making open solutions the best options on a growing range of enterprise use-cases. Simultaneously, we will seek to empower community efforts to improve the next generations of models. As part of this effort, we’re releasing today Mistral 7B , our first 7B-parameter model, which outperforms all currently available open models up to 13B parameters on all standard English and code benchmarks . This is the result of three months of intense work, in which we assembled the Mistral AI team, rebuilt a top-performance MLops stack, and designed a most sophisticated data processing pipeline, from scratch. Mistral 7B’s performance demonstrates what small models can do with enough conviction. Tracking the smallest models performing above 60% on MMLU is quite instructive: in two years, it went from Gopher (280B, DeepMind. 2021), to Chinchilla (70B, DeepMind, 2022), to Llama 2 (34B, Meta, July 2023), and to Mistral 7B. Mistral 7B is only a first step toward building the frontier models on our roadmap. Yet, it can be used to solve many tasks: summarisation, structuration and question answering to name a few. It processes and generates text much faster than large proprietary solutions, and runs at a fraction of their costs. Mistral 7B is released in Apache 2.0 , making it usable without restrictions anywhere. What’s next? To actively engage with our user community and promote responsible usage of the models and tools we release under open-source licences, we are opening a GitHub repository and a Discord channel . These will provide a platform for collaboration, support, and transparent communication. We’re committing to release the strongest open models in parallel to developing our commercial offering. We will propose optimised proprietary models for on-premise/virtual private cloud deployment. These models will be distributed as white-box solutions, making both weights and code sources available. We are actively working on hosted solutions and dedicated deployment for enterprises. We’re already training much larger models, and are shifting toward novel architectures. Stay tuned for further releases this fall. 0%",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/le-chat-mistral/": {
+      "title": "Le Chat | Mistral AI",
+      "published_raw": "2024-02-26T08:00:00.000Z",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "body_text": "Product Le Chat February 26, 2024 By Mistral team Back to Blog 2 min read Share this post Copy url to clipboard Copied Heads up: Le Chat is now Vibe Le Chat is now Vibe—one agent and one licence across work and code, with every conversation, setting, and plan carried over. Discover Today, we release our new conversational assistant, le Chat Mistral, a first demonstration of what you can build with Mistral models and what you can deploy in your business environment. A multilingual conversational assistant based on Mistral models Le Chat is a conversational entry point to interact with the various models from Mistral AI. It offers a pedagogical and fun way to explore Mistral AI’s technology. Le Chat can use Mistral Large or Mistral Small under the hood, or a prototype model called Mistral Next, designed to be brief and concise. We are hard at work to make our models as useful and as little opinionated as possible, although much remain to be improved! Thanks to a tunable system-level moderation mechanism, le Chat warns you in a non-invasive way when you’re pushing the conversation in directions where the assistant may produce sensitive or controversial content (see our Terms of Service to know more about our approach to moderation). For businesses, we are launching le Chat Enterprise, designed to empower your team’s productivity with self-deployment capacities, and fine-grained moderation mechanisms. Please contact our team if this is of interest. Become an early adopter We’d love your feedback! Sign up today to access le Chat as a beta user . Let us know of quirks that have crept in, when le Chat could reason better, or when it is not as helpful or unbiased as it should be, and we’ll improve it. Note that le Chat currently cannot access the Internet to engage in discussions, so it may be inaccurate or answer with outdated information. 0%",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/": {
+      "title": "Remote agents in Vibe. Powered by Mistral Medium 3.5. | Mistral AI",
+      "published_raw": "2026-05-22T15:01:55.833Z",
+      "summary": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+      "body_text": "Product Remote agents in Vibe. Powered by Mistral Medium 3.5. May 22, 2026 By Mistral Back to Blog 6 min read Share this post Copy url to clipboard Copied Thinking Summary Mistral has launched Mistral Medium 3.5, a powerful 128B model optimized for coding and long-horizon tasks, now available as the default in Mistral Vibe. Users can offload coding tasks to cloud-based agents that run asynchronously, notify on completion, and handle multi-step workflows like research or cross-tool actions. Work mode in Le Chat further enhances productivity by enabling agents to autonomously execute complex tasks with structured oversight and approvals. Coding agents have mostly lived on your laptop. Today we're moving them to the cloud, where they run on their own, in parallel, and notify you when they're done. You can start them from the Mistral Vibe CLI or directly in Le Chat, offloading a coding task without leaving the conversation. Powering this is Mistral Medium 3.5 in public preview, our new default model in Mistral Vibe, built to run for long stretches on coding and productivity work. The new Work mode in Le Chat (Preview) extends this with a powerful agent for complex, multi-step tasks like research, analysis, and cross-tool actions. Highlights. Mistral Medium 3.5, a new flagship model that merges instruction-following, reasoning, and coding into a single 128B dense model. Released as open weights, under a modified MIT license. Strong real-world performance at a size that runs self-hosted on as few as four GPUs. Mistral Vibe remote agents for async coding: sessions run in the cloud, can be spawned from the CLI or Le Chat, and a local CLI session can be teleported up to the cloud. Start Mistral Vibe coding tasks in Le Chat. Sessions run on the same remote runtime and keep going while you step away. Work mode in Le Chat runs on a new agent, powered by Mistral Medium 3.5, that works through multi-step tasks, calling tools in parallel until the job is done. Mistral Medium 3.5. Mistral Medium 3.5 is our first flagship merged model, available in public preview. It is a dense 128B model with a 256k context window, handling instruction-following, reasoning, and coding in a single set of weights. It performs strongly in real-world use, with self-hosting possible on as few as four GPUs. Reasoning effort is now configurable per request, so the same model can answer a quick chat reply or work through a complex agentic run. We trained the vision encoder from scratch to handle variable image sizes and aspect ratios. Mistral Medium 3.5 scores 77.6% on SWE-Bench Verified, ahead of Devstral 2 and models like Qwen3.5 397B A17B. It also has strong agentic capabilities and scores 91.4 on τ³-Telecom. The model was built for long-horizon tasks, calling multiple tools reliably, and producing structured output that downstream code can consume. It is the model that made async cloud agents in Vibe practical to ship. Mistral Medium 3.5 becomes the default model in Le Chat. It also replaces Devstral 2 in our coding agent, Vibe CLI. Vibe remote agents. From today, coding sessions can work through long tasks while you’re away. Many can run in parallel, and you stop being the bottleneck on every step the agent takes. You can start the cloud agents from the Mistral Vibe CLI or from Le Chat. While they run, you can inspect what the agent is doing, with file diffs, tool calls, progress states, and questions surfaced as you go. Ongoing local CLI sessions can be teleported up to the cloud when you want to leave them running, with session history, task state, and approvals carrying across. Vibe sits between the systems engineering teams already use, with humans in the loop wherever they're needed. It plugs into GitHub for code and pull requests, Linear and Jira for issues, Sentry for incidents, and apps like Slack or Teams for reporting. Each coding session runs in an isolated sandbox, including broad edits and installs. When the work is done, the agent can open a pull request on GitHub and notify you, so you review the result instead of every keystroke that produced it. It fits the high-volume, well-defined work that takes a developer's time without taking their judgment: module refactors, test generation, dependency upgrades, CI investigations, as well as bug fixes. We use Workflows orchestrated in Mistral Studio to bring Mistral Vibe into Le Chat. We originally built this for our own in-house coding environment, then for our enterprise customers . Today the capability opens up to everyone, who can now launch coding tasks from the web. And without being tied to a local terminal, a developer can run several in parallel. You can start coding sessions directly in Le Chat, so a task described in chat runs on the same remote runtime as the CLI and the web, and comes back later as a finished branch or a draft PR. New Work mode in Le Chat (Preview). Work mode is a powerful new agentic mode for complex tasks in Le Chat, powered by a new harness and Mistral Medium 3.5. The agent becomes the execution backend for the assistant itself, so Le Chat can read and write, use several tools at once, and work through multi-step projects until it completes what you’ve asked. Here’s what Work mode enables you to do today. Cross-tool workflows: catch up across email, messages, and calendar in a single run; prepare for a meeting with attendee context, latest news, and talking points pulled from your sources. Research and synthesis: dive into a topic across the web, internal docs, and connected tools, then produce a structured brief or report you can edit before exporting or sending. Triage your inbox and draft replies; create issues in Jira from your team and customer discussions; send a summary to your team on Slack. Sessions persist longer than a typical chat reply, so an agent can keep going across many turns, through trial-and-error, and through to completion. In Work mode, connectors are on by default rather than chosen manually, which lets the agent reach into documents, mailboxes, calendars, and other systems for the rich context it needs to take correct action. Every action the agent takes is visible: you see each tool call and the thinking rationale. Le Chat will ask for explicit approval—based on your permissions—before proceeding with sensitive tasks like sending a message, writing a document, or modifying data. Get started. Mistral Medium 3.5 is available today in Mistral Vibe and Le Chat , and powers remote coding agents and Work mode in Le Chat on the Pro, Team, and Enterprise plans . Through API, it’s priced at $1.5 per million input tokens and $7.5 per million output tokens. Open weights are on Hugging Face under a modified MIT license. It is also available for prototyping, hosted on NVIDIA GPU-accelerated endpoints on build.nvidia.com and as a scalable containerized inference microservice, NVIDIA NIM . Build the future of agentic systems with us. We're hiring across research, engineering, and product to push agentic systems further. See our open roles . Mistral Medium 3.5 Text-to-text Agentic Multimodal Coding Reasoning Our frontier-class multimodal model optimized for agentic and coding use cases. Licence Modified MIT Input $1.5 /M Tokens Output $7.5 /M Tokens See model mistral-medium-3-5 Copy to clipboard Copied 0%",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-multimodal-embed/": {
+      "title": "Mistral Multimodal Embed",
+      "published_raw": "2026-12-04T08:35:19.572Z",
+      "summary": "Mistral AI update: https://mistral.ai/news/mistral-multimodal-embed/",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/glm-5-4/": {
+      "title": "Glm 5 4",
+      "published_raw": "2026-12-03T10:36:19.369Z",
+      "summary": "Mistral AI update: https://mistral.ai/news/glm-5-4/",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/content-authenticity/": {
+      "title": "Content Authenticity",
+      "published_raw": "2026-12-02T17:33:06.098Z",
+      "summary": "Mistral AI update: https://mistral.ai/news/content-authenticity/",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/keyrings-textorca-watermark/": {
+      "title": "Keyrings Textorca Watermark",
+      "published_raw": "2026-12-02T16:29:49.182Z",
+      "summary": "Mistral AI update: https://mistral.ai/news/keyrings-textorca-watermark/",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/build-with-studio/": {
+      "title": "Build With Studio",
+      "published_raw": "2026-12-02T12:57:27.724Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/": {
+      "title": "Voxtral Transcribe 3 Tech Deep Dive",
+      "published_raw": "2026-12-01T15:44:03.905Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/timestral/": {
+      "title": "Timestral",
+      "published_raw": "2026-11-20T13:49:12.699Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ai-studio/": {
+      "title": "Ai Studio",
+      "published_raw": "2026-11-12T10:01:57.692Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ki-fur-deutschland/": {
+      "title": "Ki Fur Deutschland",
+      "published_raw": "2026-11-12T10:01:57.318Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/": {
+      "title": "Mistral Ai Raises 1 7 B To Accelerate Technological Progress With Ai",
+      "published_raw": "2026-11-12T10:01:57.089Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-ocr/": {
+      "title": "Mistral Ocr",
+      "published_raw": "2026-11-12T10:01:49.794Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/voxtral-3/": {
+      "title": "Voxtral 3",
+      "published_raw": "2026-11-12T10:01:48.083Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-ai-non-production-license-mnpl/": {
+      "title": "Mistral Ai Non Production License Mnpl",
+      "published_raw": "2026-11-12T10:01:47.303Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/2024-ft-hackathon/": {
+      "title": "2024 Ft Hackathon",
+      "published_raw": "2026-11-12T10:01:40.562Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-large-2407/": {
+      "title": "Mistral Large 2407",
+      "published_raw": "2026-11-08T08:58:17.864Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-large/": {
+      "title": "Mistral Large",
+      "published_raw": "2026-11-08T08:56:31.248Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-large-4-oss/": {
+      "title": "Mistral Large 4 Oss",
+      "published_raw": "2026-11-05T16:40:18.312Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-large-4/": {
+      "title": "Mistral Large 4",
+      "published_raw": "2026-10-29T14:44:39.701Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/": {
+      "title": "Mistral Nvidia Ai For Industrial Engineering",
+      "published_raw": "2026-10-21T09:13:14.546Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/": {
+      "title": "Mistral Ai And Nvidia Partner To Accelerate Open Frontier Models",
+      "published_raw": "2026-10-08T14:41:35.389Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/voxtral-tts/": {
+      "title": "Voxtral Tts",
+      "published_raw": "2026-10-08T13:50:50.688Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/workflows/": {
+      "title": "Workflows",
+      "published_raw": "2026-10-08T13:49:35.246Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-x-mozilla/": {
+      "title": "Mistral X Mozilla",
+      "published_raw": "2026-10-08T13:48:45.674Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/announcing-mistral-7b/": {
+      "title": "Announcing Mistral 7B",
+      "published_raw": "2026-10-08T13:46:52.077Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/batch-api/": {
+      "title": "Batch Api",
+      "published_raw": "2026-10-08T13:46:51.810Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/build-tweak-repeat/": {
+      "title": "Build Tweak Repeat",
+      "published_raw": "2026-10-08T13:46:51.564Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/codestral-2501/": {
+      "title": "Codestral 2501",
+      "published_raw": "2026-10-08T13:46:51.271Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/codestral-mamba/": {
+      "title": "Codestral Mamba",
+      "published_raw": "2026-10-08T13:46:51.027Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/codestral/": {
+      "title": "Codestral",
+      "published_raw": "2026-10-08T13:46:50.757Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/customization/": {
+      "title": "Customization",
+      "published_raw": "2026-10-08T13:46:50.513Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/la-plateforme/": {
+      "title": "La Plateforme",
+      "published_raw": "2026-10-08T13:46:50.246Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mathstral/": {
+      "title": "Mathstral",
+      "published_raw": "2026-10-08T13:46:49.762Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ministraux/": {
+      "title": "Ministraux",
+      "published_raw": "2026-10-08T13:46:49.514Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-afp/": {
+      "title": "Mistral Afp",
+      "published_raw": "2026-10-08T13:46:49.280Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-chat/": {
+      "title": "Mistral Chat",
+      "published_raw": "2026-10-08T13:46:48.392Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-moderation/": {
+      "title": "Mistral Moderation",
+      "published_raw": "2026-10-08T13:46:47.680Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-nemo/": {
+      "title": "Mistral Nemo",
+      "published_raw": "2026-10-08T13:46:47.449Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mixtral-8x22b/": {
+      "title": "Mixtral 8X22B",
+      "published_raw": "2026-10-08T13:46:47.224Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mixtral-of-experts/": {
+      "title": "Mixtral Of Experts",
+      "published_raw": "2026-10-08T13:46:46.975Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/pixtral-12b/": {
+      "title": "Pixtral 12B",
+      "published_raw": "2026-10-08T13:46:46.698Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/pixtral-large/": {
+      "title": "Pixtral Large",
+      "published_raw": "2026-10-08T13:46:46.209Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/september-24-release/": {
+      "title": "September 24 Release",
+      "published_raw": "2026-10-08T13:46:45.935Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-small-3/": {
+      "title": "Mistral Small 3",
+      "published_raw": "2026-10-08T13:46:45.610Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/all-new-le-chat/": {
+      "title": "All New Le Chat",
+      "published_raw": "2026-10-08T13:46:45.369Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-saba/": {
+      "title": "Mistral Saba",
+      "published_raw": "2026-10-08T13:46:45.104Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets/": {
+      "title": "Agentic Workflows From Meetings To Dev Tickets",
+      "published_raw": "2026-10-08T13:46:44.849Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-small-3-1/": {
+      "title": "Mistral Small 3 1",
+      "published_raw": "2026-10-08T13:46:44.300Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/llm-as-rag-judge/": {
+      "title": "Llm As Rag Judge",
+      "published_raw": "2026-10-08T13:46:44.075Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-medium-3/": {
+      "title": "Mistral Medium 3",
+      "published_raw": "2026-10-08T13:46:43.858Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/le-chat-enterprise/": {
+      "title": "Le Chat Enterprise",
+      "published_raw": "2026-10-08T13:46:43.607Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/agents-api/": {
+      "title": "Agents Api",
+      "published_raw": "2026-10-08T13:46:43.236Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/devstral/": {
+      "title": "Devstral",
+      "published_raw": "2026-10-08T13:46:42.992Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/codestral-embed/": {
+      "title": "Codestral Embed",
+      "published_raw": "2026-10-08T13:46:42.738Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-code/": {
+      "title": "Mistral Code",
+      "published_raw": "2026-10-08T13:46:42.484Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/magistral/": {
+      "title": "Magistral",
+      "published_raw": "2026-10-08T13:46:42.235Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-compute/": {
+      "title": "Mistral Compute",
+      "published_raw": "2026-10-08T13:46:42.006Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ai-for-citizens/": {
+      "title": "Ai For Citizens",
+      "published_raw": "2026-10-08T13:46:41.745Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/devstral-2507/": {
+      "title": "Devstral 2507",
+      "published_raw": "2026-10-08T13:46:41.517Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/le-chat-dives-deep/": {
+      "title": "Le Chat Dives Deep",
+      "published_raw": "2026-10-08T13:46:41.275Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/voxtral/": {
+      "title": "Voxtral",
+      "published_raw": "2026-10-08T13:46:41.028Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/": {
+      "title": "Our Contribution To A Global Environmental Standard For Ai",
+      "published_raw": "2026-10-08T13:46:40.767Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/": {
+      "title": "Unlocking Potential Vision Language Models Satellite Imagery Fine Tuning",
+      "published_raw": "2026-10-08T13:46:40.516Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/codestral-25-08/": {
+      "title": "Codestral 25 08",
+      "published_raw": "2026-10-08T13:46:40.259Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/le-chat-mcp-connectors-memories/": {
+      "title": "Le Chat Mcp Connectors Memories",
+      "published_raw": "2026-10-08T13:46:39.990Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/memory/": {
+      "title": "Memory",
+      "published_raw": "2026-10-08T13:46:39.732Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-3/": {
+      "title": "Mistral 3",
+      "published_raw": "2026-10-08T13:46:37.832Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/devstral-2-vibe-cli/": {
+      "title": "Devstral 2 Vibe Cli",
+      "published_raw": "2026-10-08T13:46:37.541Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-ocr-3/": {
+      "title": "Mistral Ocr 3",
+      "published_raw": "2026-10-08T13:46:37.240Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-vibe-2-0/": {
+      "title": "Mistral Vibe 2 0",
+      "published_raw": "2026-10-08T13:46:36.945Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/voxtral-transcribe-2/": {
+      "title": "Voxtral Transcribe 2",
+      "published_raw": "2026-10-08T13:46:36.656Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/leanstral/": {
+      "title": "Leanstral",
+      "published_raw": "2026-10-08T13:46:36.249Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-small-4/": {
+      "title": "Mistral Small 4",
+      "published_raw": "2026-10-08T13:46:35.122Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/forge/": {
+      "title": "Forge",
+      "published_raw": "2026-10-08T13:46:34.736Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/connectors/": {
+      "title": "Connectors",
+      "published_raw": "2026-10-08T13:46:33.440Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/leanstral-1-5/": {
+      "title": "Leanstral 1 5",
+      "published_raw": "2026-10-08T13:46:31.505Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/more-control-over-connectors/": {
+      "title": "More Control Over Connectors",
+      "published_raw": "2026-10-07T13:23:30.526Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/robostral-navigate/": {
+      "title": "Robostral Navigate",
+      "published_raw": "2026-10-07T13:22:50.875Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ocr-4/": {
+      "title": "Ocr 4",
+      "published_raw": "2026-10-07T13:22:11.042Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/accelerate-ai-native-industry/": {
+      "title": "Accelerate Ai Native Industry",
+      "published_raw": "2026-10-07T13:21:24.421Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/regional-inference-open-models-new-compute/": {
+      "title": "Regional Inference Open Models New Compute",
+      "published_raw": "2026-10-07T13:21:06.062Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/": {
+      "title": "Mistral Makes Sovereign Open Weight Ai To Frontier",
+      "published_raw": "2026-10-06T11:14:31.627Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/hallo-deutschland/": {
+      "title": "Hallo Deutschland",
+      "published_raw": "2026-10-05T23:03:49.223Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-x-cloudera/": {
+      "title": "Mistral X Cloudera",
+      "published_raw": "2026-10-05T23:03:43.118Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/debugging-memory-leak-in-vllm/": {
+      "title": "Debugging Memory Leak In Vllm",
+      "published_raw": "2026-10-05T16:53:38.897Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/": {
+      "title": "Rails Testing On Autopilot Building An Agent That Writes What Developers Wont",
+      "published_raw": "2026-10-05T16:53:38.177Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/physics-ai-research/": {
+      "title": "Physics Ai Research",
+      "published_raw": "2026-10-05T16:53:36.044Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/introducing-physics-ai-at-mistral/": {
+      "title": "Introducing Physics Ai At Mistral",
+      "published_raw": "2026-10-05T16:53:36.038Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/vibe-agent/": {
+      "title": "Vibe Agent",
+      "published_raw": "2026-10-05T16:53:35.113Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/search-toolkit/": {
+      "title": "Search Toolkit",
+      "published_raw": "2026-10-05T16:53:34.632Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/ai-now-summit-2026/": {
+      "title": "Ai Now Summit 2026",
+      "published_raw": "2026-10-05T16:53:34.466Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/shieldstral/": {
+      "title": "Shieldstral",
+      "published_raw": "2026-10-05T16:53:33.133Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/manage-prompts-and-skills-in-studio/": {
+      "title": "Manage Prompts And Skills In Studio",
+      "published_raw": "2026-10-05T16:53:32.960Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/agentic-search/": {
+      "title": "Agentic Search",
+      "published_raw": "2026-10-05T16:53:31.722Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/mistral-x-humain/": {
+      "title": "Mistral X Humain",
+      "published_raw": "2026-10-05T16:53:31.694Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    },
+    "https://mistral.ai/news/legacy-code-modernization/": {
+      "title": "Legacy Code Modernization",
+      "published_raw": "2026-10-05T16:53:31.560Z",
+      "summary": "",
+      "body_text": "",
+      "discovered_at": "2026-12-25T17:46:05Z"
+    }
+  }
+}

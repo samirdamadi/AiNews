@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-25T17:46:05Z",
+  "items": [
+    {
+      "id": "4a4aaac233331613",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "url": "https://status.claude.com/incidents/km1ylh66ddcx",
+      "canonical_url": "https://status.claude.com/incidents/km1ylh66ddcx",
+      "source_id": "status_claude",
+      "source_name": "Claude API Status",
+      "entity": "Anthropic",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-21T16:37:47Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Dec 21 , 16:37 UTC Resolved - The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 07:17 PT / 15:17 UTC on December 18 to 07:50 PT / 15:50 UTC on December 21. Dec 21 , 16:26 UTC Monitoring - Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor. Dec 20 , 04:11 UTC…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 1052
+      }
+    },
+    {
+      "id": "39f6835ee375a5ba",
+      "title": "Elevated errors and latency across several APIs",
+      "url": "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "canonical_url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "source_id": "status_openai",
+      "source_name": "OpenAI API Status",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-20T03:45:50Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Chat Completions (Operational) Realtime (Operational) Moderations (Operational) Live (Operational)",
+      "tags": [
+        "API_SDK"
+      ],
+      "model_ids": [],
+      "categories": [],
+      "score": 70,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        },
+        {
+          "rule": "impact:API_SDK",
+          "delta": 20,
+          "reason": "Matched API_SDK rule"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 252
+      }
+    },
+    {
+      "id": "3543ebc10f2fd499",
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "canonical_url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "source_id": "status_openai",
+      "source_name": "OpenAI API Status",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T20:47:26Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience. Affected components Batch (Operational) Compliance API (Operational) Responses (Operational) Codex on Web…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 380
+      }
+    },
+    {
+      "id": "27ea3da0072545b7",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "url": "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "canonical_url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "source_id": "status_openai",
+      "source_name": "OpenAI API Status",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T20:38:12Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational)",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 181
+      }
+    },
+    {
+      "id": "332be8fc9a9c0f5c",
+      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
+      "canonical_url": "https://status.claude.com/incidents/2bh29nlrjdcv",
+      "source_id": "status_claude",
+      "source_name": "Claude API Status",
+      "entity": "Anthropic",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T15:59:24Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Dec 18 , 15:59 UTC Resolved - The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC. Dec 18 , 15:32 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Dec 18 , 15:27 UTC Identified - We are…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 477
+      }
+    },
+    {
+      "id": "0c84ceda937d6362",
+      "title": "Issue creating new support requests",
+      "url": "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+      "canonical_url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+      "source_id": "status_openai",
+      "source_name": "OpenAI API Status",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T11:08:05Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 133
+      }
+    },
+    {
+      "id": "ad02661e1ffb427c",
+      "title": "DeepSeek API 性能下降（DeepSeek API Degraded Performance）",
+      "url": "https://status.deepseek.com/incidents/7400602416652",
+      "canonical_url": "https://status.deepseek.com/incidents/7400602416652",
+      "source_id": "status_deepseek",
+      "source_name": "DeepSeek API Status",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T06:22:15Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4.1 Flash API服务(API Service)",
+      "tags": [],
+      "model_ids": [
+        "deepseek-v4.1"
+      ],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 153
+      }
+    },
+    {
+      "id": "078f99fe29c01828",
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "url": "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "canonical_url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "source_id": "status_openai",
+      "source_name": "OpenAI API Status",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-18T03:28:23Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved On December 17, between 6:02 PM and 7:01 PM PST, some users experienced errors or timeouts during ChatGPT Work conversations. The issue has been resolved, and error rates have returned to normal. We apologize for the disruption.",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 245
+      }
+    },
+    {
+      "id": "7e1f72f899df9dfd",
+      "title": "DeepSeek API 部分中断（DeepSeek API Partially Unavailable）",
+      "url": "https://status.deepseek.com/incidents/7388215969500",
+      "canonical_url": "https://status.deepseek.com/incidents/7388215969500",
+      "source_id": "status_deepseek",
+      "source_name": "DeepSeek API Status",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-15T11:10:13Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service)",
+      "tags": [],
+      "model_ids": [
+        "deepseek-v4"
+      ],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 149
+      }
+    },
+    {
+      "id": "631832517ffbb507",
+      "title": "DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）",
+      "url": "https://status.deepseek.com/incidents/7387201450716",
+      "canonical_url": "https://status.deepseek.com/incidents/7387201450716",
+      "source_id": "status_deepseek",
+      "source_name": "DeepSeek API Status",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-15T05:39:58Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice)",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 132
+      }
+    },
+    {
+      "id": "613210d4cc81d752",
+      "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+      "url": "https://status.deepseek.com/incidents/7369300194456",
+      "canonical_url": "https://status.deepseek.com/incidents/7369300194456",
+      "source_id": "status_deepseek",
+      "source_name": "DeepSeek API Status",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-11T04:32:34Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service)",
+      "tags": [],
+      "model_ids": [
+        "deepseek-v4",
+        "deepseek-v4.1"
+      ],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 189
+      }
+    },
+    {
+      "id": "0028d34c06d234b6",
+      "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "canonical_url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "source_id": "status_claude",
+      "source_name": "Claude API Status",
+      "entity": "Anthropic",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-11T01:17:31Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Dec 11 , 01:17 UTC Resolved - The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm PT / December 11 00:48 UTC. Dec 11 , 00:52 UTC Monitoring - A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for…",
+      "tags": [],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 570
+      }
+    },
+    {
+      "id": "dd57f6ef525f2387",
+      "title": "Some users unable to make purchases in the Claude iOS app",
+      "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+      "canonical_url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+      "source_id": "status_claude",
+      "source_name": "Claude API Status",
+      "entity": "Anthropic",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-09T02:12:08Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Dec 9 , 02:12 UTC Resolved - The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 4:18pm to 5:57pm PT on December 8 (00:18 to 01:57 UTC on December 9). Dec 9 , 01:17 UTC Identified - We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 442
+      }
+    },
+    {
+      "id": "7d879b16adc2a5f7",
+      "title": "Elevated errors for multiple models",
+      "url": "https://status.claude.com/incidents/ghh37vs48662",
+      "canonical_url": "https://status.claude.com/incidents/ghh37vs48662",
+      "source_id": "status_claude",
+      "source_name": "Claude API Status",
+      "entity": "Anthropic",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-07T08:21:35Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Dec 7 , 08:21 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7. Dec 7 , 08:03 UTC Identified - We have identified the cause of elevated errors on requests to multiple Claude models, most…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 504
+      }
+    },
+    {
+      "id": "40f4438ebdae0354",
+      "title": "搜索服务异常（Search Service Error）",
+      "url": "https://status.deepseek.com/incidents/7341763777072",
+      "canonical_url": "https://status.deepseek.com/incidents/7341763777072",
+      "source_id": "status_deepseek",
+      "source_name": "DeepSeek API Status",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "",
+      "lane": "status",
+      "original_lane": "status",
+      "published_at": "2026-12-04T23:09:03Z",
+      "discovered_at": "2026-12-25T17:46:05Z",
+      "summary": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 搜索API服务(Search API Service)",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 50,
+      "score_breakdown": [
+        {
+          "rule": "base:status",
+          "delta": 50,
+          "reason": "Lane baseline (status)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 142
+      }
+    }
+  ]
+}

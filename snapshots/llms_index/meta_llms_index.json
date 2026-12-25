@@ -1,0 +1,1024 @@
+{
+  "urls": {
+    "https://dev.meta.ai/": {
+      "title": "Meta Model API",
+      "url": "https://dev.meta.ai/",
+      "description": "Access Meta models and the developer portal."
+    },
+    "https://dev.meta.ai/docs": {
+      "title": "Documentation",
+      "url": "https://dev.meta.ai/docs",
+      "description": "Guides for building with Meta models."
+    },
+    "https://dev.meta.ai/docs/api-reference": {
+      "title": "API reference",
+      "url": "https://dev.meta.ai/docs/api-reference",
+      "description": "Endpoints, parameters, and request and response schemas."
+    },
+    "https://dev.meta.ai/docs/cookbook": {
+      "title": "Cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook",
+      "description": "Runnable examples and recipes for building with Meta Model API."
+    },
+    "https://research.meta.ai/": {
+      "title": "Research",
+      "url": "https://research.meta.ai/",
+      "description": "AI research and publications from Meta."
+    },
+    "https://dev.meta.ai/help": {
+      "title": "Help Center",
+      "url": "https://dev.meta.ai/help",
+      "description": "Help with accounts, API keys, billing, and rate limits."
+    },
+    "https://dev.meta.ai/docs/agent-frameworks.md": {
+      "title": "Agent frameworks",
+      "url": "https://dev.meta.ai/docs/agent-frameworks.md",
+      "description": "Run your own agent loop on Muse Wonder or Muse Spark with the Claude Agent SDK or the OpenAI Codex app-server."
+    },
+    "https://dev.meta.ai/docs/authentication.md": {
+      "title": "Authentication",
+      "url": "https://dev.meta.ai/docs/authentication.md",
+      "description": "Create and manage API keys for authenticating requests to Meta Model API."
+    },
+    "https://dev.meta.ai/docs/choose-a-model.md": {
+      "title": "Choose a model",
+      "url": "https://dev.meta.ai/docs/choose-a-model.md",
+      "description": "Pick the right Muse model for each part of your app, compare Muse Wonder, Muse Spark, and Muse Ember side by side, and combine them in one agent."
+    },
+    "https://dev.meta.ai/docs/code-execution.md": {
+      "title": "Code execution",
+      "url": "https://dev.meta.ai/docs/code-execution.md",
+      "description": "Let the model write and run Python in a sandbox on Meta servers to calculate exact answers, analyze your files, and make charts."
+    },
+    "https://dev.meta.ai/docs/coding-agents.md": {
+      "title": "Use Model API with coding agents",
+      "url": "https://dev.meta.ai/docs/coding-agents.md",
+      "description": "Connect coding agents like OpenCode, Codex, and Claude Code to Model API and drive Muse Wonder and Muse Spark for agentic coding workflows."
+    },
+    "https://dev.meta.ai/docs/computer-use.md": {
+      "title": "Build a computer-use agent",
+      "url": "https://dev.meta.ai/docs/computer-use.md",
+      "description": "Drive Muse Wonder as a computer-use agent with the native computer tool, turning screenshots into structured mouse and keyboard actions that your own driver executes."
+    },
+    "https://dev.meta.ai/docs/error-handling.md": {
+      "title": "Error handling",
+      "url": "https://dev.meta.ai/docs/error-handling.md",
+      "description": "Handle API errors, troubleshoot common issues, and build resilient Meta Model API integrations with proper retry logic."
+    },
+    "https://dev.meta.ai/docs/file-handling.md": {
+      "title": "File handling",
+      "url": "https://dev.meta.ai/docs/file-handling.md",
+      "description": "Send files to the model inline in a Responses or chat completion request, or upload them once with the Files API and reference them by ID."
+    },
+    "https://dev.meta.ai/docs/media-generation.md": {
+      "title": "Image and video generation",
+      "url": "https://dev.meta.ai/docs/media-generation.md",
+      "description": "Generate and edit images with Muse Image, and generate video with audio with Muse Video, on Meta Model API. Compare the models and find the guide for each."
+    },
+    "https://dev.meta.ai/docs/media-understanding.md": {
+      "title": "Image, video, and audio understanding",
+      "url": "https://dev.meta.ai/docs/media-understanding.md",
+      "description": "Analyze images, video, and audio with text prompts — describe and localize what's in an image, summarize clips and answer questions about footage, and transcribe speech — on the Responses API and Chat Completions."
+    },
+    "https://dev.meta.ai/docs/models.md": {
+      "title": "Models",
+      "url": "https://dev.meta.ai/docs/models.md",
+      "description": "Meta's model lines, including Muse Wonder, Muse Spark, Muse Ember, Muse Image, Muse Video, Muse Voice Transcribe, Muse Realtime Voice, Segment Anything Model, and the open-weight Muse Spark Open and Muse Glimmer, with what each one is for and where to go next."
+    },
+    "https://dev.meta.ai/docs/muse-ember.md": {
+      "title": "Muse Ember",
+      "url": "https://dev.meta.ai/docs/muse-ember.md",
+      "description": "Run sub-agent tasks, tool calls, routing, and work across large collections of images, files, and records with Muse Ember, the efficient execution model in the Muse family, with its versions, specs, recommended uses, and availability on Model API and Muse Code."
+    },
+    "https://dev.meta.ai/docs/muse-image.md": {
+      "title": "Image generation with Muse Image",
+      "url": "https://dev.meta.ai/docs/muse-image.md",
+      "description": "Generate, edit and combine images from text and up to 10 input images with Muse Image 2, make reference images for Muse Video 2, and use Muse Image 1's built-in search and conversational editing."
+    },
+    "https://dev.meta.ai/docs/muse-realtime-voice.md": {
+      "title": "Speech to speech with Muse Realtime Voice",
+      "url": "https://dev.meta.ai/docs/muse-realtime-voice.md",
+      "description": "Give a voice to your agent with Muse Realtime Voice on Meta Model API, a speech-to-speech model that holds the conversation and delegates lookups, reasoning and actions to your agent or a Muse model."
+    },
+    "https://dev.meta.ai/docs/muse-spark.md": {
+      "title": "Muse Spark",
+      "url": "https://dev.meta.ai/docs/muse-spark.md",
+      "description": "Build agentic and coding workloads at scale with Muse Spark, with its versions, recommended settings, and availability on Model API and Muse Code."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open.md": {
+      "title": "Muse Spark Open",
+      "url": "https://dev.meta.ai/docs/muse-spark-open.md",
+      "description": "Run Muse Spark Open on your own GPUs with the open-weight BF16 and NVFP4 checkpoints, or call it through a hosted inference provider."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/deploy.md": {
+      "title": "Run inference",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/deploy.md",
+      "description": "Run Muse Spark Open on your own infrastructure with SGLang, vLLM, or another runtime, or call it through a hosted inference provider."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/get-the-model.md": {
+      "title": "Get the model",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/get-the-model.md",
+      "description": "Compare the BF16 and NVFP4 Muse Spark Open checkpoints, download the weights from Meta or Hugging Face, and confirm the download is usable."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/hardware-platforms.md": {
+      "title": "Hardware platforms",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/hardware-platforms.md",
+      "description": "Run Muse Spark Open on NVIDIA Blackwell, AMD Instinct, Intel Xeon 6, and Apple Mac Studio, with the checkpoints, parallelism, and sample commands for each platform."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/post-training.md": {
+      "title": "Post-training",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/post-training.md",
+      "description": "Fine-tune Muse Spark Open with an open-source training framework on your own GPUs or with a hosted fine-tuning service."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/prompting.md": {
+      "title": "Prompting guide",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/prompting.md",
+      "description": "Prompt Muse Spark Open with the right chat format, system prompt, reasoning strength, tool calls, and multimodal input."
+    },
+    "https://dev.meta.ai/docs/muse-spark-open/settings.md": {
+      "title": "Recommended settings",
+      "url": "https://dev.meta.ai/docs/muse-spark-open/settings.md",
+      "description": "Sampling parameters, reasoning strength, context length, parallelism, and stop tokens for serving Muse Spark Open."
+    },
+    "https://dev.meta.ai/docs/muse-video.md": {
+      "title": "Video generation with Muse Video 2",
+      "url": "https://dev.meta.ai/docs/muse-video.md",
+      "description": "Generate video with audio from a text prompt and reference images, video and audio with Muse Video 2, continue a clip into the next shot, and edit existing video."
+    },
+    "https://dev.meta.ai/docs/muse-wonder.md": {
+      "title": "Muse Wonder",
+      "url": "https://dev.meta.ai/docs/muse-wonder.md",
+      "description": "Build complex coding agents and long-horizon agentic workflows with Muse Wonder, Meta's most capable model, with its specs, recommended settings, and availability on Model API and Muse Code."
+    },
+    "https://dev.meta.ai/docs/overview.md": {
+      "title": "Get started with Meta Model API and Muse Code - Muse Wonder, Muse Spark, Muse Ember, Muse Image, Muse Video, Muse Voice Transcribe, Muse Realtime Voice, Segment Anything Model, Muse Spark Open, and Muse Glimmer",
+      "url": "https://dev.meta.ai/docs/overview.md",
+      "description": "Build with Meta Model API and Muse Code: call Muse Wonder for complex coding and long-horizon agentic work or Muse Spark for agentic and coding work at scale, run high-volume execution with Muse Ember, generate and edit images with Muse Image, generate video with sound with Muse Video, transcribe speech with Muse Voice Transcribe, hold spoken conversations with Muse Realtime Voice, segment images and video with Segment Anything Model, or download the Muse Spark Open and Muse Glimmer open weights."
+    },
+    "https://dev.meta.ai/docs/pricing-rate-limits.md": {
+      "title": "Pricing and rate limits",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits.md",
+      "description": "Pay-as-you-go pricing on Meta Model API and Muse Code, Standard and Contributor mode, per-model prices for Muse Wonder, Muse Spark, Muse Ember, Muse Image, Muse Video, Muse Voice Transcribe, Muse Realtime Voice, and Segment Anything Model, and rate limits."
+    },
+    "https://dev.meta.ai/docs/prompt-caching.md": {
+      "title": "Prompt caching and token counting",
+      "url": "https://dev.meta.ai/docs/prompt-caching.md",
+      "description": "Prompt caching is automatic — repeated prompt prefixes are served from cache to cut latency and input-token cost, with no key or setup required. Count the fully rendered input tokens for a request before inference, to check context-window fit."
+    },
+    "https://dev.meta.ai/docs/quickstart.md": {
+      "title": "Quickstart — Meta Model API",
+      "url": "https://dev.meta.ai/docs/quickstart.md",
+      "description": "Start fast with Muse Code, or get an API key and wire up your coding agent or SDK to make your first Muse Spark call on Meta Model API."
+    },
+    "https://dev.meta.ai/docs/reasoning.md": {
+      "title": "Reasoning",
+      "url": "https://dev.meta.ai/docs/reasoning.md",
+      "description": "Control how much the model thinks before responding using the reasoning\\_effort parameter."
+    },
+    "https://dev.meta.ai/docs/sam/client-libraries.md": {
+      "title": "Segment Anything Model client libraries",
+      "url": "https://dev.meta.ai/docs/sam/client-libraries.md",
+      "description": "Build Segment Anything Model (SAM) box and point prompts, parse segmentation output, read confidence values, render mask and box overlays, and play segmented video with the Meta-SAM packages."
+    },
+    "https://dev.meta.ai/docs/sam/overview.md": {
+      "title": "Segmentation with Segment Anything Model",
+      "url": "https://dev.meta.ai/docs/sam/overview.md",
+      "description": "Segment images and video with Segment Anything Model (SAM) on Meta Model API."
+    },
+    "https://dev.meta.ai/docs/sam/reading-segmentation.md": {
+      "title": "Read Segment Anything Model segmentation output",
+      "url": "https://dev.meta.ai/docs/sam/reading-segmentation.md",
+      "description": "Parse Segment Anything Model (SAM) wire lines into per-frame boxes and masks, track objects by id, read confidence values, decode masks to binary rasters, and follow the streaming envelope."
+    },
+    "https://dev.meta.ai/docs/sam/segmenting.md": {
+      "title": "Segmenting with prompts",
+      "url": "https://dev.meta.ai/docs/sam/segmenting.md",
+      "description": "Prompt Segment Anything Model (SAM) with a short noun phrase, or with boxes, points, and masks on specific objects. Covers both prompt formats, prompts on several video frames, tracking direction, confidence values, and the streaming Responses API call for images and video."
+    },
+    "https://dev.meta.ai/docs/sdks.md": {
+      "title": "SDKs and libraries",
+      "url": "https://dev.meta.ai/docs/sdks.md",
+      "description": "Call Meta Model API with the OpenAI SDK, the Anthropic SDK, or an OpenAI-compatible client such as LangChain or LiteLLM. No custom client required."
+    },
+    "https://dev.meta.ai/docs/search-grounding.md": {
+      "title": "Search grounding",
+      "url": "https://dev.meta.ai/docs/search-grounding.md",
+      "description": "Ground model responses in real-time web search results with inline citations."
+    },
+    "https://dev.meta.ai/docs/skills/image-generation.md": {
+      "title": "Image generation skill: prompting best practices",
+      "url": "https://dev.meta.ai/docs/skills/image-generation.md",
+      "description": "An agent skill for Muse Image 2: how to use style and character references, gather web context before the call, and write prompts for photorealistic stills and reference frames for video."
+    },
+    "https://dev.meta.ai/docs/skills/muse-video-2-guide.md": {
+      "title": "Video generation skill: prompting best practices",
+      "url": "https://dev.meta.ai/docs/skills/muse-video-2-guide.md",
+      "description": "An agent skill for Muse Video 2: how to write prompts for text to video, reference images, audio references, video editing, motion reference, 3D previs, extensions and long multi-clip videos, with a troubleshooting table."
+    },
+    "https://dev.meta.ai/docs/speech-to-text.md": {
+      "title": "Speech to text with Muse Voice Transcribe",
+      "url": "https://dev.meta.ai/docs/speech-to-text.md",
+      "description": "Transcribe live audio or supported files with Muse Voice Transcribe on Meta Model API."
+    },
+    "https://dev.meta.ai/docs/structured-output.md": {
+      "title": "Structured output",
+      "url": "https://dev.meta.ai/docs/structured-output.md",
+      "description": "Constrain model output to match a JSON schema using the response\\_format parameter."
+    },
+    "https://dev.meta.ai/docs/tool-calling.md": {
+      "title": "Tool calling",
+      "url": "https://dev.meta.ai/docs/tool-calling.md",
+      "description": "Define functions the model can invoke, execute them locally, and return results for the model to incorporate, and load large tool sets on demand with tool search."
+    },
+    "https://dev.meta.ai/docs/protocols.md": {
+      "title": "Choosing an API — Meta Model API",
+      "url": "https://dev.meta.ai/docs/protocols.md",
+      "description": "Compare the Responses, Chat Completions, and Messages formats on Meta Model API — same models, same auth, same cost — and pick the one your code already speaks."
+    },
+    "https://dev.meta.ai/docs/protocols/chat-completions.md": {
+      "title": "Chat completion",
+      "url": "https://dev.meta.ai/docs/protocols/chat-completions.md",
+      "description": "Send messages and receive model-generated responses using the chat completions endpoint."
+    },
+    "https://dev.meta.ai/docs/protocols/messages.md": {
+      "title": "Messages API",
+      "url": "https://dev.meta.ai/docs/protocols/messages.md",
+      "description": "Call Muse Wonder, Muse Spark, and Muse Ember with the Messages API, the Anthropic Messages-compatible endpoint on Meta Model API."
+    },
+    "https://dev.meta.ai/docs/protocols/responses.md": {
+      "title": "Responses API",
+      "url": "https://dev.meta.ai/docs/protocols/responses.md",
+      "description": "Run agentic and multi-turn workloads on the Responses API with cross-turn reasoning replay, tool loops, search grounding, and file inputs."
+    },
+    "https://dev.meta.ai/docs/api-reference.md": {
+      "title": "API reference — Meta Model API",
+      "url": "https://dev.meta.ai/docs/api-reference.md",
+      "description": "The Meta Model API HTTP reference — base URL, authentication, and the Responses, Chat Completions, Messages, Files, Models, and Status resources."
+    },
+    "https://dev.meta.ai/docs/api-reference/chat-completions.md": {
+      "title": "Chat completions API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/chat-completions.md",
+      "description": "API reference for the POST /v1/chat/completions endpoint."
+    },
+    "https://dev.meta.ai/docs/api-reference/chat-completions/create-chat-completion.md": {
+      "title": "Create a chat completion",
+      "url": "https://dev.meta.ai/docs/api-reference/chat-completions/create-chat-completion.md",
+      "description": "API reference for generating a model response with POST /v1/chat/completions."
+    },
+    "https://dev.meta.ai/docs/api-reference/chat-completions/schemas.md": {
+      "title": "Chat completions schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/chat-completions/schemas.md",
+      "description": "Full schema and model definitions referenced by the Chat completions API endpoint."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers.md": {
+      "title": "Containers API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/containers.md",
+      "description": "API reference for the Containers API, which lists code execution containers and uploads, lists, downloads and deletes the files in them."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/delete-container-file.md": {
+      "title": "Delete a container file",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/delete-container-file.md",
+      "description": "API reference for deleting a file from a code execution container with DELETE /v1/containers/{container\\_id}/files/{file\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/list-container-files.md": {
+      "title": "List container files",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/list-container-files.md",
+      "description": "API reference for listing the files in a code execution container with GET /v1/containers/{container\\_id}/files."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/list-containers.md": {
+      "title": "List containers",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/list-containers.md",
+      "description": "API reference for listing your project's live code execution containers with GET /v1/containers."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/retrieve-container.md": {
+      "title": "Retrieve a container",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/retrieve-container.md",
+      "description": "API reference for reading a code execution container with GET /v1/containers/{container\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/retrieve-container-file.md": {
+      "title": "Retrieve a container file",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/retrieve-container-file.md",
+      "description": "API reference for reading a container file's metadata with GET /v1/containers/{container\\_id}/files/{file\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/retrieve-container-file-content.md": {
+      "title": "Retrieve container file content",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/retrieve-container-file-content.md",
+      "description": "API reference for downloading a file from a code execution container with GET /v1/containers/{container\\_id}/files/{file\\_id}/content."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/schemas.md": {
+      "title": "Containers schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/schemas.md",
+      "description": "Full schema and model definitions referenced by the Containers API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/containers/upload-container-file.md": {
+      "title": "Upload a container file",
+      "url": "https://dev.meta.ai/docs/api-reference/containers/upload-container-file.md",
+      "description": "API reference for uploading a file into a code execution container with POST /v1/containers/{container\\_id}/files."
+    },
+    "https://dev.meta.ai/docs/api-reference/files.md": {
+      "title": "Files API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/files.md",
+      "description": "API reference for file upload, list, retrieve, content, and delete endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/delete-file.md": {
+      "title": "Delete a file",
+      "url": "https://dev.meta.ai/docs/api-reference/files/delete-file.md",
+      "description": "API reference for deleting an uploaded file with DELETE /v1/files/{file\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/list-files.md": {
+      "title": "List files",
+      "url": "https://dev.meta.ai/docs/api-reference/files/list-files.md",
+      "description": "API reference for listing uploaded files with GET /v1/files."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/retrieve-file.md": {
+      "title": "Retrieve a file",
+      "url": "https://dev.meta.ai/docs/api-reference/files/retrieve-file.md",
+      "description": "API reference for retrieving a file's metadata with GET /v1/files/{file\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/retrieve-file-content.md": {
+      "title": "Retrieve file content",
+      "url": "https://dev.meta.ai/docs/api-reference/files/retrieve-file-content.md",
+      "description": "API reference for downloading a file's contents with GET /v1/files/{file\\_id}/content."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/schemas.md": {
+      "title": "Files schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/files/schemas.md",
+      "description": "Full schema and model definitions referenced by the Files API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/files/upload-file.md": {
+      "title": "Upload a file",
+      "url": "https://dev.meta.ai/docs/api-reference/files/upload-file.md",
+      "description": "API reference for uploading a file with POST /v1/files."
+    },
+    "https://dev.meta.ai/docs/api-reference/images.md": {
+      "title": "Images API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/images.md",
+      "description": "API reference for the image generation and image editing endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/images/create-image.md": {
+      "title": "Generate an image",
+      "url": "https://dev.meta.ai/docs/api-reference/images/create-image.md",
+      "description": "API reference for generating an image with POST /v1/images/generations."
+    },
+    "https://dev.meta.ai/docs/api-reference/images/edit-image.md": {
+      "title": "Edit an image",
+      "url": "https://dev.meta.ai/docs/api-reference/images/edit-image.md",
+      "description": "API reference for editing or composing images with POST /v1/images/edits."
+    },
+    "https://dev.meta.ai/docs/api-reference/images/schemas.md": {
+      "title": "Images schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/images/schemas.md",
+      "description": "Full schema and model definitions referenced by the Images API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/messages.md": {
+      "title": "Messages API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/messages.md",
+      "description": "API reference for the Anthropic-compatible /v1/messages endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/messages/count-tokens.md": {
+      "title": "Count tokens",
+      "url": "https://dev.meta.ai/docs/api-reference/messages/count-tokens.md",
+      "description": "API reference for counting input tokens with POST /v1/messages/count\\_tokens."
+    },
+    "https://dev.meta.ai/docs/api-reference/messages/create-message.md": {
+      "title": "Create a message",
+      "url": "https://dev.meta.ai/docs/api-reference/messages/create-message.md",
+      "description": "API reference for generating an Anthropic-compatible message with POST /v1/messages."
+    },
+    "https://dev.meta.ai/docs/api-reference/messages/schemas.md": {
+      "title": "Messages schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/messages/schemas.md",
+      "description": "Common schema and model definitions for the Anthropic-compatible Messages API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/models.md": {
+      "title": "Models API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/models.md",
+      "description": "API reference for the /v1/models endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/models/list-models.md": {
+      "title": "List models",
+      "url": "https://dev.meta.ai/docs/api-reference/models/list-models.md",
+      "description": "API reference for listing available models with GET /v1/models."
+    },
+    "https://dev.meta.ai/docs/api-reference/models/retrieve-model.md": {
+      "title": "Retrieve a model",
+      "url": "https://dev.meta.ai/docs/api-reference/models/retrieve-model.md",
+      "description": "API reference for retrieving a single model's metadata with GET /v1/models/{model}."
+    },
+    "https://dev.meta.ai/docs/api-reference/models/schemas.md": {
+      "title": "Models schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/models/schemas.md",
+      "description": "Full schema and model definitions referenced by the Models API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses.md": {
+      "title": "Responses API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/responses.md",
+      "description": "API reference for the /v1/responses endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/cancel-response.md": {
+      "title": "Cancel a response",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/cancel-response.md",
+      "description": "API reference for cancelling an in-progress model response with POST /v1/responses/{response\\_id}/cancel."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/count-input-tokens.md": {
+      "title": "Count input tokens",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/count-input-tokens.md",
+      "description": "API reference for counting input tokens with POST /v1/responses/input\\_tokens."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/create-response.md": {
+      "title": "Create a response",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/create-response.md",
+      "description": "API reference for creating a model response with POST /v1/responses."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/delete-response.md": {
+      "title": "Delete a response",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/delete-response.md",
+      "description": "API reference for deleting a model response with DELETE /v1/responses/{response\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/retrieve-response.md": {
+      "title": "Retrieve a response",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/retrieve-response.md",
+      "description": "API reference for retrieving a model response with GET /v1/responses/{response\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/responses/schemas.md": {
+      "title": "Responses schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/schemas.md",
+      "description": "Full schema and model definitions referenced by the Responses API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/status.md": {
+      "title": "Status API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/status.md",
+      "description": "API reference for the unauthenticated /v1/status service-health endpoint."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos.md": {
+      "title": "Videos API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/videos.md",
+      "description": "API reference for the video generation endpoints, which create a video job, list videos, retrieve a job and download the finished MP4."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos/create-video.md": {
+      "title": "Create a video",
+      "url": "https://dev.meta.ai/docs/api-reference/videos/create-video.md",
+      "description": "API reference for creating a video generation job with POST /v1/videos."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos/download-video-content.md": {
+      "title": "Download video content",
+      "url": "https://dev.meta.ai/docs/api-reference/videos/download-video-content.md",
+      "description": "API reference for downloading a finished video's MP4 with GET /v1/videos/{video\\_id}/content."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos/list-videos.md": {
+      "title": "List videos",
+      "url": "https://dev.meta.ai/docs/api-reference/videos/list-videos.md",
+      "description": "API reference for listing your project's videos with GET /v1/videos."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos/retrieve-video.md": {
+      "title": "Retrieve a video",
+      "url": "https://dev.meta.ai/docs/api-reference/videos/retrieve-video.md",
+      "description": "API reference for reading a video generation job's status with GET /v1/videos/{video\\_id}."
+    },
+    "https://dev.meta.ai/docs/api-reference/videos/schemas.md": {
+      "title": "Videos schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/videos/schemas.md",
+      "description": "Full schema and model definitions referenced by the Videos API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/voice.md": {
+      "title": "Voice API reference",
+      "url": "https://dev.meta.ai/docs/api-reference/voice.md",
+      "description": "API reference for the audio transcription endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/voice/realtime.md": {
+      "title": "Transcribe in realtime",
+      "url": "https://dev.meta.ai/docs/api-reference/voice/realtime.md",
+      "description": "API reference for streaming transcription over a WebSocket at wss://api.meta.ai/v1/asr/realtime."
+    },
+    "https://dev.meta.ai/docs/api-reference/voice/schemas.md": {
+      "title": "Voice schemas",
+      "url": "https://dev.meta.ai/docs/api-reference/voice/schemas.md",
+      "description": "Full schema and model definitions referenced by the Audio API endpoints."
+    },
+    "https://dev.meta.ai/docs/api-reference/voice/transcribe.md": {
+      "title": "Transcribe a recording",
+      "url": "https://dev.meta.ai/docs/api-reference/voice/transcribe.md",
+      "description": "API reference for transcribing an audio file with POST /v1/asr/transcribe."
+    },
+    "https://dev.meta.ai/docs/cookbook.md": {
+      "title": "Cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook.md",
+      "description": "Working recipes for building on Meta Model API and for running Muse open-weight models on your own hardware."
+    },
+    "https://dev.meta.ai/docs/cookbook/agent-patterns.md": {
+      "title": "Agent patterns — Meta Model API cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook/agent-patterns.md",
+      "description": "Cookbook recipes for turning Muse Spark into an agent — the core loop, interleaved reasoning and tool use, context management, and validated edits."
+    },
+    "https://dev.meta.ai/docs/cookbook/alert-fatigue-copilot.md": {
+      "title": "Alert fatigue copilot",
+      "url": "https://dev.meta.ai/docs/cookbook/alert-fatigue-copilot.md",
+      "description": "Extract grounded patterns from a noisy alert feed with Muse Spark, then probe, chat, and self-assess with strict-JSON output."
+    },
+    "https://dev.meta.ai/docs/cookbook/anchored-image-series.md": {
+      "title": "Keep an image series consistent",
+      "url": "https://dev.meta.ai/docs/cookbook/anchored-image-series.md",
+      "description": "Use reference images and Responses API conversation state to improve character, setting, and style consistency across an image series."
+    },
+    "https://dev.meta.ai/docs/cookbook/animate-an-explainer.md": {
+      "title": "Animate an explainer stage by stage",
+      "url": "https://dev.meta.ai/docs/cookbook/animate-an-explainer.md",
+      "description": "Draw each stage of a moka pot vs. siphon explainer with Muse Image 2, each an edit of the one before, then animate them in one 20-second Muse Video 2 take with every label legible."
+    },
+    "https://dev.meta.ai/docs/cookbook/api-fundamentals.md": {
+      "title": "API fundamentals — Meta Model API cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook/api-fundamentals.md",
+      "description": "Cookbook recipes for the Model API building blocks — chat completions, streaming, tool calling, structured output, caching, reasoning, vision, and search grounding."
+    },
+    "https://dev.meta.ai/docs/cookbook/audit-agent-sessions.md": {
+      "title": "Audit and resume agent sessions",
+      "url": "https://dev.meta.ai/docs/cookbook/audit-agent-sessions.md",
+      "description": "Replay any Muse Code session exactly as it ran from an append-only event log, show who authorized each action, and resume a killed run with no duplicate side effects."
+    },
+    "https://dev.meta.ai/docs/cookbook/basic-agent-loop.md": {
+      "title": "Basic agent loop",
+      "url": "https://dev.meta.ai/docs/cookbook/basic-agent-loop.md",
+      "description": "Wire up the core perceive-decide-act agent loop on Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/browser-verified-web-design.md": {
+      "title": "Browser-verified web design",
+      "url": "https://dev.meta.ai/docs/cookbook/browser-verified-web-design.md",
+      "description": "Build a website with OpenCode and Muse Spark using a Playwright browser MCP, so the agent opens the page it wrote, sees the rendered result, and fixes its own visual bugs."
+    },
+    "https://dev.meta.ai/docs/cookbook/bundled-skills.md": {
+      "title": "Bundled skills",
+      "url": "https://dev.meta.ai/docs/cookbook/bundled-skills.md",
+      "description": "Drive the built-in /plan, /grilling, /grill-with-docs, and /taste skills end to end — plan a change, pressure-test it, record decisions, and build UI that doesn't look AI-made."
+    },
+    "https://dev.meta.ai/docs/cookbook/computer-use.md": {
+      "title": "Computer use",
+      "url": "https://dev.meta.ai/docs/cookbook/computer-use.md",
+      "description": "Build a computer-use agent on Muse Spark that reads a screenshot, decides where to click and type, and drives a desktop environment until the task is done."
+    },
+    "https://dev.meta.ai/docs/cookbook/computer-use-macos.md": {
+      "title": "Computer use on macOS",
+      "url": "https://dev.meta.ai/docs/cookbook/computer-use-macos.md",
+      "description": "Build a native macOS computer-use agent on Muse Spark that screenshots your Mac, decides where to click and type, and drives real apps through synthetic mouse and keyboard events."
+    },
+    "https://dev.meta.ai/docs/cookbook/contained-execution.md": {
+      "title": "Contained execution",
+      "url": "https://dev.meta.ai/docs/cookbook/contained-execution.md",
+      "description": "Run every Muse Code command in an OS sandbox that refuses to proceed unless containment is proven live."
+    },
+    "https://dev.meta.ai/docs/cookbook/deterministic-replay.md": {
+      "title": "Deterministic replay in CI",
+      "url": "https://dev.meta.ai/docs/cookbook/deterministic-replay.md",
+      "description": "Turn recorded Muse Code events into a golden fixture and replay its model-context projection as a merge-blocking CI check."
+    },
+    "https://dev.meta.ai/docs/cookbook/error-handling-retry.md": {
+      "title": "Error handling and retry",
+      "url": "https://dev.meta.ai/docs/cookbook/error-handling-retry.md",
+      "description": "Back off with jitter on Muse Spark calls and skip retries on client errors."
+    },
+    "https://dev.meta.ai/docs/cookbook/find-the-one-photo.md": {
+      "title": "Find the one photo: a whole photo library in one prompt",
+      "url": "https://dev.meta.ai/docs/cookbook/find-the-one-photo.md",
+      "description": "Muse Ember 1.1 describes every photo in a 10,000-photo library once, then answers questions about the whole library from a single prompt that holds every description."
+    },
+    "https://dev.meta.ai/docs/cookbook/generating-slides.md": {
+      "title": "Generating slides",
+      "url": "https://dev.meta.ai/docs/cookbook/generating-slides.md",
+      "description": "Generate a slide deck from a prompt or source content with Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/github-agent.md": {
+      "title": "GitHub agent",
+      "url": "https://dev.meta.ai/docs/cookbook/github-agent.md",
+      "description": "Build a Muse Spark agent that acts on GitHub issues and pull requests."
+    },
+    "https://dev.meta.ai/docs/cookbook/glimmer-api-agent.md": {
+      "title": "Build a local agent that asks before calling Muse Spark",
+      "url": "https://dev.meta.ai/docs/cookbook/glimmer-api-agent.md",
+      "description": "Run an agent on your own hardware with Muse Glimmer and give it a tool that calls Muse Spark on Meta Model API, gated behind an explicit approval for every request it sends."
+    },
+    "https://dev.meta.ai/docs/cookbook/goal-tracking.md": {
+      "title": "Goal tracking",
+      "url": "https://dev.meta.ai/docs/cookbook/goal-tracking.md",
+      "description": "Declare a goal once and a judge refuses to close the turn until every acceptance check passes."
+    },
+    "https://dev.meta.ai/docs/cookbook/headlocked-speech-bubble-captions.md": {
+      "title": "Build multi-speaker headlocked captions",
+      "url": "https://dev.meta.ai/docs/cookbook/headlocked-speech-bubble-captions.md",
+      "description": "Run Muse Voice Transcribe and Segment Anything Model 3.1 over a conversation video in parallel, match each diarized voice to a tracked person, and render collision-aware speech bubbles into an MP4."
+    },
+    "https://dev.meta.ai/docs/cookbook/image-editing-with-reasoning.md": {
+      "title": "Edit image details across turns",
+      "url": "https://dev.meta.ai/docs/cookbook/image-editing-with-reasoning.md",
+      "description": "Edit a specific part of a photo with Muse Image, then refine the same image across Responses API turns."
+    },
+    "https://dev.meta.ai/docs/cookbook/image-generation-basics.md": {
+      "title": "Generate, edit, and compose images",
+      "url": "https://dev.meta.ai/docs/cookbook/image-generation-basics.md",
+      "description": "Generate an image with Muse Image, refine it across Responses API turns, and combine it with reference images."
+    },
+    "https://dev.meta.ai/docs/cookbook/immutable-guardrails.md": {
+      "title": "Immutable guardrails",
+      "url": "https://dev.meta.ai/docs/cookbook/immutable-guardrails.md",
+      "description": "The agent can't rewrite its own rules — guardrail edits stop for human review with no standing grant, and a shell write to the same path fails read-only at the sandbox."
+    },
+    "https://dev.meta.ai/docs/cookbook/interleaved-reasoning-tool-use.md": {
+      "title": "Interleaved reasoning and tool use",
+      "url": "https://dev.meta.ai/docs/cookbook/interleaved-reasoning-tool-use.md",
+      "description": "Interleave reasoning with tool calls in a single Muse Spark turn."
+    },
+    "https://dev.meta.ai/docs/cookbook/iterative-game-dev.md": {
+      "title": "Iterative game dev",
+      "url": "https://dev.meta.ai/docs/cookbook/iterative-game-dev.md",
+      "description": "Build a browser game end-to-end with a coding agent on Muse Spark that fetches its own assets and verifies its work in a real browser."
+    },
+    "https://dev.meta.ai/docs/cookbook/keep-characters-on-model.md": {
+      "title": "Keep characters on-model across a multi-shot story",
+      "url": "https://dev.meta.ai/docs/cookbook/keep-characters-on-model.md",
+      "description": "Make a character sheet for each character with Muse Image 2, then shoot a 30-second story in one Muse Video 2 take from the sheets, with both characters on-model in every shot."
+    },
+    "https://dev.meta.ai/docs/cookbook/livekit-and-pipecat.md": {
+      "title": "Build voice agents with LiveKit and Pipecat",
+      "url": "https://dev.meta.ai/docs/cookbook/livekit-and-pipecat.md",
+      "description": "Run Muse Realtime Voice in a LiveKit Agents worker or a Pipecat bot, with server-side delegation to a Muse model or client-side delegation to your own backend."
+    },
+    "https://dev.meta.ai/docs/cookbook/long-context.md": {
+      "title": "Long context",
+      "url": "https://dev.meta.ai/docs/cookbook/long-context.md",
+      "description": "Pack repo-scale context into the 1M-token Muse Spark window."
+    },
+    "https://dev.meta.ai/docs/cookbook/loop-and-cron.md": {
+      "title": "Loop and cron",
+      "url": "https://dev.meta.ai/docs/cookbook/loop-and-cron.md",
+      "description": "Schedule recurring or one-time agent work in natural language, then view, change, or cancel it from the same chat surface."
+    },
+    "https://dev.meta.ai/docs/cookbook/multi-agent-orchestration.md": {
+      "title": "Multi-agent orchestration",
+      "url": "https://dev.meta.ai/docs/cookbook/multi-agent-orchestration.md",
+      "description": "Coordinate specialist sub-agents under a supervisor with Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/multi-turn-context-management.md": {
+      "title": "Multi-turn context management",
+      "url": "https://dev.meta.ai/docs/cookbook/multi-turn-context-management.md",
+      "description": "Manage growing context across a long Muse Spark agent run."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-code.md": {
+      "title": "Building with Muse Code — Meta Model API cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-code.md",
+      "description": "Cookbook recipes for building durable agents with Muse Code — audit and resume, deterministic replay, staged approvals, sandboxing, immutable guardrails, subagent fanout, goals, bundled skills, scheduling, and side chats."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-code-image-video-tools.md": {
+      "title": "Build with Muse Code's image and video tools",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-code-image-video-tools.md",
+      "description": "Give Muse Code one design brief and the video generation skill: it builds a one-page site with four Muse Image 2 images and a looping Muse Video 2 hero video."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-ember.md": {
+      "title": "Muse Ember cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-ember.md",
+      "description": "Recipes for building with Muse Ember on Meta Model API and in Muse Code, from solo long-horizon migrations on Muse Ember 1.1 to parallel subagent pipelines."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-image.md": {
+      "title": "Muse Image cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-image.md",
+      "description": "Recipes for generating, editing, and composing images with Muse Image, including web grounding, consistent series, and multi-turn edits."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-image-video.md": {
+      "title": "Muse Image 2 and Muse Video 2 cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-image-video.md",
+      "description": "Recipes for building with Muse Image 2 and Muse Video 2 on Meta Model API and in Muse Code: a multi-shot story with consistent characters, a stage-by-stage explainer, a product ad from one photo, precise multi-turn edits and a site built with Muse Code's image and video tools."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-realtime-voice.md": {
+      "title": "Muse Realtime Voice cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-realtime-voice.md",
+      "description": "Recipes for building with Muse Realtime Voice on Meta Model API: a voice assistant with vision behind a relay, talking to your coding agent with client-side delegation, voice computer use on macOS, and voice agents with LiveKit and Pipecat."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-spark-open-mac.md": {
+      "title": "Muse Spark Open on Mac",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-spark-open-mac.md",
+      "description": "Serve Muse Spark Open on two or four Thunderbolt-linked Mac Studio computers with MLX and the NVFP4 checkpoint."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-spark-open-torchtitan-rl.md": {
+      "title": "Train Muse Spark Open with reinforcement learning in TorchTitan",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-spark-open-torchtitan-rl.md",
+      "description": "Run GRPO with the DAPO loss on Muse Spark Open with TorchTitan's RL stack, starting from its DAPO-Math recipe and plugging in your own task."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-spark-open-torchtitan-sft.md": {
+      "title": "Fine-tune Muse Spark Open with TorchTitan",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-spark-open-torchtitan-sft.md",
+      "description": "Run full-parameter supervised fine-tuning of Muse Spark Open on your own text, image, and audio conversations with TorchTitan."
+    },
+    "https://dev.meta.ai/docs/cookbook/muse-voice-transcribe.md": {
+      "title": "Muse Voice Transcribe cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/muse-voice-transcribe.md",
+      "description": "Recipes for transcribing speech with Muse Voice Transcribe, including streaming transcription, live microphone dictation, speaker diarization, one-shot file transcription, and a voice-controlled computer-use agent."
+    },
+    "https://dev.meta.ai/docs/cookbook/one-shot-game-dev.md": {
+      "title": "One-shot game dev",
+      "url": "https://dev.meta.ai/docs/cookbook/one-shot-game-dev.md",
+      "description": "Build a complete 3D browser game in a single pass with Muse Spark — an AGENTS.md plus one structured prompt, no iteration loop."
+    },
+    "https://dev.meta.ai/docs/cookbook/organize-photos-with-subagents.md": {
+      "title": "Organize a photo library with parallel subagents",
+      "url": "https://dev.meta.ai/docs/cookbook/organize-photos-with-subagents.md",
+      "description": "Give Muse Code one prompt: Muse Ember 1.1 writes a photo pipeline and coordinates 16 Muse Ember subagents to caption, rename, and sort 10,000 photos into albums."
+    },
+    "https://dev.meta.ai/docs/cookbook/perception-chart-analysis.md": {
+      "title": "Chart analysis",
+      "url": "https://dev.meta.ai/docs/cookbook/perception-chart-analysis.md",
+      "description": "Read charts and extract structured data from images with Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/perception-error-screenshot-fix.md": {
+      "title": "Error screenshot fix",
+      "url": "https://dev.meta.ai/docs/cookbook/perception-error-screenshot-fix.md",
+      "description": "Diagnose a bug from an error screenshot with Muse Spark and fix it."
+    },
+    "https://dev.meta.ai/docs/cookbook/perception-grounding.md": {
+      "title": "Perception grounding",
+      "url": "https://dev.meta.ai/docs/cookbook/perception-grounding.md",
+      "description": "Identify objects in a photo with Muse Spark, pin interactive dots at their pixel locations, and generate a self-contained HTML overlay."
+    },
+    "https://dev.meta.ai/docs/cookbook/post-training.md": {
+      "title": "Post-training cookbook | Open-weight models",
+      "url": "https://dev.meta.ai/docs/cookbook/post-training.md",
+      "description": "Recipes for fine-tuning Muse open-weight models on your own data."
+    },
+    "https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit.md": {
+      "title": "Edit precisely over several turns",
+      "url": "https://dev.meta.ai/docs/cookbook/precise-multi-turn-edit.md",
+      "description": "Edit an image with Muse Image 2 one change per turn, sending each result back, and prove what changed with a diff map."
+    },
+    "https://dev.meta.ai/docs/cookbook/prompt-caching.md": {
+      "title": "Prompt caching",
+      "url": "https://dev.meta.ai/docs/cookbook/prompt-caching.md",
+      "description": "Reuse a stable prompt prefix on Muse Spark and track cached tokens."
+    },
+    "https://dev.meta.ai/docs/cookbook/python-to-rust.md": {
+      "title": "Port Python to Rust with Muse Ember",
+      "url": "https://dev.meta.ai/docs/cookbook/python-to-rust.md",
+      "description": "Port 16 Pygments lexers from Python to Rust in Muse Code with Muse Ember 1.1 alone: one agent builds its own Rust lexing engine, checker, and benchmark from scratch, ports all 16 lexers, and scores 62 held-out files token for token."
+    },
+    "https://dev.meta.ai/docs/cookbook/quickstart-chat-completions.md": {
+      "title": "Quickstart: chat completions",
+      "url": "https://dev.meta.ai/docs/cookbook/quickstart-chat-completions.md",
+      "description": "Make your first Meta Model API call by pointing the OpenAI SDK at the Muse Spark base URL."
+    },
+    "https://dev.meta.ai/docs/cookbook/rayban-openclaw.md": {
+      "title": "Smart glasses with OpenClaw",
+      "url": "https://dev.meta.ai/docs/cookbook/rayban-openclaw.md",
+      "description": "Look at something and ask out loud — hands-free vision Q\\&A on Ray-Ban Meta glasses with Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/reasoning-thinking-tokens.md": {
+      "title": "Reasoning and thinking tokens",
+      "url": "https://dev.meta.ai/docs/cookbook/reasoning-thinking-tokens.md",
+      "description": "Control reasoning effort on Muse Spark and replay reasoning across turns."
+    },
+    "https://dev.meta.ai/docs/cookbook/run-locally.md": {
+      "title": "Run locally cookbook | Open-weight models",
+      "url": "https://dev.meta.ai/docs/cookbook/run-locally.md",
+      "description": "Recipes for serving Muse open-weight models on your own hardware."
+    },
+    "https://dev.meta.ai/docs/cookbook/sam.md": {
+      "title": "Segment Anything Model cookbook | Meta Model API",
+      "url": "https://dev.meta.ai/docs/cookbook/sam.md",
+      "description": "Recipes for building with Segment Anything Model on Meta Model API, including the image and video request paths, exporting transparent animated stickers, and matching diarized speech to tracked people."
+    },
+    "https://dev.meta.ai/docs/cookbook/sam-api-basics.md": {
+      "title": "Segment Anything Model API basics",
+      "url": "https://dev.meta.ai/docs/cookbook/sam-api-basics.md",
+      "description": "Segment an image sent as a data URL or an uploaded MP4 with Segment Anything Model 3.1, streaming the response and parsing it with the official meta-sam parsers in Python or TypeScript."
+    },
+    "https://dev.meta.ai/docs/cookbook/sandboxed-execution.md": {
+      "title": "Sandboxed execution",
+      "url": "https://dev.meta.ai/docs/cookbook/sandboxed-execution.md",
+      "description": "Execute Muse Spark-generated code in a sandbox."
+    },
+    "https://dev.meta.ai/docs/cookbook/search-and-replace-edits.md": {
+      "title": "Search-and-replace edits",
+      "url": "https://dev.meta.ai/docs/cookbook/search-and-replace-edits.md",
+      "description": "Apply precise search-and-replace edits to source files with Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/search-grounded-image-generation.md": {
+      "title": "Ground image generation with web search",
+      "url": "https://dev.meta.ai/docs/cookbook/search-grounded-image-generation.md",
+      "description": "Use Muse Image web search to guide a product visualization, compose it into a photo, and refine the result across Responses API turns."
+    },
+    "https://dev.meta.ai/docs/cookbook/search-grounding.md": {
+      "title": "Search grounding",
+      "url": "https://dev.meta.ai/docs/cookbook/search-grounding.md",
+      "description": "Ground Muse Spark answers in live web search results with inline citations."
+    },
+    "https://dev.meta.ai/docs/cookbook/side-chats.md": {
+      "title": "Side chats",
+      "url": "https://dev.meta.ai/docs/cookbook/side-chats.md",
+      "description": "Branch off the main thread for a side conversation that never enters the main history."
+    },
+    "https://dev.meta.ai/docs/cookbook/single-image-product-ad.md": {
+      "title": "Make a fast product ad from a single image",
+      "url": "https://dev.meta.ai/docs/cookbook/single-image-product-ad.md",
+      "description": "Turn one product photo into a product sheet, an opening frame and an end card with Muse Image 2, then make a 20-second ad in one continuous Muse Video 2 shot."
+    },
+    "https://dev.meta.ai/docs/cookbook/staged-approvals.md": {
+      "title": "Staged approvals",
+      "url": "https://dev.meta.ai/docs/cookbook/staged-approvals.md",
+      "description": "Split a compound shell command into stages so safe stages auto-resolve while risky ones hold for review."
+    },
+    "https://dev.meta.ai/docs/cookbook/streaming-responses.md": {
+      "title": "Streaming responses",
+      "url": "https://dev.meta.ai/docs/cookbook/streaming-responses.md",
+      "description": "Render Muse Spark tokens as they generate and read the final usage chunk."
+    },
+    "https://dev.meta.ai/docs/cookbook/structured-output.md": {
+      "title": "Structured output",
+      "url": "https://dev.meta.ai/docs/cookbook/structured-output.md",
+      "description": "Get schema-guaranteed JSON from Muse Spark that parses on the first try."
+    },
+    "https://dev.meta.ai/docs/cookbook/subagent-fanout.md": {
+      "title": "Subagent fanout",
+      "url": "https://dev.meta.ai/docs/cookbook/subagent-fanout.md",
+      "description": "Fan one job out to parallel Muse Code subagents, each in its own isolated git worktree."
+    },
+    "https://dev.meta.ai/docs/cookbook/talk-to-your-coding-agent.md": {
+      "title": "Talk to your coding agent",
+      "url": "https://dev.meta.ai/docs/cookbook/talk-to-your-coding-agent.md",
+      "description": "Put Muse Realtime Voice in front of Muse Code with client-side delegation: ask for changes out loud, hear progress while it works, say stop, and hear what it changed."
+    },
+    "https://dev.meta.ai/docs/cookbook/tool-function-calling.md": {
+      "title": "Tool and function calling",
+      "url": "https://dev.meta.ai/docs/cookbook/tool-function-calling.md",
+      "description": "Detect tool calls from Muse Spark and run the execute-and-feed-back loop."
+    },
+    "https://dev.meta.ai/docs/cookbook/use-cases.md": {
+      "title": "Use cases — Meta Model API cookbook",
+      "url": "https://dev.meta.ai/docs/cookbook/use-cases.md",
+      "description": "End-to-end Model API recipes — multimodal perception, orchestration, and complete apps you can adapt, built on Muse Spark."
+    },
+    "https://dev.meta.ai/docs/cookbook/video-to-sticker-pack.md": {
+      "title": "Turn a pet video into an animated sticker pack",
+      "url": "https://dev.meta.ai/docs/cookbook/video-to-sticker-pack.md",
+      "description": "Track one animal through a video with Segment Anything Model 3.1, drop the background from its longest-lived track, and export transparent animated stickers ready for messaging."
+    },
+    "https://dev.meta.ai/docs/cookbook/vision-input.md": {
+      "title": "Vision input",
+      "url": "https://dev.meta.ai/docs/cookbook/vision-input.md",
+      "description": "Send images to Muse Spark by URL or base64 and get structured analysis back."
+    },
+    "https://dev.meta.ai/docs/cookbook/voice-api-fundamentals.md": {
+      "title": "Speech to text",
+      "url": "https://dev.meta.ai/docs/cookbook/voice-api-fundamentals.md",
+      "description": "Transcribe live audio or an existing recording with Muse Voice Transcribe — streaming over a WebSocket, dictating from a microphone, labeling speakers with diarization, or posting a whole file in one HTTP request."
+    },
+    "https://dev.meta.ai/docs/cookbook/voice-assistant-with-vision.md": {
+      "title": "Build a voice assistant with vision behind a relay",
+      "url": "https://dev.meta.ai/docs/cookbook/voice-assistant-with-vision.md",
+      "description": "Talk to Muse Realtime Voice from a web page through a Python WebSocket relay that keeps your key on the server, and let it see through your camera with Muse Ember through server-side delegation."
+    },
+    "https://dev.meta.ai/docs/cookbook/voice-chess-cua.md": {
+      "title": "Control Apple Chess with Voice",
+      "url": "https://dev.meta.ai/docs/cookbook/voice-chess-cua.md",
+      "description": "Turn exact spoken chess moves into locally validated Apple Chess actions with Muse Voice Transcribe — speech-turn detection and vocabulary biasing feeding a deterministic parser and a fail-closed macOS computer-use layer."
+    },
+    "https://dev.meta.ai/docs/cookbook/voice-computer-use-macos.md": {
+      "title": "Speed-optimized voice computer use on macOS",
+      "url": "https://dev.meta.ai/docs/cookbook/voice-computer-use-macos.md",
+      "description": "A native Mac app that hands spoken tasks to Muse Ember through server-side delegation. The agent works the Mac through the accessibility tree, and falls back to a screenshot that Muse Ember reads when an app exposes too little."
+    },
+    "https://dev.meta.ai/docs/muse-code.md": {
+      "title": "Muse Code",
+      "url": "https://dev.meta.ai/docs/muse-code.md",
+      "description": "Muse Code is Meta's coding agent for the terminal and CI, built for Muse Spark, with approvals, sandboxing, sessions, and multi-agent orchestration."
+    },
+    "https://dev.meta.ai/docs/muse-code/agents.md": {
+      "title": "Custom agents",
+      "url": "https://dev.meta.ai/docs/muse-code/agents.md",
+      "description": "Run Muse Code subagents on a different model than the lead, by asking for a model in your prompt or by defining agents with their own instructions, model, reasoning effort and tools."
+    },
+    "https://dev.meta.ai/docs/muse-code/asset-generation.md": {
+      "title": "Create 3D assets",
+      "url": "https://dev.meta.ai/docs/muse-code/asset-generation.md",
+      "description": "Create textured 3D assets from a description or reference image in Muse Code, then use the generated files in your game or scene."
+    },
+    "https://dev.meta.ai/docs/muse-code/auth.md": {
+      "title": "Authentication and billing",
+      "url": "https://dev.meta.ai/docs/muse-code/auth.md",
+      "description": "Sign in to Muse Code through your browser, use an API key for non-interactive runs, and manage billing."
+    },
+    "https://dev.meta.ai/docs/muse-code/changelog.md": {
+      "title": "Changelog",
+      "url": "https://dev.meta.ai/docs/muse-code/changelog.md",
+      "description": "What's new, improved, and fixed in each Muse Code release."
+    },
+    "https://dev.meta.ai/docs/muse-code/cloud-providers.md": {
+      "title": "Use Muse models from your cloud provider",
+      "url": "https://dev.meta.ai/docs/muse-code/cloud-providers.md",
+      "description": "Run Muse Code on your computer against Muse models served from your own Google Cloud project or Microsoft Azure resource, with your cloud provider's credentials and billing."
+    },
+    "https://dev.meta.ai/docs/muse-code/cloud-providers/azure.md": {
+      "title": "Use Muse models from Microsoft Azure",
+      "url": "https://dev.meta.ai/docs/muse-code/cloud-providers/azure.md",
+      "description": "Run Muse Code on your computer against Muse models served from your own Microsoft Foundry resource on Microsoft Azure, with your Azure sign-in and billing."
+    },
+    "https://dev.meta.ai/docs/muse-code/cloud-providers/gcp.md": {
+      "title": "Use Muse models from Google Cloud",
+      "url": "https://dev.meta.ai/docs/muse-code/cloud-providers/gcp.md",
+      "description": "Run Muse Code on your computer against Muse models served from your own Google Cloud project, with your Google Cloud credentials and billing."
+    },
+    "https://dev.meta.ai/docs/muse-code/configuration.md": {
+      "title": "Configuration and context",
+      "url": "https://dev.meta.ai/docs/muse-code/configuration.md",
+      "description": "Configure Muse Code with the settings file, project instruction files, model and reasoning-effort selection, launch flags, and durable project memory."
+    },
+    "https://dev.meta.ai/docs/muse-code/extending.md": {
+      "title": "Extending and automating",
+      "url": "https://dev.meta.ai/docs/muse-code/extending.md",
+      "description": "Scale Muse Code beyond a single interactive session — parallel subagents, reusable skills, lifecycle hooks, MCP servers, and headless runs for CI."
+    },
+    "https://dev.meta.ai/docs/muse-code/interactive.md": {
+      "title": "Working with the agent",
+      "url": "https://dev.meta.ai/docs/muse-code/interactive.md",
+      "description": "Drive an interactive Muse Code session with slash commands: steer a running turn, manage sessions, control context, set goals and loops, track tasks, and use voice."
+    },
+    "https://dev.meta.ai/docs/muse-code/permissions.md": {
+      "title": "Permissions and safety",
+      "url": "https://dev.meta.ai/docs/muse-code/permissions.md",
+      "description": "Control what Muse Code can do with approval modes, stage-by-stage shell-command review, scoped trust, and an OS-enforced sandbox."
+    },
+    "https://dev.meta.ai/docs/muse-code/rewind.md": {
+      "title": "Rewind a conversation",
+      "url": "https://dev.meta.ai/docs/muse-code/rewind.md",
+      "description": "Reopen an earlier Muse Code message in a new conversation branch without changing the original session or workspace files."
+    },
+    "https://dev.meta.ai/docs/muse-code/session-messaging.md": {
+      "title": "Coordinate sessions with messages",
+      "url": "https://dev.meta.ai/docs/muse-code/session-messaging.md",
+      "description": "Name Muse Code sessions and send local messages between them for handoffs, review requests, and status updates."
+    },
+    "https://dev.meta.ai/docs/muse-code/subscriptions.md": {
+      "title": "Subscriptions",
+      "url": "https://dev.meta.ai/docs/muse-code/subscriptions.md",
+      "description": "Compare Muse Code subscription plans, see which 3D asset creation options they include, and change or cancel your subscription."
+    },
+    "https://dev.meta.ai/docs/muse-code/video-generation.md": {
+      "title": "Create videos",
+      "url": "https://dev.meta.ai/docs/muse-code/video-generation.md",
+      "description": "Generate video clips with audio in Muse Code with Muse Video 2, guide them with images and voice clips, edit or continue a video, and use the MP4 files in your project."
+    },
+    "https://dev.meta.ai/docs/muse-code/workflows.md": {
+      "title": "Run multi-agent workflows",
+      "url": "https://dev.meta.ai/docs/muse-code/workflows.md",
+      "description": "Use Muse Code workflows to coordinate parallel agents, monitor their progress, and save repeatable multi-agent tasks."
+    },
+    "https://dev.meta.ai/docs/open-weight-models.md": {
+      "title": "Open-weight models",
+      "url": "https://dev.meta.ai/docs/open-weight-models.md",
+      "description": "Meta's open-weight models that you download and run on your own hardware, and how they differ from the models hosted on Meta Model API."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer.md": {
+      "title": "Muse Glimmer",
+      "url": "https://dev.meta.ai/docs/muse-glimmer.md",
+      "description": "Muse Glimmer, Meta's 30B open-weight multimodal model line for agentic and coding work on your own hardware, with its versions, checkpoints, architecture, and license."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/deploy.md": {
+      "title": "Run inference",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/deploy.md",
+      "description": "Run Muse Glimmer 1.5 and Muse Glimmer 1.0 on your own hardware with Muse Inference, vLLM, SGLang, llama.cpp, Transformers, or another runtime."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/get-the-model.md": {
+      "title": "Get the model",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/get-the-model.md",
+      "description": "Download Muse Glimmer 1.5 from Meta or Hugging Face, or Muse Glimmer 1.0 from Hugging Face, and pick the checkpoint your hardware and runtime need."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/hardware-platforms.md": {
+      "title": "Hardware platforms",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/hardware-platforms.md",
+      "description": "Partner-verified Muse Glimmer 1.0 deployments on Intel Arc Pro, Intel Xeon 6, and NVIDIA B300, with deploy commands, supported precisions, and measured performance."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/muse-inference.md": {
+      "title": "Run Muse Glimmer locally with Muse Inference",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/muse-inference.md",
+      "description": "Muse Inference, Meta's open-source local inference engine for Muse Glimmer, downloads the export for your Mac or Linux GPU and serves an OpenAI-compatible API or starts your coding agent."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/post-training.md": {
+      "title": "Post-training",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/post-training.md",
+      "description": "Adapt Muse Glimmer to your task on your own GPUs: TorchTitan LoRA fine-tuning and TitanRL reinforcement learning recipes for Muse Glimmer 1.5, and Axolotl, TRL, and TitanRL recipes for Muse Glimmer 1.0."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/prompting.md": {
+      "title": "Prompting guide",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/prompting.md",
+      "description": "Prompt Muse Glimmer with the right chat format, system prompt, reasoning settings, tool calls, and image and video input, for Muse Glimmer 1.5 and Muse Glimmer 1.0."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/quantization.md": {
+      "title": "Quantization",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/quantization.md",
+      "description": "How the 4-bit Muse Glimmer checkpoints are made and which one to run on your hardware: quantization-aware NVFP4, GGUF, and INT4 for Muse Glimmer 1.5, and GGUF K-quants for Muse Glimmer 1.0."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/settings.md": {
+      "title": "Recommended settings",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/settings.md",
+      "description": "Sampling parameters, reasoning settings, context length, parser flags, and stop tokens for serving Muse Glimmer 1.5 and Muse Glimmer 1.0."
+    },
+    "https://dev.meta.ai/docs/muse-glimmer/spec-decode.md": {
+      "title": "Speculative decoding",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/spec-decode.md",
+      "description": "Speed up Muse Glimmer generation with block-diffusion speculative decoding: DFlash2 draft models for Muse Glimmer 1.5 and DFlash for Muse Glimmer 1.0."
+    }
+  }
+}

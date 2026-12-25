@@ -1,0 +1,1349 @@
+{
+  "urls": {
+    "https://platform.kimi.ai/docs/get-your-api-key.md": {
+      "title": "Quickstart",
+      "url": "https://platform.kimi.ai/docs/get-your-api-key.md",
+      "description": "Create an API Key and complete your first Kimi API call."
+    },
+    "https://platform.kimi.ai/docs/features.md": {
+      "title": "Features overview",
+      "url": "https://platform.kimi.ai/docs/features.md",
+      "description": "Explore Kimi Open Platform capabilities across model inference, tool calling, integrations, and Hosted Agents, with links to the relevant guides."
+    },
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart.md": {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart.md",
+      "description": "Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window."
+    },
+    "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart.md": {
+      "title": "Kimi K3.1 Pro",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart.md",
+      "description": "Get started with the Kimi K3.1 Pro API: reasoning effort, streaming, vision input, tool calling, and a 1M-token context window."
+    },
+    "https://platform.kimi.ai/docs/guide/kimi-k3-quickstart.md": {
+      "title": "Kimi K3",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-quickstart.md",
+      "description": "Explore Kimi K3 for long-horizon coding, knowledge work, deep reasoning, visual understanding, and a 1M-token context window."
+    },
+    "https://platform.kimi.ai/docs/models.md": {
+      "title": "Model List",
+      "url": "https://platform.kimi.ai/docs/models.md",
+      "description": "Review currently available Kimi multimodal and coding models, plus migration guidance for discontinued models."
+    },
+    "https://platform.kimi.ai/docs/guide/use-thinking-models.md": {
+      "title": "Thinking Models",
+      "url": "https://platform.kimi.ai/docs/guide/use-thinking-models.md",
+      "description": "Understand Kimi thinking modes, model selection, `reasoning_content`, multi-turn retention, tool calling, and reasoning-token billing."
+    },
+    "https://platform.kimi.ai/docs/guide/use-reasoning-effort.md": {
+      "title": "Reasoning Effort",
+      "url": "https://platform.kimi.ai/docs/guide/use-reasoning-effort.md",
+      "description": "Use `reasoning_effort` values `low`, `high`, and `max` to balance Kimi K3.1 Pro reasoning depth, latency, and token usage."
+    },
+    "https://platform.kimi.ai/docs/guide/engage-in-multi-turn-conversations-using-kimi-api.md": {
+      "title": "Set Parameters for Multi-turn Chat",
+      "url": "https://platform.kimi.ai/docs/guide/engage-in-multi-turn-conversations-using-kimi-api.md",
+      "description": "Maintain message history, control context length, and construct multi-turn conversations with the stateless Kimi API."
+    },
+    "https://platform.kimi.ai/docs/guide/utilize-the-streaming-output-feature-of-kimi-api.md": {
+      "title": "Use the Streaming Feature of the Kimi API",
+      "url": "https://platform.kimi.ai/docs/guide/utilize-the-streaming-output-feature-of-kimi-api.md",
+      "description": "Use Kimi API server-sent events to reduce time to first token, parse incremental output, and capture final usage data."
+    },
+    "https://platform.kimi.ai/docs/guide/use-json-mode-feature-of-kimi-api.md": {
+      "title": "Use Kimi API's JSON Mode",
+      "url": "https://platform.kimi.ai/docs/guide/use-json-mode-feature-of-kimi-api.md",
+      "description": "Enable Kimi API JSON Mode with `response_format` and safely prompt for, receive, and parse structured JSON output."
+    },
+    "https://platform.kimi.ai/docs/guide/use-partial-mode-feature-of-kimi-api.md": {
+      "title": "Use Kimi API's Partial Mode",
+      "url": "https://platform.kimi.ai/docs/guide/use-partial-mode-feature-of-kimi-api.md",
+      "description": "Use Kimi API Partial Mode to continue supplied text, fix reply openings, resume truncated output, or preserve role consistency."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-vision-model.md": {
+      "title": "Configure Kimi Vision Models",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-vision-model.md",
+      "description": "Build image and video inputs for Kimi multimodal models using base64, URLs, file uploads, and multi-image conversations."
+    },
+    "https://platform.kimi.ai/docs/guide/context-caching.md": {
+      "title": "Best Practices for context caching",
+      "url": "https://platform.kimi.ai/docs/guide/context-caching.md",
+      "description": "Learn when to use Kimi API context caching and what it costs, improve cache hit rates, choose between the 5m and 1h TTL options, and inspect cache usage."
+    },
+    "https://platform.kimi.ai/docs/guide/use-dynamic-tool-loading.md": {
+      "title": "Dynamically Loaded Tools",
+      "url": "https://platform.kimi.ai/docs/guide/use-dynamic-tool-loading.md",
+      "description": "Append tool definitions to Kimi conversations on demand to reduce token usage, improve tool selection, and preserve prefix caching."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-api-to-complete-tool-calls.md": {
+      "title": "Use Kimi API for Tool Calls",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-api-to-complete-tool-calls.md",
+      "description": "Define, register, and execute Kimi API `tool_calls`, return tool results across turns, and review streaming entry points and common pitfalls."
+    },
+    "https://platform.kimi.ai/docs/guide/best-practices-for-web-search.md": {
+      "title": "Best Practices for Web Search",
+      "url": "https://platform.kimi.ai/docs/guide/best-practices-for-web-search.md",
+      "description": "Choose the right search API for the job, control costs, write effective queries, and configure parameters to improve web search result quality."
+    },
+    "https://platform.kimi.ai/docs/guide/use-official-tools.md": {
+      "title": "How to Use Official Tools in Kimi API",
+      "url": "https://platform.kimi.ai/docs/guide/use-official-tools.md",
+      "description": "Review the official tools available on Kimi Open Platform and learn how to configure and call them through the Chat Completions API."
+    },
+    "https://platform.kimi.ai/docs/guide/use-tool-choice.md": {
+      "title": "Tool Choice",
+      "url": "https://platform.kimi.ai/docs/guide/use-tool-choice.md",
+      "description": "Use `tool_choice` to let Kimi select tools automatically, require a tool call, forbid tools, or force a specific function."
+    },
+    "https://platform.kimi.ai/docs/guide/tool-calling-best-practices.md": {
+      "title": "Kimi API Tool Calling Best Practices",
+      "url": "https://platform.kimi.ai/docs/guide/tool-calling-best-practices.md",
+      "description": "When your agent has a large tool inventory, combine dynamic loading, tool_choice, and reasoning effort in the tool-calling flow."
+    },
+    "https://platform.kimi.ai/docs/guide/response_format.md": {
+      "title": "Use response_format to control model output format",
+      "url": "https://platform.kimi.ai/docs/guide/response_format.md",
+      "description": "Use `response_format` for JSON Mode or Structured Output and handle schema, structure, and Partial Mode constraints."
+    },
+    "https://platform.kimi.ai/docs/guide/auto-reconnect.md": {
+      "title": "Automatic Reconnection on Disconnect",
+      "url": "https://platform.kimi.ai/docs/guide/auto-reconnect.md",
+      "description": "Implement automatic reconnection for Kimi API streaming requests and use Partial Mode to continue generation after an interruption."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-api-for-file-based-qa.md": {
+      "title": "Use Kimi API for File-Based Q&A",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-api-for-file-based-qa.md",
+      "description": "Upload files, extract their contents, and add them to Kimi API conversations for single-file or multi-file question answering."
+    },
+    "https://platform.kimi.ai/docs/guide/use-batch-api.md": {
+      "title": "Using Batch API for Bulk Processing",
+      "url": "https://platform.kimi.ai/docs/guide/use-batch-api.md",
+      "description": "Upload JSONL requests, create and monitor Batch API jobs, and download results for large-scale asynchronous inference."
+    },
+    "https://platform.kimi.ai/docs/guide/kimi-code-cli.md": {
+      "title": "Use Kimi API Platform with Kimi Code CLI",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-code-cli.md",
+      "description": "Connect, switch, and update Kimi Code CLI with a Kimi API Platform API Key."
+    },
+    "https://platform.kimi.ai/docs/guide/codex-kimi.md": {
+      "title": "Use Kimi K3.1 Pro in Codex",
+      "url": "https://platform.kimi.ai/docs/guide/codex-kimi.md",
+      "description": "Connect Codex directly to Kimi K3.1 Pro through the Kimi Responses API: set an API key, edit `~/.codex/config.toml`, and verify the connection in both Codex Desktop and the CLI."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-in-openclaw.md": {
+      "title": "Use Kimi in OpenClaw",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-in-openclaw.md",
+      "description": "Build a cross-platform AI agent with OpenClaw and the Kimi API. Install OpenClaw and configure your Kimi API key."
+    },
+    "https://platform.kimi.ai/docs/guide/claude-code-kimi.md": {
+      "title": "Use Kimi in Claude Code",
+      "url": "https://platform.kimi.ai/docs/guide/claude-code-kimi.md",
+      "description": "Learn how to integrate the Kimi API into Claude Code and verify your configuration."
+    },
+    "https://platform.kimi.ai/docs/guide/open-code.md": {
+      "title": "Use Kimi Models in OpenCode",
+      "url": "https://platform.kimi.ai/docs/guide/open-code.md",
+      "description": "Install OpenCode, connect it to the Kimi Open Platform through built-in authentication, and use Kimi K3 with its thinking-effort variants."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-in-hermes-agent.md": {
+      "title": "Use Kimi K3 in Hermes Agent",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-in-hermes-agent.md",
+      "description": "Install Hermes Agent, connect it to the Global Kimi Open Platform, and enable Kimi K3 text, image, and video understanding."
+    },
+    "https://platform.kimi.ai/docs/guide/configure-the-modelscope-mcp-server.md": {
+      "title": "Configure ModelScope MCP Server in Playground",
+      "url": "https://platform.kimi.ai/docs/guide/configure-the-modelscope-mcp-server.md",
+      "description": "Sync and enable ModelScope-hosted MCP services in Kimi Playground so models can call your configured tools."
+    },
+    "https://platform.kimi.ai/docs/guide/use-moonpalace.md": {
+      "title": "Debugging Tool",
+      "url": "https://platform.kimi.ai/docs/guide/use-moonpalace.md",
+      "description": "Install and use MoonPalace to debug Kimi API conversations, parameters, files, tool calls, and context caching across platforms."
+    },
+    "https://platform.kimi.ai/docs/guide/use-playground-to-debug-the-model.md": {
+      "title": "Use Playground to Debug the Model",
+      "url": "https://platform.kimi.ai/docs/guide/use-playground-to-debug-the-model.md",
+      "description": "Compare models, tune parameters, test tool calls, and turn successful experiments into API requests with Kimi Playground."
+    },
+    "https://platform.kimi.ai/docs/guide/org-admin-api.md": {
+      "title": "Manage Your Organization with the Admin API",
+      "url": "https://platform.kimi.ai/docs/guide/org-admin-api.md",
+      "description": "Connect the Admin API to your existing systems to automate member onboarding and offboarding, project and access management, financial reconciliation, and security auditing."
+    },
+    "https://platform.kimi.ai/docs/guide/org-best-practice.md": {
+      "title": "Manage Your Organization in the Console",
+      "url": "https://platform.kimi.ai/docs/guide/org-best-practice.md",
+      "description": "Understand the hierarchy of organizations, projects, and API keys and the difference between v1 and v2 keys, and use the console to set project budgets and rate limits, manage members, configure model access policies and IP whitelists, and review organization and project consumption."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/overview.md": {
+      "title": "Overview",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/overview.md",
+      "description": "Learn how Kimi Hosted Agents works, including its managed runtime, core capabilities, official skills and plugins, enterprise security controls, and official agent design guides."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/quickstart.md": {
+      "title": "Quickstart",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/quickstart.md",
+      "description": "Get started with Kimi Hosted Agents, a prebuilt, configurable hosted runtime for long-running and asynchronous agent tasks."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/console.md": {
+      "title": "Using the Console",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/console.md",
+      "description": "Use the Kimi Hosted Agents console to configure agents, triggers, skills, plugins, sessions, environments, vaults, memory stores, and files."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/kha.md": {
+      "title": "Manage Hosted Agents with kha CLI",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/kha.md",
+      "description": "Create and configure agents, manage sessions, run tasks, and download artifacts in natural language from an AI coding assistant."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/migration.md": {
+      "title": "Migrate to Hosted Agents",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/migration.md",
+      "description": "Migrate a self-built agent loop on the Model Inference API to Kimi Hosted Agents."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/agents.md": {
+      "title": "Create and Manage Agents",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/agents.md",
+      "description": "Create, update, version, and archive configuration objects for Kimi Hosted Agents."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/permissions.md": {
+      "title": "Permissions",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/permissions.md",
+      "description": "Configure tool permissions for hosted agents to allow execution automatically or require client confirmation, and inspect per-call evaluation results."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/skills.md": {
+      "title": "Skills",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/skills.md",
+      "description": "Attach versioned skill packages or discover skills from session repositories, and understand their lifecycle and duplicate-name rules."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/mcp.md": {
+      "title": "Configure MCP Servers",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/mcp.md",
+      "description": "Declare MCP servers on an agent and inject credentials via Vaults so hosted agents can call third-party MCP tools."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/plugins.md": {
+      "title": "Plugins",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/plugins.md",
+      "description": "Create, manage, and reference plugins: compare official and custom plugins, prepare plugin packages, publish versions, and configure plugins on agents."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/tools.md": {
+      "title": "Tools",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/tools.md",
+      "description": "Explore built-in and custom tools, usage limits, and on-demand schema loading in Kimi Hosted Agents."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/environments.md": {
+      "title": "Execution Environments",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/environments.md",
+      "description": "Configure preinstalled packages, network access policies, and setup scripts for cloud environments, and bind an environment by ID when creating a session."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/sandbox-reference.md": {
+      "title": "Sandbox Reference",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/sandbox-reference.md",
+      "description": "Operating system, preinstalled runtimes and tools, filesystem layout, access permissions, and network rules for Kimi Hosted Agents cloud sandboxes."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/self-hosted-environments.md": {
+      "title": "Self-Hosted Environments",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/self-hosted-environments.md",
+      "description": "Run Kimi Hosted Agents sandbox tools on your own infrastructure using the Console and kha CLI."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/sessions.md": {
+      "title": "Create a Session",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/sessions.md",
+      "description": "Create a session to run an agent, bind the required execution environment and resources, and send the first message to start a task."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/session-operations.md": {
+      "title": "Manage Sessions",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/session-operations.md",
+      "description": "Inspect and update sessions, cancel the current turn, and manage the session lifecycle."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/event-stream.md": {
+      "title": "Event Stream",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/event-stream.md",
+      "description": "Subscribe to session and thread SSE event streams, read historical events, and resume receiving agent output after disconnects."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/webhooks.md": {
+      "title": "Project Webhooks",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/webhooks.md",
+      "description": "Subscribe to resource changes in your project, verify event signatures, and process Webhook notifications reliably."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/vaults.md": {
+      "title": "Vaults",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/vaults.md",
+      "description": "Store third-party service credentials, bind vaults when creating sessions, and manage credential authorization, rotation, and archiving."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/github.md": {
+      "title": "Mount GitHub Repositories",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/github.md",
+      "description": "Mount public or private GitHub repositories when creating a session, select a branch or commit, and handle repository preparation errors."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/files.md": {
+      "title": "Files",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/files.md",
+      "description": "Upload files, attach them to sessions, and browse or download session files."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/memory.md": {
+      "title": "Memory",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/memory.md",
+      "description": "Create cross-session memory stores, manage memory files, and inspect or restore content by version."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/dreams.md": {
+      "title": "Dreams",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/dreams.md",
+      "description": "Configure automatic consolidation conditions for memory stores, inspect run records, and verify or restore changes by file version."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/multiagent-orchestration.md": {
+      "title": "Multi-Agent Orchestration",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/multiagent-orchestration.md",
+      "description": "Configure task delegation across agents, run child threads within a single session, and observe multi-agent execution status and events."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/triggers.md": {
+      "title": "Run Agents with Triggers",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/triggers.md",
+      "description": "Run agents on a cron schedule or on demand, inspect run history, and manage trigger lifecycles."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/official-ppt-agent.md": {
+      "title": "Design a PPT Generation Agent",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/official-ppt-agent.md",
+      "description": "Learn how the official PPT Assistant combines a model, system prompt, skills, and plugins, and how to build your own artifact-producing agent from that design."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/official-investment-research-agent.md": {
+      "title": "Design a Financial Investment Analysis Agent",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/official-investment-research-agent.md",
+      "description": "Explore the multi-agent architecture, routing rules, and research plugin configuration of the official Financial Investment Analysis Assistant, and learn how to build your own investment research agent."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/faq.md": {
+      "title": "FAQ",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/faq.md",
+      "description": "Frequently asked questions about Kimi Hosted Agents: resource concepts, versioning and concurrency, session execution and recovery, files and memory stores, and console operations."
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/changelog.md": {
+      "title": "Changelog",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/changelog.md",
+      "description": "Caller-visible changes to the Kimi Hosted Agents API, including new capabilities, behavior changes, and contract updates."
+    },
+    "https://platform.kimi.ai/docs/api/overview.md": {
+      "title": "API Overview",
+      "url": "https://platform.kimi.ai/docs/api/overview.md",
+      "description": "Review Kimi API base URLs, authentication, request conventions, compatibility, and links to the main API endpoints."
+    },
+    "https://platform.kimi.ai/docs/api/models-overview.md": {
+      "title": "Model Parameter Reference",
+      "url": "https://platform.kimi.ai/docs/api/models-overview.md",
+      "description": "Compare Chat Completions API parameter defaults and constraints for `kimi-k3`, `kimi-k3.1-pro`, `kimi-k3.2-flash`, and K2 series models."
+    },
+    "https://platform.kimi.ai/docs/api/errors.md": {
+      "title": "Common Error Codes",
+      "url": "https://platform.kimi.ai/docs/api/errors.md",
+      "description": "Look up Kimi API HTTP status codes, error types, common causes, and recommended troubleshooting steps."
+    },
+    "https://platform.kimi.ai/docs/api/chat.md": {
+      "title": "Chat Completions API",
+      "url": "https://platform.kimi.ai/docs/api/chat.md",
+      "description": "Create a chat completion: send messages to Kimi models and get replies, with streaming, tool calling, and vision input."
+    },
+    "https://platform.kimi.ai/docs/api/responses.md": {
+      "title": "Responses API",
+      "url": "https://platform.kimi.ai/docs/api/responses.md",
+      "description": "Creates a model response. Provide text or image inputs to generate text or JSON outputs. Have the model call the function tools you define, or use server-side web search."
+    },
+    "https://platform.kimi.ai/docs/api/messages.md": {
+      "title": "Messages API",
+      "url": "https://platform.kimi.ai/docs/api/messages.md",
+      "description": "Call Kimi models with an Anthropic Messages API compatible format, supporting streaming, tool use, image input, thinking, and structured output."
+    },
+    "https://platform.kimi.ai/docs/api/list-models.md": {
+      "title": "List Models",
+      "url": "https://platform.kimi.ai/docs/api/list-models.md",
+      "description": "List currently available models and their IDs."
+    },
+    "https://platform.kimi.ai/docs/api/estimate.md": {
+      "title": "Estimate Tokens",
+      "url": "https://platform.kimi.ai/docs/api/estimate.md",
+      "description": "Estimate the token count of your input before sending a request."
+    },
+    "https://platform.kimi.ai/docs/api/balance.md": {
+      "title": "Check Balance",
+      "url": "https://platform.kimi.ai/docs/api/balance.md",
+      "description": "Check the available balance of the current account."
+    },
+    "https://platform.kimi.ai/docs/api/signatures-verify.md": {
+      "title": "Verify Request Signature",
+      "url": "https://platform.kimi.ai/docs/api/signatures-verify.md",
+      "description": "Verify a request signature to prove that a request was handled by the Kimi API for the specified model, rather than routed elsewhere."
+    },
+    "https://platform.kimi.ai/docs/api/tools-search.md": {
+      "title": "Web Search Basic",
+      "url": "https://platform.kimi.ai/docs/api/tools-search.md",
+      "description": "Run a web search via the /v1/tools/search endpoint and get structured search results."
+    },
+    "https://platform.kimi.ai/docs/api/tools-search-pro.md": {
+      "title": "Web Search Pro",
+      "url": "https://platform.kimi.ai/docs/api/tools-search-pro.md",
+      "description": "Run a web search via the /v1/tools/search_pro endpoint with site and time-range constraints, plus structured content chunks."
+    },
+    "https://platform.kimi.ai/docs/api/tools-fetch.md": {
+      "title": "URL Fetch",
+      "url": "https://platform.kimi.ai/docs/api/tools-fetch.md",
+      "description": "Fetch the content of a URL via the /v1/tools/fetch endpoint and get the page title and body text in Markdown."
+    },
+    "https://platform.kimi.ai/docs/api/files-upload.md": {
+      "title": "Upload File",
+      "url": "https://platform.kimi.ai/docs/api/files-upload.md",
+      "description": "Upload a file for text content extraction, image understanding, or video understanding. Supports text-based formats such as pdf, doc, and txt."
+    },
+    "https://platform.kimi.ai/docs/api/files-list.md": {
+      "title": "List Files",
+      "url": "https://platform.kimi.ai/docs/api/files-list.md",
+      "description": "List the files uploaded to the current account."
+    },
+    "https://platform.kimi.ai/docs/api/files-retrieve.md": {
+      "title": "Get File Information",
+      "url": "https://platform.kimi.ai/docs/api/files-retrieve.md",
+      "description": "Get metadata for a specific file."
+    },
+    "https://platform.kimi.ai/docs/api/files-delete.md": {
+      "title": "Delete File",
+      "url": "https://platform.kimi.ai/docs/api/files-delete.md",
+      "description": "Delete a specific uploaded file."
+    },
+    "https://platform.kimi.ai/docs/api/files-content.md": {
+      "title": "Get File Content",
+      "url": "https://platform.kimi.ai/docs/api/files-content.md",
+      "description": "Retrieve the extracted content of a file uploaded with purpose file-extract, returned as Markdown-formatted text."
+    },
+    "https://platform.kimi.ai/docs/api/batch-create.md": {
+      "title": "Create Batch",
+      "url": "https://platform.kimi.ai/docs/api/batch-create.md",
+      "description": "Create a batch job to process requests asynchronously at a lower price."
+    },
+    "https://platform.kimi.ai/docs/api/batch-list.md": {
+      "title": "List Batches",
+      "url": "https://platform.kimi.ai/docs/api/batch-list.md",
+      "description": "List the batch jobs of the current account."
+    },
+    "https://platform.kimi.ai/docs/api/batch-retrieve.md": {
+      "title": "Retrieve Batch",
+      "url": "https://platform.kimi.ai/docs/api/batch-retrieve.md",
+      "description": "Get the details and progress of a specific batch job."
+    },
+    "https://platform.kimi.ai/docs/api/batch-cancel.md": {
+      "title": "Cancel Batch",
+      "url": "https://platform.kimi.ai/docs/api/batch-cancel.md",
+      "description": "Cancel an in-progress batch job."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/list-agents.md": {
+      "title": "List Agents",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/list-agents.md",
+      "description": "Returns the caller's Agents, newest first unless `order` is `created_at`. Archived Agents are never listed."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/create-an-agent.md": {
+      "title": "Create an Agent",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/create-an-agent.md",
+      "description": "Creates an Agent and its first immutable version (`\"1\"`)."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/get-an-agent.md": {
+      "title": "Get an Agent",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/get-an-agent.md",
+      "description": "Returns an Agent at its latest version. Archived Agents remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/update-an-agent.md": {
+      "title": "Update an Agent",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/update-an-agent.md",
+      "description": "Changes the supplied fields and creates a new immutable Agent version."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/archive-an-agent.md": {
+      "title": "Archive an Agent",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/archive-an-agent.md",
+      "description": "Archives the Agent. Archived Agents remain readable but cannot be updated or used to start new Sessions. Existing Sessions are unaffected."
+    },
+    "https://platform.kimi.ai/docs/api-reference/agents/list-agent-versions.md": {
+      "title": "List Agent Versions",
+      "url": "https://platform.kimi.ai/docs/api-reference/agents/list-agent-versions.md",
+      "description": "Returns the Agent's immutable versions, newest first. Each item is the full configuration captured by that version."
+    },
+    "https://platform.kimi.ai/docs/api-reference/artifacts/list-artifacts.md": {
+      "title": "List Artifacts",
+      "url": "https://platform.kimi.ai/docs/api-reference/artifacts/list-artifacts.md",
+      "description": "Returns the caller's Artifacts, most recently delivered first. Each item is the Artifact's latest version. Filter to one Session with `session_id`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/artifacts/get-an-artifact.md": {
+      "title": "Get an Artifact",
+      "url": "https://platform.kimi.ai/docs/api-reference/artifacts/get-an-artifact.md",
+      "description": "Returns an Artifact's metadata for its latest version, or the exact version selected by `version`. To download the same content, pass the returned version to `/content`; omitting it there selects the latest version again."
+    },
+    "https://platform.kimi.ai/docs/api-reference/artifacts/delete-an-artifact.md": {
+      "title": "Delete an Artifact",
+      "url": "https://platform.kimi.ai/docs/api-reference/artifacts/delete-an-artifact.md",
+      "description": "Permanently deletes an Artifact and all of its versions. Events that already reported the Artifact are not retracted."
+    },
+    "https://platform.kimi.ai/docs/api-reference/artifacts/download-artifact-content.md": {
+      "title": "Download Artifact content",
+      "url": "https://platform.kimi.ai/docs/api-reference/artifacts/download-artifact-content.md",
+      "description": "Downloads the Artifact's latest content, or the exact version selected by `version`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/artifacts/list-artifact-versions.md": {
+      "title": "List Artifact Versions",
+      "url": "https://platform.kimi.ai/docs/api-reference/artifacts/list-artifact-versions.md",
+      "description": "Returns the Artifact's versions, newest first. Each item includes the metadata for that version. Pass an item's `version` to `/content` to download its stored bytes."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/list-environments.md": {
+      "title": "List Environments",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/list-environments.md",
+      "description": "Returns the caller's Environments, newest first. Archived Environments are excluded unless `include_archived` is true."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/create-an-environment.md": {
+      "title": "Create an Environment",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/create-an-environment.md",
+      "description": "Creates an Environment, freezes its config as immutable version `\"1\"`, and starts building it."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/get-an-environment.md": {
+      "title": "Get an Environment",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/get-an-environment.md",
+      "description": "Returns one Environment, including the build status of its latest version. Archived Environments remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/delete-an-environment.md": {
+      "title": "Delete an Environment",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/delete-an-environment.md",
+      "description": "Permanently deletes an archived Environment and all of its versions."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/update-an-environment.md": {
+      "title": "Update an Environment",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/update-an-environment.md",
+      "description": "Changes the supplied fields. `null` values are rejected with 400 `invalid_parameter_error`, and an empty object or array clears a collection."
+    },
+    "https://platform.kimi.ai/docs/api-reference/environments/archive-an-environment.md": {
+      "title": "Archive an Environment",
+      "url": "https://platform.kimi.ai/docs/api-reference/environments/archive-an-environment.md",
+      "description": "Archives an Environment. Archived Environments reject updates and cannot host new Sessions, but existing Sessions are unaffected."
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/list-workitems.md": {
+      "title": "List WorkItems",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/list-workitems.md",
+      "description": "Lists the environment's WorkItems, newest first. Terminal rows are kept as the audit trail and included unless `status` filters them out."
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/poll-and-claim-a-workitem.md": {
+      "title": "Poll and claim a WorkItem",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/poll-and-claim-a-workitem.md",
+      "description": "Claims the environment's oldest pending WorkItem compatible with the worker's version for the caller. The returned item is leased: acknowledge it with ack, renew it with heartbeats and release it with stop, always presenting the `generation` the poll returned. With `block_ms` above zero the call lon…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/get-work-queue-statistics.md": {
+      "title": "Get work queue statistics",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/get-work-queue-statistics.md",
+      "description": "Returns queue statistics for the environment, computed over the live rows: `depth` counts items waiting to be claimed, `claimed` counts items under lease, `workers` counts distinct workers holding a lease, and `oldest_queued_at` is the enqueue time of the oldest waiting item (absent when none is wai…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/get-a-workitem.md": {
+      "title": "Get a WorkItem",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/get-a-workitem.md",
+      "description": "Returns one WorkItem by ID. Rows in any lifecycle status are returned, including terminal ones kept as the audit trail. If the path environment is not the item's environment the call returns 404: the item is invisible to callers operating under another environment's path, and the response carries no…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/acknowledge-a-delivered-workitem.md": {
+      "title": "Acknowledge a delivered WorkItem",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/acknowledge-a-delivered-workitem.md",
+      "description": "Confirms receipt of a delivered WorkItem and moves it from `queued` to `starting`. The call sets `acknowledged_at`. If the worker does not ack within the fixed 5000ms window, the background sweeper returns the item to the queue. Ack immediately after delivery, before starting a slow executor. A stal…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/send-a-workitem-heartbeat.md": {
+      "title": "Send a WorkItem heartbeat",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/send-a-workitem-heartbeat.md",
+      "description": "Renews the caller's lease on a claimed WorkItem. The `id`, `worker_id`, and `generation` must match the item's current state. A stale token means the item was reclaimed and may have been claimed by another worker. The call then returns 412 `failed_precondition_error` with the current generation. Pol…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/work-items/stop-or-complete-a-workitem.md": {
+      "title": "Stop or complete a WorkItem",
+      "url": "https://platform.kimi.ai/docs/api-reference/work-items/stop-or-complete-a-workitem.md",
+      "description": "Without `final_status`, requests graceful stop: the WorkItem enters `stopping`, which the worker observes on its next heartbeat. It cancels in-flight tools, finishes result writes while renewing the lease, then sends `final_status: completed`. Confirmation cancels the Session if it is still busy and…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/files/list-files.md": {
+      "title": "List files",
+      "url": "https://platform.kimi.ai/docs/api-reference/files/list-files.md",
+      "description": "Returns the uploaded files. Requests without a `kimi-api-version` header list the files of the whole organization; `2026-09-01-beta` requests list the files of the project. The full list is returned unless `page_size` is given. Bind a file to a Session with `POST /v1/sessions/{id}/resources`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/files/upload-a-file.md": {
+      "title": "Upload a file",
+      "url": "https://platform.kimi.ai/docs/api-reference/files/upload-a-file.md",
+      "description": "Uploads one file as multipart form data and returns its file record."
+    },
+    "https://platform.kimi.ai/docs/api-reference/files/get-a-file.md": {
+      "title": "Get a file",
+      "url": "https://platform.kimi.ai/docs/api-reference/files/get-a-file.md",
+      "description": "Returns an uploaded file's metadata and current processing status. Check `purpose` and `extract_status` before requesting `/content`; `image` and `video` files do not expose content through that endpoint."
+    },
+    "https://platform.kimi.ai/docs/api-reference/files/delete-a-file.md": {
+      "title": "Delete a file",
+      "url": "https://platform.kimi.ai/docs/api-reference/files/delete-a-file.md",
+      "description": "Deletes a file and frees its name for a later upload. A `batch` file can be deleted only by the user who uploaded it (403 otherwise)."
+    },
+    "https://platform.kimi.ai/docs/api-reference/files/get-file-content.md": {
+      "title": "Get file content",
+      "url": "https://platform.kimi.ai/docs/api-reference/files/get-file-content.md",
+      "description": "Returns the content available for the file's processing mode."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memory-stores.md": {
+      "title": "List Memory Stores",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memory-stores.md",
+      "description": "Returns the caller's Memory Stores, newest first. Archived stores are excluded unless `include_archived` is true."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/create-a-memory-store.md": {
+      "title": "Create a Memory Store",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/create-a-memory-store.md",
+      "description": "Creates a project-scoped Memory Store."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory-store.md": {
+      "title": "Get a Memory Store",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory-store.md",
+      "description": "Returns a Memory Store's metadata and archive state. Use its `/memories` endpoints to browse the files in the store. Archived stores remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/delete-a-memory-store.md": {
+      "title": "Delete a Memory Store",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/delete-a-memory-store.md",
+      "description": "Permanently deletes an archived Memory Store with all of its files and version history."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/update-a-memory-store.md": {
+      "title": "Update a Memory Store",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/update-a-memory-store.md",
+      "description": "Renames a Memory Store or changes its description. Fields absent from the body keep their current values."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/archive-a-memory-store.md": {
+      "title": "Archive a Memory Store",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/archive-a-memory-store.md",
+      "description": "Archives a Memory Store. Archiving cannot be undone."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memories.md": {
+      "title": "List Memories",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memories.md",
+      "description": "Returns the store's current files, newest first, without their content. Deleted files are excluded. Archived stores remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/create-a-memory.md": {
+      "title": "Create a Memory",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/create-a-memory.md",
+      "description": "Creates a file in a Memory Store and records it as the first version."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory.md": {
+      "title": "Get a Memory",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory.md",
+      "description": "Returns one file's metadata and current base64-encoded content. Deleted files return 404. Archived stores remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/delete-a-memory.md": {
+      "title": "Delete a Memory",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/delete-a-memory.md",
+      "description": "Deletes a file and records a `deleted` version. The file's version history stays readable. Deleting an already-deleted file returns 404."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/update-a-memory.md": {
+      "title": "Update a Memory",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/update-a-memory.md",
+      "description": "Changes a file's path, content, or both, and records the change as a new version."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memory-versions.md": {
+      "title": "List Memory Versions",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/list-memory-versions.md",
+      "description": "Returns a file's version history, metadata only, oldest first unless `order` is `desc`. Versions of deleted files remain listable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory-version.md": {
+      "title": "Get a Memory Version",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/get-a-memory-version.md",
+      "description": "Returns one version's metadata and its historical base64-encoded content. Content is omitted for `deleted` versions and after redaction."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/redact-a-memory-version.md": {
+      "title": "Redact a Memory Version",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/redact-a-memory-version.md",
+      "description": "Permanently deletes the body of one historical version, keeping only its metadata. Deleted content cannot be recovered."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/get-dreams-policy.md": {
+      "title": "Get Dreams policy",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/get-dreams-policy.md",
+      "description": "Returns the Dreams policy of one Memory Store."
+    },
+    "https://platform.kimi.ai/docs/api-reference/memory-stores/update-dreams-policy.md": {
+      "title": "Update Dreams policy",
+      "url": "https://platform.kimi.ai/docs/api-reference/memory-stores/update-dreams-policy.md",
+      "description": "Replaces the Dreams policy of one Memory Store."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/list-plugins.md": {
+      "title": "List Plugins",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/list-plugins.md",
+      "description": "Returns the listed Plugins available for Agent configuration, in ascending ID order. `query` matches name, description, and keywords case-insensitively."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/create-a-plugin.md": {
+      "title": "Create a Plugin",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/create-a-plugin.md",
+      "description": "Publishes a project-owned Plugin and its first version from a `.zip` bundle upload."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/validate-a-plugin-bundle.md": {
+      "title": "Validate a Plugin bundle",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/validate-a-plugin-bundle.md",
+      "description": "Checks a Plugin bundle and returns every finding without publishing anything."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/get-a-plugin.md": {
+      "title": "Get a Plugin",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/get-a-plugin.md",
+      "description": "Returns one listed Plugin, including its bundled MCP servers and Skills. An unlisted Plugin returns 404."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/archive-a-plugin.md": {
+      "title": "Archive a Plugin",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/archive-a-plugin.md",
+      "description": "Archives a project-owned Plugin."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/list-plugin-versions.md": {
+      "title": "List Plugin Versions",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/list-plugin-versions.md",
+      "description": "Returns the Plugin's published versions, newest semantic version first. Versions of an archived Plugin are no longer readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/create-a-plugin-version.md": {
+      "title": "Create a Plugin Version",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/create-a-plugin-version.md",
+      "description": "Publishes one more immutable version of a project-owned Plugin from a `.zip` bundle upload."
+    },
+    "https://platform.kimi.ai/docs/api-reference/plugins/get-plugin-version-content.md": {
+      "title": "Get Plugin Version content",
+      "url": "https://platform.kimi.ai/docs/api-reference/plugins/get-plugin-version-content.md",
+      "description": "Downloads the stored bundle archive of one exact published version of a project-owned Plugin. The response is always `application/zip`, and the bytes are the archive as submitted. An `official` Plugin has no downloadable bundle and returns 400 `failed_precondition_error`. An archived Plugin returns…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-sessions.md": {
+      "title": "List Sessions",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-sessions.md",
+      "description": "Returns the caller's Sessions, most recently updated first unless `order` is provided. Items omit the `resources` bindings. Use `GET /v1/sessions/{id}` for them."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/create-a-session.md": {
+      "title": "Create a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/create-a-session.md",
+      "description": "Creates a Session that runs the selected Agent version, starting `idle`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session.md": {
+      "title": "Get a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session.md",
+      "description": "Returns one Session with its resource bindings and the coordinator's Agent snapshot, including the system prompt."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/delete-a-session.md": {
+      "title": "Delete a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/delete-a-session.md",
+      "description": "Permanently deletes an archived Session and its resource bindings."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/update-a-session.md": {
+      "title": "Update a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/update-a-session.md",
+      "description": "Changes the Session's title or agent overrides. Only `title` and `agent_overrides` are mutable, and fields absent from the body keep their values."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/archive-a-session.md": {
+      "title": "Archive a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/archive-a-session.md",
+      "description": "Archives a Session, terminating it and cancelling its Threads. A running Session cannot be archived (400 `failed_precondition_error`), and a stopping Session returns 409 `conflict_error`. Stop it first with a `user.interrupt` event and wait until it is idle. Archived Sessions reject updates and new…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/continue-a-session.md": {
+      "title": "Continue a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/continue-a-session.md",
+      "description": "Resumes the current idle, interrupted Session without a request body. A stopping or terminated Session returns 409 `conflict_error`. An uninterrupted Session is unchanged. A delayed or retried request may resume a later stop. Wait until `continue_pending` is false at the returned generation; a newer…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-session-events.md": {
+      "title": "List Session events",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-session-events.md",
+      "description": "Returns the coordinator Thread's event history in pages, oldest first. Stream-only `agent.delta` events never appear in history."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/send-events-to-a-session.md": {
+      "title": "Send events to a Session",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/send-events-to-a-session.md",
+      "description": "Accepts user events as Session input and returns 202. Acceptance does not mean the input has been consumed: pending input appears in List pending events, not yet as a `user.message` in event history."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-pending-events.md": {
+      "title": "List pending events",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-pending-events.md",
+      "description": "Lists input events the Session has accepted but not yet delivered to a turn, oldest first. Use this endpoint to inspect or retract queued input before delivery; delivered events no longer appear here. The list is not paginated."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/retract-a-pending-event.md": {
+      "title": "Retract a pending event",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/retract-a-pending-event.md",
+      "description": "Removes a queued input event before it is delivered. An `event_id` that was already delivered or retracted, or was never queued, returns 400."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/stream-session-events-sse.md": {
+      "title": "Stream Session events (SSE)",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/stream-session-events-sse.md",
+      "description": "Opens a live Server-Sent Events stream for the Session."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-files-in-the-session-filesystem.md": {
+      "title": "List files in the Session filesystem",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-files-in-the-session-filesystem.md",
+      "description": "Lists the direct contents of one directory in the Session filesystem,"
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/download-a-file-from-the-session-filesystem.md": {
+      "title": "Download a file from the Session filesystem",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/download-a-file-from-the-session-filesystem.md",
+      "description": "Downloads one file from the Session filesystem. `path` is required and takes a path from the listing."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-session-resources.md": {
+      "title": "List Session Resources",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-session-resources.md",
+      "description": "Returns the resources bound to the Session, each with its server-assigned binding `id`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/add-a-session-resource.md": {
+      "title": "Add a Session resource",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/add-a-session-resource.md",
+      "description": "Binds an uploaded file to the Session and returns the binding."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session-resource.md": {
+      "title": "Get a Session resource",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session-resource.md",
+      "description": "Returns one resource binding identified by its Session-assigned `resource_id`. Use the ID from the resource list or the add-resource response; it is distinct from the ID of the underlying file, Vault, or Memory Store."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/remove-a-session-resource.md": {
+      "title": "Remove a Session resource",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/remove-a-session-resource.md",
+      "description": "Removes a resource binding from the Session. For files, the workspace link is removed with it."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-session-threads.md": {
+      "title": "List Session Threads",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-session-threads.md",
+      "description": "Returns the Session's Threads: the coordinator first, then child Threads in creation order, each with its pinned Agent snapshot."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session-thread.md": {
+      "title": "Get a Session Thread",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/get-a-session-thread.md",
+      "description": "Returns a Thread's status, parent relationship, and pinned Agent snapshot. Use the Session event stream to follow all Threads, or this Thread's event endpoints to inspect its own history and live activity."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/archive-a-session-thread.md": {
+      "title": "Archive a Session Thread",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/archive-a-session-thread.md",
+      "description": "Terminates a child Thread and cancels its current execution. Allowed while the Session is stopping. The coordinator returns 400 `failed_precondition_error`; archive the Session instead."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/list-thread-events.md": {
+      "title": "List Thread events",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/list-thread-events.md",
+      "description": "Returns one Thread's event history in pages, oldest first. The Session-level endpoint returns the coordinator Thread's history. A `desc` or `processed_at_desc` order returns pages newest first."
+    },
+    "https://platform.kimi.ai/docs/api-reference/sessions/stream-thread-events-sse.md": {
+      "title": "Stream Thread events (SSE)",
+      "url": "https://platform.kimi.ai/docs/api-reference/sessions/stream-thread-events-sse.md",
+      "description": "Opens a live Server-Sent Events stream for one Thread. Only events produced by that Thread appear here. Use the Thread's `/events` endpoint for stored history. Frame format, delta delivery, and resume behavior match the Session event stream."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/list-skills.md": {
+      "title": "List Skills",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/list-skills.md",
+      "description": "Returns the caller's project Skills and the enabled official Skills in ascending creation order. Archived Skills are never listed."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/create-a-skill.md": {
+      "title": "Create a Skill",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/create-a-skill.md",
+      "description": "Creates a project-owned Skill and its first immutable version from a `.zip` or `.skill` package upload."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/get-a-skill.md": {
+      "title": "Get a Skill",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/get-a-skill.md",
+      "description": "Returns one Skill. An archived Skill returns 404."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/delete-a-skill.md": {
+      "title": "Delete a Skill",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/delete-a-skill.md",
+      "description": "Archives a project-owned Skill. This is an alias for `POST /v1/skills/{id}/archive`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/archive-a-skill.md": {
+      "title": "Archive a Skill",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/archive-a-skill.md",
+      "description": "Archives a project-owned Skill. `DELETE /v1/skills/{id}` is an alias of this action."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/list-skill-versions.md": {
+      "title": "List Skill Versions",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/list-skill-versions.md",
+      "description": "Returns the Skill's immutable versions, newest first. Versions of archived Skills remain listable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/skills/get-skill-version-content.md": {
+      "title": "Get Skill Version content",
+      "url": "https://platform.kimi.ai/docs/api-reference/skills/get-skill-version-content.md",
+      "description": "Downloads one exact Skill version (`version` must be numeric, never `latest`). By default or with `format=markdown`, the response is raw `SKILL.md` instructions as `text/markdown`. With `format=archive`, it is the complete package as `application/zip`. Unknown `format` values return 400 `invalid_par…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/list-triggers.md": {
+      "title": "List Triggers",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/list-triggers.md",
+      "description": "Returns the caller's Triggers, newest first. Without `status`, archived Triggers are excluded. `policy_type` filters by policy kind, and `agent_id` filters by owning Agent."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/create-a-trigger.md": {
+      "title": "Create a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/create-a-trigger.md",
+      "description": "Creates an active Trigger that starts Sessions for an Agent."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/get-a-trigger.md": {
+      "title": "Get a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/get-a-trigger.md",
+      "description": "Returns one Trigger, including upcoming run times when its cron policy is active."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/update-a-trigger.md": {
+      "title": "Update a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/update-a-trigger.md",
+      "description": "Changes only fields present in the body. An empty object or array clears a collection, and `null` is rejected with 400 `invalid_parameter_error`. Status changes go through the pause, unpause, and archive actions."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/archive-a-trigger.md": {
+      "title": "Archive a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/archive-a-trigger.md",
+      "description": "Archives a Trigger permanently: it never fires again, its `reuse_session` binding is released, and its run records are kept."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/pause-a-trigger.md": {
+      "title": "Pause a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/pause-a-trigger.md",
+      "description": "Stops scheduled runs. While paused, the Trigger is not scheduled and no run records are created for the times it would have fired. Runs already in progress are unaffected, and manual runs remain available. Pausing an already-paused Trigger is a no-op. Managed Triggers (`origin_type` is set) and arch…"
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/run-a-trigger.md": {
+      "title": "Run a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/run-a-trigger.md",
+      "description": "Fires a Trigger immediately, even when paused, and runs it synchronously, returning the terminal TriggerRun (`completed`, `failed`, or `skipped`)."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/list-triggerruns.md": {
+      "title": "List TriggerRuns",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/list-triggerruns.md",
+      "description": "Returns a Trigger's runs, newest first. Filter to failures with `has_error`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/get-a-triggerrun.md": {
+      "title": "Get a TriggerRun",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/get-a-triggerrun.md",
+      "description": "Returns a run's status, linked Session when one has been assigned, and any failure or skip reason. Use the run list to find recent runs, then retrieve a specific run here. A run belonging to another Trigger returns 404."
+    },
+    "https://platform.kimi.ai/docs/api-reference/triggers/unpause-a-trigger.md": {
+      "title": "Unpause a Trigger",
+      "url": "https://platform.kimi.ai/docs/api-reference/triggers/unpause-a-trigger.md",
+      "description": "Resumes scheduled runs for a paused Trigger. The schedule restarts from now. Missed runs are not replayed. Unpausing an active Trigger is a no-op. Managed Triggers (`origin_type` is set) and archived Triggers are rejected with 400 `failed_precondition_error`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/list-vaults.md": {
+      "title": "List Vaults",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/list-vaults.md",
+      "description": "Returns the caller's Vaults, newest first. Archived Vaults are excluded unless `include_archived` is true."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/create-a-vault.md": {
+      "title": "Create a Vault",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/create-a-vault.md",
+      "description": "Creates a Vault to group credentials for Session binding."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/check-vault-credential-coverage.md": {
+      "title": "Check Vault credential coverage",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/check-vault-credential-coverage.md",
+      "description": "Reports which Vaults hold an active credential for each requested MCP server URL, in request order."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/get-a-vault.md": {
+      "title": "Get a Vault",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/get-a-vault.md",
+      "description": "Returns a Vault's non-secret metadata and archive state. Use the `/credentials` endpoints to inspect its credential records. Secret values are never returned by Vault or credential read endpoints."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/delete-a-vault.md": {
+      "title": "Delete a Vault",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/delete-a-vault.md",
+      "description": "Permanently deletes an archived Vault and all of its credentials."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/update-a-vault.md": {
+      "title": "Update a Vault",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/update-a-vault.md",
+      "description": "Renames a Vault or replaces its metadata. Fields absent from the body keep their current values."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/archive-a-vault.md": {
+      "title": "Archive a Vault",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/archive-a-vault.md",
+      "description": "Archives a Vault together with all of its active credentials, purging their secrets. Archived credentials are no longer available to Sessions."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/list-vault-credentials.md": {
+      "title": "List Vault credentials",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/list-vault-credentials.md",
+      "description": "Returns a Vault's credentials, newest first, with secret values omitted. Archived credentials are excluded unless `include_archived` is true."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/create-a-vault-credential.md": {
+      "title": "Create a Vault credential",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/create-a-vault-credential.md",
+      "description": "Stores one credential in the Vault. Secret values are write-only: accepted in the request, encrypted at rest, and omitted from every response."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/batch-create-vault-credentials.md": {
+      "title": "Batch create Vault credentials",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/batch-create-vault-credentials.md",
+      "description": "Creates one to 20 credentials atomically: if any item fails validation, none are created."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/get-a-vault-credential.md": {
+      "title": "Get a Vault credential",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/get-a-vault-credential.md",
+      "description": "Returns one credential's non-secret settings. Secret values are omitted. Archived credentials remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/delete-a-vault-credential.md": {
+      "title": "Delete a Vault credential",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/delete-a-vault-credential.md",
+      "description": "Permanently deletes an archived credential. The credential must be archived first (400 `failed_precondition_error` otherwise). Use archive when you need to retain the record."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/update-a-vault-credential.md": {
+      "title": "Update a Vault credential",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/update-a-vault-credential.md",
+      "description": "Renames a credential or rotates its secret settings."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/archive-a-vault-credential.md": {
+      "title": "Archive a Vault credential",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/archive-a-vault-credential.md",
+      "description": "Archives a credential, purging its secret and freeing its unique key for a replacement. Archived credentials are no longer available to Sessions but remain readable."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/start-mcp-oauth-authorization.md": {
+      "title": "Start MCP OAuth authorization",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/start-mcp-oauth-authorization.md",
+      "description": "Starts an OAuth authorization flow for an MCP server and returns the URL to open in a browser. Completing authorization creates an `mcp_oauth` credential in the Vault."
+    },
+    "https://platform.kimi.ai/docs/api-reference/vaults/get-mcp-oauth-authorization-status.md": {
+      "title": "Get MCP OAuth authorization status",
+      "url": "https://platform.kimi.ai/docs/api-reference/vaults/get-mcp-oauth-authorization-status.md",
+      "description": "Returns the current status of an OAuth authorization flow: `pending` while in progress, `authorized` with the created `credential_id`, or `failed` with a human-readable `error`. Unknown or expired sessions return 404."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/list-webhooks.md": {
+      "title": "List Webhooks",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/list-webhooks.md",
+      "description": "Lists Webhooks in the current project, including disabled ones, ordered from newest to oldest."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/create-a-webhook.md": {
+      "title": "Create a Webhook",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/create-a-webhook.md",
+      "description": "Creates a disabled Webhook and returns its signing secret. Save the secret and configure your receiver before enabling the Webhook. Each project can have up to 32 Webhooks, including disabled ones; exceeding the limit returns 400 `failed_precondition_error`. Multiple Webhooks may use the same URL."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/get-a-webhook.md": {
+      "title": "Get a Webhook",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/get-a-webhook.md",
+      "description": "Returns a Webhook's target URL, subscribed event types, and enablement state, including `disabled_reason` when disabled. The signing secret is returned only when creating a Webhook or rotating its secret."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/delete-a-webhook.md": {
+      "title": "Delete a Webhook",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/delete-a-webhook.md",
+      "description": "Permanently deletes the Webhook and stops new business events from being sent to it. Existing events continue to be sent and retried using their original URL and signing secret."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/update-a-webhook.md": {
+      "title": "Update a Webhook",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/update-a-webhook.md",
+      "description": "Updates the supplied configuration fields for future events. Existing events continue to use their original URL and signing secret. Changing the URL does not change whether the Webhook is enabled. Enabling a Webhook clears `disabled_reason`. An empty patch returns 400 `invalid_request_error`."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/rotate-a-webhook-signing-secret.md": {
+      "title": "Rotate a Webhook signing secret",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/rotate-a-webhook-signing-secret.md",
+      "description": "Replaces the signing secret and returns the new value. Existing events continue to use the old secret, so the receiver must accept both keys until those events finish sending."
+    },
+    "https://platform.kimi.ai/docs/api-reference/webhooks/send-a-webhook-event.md": {
+      "title": "Send a webhook event",
+      "url": "https://platform.kimi.ai/docs/api-reference/webhooks/send-a-webhook-event.md",
+      "description": "Sends an event notification to the configured HTTPS URL. Before parsing the body, verify its original bytes using HMAC-SHA256 according to the [Standard Webhooks specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md). Accept timestamps within five…"
+    },
+    "https://platform.kimi.ai/docs/admin-api/overview.md": {
+      "title": "Admin API overview",
+      "url": "https://platform.kimi.ai/docs/admin-api/overview.md",
+      "description": "Manage organization members, invitations, and projects; look up, rename, and revoke inference API keys; and query billing, usage, and audit logs."
+    },
+    "https://platform.kimi.ai/docs/admin-api/billing-daily-bills.md": {
+      "title": "List daily bills",
+      "url": "https://platform.kimi.ai/docs/admin-api/billing-daily-bills.md",
+      "description": "Query organization daily bills by calendar day, with project/API key filters and cursor pagination. See `model_details` for model-level fee details."
+    },
+    "https://platform.kimi.ai/docs/admin-api/billing-product-bills.md": {
+      "title": "List product bills",
+      "url": "https://platform.kimi.ai/docs/admin-api/billing-product-bills.md",
+      "description": "Product-dimension bills (fees aggregated by model/business type) with cursor pagination (`has_more`/`next`). Amounts are in milli-cent; data for day T becomes available at 07:00 (UTC+8) on day T+1."
+    },
+    "https://platform.kimi.ai/docs/admin-api/billing-request-details.md": {
+      "title": "List request details",
+      "url": "https://platform.kimi.ai/docs/admin-api/billing-request-details.md",
+      "description": "Per-request details for an organization over a time window (data for day T becomes available at 07:00 (UTC+8) on day T+1) with cursor pagination. Amounts are in milli-cent; supports project_id/key filters."
+    },
+    "https://platform.kimi.ai/docs/admin-api/billing-interrupted-requests.md": {
+      "title": "List interrupted requests",
+      "url": "https://platform.kimi.ai/docs/admin-api/billing-interrupted-requests.md",
+      "description": "Incremental feed of requests the client disconnected from (`finish_reason = 'client_disconnected'`), ordered by ingestion time and queryable in near real time — well suited for incremental polling (no `data_not_ready` gate)."
+    },
+    "https://platform.kimi.ai/docs/admin-api/billing-account.md": {
+      "title": "Get account balance",
+      "url": "https://platform.kimi.ai/docs/admin-api/billing-account.md",
+      "description": "Get organization account balance"
+    },
+    "https://platform.kimi.ai/docs/admin-api/audit-logs.md": {
+      "title": "List audit log events",
+      "url": "https://platform.kimi.ai/docs/admin-api/audit-logs.md",
+      "description": "Queries audit events in the organization (console management operations, login events, and Admin API operations), newest first, with cursor pagination."
+    },
+    "https://platform.kimi.ai/docs/admin-api/usage.md": {
+      "title": "Get usage aggregation",
+      "url": "https://platform.kimi.ai/docs/admin-api/usage.md",
+      "description": "Get usage aggregation"
+    },
+    "https://platform.kimi.ai/docs/admin-api/organization.md": {
+      "title": "Get organization info",
+      "url": "https://platform.kimi.ai/docs/admin-api/organization.md",
+      "description": "Get organization info"
+    },
+    "https://platform.kimi.ai/docs/admin-api/members.md": {
+      "title": "List members",
+      "url": "https://platform.kimi.ai/docs/admin-api/members.md",
+      "description": "List organization members"
+    },
+    "https://platform.kimi.ai/docs/admin-api/member.md": {
+      "title": "Get member",
+      "url": "https://platform.kimi.ai/docs/admin-api/member.md",
+      "description": "Get organization member"
+    },
+    "https://platform.kimi.ai/docs/admin-api/member-update-role.md": {
+      "title": "Update member role",
+      "url": "https://platform.kimi.ai/docs/admin-api/member-update-role.md",
+      "description": "Updates a member's role. Demoting an admin to member requires at least one other admin in the organization, otherwise `400 last_admin_protected` is returned."
+    },
+    "https://platform.kimi.ai/docs/admin-api/member-remove.md": {
+      "title": "Remove member",
+      "url": "https://platform.kimi.ai/docs/admin-api/member-remove.md",
+      "description": "Removes a member from the organization. The organization creator cannot be removed, and removing an admin requires at least one other admin in the organization, otherwise `400 last_admin_protected` is returned. Repeating the removal returns `404 member_not_found`."
+    },
+    "https://platform.kimi.ai/docs/admin-api/invites.md": {
+      "title": "List invitations",
+      "url": "https://platform.kimi.ai/docs/admin-api/invites.md",
+      "description": "List organization invitations"
+    },
+    "https://platform.kimi.ai/docs/admin-api/invite.md": {
+      "title": "Get invitation",
+      "url": "https://platform.kimi.ai/docs/admin-api/invite.md",
+      "description": "Get organization invitation"
+    },
+    "https://platform.kimi.ai/docs/admin-api/invite-create.md": {
+      "title": "Create invitation",
+      "url": "https://platform.kimi.ai/docs/admin-api/invite-create.md",
+      "description": "Creates an invitation. The key owner must be an organization admin; the inviter is recorded as the key owner. The invitee is masked in the response, same as the list endpoint."
+    },
+    "https://platform.kimi.ai/docs/admin-api/projects.md": {
+      "title": "List projects",
+      "url": "https://platform.kimi.ai/docs/admin-api/projects.md",
+      "description": "List organization projects"
+    },
+    "https://platform.kimi.ai/docs/admin-api/project.md": {
+      "title": "Get project",
+      "url": "https://platform.kimi.ai/docs/admin-api/project.md",
+      "description": "Get organization project"
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-create.md": {
+      "title": "Create project",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-create.md",
+      "description": "Creates a project. The name allows 1-20 non-space characters and the description up to 50 characters."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-update.md": {
+      "title": "Update project",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-update.md",
+      "description": "Updates project name and/or description; at least one field is required."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-archive.md": {
+      "title": "Archive project",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-archive.md",
+      "description": "Archives a project. Archiving is idempotent: re-archiving an already archived project succeeds and returns the current state, without refreshing `archived_at` or producing another audit event."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-members.md": {
+      "title": "List project members",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-members.md",
+      "description": "List project members"
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-member-add.md": {
+      "title": "Add project member",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-member-add.md",
+      "description": "Adds an organization member to a project (upsert semantics): adds the member if absent, or updates the existing member's role. The `uid` must already be an organization member. Repeating the same request does not create a duplicate membership."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-member-update-role.md": {
+      "title": "Update project member role",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-member-update-role.md",
+      "description": "Updates a project member's role."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-member-remove.md": {
+      "title": "Remove project member",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-member-remove.md",
+      "description": "Removes a member from the project. Repeating the removal returns `404 member_not_found`."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-api-keys.md": {
+      "title": "List project API keys",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-api-keys.md",
+      "description": "List project API keys (metadata only; secrets are never returned)"
+    },
+    "https://platform.kimi.ai/docs/admin-api/api-key.md": {
+      "title": "Get API key metadata",
+      "url": "https://platform.kimi.ai/docs/admin-api/api-key.md",
+      "description": "Get API key metadata"
+    },
+    "https://platform.kimi.ai/docs/admin-api/api-key-rename.md": {
+      "title": "Rename API key",
+      "url": "https://platform.kimi.ai/docs/admin-api/api-key-rename.md",
+      "description": "Renames an inference API key. The key must belong to the project and to the authenticated organization. The name allows 1-30 UTF-8 characters. The secret is never returned."
+    },
+    "https://platform.kimi.ai/docs/admin-api/api-key-revoke.md": {
+      "title": "Revoke API key",
+      "url": "https://platform.kimi.ai/docs/admin-api/api-key-revoke.md",
+      "description": "Revokes (soft-deletes) an inference API key. Revocation is not immediate and can be delayed by caches. Repeating the revoke returns `404 key_not_found`."
+    },
+    "https://platform.kimi.ai/docs/admin-api/rate-limits.md": {
+      "title": "Get organization rate limits",
+      "url": "https://platform.kimi.ai/docs/admin-api/rate-limits.md",
+      "description": "Get organization rate limits"
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-model-limits.md": {
+      "title": "List project model rate limits",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-model-limits.md",
+      "description": "Returns all configured model rate limits for a project. Unconfigured models are omitted."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-model-limit-create.md": {
+      "title": "Create project model rate limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-model-limit-create.md",
+      "description": "Creates TPM, ITPM, RPM, and concurrency limits for a project and model."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-model-limit.md": {
+      "title": "Get project model rate limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-model-limit.md",
+      "description": "Gets the current rate limit for a project and model; returns 404 if not configured."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-model-limit-update.md": {
+      "title": "Update project model rate limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-model-limit-update.md",
+      "description": "Partially updates a project and model rate limit."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-model-limit-delete.md": {
+      "title": "Delete project model rate limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-model-limit-delete.md",
+      "description": "Deletes a project and model rate limit."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-spend-limits.md": {
+      "title": "Get project spend limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-spend-limits.md",
+      "description": "Project daily, monthly, and total cumulative consume limits in milli-cent."
+    },
+    "https://platform.kimi.ai/docs/admin-api/project-spend-limits-update.md": {
+      "title": "Update project spend limit",
+      "url": "https://platform.kimi.ai/docs/admin-api/project-spend-limits-update.md",
+      "description": "Update project consume limits in milli-cent. Each field has three semantics: omitted keeps the current value; `null` clears the limit (unlimited); a number sets a new limit."
+    },
+    "https://platform.kimi.ai/docs/pricing/chat.md": {
+      "title": "Model Inference Pricing",
+      "url": "https://platform.kimi.ai/docs/pricing/chat.md",
+      "description": "Understand token billing, input and output charges, cache discounts, and pricing links for Kimi model inference."
+    },
+    "https://platform.kimi.ai/docs/pricing/batch.md": {
+      "title": "BatchJob Pricing",
+      "url": "https://platform.kimi.ai/docs/pricing/batch.md",
+      "description": "Review Kimi BatchJob pricing for input, output, and cache-hit tokens, along with billing notes."
+    },
+    "https://platform.kimi.ai/docs/pricing/websearch.md": {
+      "title": "WebSearch Pricing",
+      "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
+      "description": "Review pricing, billing units, and usage notes for the Kimi web-search and fetch tools."
+    },
+    "https://platform.kimi.ai/docs/pricing/hosted-agents.md": {
+      "title": "Hosted Agents Pricing",
+      "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
+      "description": "Review Kimi Hosted Agents sandbox, model inference, and plugin pricing."
+    },
+    "https://platform.kimi.ai/docs/pricing/limits.md": {
+      "title": "Recharge and Rate Limiting",
+      "url": "https://platform.kimi.ai/docs/pricing/limits.md",
+      "description": "Review Kimi Open Platform recharge requirements, account tiers, RPM, TPM, and TPD limits, and options for requesting higher capacity."
+    },
+    "https://platform.kimi.ai/docs/api/join-the-community.md": {
+      "title": "Join the Kimi Developer Community",
+      "url": "https://platform.kimi.ai/docs/api/join-the-community.md",
+      "description": "Connect with Kimi developers on Discord and the developer forum."
+    },
+    "https://platform.kimi.ai/docs/guide/account-and-payments.md": {
+      "title": "Account and Billing",
+      "url": "https://platform.kimi.ai/docs/guide/account-and-payments.md",
+      "description": "Find answers about Kimi Open Platform recharge, balances, credits, invoices, billing, and organization verification."
+    },
+    "https://platform.kimi.ai/docs/introduction.md": {
+      "title": "Main Concepts",
+      "url": "https://platform.kimi.ai/docs/introduction.md",
+      "description": "Learn the core Kimi API concepts behind models, prompts, tokens, context windows, streaming, tool calling, and multimodal input."
+    },
+    "https://platform.kimi.ai/docs/guide/troubleshooting.md": {
+      "title": "Troubleshooting",
+      "url": "https://platform.kimi.ai/docs/guide/troubleshooting.md",
+      "description": "Troubleshoot common Kimi API issues involving accounts, billing, authentication, model parameters, output length, rate limits, and connectivity."
+    },
+    "https://platform.kimi.ai/docs/guide/tool-call-repeat.md": {
+      "title": "How to Fix Repeated Tool Calls",
+      "url": "https://platform.kimi.ai/docs/guide/tool-call-repeat.md",
+      "description": "Check the tool_calls message layout, detect repeated tool calls on the client side, and use system prompt reminders to stop the model from repeating the same tool call."
+    },
+    "https://platform.kimi.ai/docs/guide/product-plans.md": {
+      "title": "Compare with Other Kimi Products",
+      "url": "https://platform.kimi.ai/docs/guide/product-plans.md",
+      "description": "The Kimi API Open Platform uses pay-as-you-go billing with no subscription plan. It is different from products such as Kimi Membership and Kimi Code — please distinguish between them."
+    },
+    "https://platform.kimi.ai/docs/guide/zero-data-retention.md": {
+      "title": "What is Zero Data Retention (ZDR)?",
+      "url": "https://platform.kimi.ai/docs/guide/zero-data-retention.md",
+      "description": "Learn about Zero Data Retention (ZDR), the data protection mode available to enterprise customers on the Kimi Open Platform."
+    },
+    "https://platform.kimi.ai/docs/guide/compact-conversation-history.md": {
+      "title": "Compact Conversation History",
+      "url": "https://platform.kimi.ai/docs/guide/compact-conversation-history.md",
+      "description": "Summarize earlier conversation turns on the client and keep recent complete turns to reduce context length in subsequent requests."
+    },
+    "https://platform.kimi.ai/docs/guide/clear-old-tool-results.md": {
+      "title": "Clear Old Tool Results",
+      "url": "https://platform.kimi.ai/docs/guide/clear-old-tool-results.md",
+      "description": "Replace old tool results in the message history with placeholders to reduce input token usage in subsequent requests; full results remain retrievable by record ID when needed."
+    },
+    "https://platform.kimi.ai/docs/guide/use-advisor-tool.md": {
+      "title": "Use a Flagship Model as an Advisor Tool",
+      "url": "https://platform.kimi.ai/docs/guide/use-advisor-tool.md",
+      "description": "Wrap a flagship model as a client-side advisor tool so a lightweight model can ask for guidance on complex debugging and design decisions during long-horizon tasks."
+    },
+    "https://platform.kimi.ai/docs/guide/programmatic-tool-calling.md": {
+      "title": "Programmatic Tool Calling",
+      "url": "https://platform.kimi.ai/docs/guide/programmatic-tool-calling.md",
+      "description": "Define a client-side code execution tool so the model can write Python code to batch function calls and aggregate results in an isolated container, reducing round trips and context length."
+    },
+    "https://platform.kimi.ai/docs/guide/ask-questions-about-pdf-content.md": {
+      "title": "Ask questions about PDF content",
+      "url": "https://platform.kimi.ai/docs/guide/ask-questions-about-pdf-content.md",
+      "description": "Ask questions about PDF content with the Kimi API, with real run outputs."
+    },
+    "https://platform.kimi.ai/docs/guide/ai-readable-docs.md": {
+      "title": "AI-Readable Docs",
+      "url": "https://platform.kimi.ai/docs/guide/ai-readable-docs.md",
+      "description": "Provide the Kimi API Platform documentation to AI coding assistants, enterprise bots, or RAG systems through llms.txt, llms-full.txt, the OpenAPI schema, and per-page Markdown."
+    },
+    "https://platform.kimi.ai/docs/guide/prompt-best-practice.md": {
+      "title": "Best Practices for Prompts",
+      "url": "https://platform.kimi.ai/docs/guide/prompt-best-practice.md",
+      "description": "Write more reliable and controllable Kimi system and user prompts with clear instructions, examples, roles, and output constraints."
+    },
+    "https://platform.kimi.ai/docs/guide/benchmark-best-practice.md": {
+      "title": "Best Practices for Benchmarking",
+      "url": "https://platform.kimi.ai/docs/guide/benchmark-best-practice.md",
+      "description": "Run reproducible Kimi model benchmarks with streaming requests, appropriate sampling, and retry strategies."
+    },
+    "https://platform.kimi.ai/docs/guide/use-batch-inference.md": {
+      "title": "Using the Console for Batch Inference",
+      "url": "https://platform.kimi.ai/docs/guide/use-batch-inference.md",
+      "description": "Create, monitor, and download batch inference results from the Kimi Open Platform console without writing code."
+    },
+    "https://platform.kimi.ai/docs/guide/use-kimi-k3-to-setup-agent.md": {
+      "title": "Build an Agent with Kimi K3",
+      "url": "https://platform.kimi.ai/docs/guide/use-kimi-k3-to-setup-agent.md",
+      "description": "Build a runnable industry-research agent by combining Kimi K3, the official web-search tool, and a custom tool."
+    },
+    "https://platform.kimi.ai/docs/guide/account-security-and-sign-in.md": {
+      "title": "Manage Email and Google Sign-In",
+      "url": "https://platform.kimi.ai/docs/guide/account-security-and-sign-in.md",
+      "description": "Bind or update an email address, connect a Google account, and understand how sign-in methods affect your Kimi Platform account."
+    },
+    "https://platform.kimi.ai/docs/agreement/modeluse.md": {
+      "title": "Terms of Service for Kimi OpenPlatform",
+      "url": "https://platform.kimi.ai/docs/agreement/modeluse.md",
+      "description": "Review the rules for accounts, API usage, billing, data, compliance, and the rights and obligations of Kimi Open Platform users."
+    },
+    "https://platform.kimi.ai/docs/agreement/userprivacy.md": {
+      "title": "Kimi OpenPlatform Privacy Policy",
+      "url": "https://platform.kimi.ai/docs/agreement/userprivacy.md",
+      "description": "Learn how Kimi Open Platform collects, uses, stores, shares, and protects personal information and how users can exercise their data rights."
+    },
+    "https://platform.kimi.ai/docs/platform-changelog.md": {
+      "title": "Platform Changelog",
+      "url": "https://platform.kimi.ai/docs/platform-changelog.md",
+      "description": "Review historical Kimi Open Platform feature releases, model launches, product improvements, and issue fixes."
+    },
+    "https://platform.kimi.ai/docs/admin-api/openapi.yaml": {
+      "title": "openapi",
+      "url": "https://platform.kimi.ai/docs/admin-api/openapi.yaml",
+      "description": ""
+    },
+    "https://platform.kimi.ai/docs/hosted-agents/openapi.yaml": {
+      "title": "openapi",
+      "url": "https://platform.kimi.ai/docs/hosted-agents/openapi.yaml",
+      "description": ""
+    },
+    "https://platform.kimi.ai/docs/openapi.json": {
+      "title": "openapi",
+      "url": "https://platform.kimi.ai/docs/openapi.json",
+      "description": ""
+    },
+    "https://platform.kimi.ai/console/projects/playground": {
+      "title": "Playground",
+      "url": "https://platform.kimi.ai/console/projects/playground",
+      "description": ""
+    }
+  }
+}

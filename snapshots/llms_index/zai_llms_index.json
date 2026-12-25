@@ -1,0 +1,354 @@
+{
+  "urls": {
+    "https://docs.z.ai/guides/overview/quick-start.md": {
+      "title": "Quick Start",
+      "url": "https://docs.z.ai/guides/overview/quick-start.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/overview/overview.md": {
+      "title": "Overview",
+      "url": "https://docs.z.ai/guides/overview/overview.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/overview/pricing.md": {
+      "title": "Pricing",
+      "url": "https://docs.z.ai/guides/overview/pricing.md",
+      "description": "This page provides pricing information for Z.AI’s models and tools. All prices are in USD."
+    },
+    "https://docs.z.ai/guides/overview/concept-param.md": {
+      "title": "Core Parameters",
+      "url": "https://docs.z.ai/guides/overview/concept-param.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/develop/http/introduction.md": {
+      "title": "HTTP API Calls",
+      "url": "https://docs.z.ai/guides/develop/http/introduction.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/develop/python/introduction.md": {
+      "title": "Official Python SDK",
+      "url": "https://docs.z.ai/guides/develop/python/introduction.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/develop/java/introduction.md": {
+      "title": "Official Java SDK",
+      "url": "https://docs.z.ai/guides/develop/java/introduction.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/develop/openai/python.md": {
+      "title": "OpenAI Python SDK",
+      "url": "https://docs.z.ai/guides/develop/openai/python.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/develop/langchain/introduction.md": {
+      "title": "LangChain Integration",
+      "url": "https://docs.z.ai/guides/develop/langchain/introduction.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/overview/migrate-to-glm-new.md": {
+      "title": "Migrate to GLM-5.4",
+      "url": "https://docs.z.ai/guides/overview/migrate-to-glm-new.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/llm/glm-5.4.md": {
+      "title": "GLM-5.4",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/vlm/glm-5.3-flash.md": {
+      "title": "GLM-5.3-Flash/FlashX",
+      "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/llm/glm-5.3.md": {
+      "title": "GLM-5.3",
+      "url": "https://docs.z.ai/guides/llm/glm-5.3.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/llm/glm-5.2.md": {
+      "title": "GLM-5.2",
+      "url": "https://docs.z.ai/guides/llm/glm-5.2.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/thinking-mode.md": {
+      "title": "Thinking Mode",
+      "url": "https://docs.z.ai/guides/capabilities/thinking-mode.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/thinking.md": {
+      "title": "Deep Thinking",
+      "url": "https://docs.z.ai/guides/capabilities/thinking.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/streaming.md": {
+      "title": "Streaming Messages",
+      "url": "https://docs.z.ai/guides/capabilities/streaming.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/stream-tool.md": {
+      "title": "Tool Streaming Output",
+      "url": "https://docs.z.ai/guides/capabilities/stream-tool.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/function-calling.md": {
+      "title": "Function Calling",
+      "url": "https://docs.z.ai/guides/capabilities/function-calling.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/cache.md": {
+      "title": "Context Caching",
+      "url": "https://docs.z.ai/guides/capabilities/cache.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/capabilities/struct-output.md": {
+      "title": "Structured Output",
+      "url": "https://docs.z.ai/guides/capabilities/struct-output.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/tools/web-search.md": {
+      "title": "Web Search",
+      "url": "https://docs.z.ai/guides/tools/web-search.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/tools/stream-tool.md": {
+      "title": "Stream Tool Call",
+      "url": "https://docs.z.ai/guides/tools/stream-tool.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/agents/slide.md": {
+      "title": "GLM Slide/Poster Agent(beta)",
+      "url": "https://docs.z.ai/guides/agents/slide.md",
+      "description": "A Slide & Poster Agent powered by the native capabilities of the GLM model — integrating information retrieval, content structuring, and visual layout design, enabling you to effortlessly create professional-grade slides and posters."
+    },
+    "https://docs.z.ai/guides/agents/translation.md": {
+      "title": "Translation Agent",
+      "url": "https://docs.z.ai/guides/agents/translation.md",
+      "description": ""
+    },
+    "https://docs.z.ai/guides/agents/video-template.md": {
+      "title": "Video Effect Template Agent",
+      "url": "https://docs.z.ai/guides/agents/video-template.md",
+      "description": ""
+    },
+    "https://docs.z.ai/api-reference/introduction.md": {
+      "title": "Introduction",
+      "url": "https://docs.z.ai/api-reference/introduction.md",
+      "description": ""
+    },
+    "https://docs.z.ai/api-reference/api-code.md": {
+      "title": "Errors",
+      "url": "https://docs.z.ai/api-reference/api-code.md",
+      "description": ""
+    },
+    "https://docs.z.ai/api-reference/rate-limit.md": {
+      "title": "Rate Limits",
+      "url": "https://docs.z.ai/api-reference/rate-limit.md",
+      "description": ""
+    },
+    "https://docs.z.ai/api-reference/llm/chat-completion.md": {
+      "title": "Chat Completion",
+      "url": "https://docs.z.ai/api-reference/llm/chat-completion.md",
+      "description": "Create a chat completion model that generates AI replies for given conversation messages. It supports multimodal inputs (text, images, audio, video, file), offers configurable parameters (like temperature, max tokens, tool use), and supports both streaming and non-streaming output modes."
+    },
+    "https://docs.z.ai/api-reference/image/generate-image.md": {
+      "title": "Generate Image",
+      "url": "https://docs.z.ai/api-reference/image/generate-image.md",
+      "description": "Use [GLM-Image](/guides/image/glm-image) series models to generate high-quality images from text prompts. Through quick and accurate understanding of user text descriptions, `AI` image expression becomes more precise and personalized."
+    },
+    "https://docs.z.ai/api-reference/image/generate-image-async.md": {
+      "title": "Generate Image(Async)",
+      "url": "https://docs.z.ai/api-reference/image/generate-image-async.md",
+      "description": "Use the [GLM-Image](/guides/image/glm-image) series models to generate high-quality images from text prompts. Through quick and accurate understanding of user text descriptions, `AI` image expression becomes more precise and personalized. Only supports `GLM-Image` model."
+    },
+    "https://docs.z.ai/api-reference/image/get-image-status.md": {
+      "title": "Retrieve Result",
+      "url": "https://docs.z.ai/api-reference/image/get-image-status.md",
+      "description": "This endpoint is used to query the result of an asynchronous request."
+    },
+    "https://docs.z.ai/api-reference/video/generate-video.md": {
+      "title": "Generate Video(Async)",
+      "url": "https://docs.z.ai/api-reference/video/generate-video.md",
+      "description": "CogVideoX is a video generation large model developed by Z.AI, equipped with powerful video generation capabilities. Simply inputting text or images allows for effortless video creation."
+    },
+    "https://docs.z.ai/api-reference/video/get-video-status.md": {
+      "title": "Retrieve Result",
+      "url": "https://docs.z.ai/api-reference/video/get-video-status.md",
+      "description": "This endpoint is used to query the result of an asynchronous request."
+    },
+    "https://docs.z.ai/api-reference/audio/audio-transcriptions.md": {
+      "title": "Audio Transcriptions",
+      "url": "https://docs.z.ai/api-reference/audio/audio-transcriptions.md",
+      "description": "Use the [GLM-ASR-2512](/guides/audio/glm-asr-2512) model to transcribe audio files into text, supporting multiple languages and real-time streaming transcription."
+    },
+    "https://docs.z.ai/api-reference/tools/tokenizer.md": {
+      "title": "Tokenizer",
+      "url": "https://docs.z.ai/api-reference/tools/tokenizer.md",
+      "description": "`Tokenizer` is used to split text into `tokens` recognizable by the model and calculate the count. It receives user input text, processes it through the model for tokenization, and finally returns the corresponding `token` count. It is suitable for text length evaluation, model input estimation, dia…"
+    },
+    "https://docs.z.ai/api-reference/tools/layout-parsing.md": {
+      "title": "Layout Parsing",
+      "url": "https://docs.z.ai/api-reference/tools/layout-parsing.md",
+      "description": "Use the [GLM-OCR](/guides/vlm/glm-ocr) model to parse the layout of documents and images and extract text content. Support OCR recognition of images and PDF documents, returning detailed layout information and visualization results."
+    },
+    "https://docs.z.ai/api-reference/tools/web-search.md": {
+      "title": "Web Search",
+      "url": "https://docs.z.ai/api-reference/tools/web-search.md",
+      "description": "The [Web Search](/guides/tools/web-search) is a specialized search engine for large language models. Building upon traditional search engine capabilities like web crawling and ranking, it enhances intent recognition to return results better suited for LLM processing (including webpage titles, URLs,…"
+    },
+    "https://docs.z.ai/api-reference/tools/web-reader.md": {
+      "title": "Web Reader",
+      "url": "https://docs.z.ai/api-reference/tools/web-reader.md",
+      "description": "Reads and parses the content of the specified URL. Supports selectable return formats, cache control, image retention, and summary options."
+    },
+    "https://docs.z.ai/api-reference/agents/agent.md": {
+      "title": "Agent Chat",
+      "url": "https://docs.z.ai/api-reference/agents/agent.md",
+      "description": "General Translation: General Translation API provides large model-based multilingual translation services, including general translation, paraphrase translation, two-step translation, and three-pass translation strategies. It supports automatic language detection, glossary customization, translation…"
+    },
+    "https://docs.z.ai/api-reference/agents/file-upload.md": {
+      "title": "File Upload",
+      "url": "https://docs.z.ai/api-reference/agents/file-upload.md",
+      "description": "This API is designed for uploading auxiliary files (such as glossaries, terminology lists) to support the translation service. It allows users to upload reference materials that can enhance translation accuracy and consistency."
+    },
+    "https://docs.z.ai/api-reference/agents/get-async-result.md": {
+      "title": "Retrieve Result",
+      "url": "https://docs.z.ai/api-reference/agents/get-async-result.md",
+      "description": "This endpoint is used to query the result of an asynchronous request."
+    },
+    "https://docs.z.ai/api-reference/agents/agent-conversation.md": {
+      "title": "Conversation History",
+      "url": "https://docs.z.ai/api-reference/agents/agent-conversation.md",
+      "description": "This endpoint is used to query the agent conversation history.Only support slides_glm_agent"
+    },
+    "https://docs.z.ai/devpack/overview.md": {
+      "title": "Overview",
+      "url": "https://docs.z.ai/devpack/overview.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/usage-policy.md": {
+      "title": "Usage Policy",
+      "url": "https://docs.z.ai/devpack/usage-policy.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/faq.md": {
+      "title": "FAQ",
+      "url": "https://docs.z.ai/devpack/faq.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/teamplan.md": {
+      "title": "Team Plan Benefits",
+      "url": "https://docs.z.ai/devpack/teamplan.md",
+      "description": "Learn about GLM Coding Team Plan usage quotas, benefits, and usage rules"
+    },
+    "https://docs.z.ai/devpack/quick-start.md": {
+      "title": "Quick Start",
+      "url": "https://docs.z.ai/devpack/quick-start.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/extension/coding-tool-helper.md": {
+      "title": "Coding Tool Helper",
+      "url": "https://docs.z.ai/devpack/extension/coding-tool-helper.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/tool/others.md": {
+      "title": "Tool Integration",
+      "url": "https://docs.z.ai/devpack/tool/others.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/latest-model.md": {
+      "title": "How to Switch Models",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/mcp/vision-mcp-server.md": {
+      "title": "Vision MCP Server",
+      "url": "https://docs.z.ai/devpack/mcp/vision-mcp-server.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/mcp/search-mcp-server.md": {
+      "title": "Web Search MCP Server",
+      "url": "https://docs.z.ai/devpack/mcp/search-mcp-server.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/mcp/reader-mcp-server.md": {
+      "title": "Web Reader MCP Server",
+      "url": "https://docs.z.ai/devpack/mcp/reader-mcp-server.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/mcp/zread-mcp-server.md": {
+      "title": "Zread MCP Server",
+      "url": "https://docs.z.ai/devpack/mcp/zread-mcp-server.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/notice/api-key-management.md": {
+      "title": "API Key Management Guide",
+      "url": "https://docs.z.ai/devpack/notice/api-key-management.md",
+      "description": "Starting October 16, 2026, API keys for the standard model API and GLM Coding Plan are managed separately. Learn which key to use, how existing keys are classified, and how billing works for each key type."
+    },
+    "https://docs.z.ai/devpack/notice/usage-revision.md": {
+      "title": "Plan Update Announcement",
+      "url": "https://docs.z.ai/devpack/notice/usage-revision.md",
+      "description": "This notice explains the plan update, how your current benefits are protected, and what happens to future subscriptions."
+    },
+    "https://docs.z.ai/devpack/transition.md": {
+      "title": "Legacy Plan Migration Notice",
+      "url": "https://docs.z.ai/devpack/transition.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/resources/best-practice.md": {
+      "title": "Best Practice",
+      "url": "https://docs.z.ai/devpack/resources/best-practice.md",
+      "description": "Best Practices for Coding Agents: Managing Prompts, Plans, Skills, and Workflows"
+    },
+    "https://docs.z.ai/devpack/resources/memory-mechanism.md": {
+      "title": "Memory-mechanism",
+      "url": "https://docs.z.ai/devpack/resources/memory-mechanism.md",
+      "description": ""
+    },
+    "https://docs.z.ai/devpack/credit-campaign-rules.md": {
+      "title": "Invite Friends, Get Credits",
+      "url": "https://docs.z.ai/devpack/credit-campaign-rules.md",
+      "description": ""
+    },
+    "https://docs.z.ai/release-notes/new-released.md": {
+      "title": "New Released",
+      "url": "https://docs.z.ai/release-notes/new-released.md",
+      "description": "Follow along with updates across Z.AI’s models"
+    },
+    "https://docs.z.ai/legal-agreement/privacy-policy.md": {
+      "title": "Privacy Policy",
+      "url": "https://docs.z.ai/legal-agreement/privacy-policy.md",
+      "description": ""
+    },
+    "https://docs.z.ai/legal-agreement/terms-of-use.md": {
+      "title": "Terms of Use",
+      "url": "https://docs.z.ai/legal-agreement/terms-of-use.md",
+      "description": ""
+    },
+    "https://docs.z.ai/legal-agreement/subscription-terms.md": {
+      "title": "Subscriptions, Fees, and Payment",
+      "url": "https://docs.z.ai/legal-agreement/subscription-terms.md",
+      "description": ""
+    },
+    "https://docs.z.ai/legal-agreement/credits-pack.md": {
+      "title": "Credits Pack Terms of Service",
+      "url": "https://docs.z.ai/legal-agreement/credits-pack.md",
+      "description": ""
+    },
+    "https://docs.z.ai/help/faq.md": {
+      "title": "FAQ",
+      "url": "https://docs.z.ai/help/faq.md",
+      "description": ""
+    },
+    "https://docs.z.ai/openapi.json": {
+      "title": "openapi",
+      "url": "https://docs.z.ai/openapi.json",
+      "description": ""
+    },
+    "https://mintlify.com": {
+      "title": "Mintlify",
+      "url": "https://mintlify.com",
+      "description": ""
+    }
+  }
+}

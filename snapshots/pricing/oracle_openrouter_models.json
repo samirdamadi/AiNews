@@ -1,0 +1,3395 @@
+{
+  "moonshotai/kimi-k3.2-flash": {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "model_id": "kimi-k3.2-flash",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K3.2 Flash",
+    "context_length": 1048576,
+    "created": 1798207066,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.006
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+  },
+  "openai/gpt-6.2-cyber": {
+    "id": "openai/gpt-6.2-cyber",
+    "model_id": "gpt-6.2-cyber",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "context_length": 1050000,
+    "created": 1797888342,
+    "prices": {
+      "input_mtok": 40.0,
+      "output_mtok": 200.0,
+      "cache_read_mtok": 2.0,
+      "cache_write_mtok": 50.0,
+      "overrides": "[{\"completion\": \"0.0003\", \"input_cache_read\": \"0.000004\", \"input_cache_write\": \"0.0001\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00008\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.2-cyber"
+  },
+  "anthropic/claude-opus-5.6": {
+    "id": "anthropic/claude-opus-5.6",
+    "model_id": "claude-opus-5.6",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 5.6",
+    "context_length": 1000000,
+    "created": 1797877359,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 20.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 5.0
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+  },
+  "anthropic/claude-sonnet-5.6": {
+    "id": "anthropic/claude-sonnet-5.6",
+    "model_id": "claude-sonnet-5.6",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "context_length": 1000000,
+    "created": 1797877358,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+  },
+  "meta/muse-glimmer-1.5": {
+    "id": "meta/muse-glimmer-1.5",
+    "model_id": "muse-glimmer-1.5",
+    "entity": "Meta",
+    "name": "Meta: Muse Glimmer 1.5",
+    "context_length": 1048576,
+    "created": 1797630757,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.04
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+  },
+  "google/gemini-helium": {
+    "id": "google/gemini-helium",
+    "model_id": "gemini-helium",
+    "entity": "Google AI",
+    "name": "Google: Gemini Helium",
+    "context_length": 1048576,
+    "created": 1797612338,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-helium"
+  },
+  "mistralai/mistral-5-flash": {
+    "id": "mistralai/mistral-5-flash",
+    "model_id": "mistral-5-flash",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral 5 Flash",
+    "context_length": 1048576,
+    "created": 1797522689,
+    "prices": {
+      "input_mtok": 0.084,
+      "output_mtok": 0.24,
+      "cache_read_mtok": 0.01
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-5-flash"
+  },
+  "mistralai/mistral-5-nano": {
+    "id": "mistralai/mistral-5-nano",
+    "model_id": "mistral-5-nano",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral 5 Nano",
+    "context_length": 1048576,
+    "created": 1797522689,
+    "prices": {
+      "input_mtok": 0.042,
+      "output_mtok": 0.12,
+      "cache_read_mtok": 0.005
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-5-nano"
+  },
+  "google/lyria-4": {
+    "id": "google/lyria-4",
+    "model_id": "lyria-4",
+    "entity": "Google AI",
+    "name": "Google: Lyria 4",
+    "context_length": 1048576,
+    "created": 1797376078,
+    "prices": {
+      "input_mtok": 0.0,
+      "output_mtok": 0.0
+    },
+    "doc_url": "https://openrouter.ai/google/lyria-4"
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_id": "deepseek-v4.1-flash-1214",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "context_length": 1048576,
+    "created": 1797250980,
+    "prices": {
+      "input_mtok": 0.013,
+      "output_mtok": 0.21,
+      "cache_read_mtok": 0.006
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+  },
+  "openai/gpt-6.3-astra": {
+    "id": "openai/gpt-6.3-astra",
+    "model_id": "gpt-6.3-astra",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "context_length": 1050000,
+    "created": 1796996550,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 40.0,
+      "cache_read_mtok": 0.4,
+      "cache_write_mtok": 10.0,
+      "overrides": "[{\"completion\": \"0.00006\", \"input_cache_read\": \"0.0000008\", \"input_cache_write\": \"0.00002\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000016\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.3-astra"
+  },
+  "google/gemini-nano-banana-3": {
+    "id": "google/gemini-nano-banana-3",
+    "model_id": "gemini-nano-banana-3",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana 3",
+    "context_length": 131072,
+    "created": 1796749366,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-nano-banana-3"
+  },
+  "meta/muse-ember-1.1": {
+    "id": "meta/muse-ember-1.1",
+    "model_id": "muse-ember-1.1",
+    "entity": "Meta",
+    "name": "Meta: Muse Ember 1.1",
+    "context_length": 1048576,
+    "created": 1796741635,
+    "prices": {
+      "input_mtok": 0.07,
+      "output_mtok": 0.35,
+      "cache_read_mtok": 0.002
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-ember-1.1"
+  },
+  "qwen/qwen4-35b-a3b": {
+    "id": "qwen/qwen4-35b-a3b",
+    "model_id": "qwen4-35b-a3b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen4 35B A3B",
+    "context_length": 1048576,
+    "created": 1796350868,
+    "prices": {
+      "input_mtok": 0.02,
+      "output_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+  },
+  "minimax/minimax-m4": {
+    "id": "minimax/minimax-m4",
+    "model_id": "minimax-m4",
+    "entity": "MiniMax",
+    "name": "MiniMax: MiniMax M4",
+    "context_length": 1048576,
+    "created": 1796311489,
+    "prices": {
+      "input_mtok": 0.8,
+      "output_mtok": 3.1,
+      "cache_read_mtok": 0.05
+    },
+    "doc_url": "https://openrouter.ai/minimax/minimax-m4"
+  },
+  "z-ai/glm-5.4": {
+    "id": "z-ai/glm-5.4",
+    "model_id": "glm-5.4",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.4",
+    "context_length": 1048576,
+    "created": 1796186836,
+    "prices": {
+      "input_mtok": 1.4,
+      "output_mtok": 4.4,
+      "cache_read_mtok": 0.26
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.4"
+  },
+  "mistralai/pixtral-large-2502": {
+    "id": "mistralai/pixtral-large-2502",
+    "model_id": "pixtral-large-2502",
+    "entity": "Mistral AI",
+    "name": "Mistral: Pixtral Large 2502",
+    "context_length": 128000,
+    "created": 1795135865,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0
+    },
+    "doc_url": "https://openrouter.ai/mistralai/pixtral-large-2502"
+  },
+  "google/gemini-4-neon": {
+    "id": "google/gemini-4-neon",
+    "model_id": "gemini-4-neon",
+    "entity": "Google AI",
+    "name": "Google: Gemini 4 Neon",
+    "context_length": 1048576,
+    "created": 1795006977,
+    "prices": {
+      "input_mtok": 3.0,
+      "output_mtok": 15.0,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-4-neon"
+  },
+  "openai/gpt-6.2-astra-pro": {
+    "id": "openai/gpt-6.2-astra-pro",
+    "model_id": "gpt-6.2-astra-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.2 Astra Pro",
+    "context_length": 1050000,
+    "created": 1794938432,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 40.0,
+      "cache_read_mtok": 0.4,
+      "cache_write_mtok": 10.0,
+      "overrides": "[{\"completion\": \"0.00006\", \"input_cache_read\": \"0.0000008\", \"input_cache_write\": \"0.00002\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000016\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro"
+  },
+  "openai/gpt-6.2-astra": {
+    "id": "openai/gpt-6.2-astra",
+    "model_id": "gpt-6.2-astra",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.2 Astra",
+    "context_length": 1050000,
+    "created": 1794938423,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 40.0,
+      "cache_read_mtok": 0.4,
+      "cache_write_mtok": 10.0,
+      "overrides": "[{\"completion\": \"0.00006\", \"input_cache_read\": \"0.0000008\", \"input_cache_write\": \"0.00002\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000016\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.2-astra"
+  },
+  "openai/gpt-6.2-sol-pro": {
+    "id": "openai/gpt-6.2-sol-pro",
+    "model_id": "gpt-6.2-sol-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.2 Sol Pro",
+    "context_length": 1050000,
+    "created": 1794938409,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000002\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro"
+  },
+  "openai/gpt-6.2-sol": {
+    "id": "openai/gpt-6.2-sol",
+    "model_id": "gpt-6.2-sol",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.2 Sol",
+    "context_length": 1050000,
+    "created": 1794938371,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000002\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.2-sol"
+  },
+  "qwen/qwen4-max": {
+    "id": "qwen/qwen4-max",
+    "model_id": "qwen4-max",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen4 Max",
+    "context_length": 1000000,
+    "created": 1794795526,
+    "prices": {
+      "input_mtok": 1.425,
+      "output_mtok": 4.275,
+      "cache_read_mtok": 0.07125,
+      "cache_write_mtok": 1.78125
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen4-max"
+  },
+  "google/gemini-4-hydrogen": {
+    "id": "google/gemini-4-hydrogen",
+    "model_id": "gemini-4-hydrogen",
+    "entity": "Google AI",
+    "name": "Google: Gemini 4 Hydrogen",
+    "context_length": 1048576,
+    "created": 1794506460,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-4-hydrogen"
+  },
+  "google/gemini-4-carbon": {
+    "id": "google/gemini-4-carbon",
+    "model_id": "gemini-4-carbon",
+    "entity": "Google AI",
+    "name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "created": 1794326871,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 20.0,
+      "cache_read_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-4-carbon"
+  },
+  "anthropic/claude-fable-5.2": {
+    "id": "anthropic/claude-fable-5.2",
+    "model_id": "claude-fable-5.2",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Fable 5.2",
+    "context_length": 1000000,
+    "created": 1794253781,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 40.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 10.0
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-fable-5.2"
+  },
+  "meta/muse-ember": {
+    "id": "meta/muse-ember",
+    "model_id": "muse-ember",
+    "entity": "Meta",
+    "name": "Meta: Muse Ember",
+    "context_length": 1048576,
+    "created": 1794247648,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.5,
+      "cache_read_mtok": 0.004
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-ember"
+  },
+  "anthropic/claude-mythos-5.2": {
+    "id": "anthropic/claude-mythos-5.2",
+    "model_id": "claude-mythos-5.2",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "context_length": 1000000,
+    "created": 1794189415,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 40.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 10.0
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-mythos-5.2"
+  },
+  "google/gemini-omni-1.2-flash": {
+    "id": "google/gemini-omni-1.2-flash",
+    "model_id": "gemini-omni-1.2-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini Omni 1.2 Flash",
+    "context_length": 131072,
+    "created": 1793898961,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 9.0
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-omni-1.2-flash"
+  },
+  "google/gemini-omni-1.1-flash": {
+    "id": "google/gemini-omni-1.1-flash",
+    "model_id": "gemini-omni-1.1-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini Omni 1.1 Flash",
+    "context_length": 131072,
+    "created": 1793825668,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 9.0
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-omni-1.1-flash"
+  },
+  "z-ai/glm-5.3-flashx-legal": {
+    "id": "z-ai/glm-5.3-flashx-legal",
+    "model_id": "glm-5.3-flashx-legal",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.3 FlashX Legal",
+    "context_length": 1048576,
+    "created": 1793626154,
+    "prices": {
+      "input_mtok": 0.37,
+      "output_mtok": 1.25,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal"
+  },
+  "openai/gpt-5.6-cyber": {
+    "id": "openai/gpt-5.6-cyber",
+    "model_id": "gpt-5.6-cyber",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Cyber",
+    "context_length": 400000,
+    "created": 1793287256,
+    "prices": {
+      "input_mtok": 12.5,
+      "output_mtok": 75.0,
+      "cache_read_mtok": 1.25,
+      "cache_write_mtok": 15.625,
+      "overrides": "[{\"completion\": \"0.0001125\", \"input_cache_read\": \"0.0000025\", \"input_cache_write\": \"0.00003125\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000025\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-cyber"
+  },
+  "anthropic/claude-mythos-5": {
+    "id": "anthropic/claude-mythos-5",
+    "model_id": "claude-mythos-5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Mythos 5",
+    "context_length": 1000000,
+    "created": 1793287254,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 1.0,
+      "cache_write_mtok": 12.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-mythos-5"
+  },
+  "anthropic/claude-mythos-5.1": {
+    "id": "anthropic/claude-mythos-5.1",
+    "model_id": "claude-mythos-5.1",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Mythos 5.1",
+    "context_length": 1000000,
+    "created": 1793287252,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 0.25,
+      "cache_write_mtok": 12.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
+  },
+  "openai/gpt-6.1-terra-pro": {
+    "id": "openai/gpt-6.1-terra-pro",
+    "model_id": "gpt-6.1-terra-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.1 Terra Pro",
+    "context_length": 1050000,
+    "created": 1793038556,
+    "prices": {
+      "input_mtok": 1.0,
+      "output_mtok": 5.0,
+      "cache_read_mtok": 0.05,
+      "cache_write_mtok": 1.25,
+      "overrides": "[{\"completion\": \"0.0000075\", \"input_cache_read\": \"0.0000001\", \"input_cache_write\": \"0.0000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro"
+  },
+  "openai/gpt-6.1-terra": {
+    "id": "openai/gpt-6.1-terra",
+    "model_id": "gpt-6.1-terra",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.1 Terra",
+    "context_length": 1050000,
+    "created": 1793038409,
+    "prices": {
+      "input_mtok": 1.0,
+      "output_mtok": 5.0,
+      "cache_read_mtok": 0.05,
+      "cache_write_mtok": 1.25,
+      "overrides": "[{\"completion\": \"0.0000075\", \"input_cache_read\": \"0.0000001\", \"input_cache_write\": \"0.0000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.1-terra"
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "id": "moonshotai/kimi-k3.1-pro",
+    "model_id": "kimi-k3.1-pro",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "context_length": 1048576,
+    "created": 1792778188,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 8.0,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+  },
+  "minimax/minimax-m3.1-flash": {
+    "id": "minimax/minimax-m3.1-flash",
+    "model_id": "minimax-m3.1-flash",
+    "entity": "MiniMax",
+    "name": "MiniMax: MiniMax M3.1 Flash",
+    "context_length": 1048576,
+    "created": 1792379569,
+    "prices": {
+      "input_mtok": 0.075,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.0075,
+      "overrides": "[{\"completion\": \"0.0000003\", \"input_cache_read\": \"0.0000000075\", \"prompt\": \"0.000000075\", \"utc_end\": 100, \"utc_start\": 1500}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000015\", \"prompt\": \"0.00000015\", \"utc_end\": 1500, \"utc_start\": 100}]"
+    },
+    "doc_url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_id": "deepseek-v4.1-flash-1017",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "context_length": 1048576,
+    "created": 1792225624,
+    "prices": {
+      "input_mtok": 0.045,
+      "output_mtok": 0.25,
+      "cache_read_mtok": 0.0025
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+  },
+  "meta/muse-spark-open": {
+    "id": "meta/muse-spark-open",
+    "model_id": "muse-spark-open",
+    "entity": "Meta",
+    "name": "Meta: Muse Spark Open",
+    "context_length": 1048576,
+    "created": 1792087069,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 4.25,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-spark-open"
+  },
+  "google/gemini-4-argon": {
+    "id": "google/gemini-4-argon",
+    "model_id": "gemini-4-argon",
+    "entity": "Google AI",
+    "name": "Google: Gemini 4 Argon",
+    "context_length": 1048576,
+    "created": 1791907477,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 20.0,
+      "cache_read_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-4-argon"
+  },
+  "meta/muse-wonder": {
+    "id": "meta/muse-wonder",
+    "model_id": "muse-wonder",
+    "entity": "Meta",
+    "name": "Meta: Muse Wonder",
+    "context_length": 1048576,
+    "created": 1791807945,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 20.0,
+      "cache_read_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-wonder"
+  },
+  "anthropic/claude-haiku-5.5": {
+    "id": "anthropic/claude-haiku-5.5",
+    "model_id": "claude-haiku-5.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Haiku 5.5",
+    "context_length": 1000000,
+    "created": 1791397883,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.5,
+      "cache_read_mtok": 0.01,
+      "cache_write_mtok": 0.125,
+      "overrides": "[{\"completion\": \"0.0000025\", \"input_cache_read\": \"0.00000005\", \"input_cache_write\": \"0.000000625\", \"input_cache_write_1h\": \"0.000001\", \"min_prompt_tokens\": 100000, \"prompt\": \"0.0000005\"}]"
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-haiku-5.5"
+  },
+  "google/gemini-nano-banana-2.1": {
+    "id": "google/gemini-nano-banana-2.1",
+    "model_id": "gemini-nano-banana-2.1",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana 2.1",
+    "context_length": 65536,
+    "created": 1791300825,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-nano-banana-2.1"
+  },
+  "mistralai/mistral-large-4-0": {
+    "id": "mistralai/mistral-large-4-0",
+    "model_id": "mistral-large-4-0",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Large 4",
+    "context_length": 1048576,
+    "created": 1791294122,
+    "prices": {
+      "input_mtok": 0.7,
+      "output_mtok": 2.1,
+      "cache_read_mtok": 0.07
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-large-4-0"
+  },
+  "openai/gpt-6.1-sol-pro": {
+    "id": "openai/gpt-6.1-sol-pro",
+    "model_id": "gpt-6.1-sol-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.1 Sol Pro",
+    "context_length": 1050000,
+    "created": 1790702886,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000002\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro"
+  },
+  "openai/gpt-6.1-sol": {
+    "id": "openai/gpt-6.1-sol",
+    "model_id": "gpt-6.1-sol",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6.1 Sol",
+    "context_length": 1050000,
+    "created": 1790702882,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000002\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6.1-sol"
+  },
+  "anthropic/claude-sonnet-5.5": {
+    "id": "anthropic/claude-sonnet-5.5",
+    "model_id": "claude-sonnet-5.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Sonnet 5.5",
+    "context_length": 1000000,
+    "created": 1790618686,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 2.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5"
+  },
+  "z-ai/glm-5.3-prime": {
+    "id": "z-ai/glm-5.3-prime",
+    "model_id": "glm-5.3-prime",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.3 Prime",
+    "context_length": 1000000,
+    "created": 1790199651,
+    "prices": {
+      "input_mtok": 1.68,
+      "output_mtok": 5.28,
+      "cache_read_mtok": 0.336
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.3-prime"
+  },
+  "qwen/qwen3.8-max-prime": {
+    "id": "qwen/qwen3.8-max-prime",
+    "model_id": "qwen3.8-max-prime",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 Max Prime",
+    "context_length": 1000000,
+    "created": 1790191228,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.5
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-max-prime"
+  },
+  "cohere/command-a-plus": {
+    "id": "cohere/command-a-plus",
+    "model_id": "command-a-plus",
+    "entity": "Cohere",
+    "name": "Cohere: Command A+",
+    "context_length": 192000,
+    "created": 1790102896,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.5,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/cohere/command-a-plus"
+  },
+  "openai/gpt-6-luna-pro": {
+    "id": "openai/gpt-6-luna-pro",
+    "model_id": "gpt-6-luna-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Luna Pro",
+    "context_length": 1050000,
+    "created": 1790100791,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.5,
+      "cache_read_mtok": 0.01,
+      "cache_write_mtok": 0.125,
+      "overrides": "[{\"completion\": \"0.00000075\", \"input_cache_read\": \"0.00000002\", \"input_cache_write\": \"0.00000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.0000002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-luna-pro"
+  },
+  "openai/gpt-6-luna": {
+    "id": "openai/gpt-6-luna",
+    "model_id": "gpt-6-luna",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Luna",
+    "context_length": 1050000,
+    "created": 1790100786,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.5,
+      "cache_read_mtok": 0.01,
+      "cache_write_mtok": 0.125,
+      "overrides": "[{\"completion\": \"0.00000075\", \"input_cache_read\": \"0.00000002\", \"input_cache_write\": \"0.00000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.0000002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-luna"
+  },
+  "openai/gpt-6-sol-pro": {
+    "id": "openai/gpt-6-sol-pro",
+    "model_id": "gpt-6-sol-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Sol Pro",
+    "context_length": 1050000,
+    "created": 1790100781,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000004\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-sol-pro"
+  },
+  "openai/gpt-6-sol": {
+    "id": "openai/gpt-6-sol",
+    "model_id": "gpt-6-sol",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Sol",
+    "context_length": 1050000,
+    "created": 1790100775,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000015\", \"input_cache_read\": \"0.0000004\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-sol"
+  },
+  "anthropic/claude-opus-5.5": {
+    "id": "anthropic/claude-opus-5.5",
+    "model_id": "claude-opus-5.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 5.5",
+    "context_length": 1000000,
+    "created": 1790094732,
+    "prices": {
+      "input_mtok": 4.0,
+      "output_mtok": 20.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 5.0
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+  },
+  "x-ai/grok-4.7": {
+    "id": "x-ai/grok-4.7",
+    "model_id": "grok-4.7",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.7",
+    "context_length": 500000,
+    "created": 1790007541,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0,
+      "cache_read_mtok": 0.5,
+      "overrides": "[{\"completion\": \"0.000012\", \"input_cache_read\": \"0.000001\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.7"
+  },
+  "qwen/qwen3.8-omni-flash": {
+    "id": "qwen/qwen3.8-omni-flash",
+    "model_id": "qwen3.8-omni-flash",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 Omni Flash",
+    "context_length": 1000000,
+    "created": 1789959954,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.47,
+      "cache_read_mtok": 0.016
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-omni-flash"
+  },
+  "z-ai/glm-5.3-flashx": {
+    "id": "z-ai/glm-5.3-flashx",
+    "model_id": "glm-5.3-flashx",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.3 FlashX",
+    "context_length": 1048576,
+    "created": 1789744020,
+    "prices": {
+      "input_mtok": 0.37,
+      "output_mtok": 1.25,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.3-flashx"
+  },
+  "deepseek/deepseek-v4.1-flash": {
+    "id": "deepseek/deepseek-v4.1-flash",
+    "model_id": "deepseek-v4.1-flash",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4.1 Flash",
+    "context_length": 1048576,
+    "created": 1789021285,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.24,
+      "cache_read_mtok": 0.018
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+  },
+  "openai/gpt-6-astra": {
+    "id": "openai/gpt-6-astra",
+    "model_id": "gpt-6-astra",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Astra",
+    "context_length": 1050000,
+    "created": 1788552838,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 1.0,
+      "cache_write_mtok": 12.5,
+      "overrides": "[{\"completion\": \"0.000075\", \"input_cache_read\": \"0.000002\", \"input_cache_write\": \"0.000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-astra"
+  },
+  "openai/gpt-6-astra-pro": {
+    "id": "openai/gpt-6-astra-pro",
+    "model_id": "gpt-6-astra-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-6 Astra Pro",
+    "context_length": 1050000,
+    "created": 1788552835,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 1.0,
+      "cache_write_mtok": 12.5,
+      "overrides": "[{\"completion\": \"0.000075\", \"input_cache_read\": \"0.000002\", \"input_cache_write\": \"0.000025\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-6-astra-pro"
+  },
+  "qwen/qwen3.8-max-0902": {
+    "id": "qwen/qwen3.8-max-0902",
+    "model_id": "qwen3.8-max-0902",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 Max (0902)",
+    "context_length": 1000000,
+    "created": 1788469704,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0,
+      "cache_read_mtok": 0.25,
+      "cache_write_mtok": 2.5
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-max-0902"
+  },
+  "meta/muse-spark-1.3": {
+    "id": "meta/muse-spark-1.3",
+    "model_id": "muse-spark-1.3",
+    "entity": "Meta",
+    "name": "Meta: Muse Spark 1.3",
+    "context_length": 1048576,
+    "created": 1788378359,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 4.25,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-spark-1.3"
+  },
+  "google/gemini-3.8-flash": {
+    "id": "google/gemini-3.8-flash",
+    "model_id": "gemini-3.8-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.8 Flash",
+    "context_length": 1048576,
+    "created": 1788362056,
+    "prices": {
+      "input_mtok": 0.825,
+      "output_mtok": 4.125,
+      "cache_read_mtok": 0.0825,
+      "cache_write_mtok": 0.041667
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.8-flash"
+  },
+  "anthropic/claude-fable-5.1": {
+    "id": "anthropic/claude-fable-5.1",
+    "model_id": "claude-fable-5.1",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Fable 5.1",
+    "context_length": 1000000,
+    "created": 1788285838,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 0.25,
+      "cache_write_mtok": 12.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-fable-5.1"
+  },
+  "qwen/qwen3.8-flash": {
+    "id": "qwen/qwen3.8-flash",
+    "model_id": "qwen3.8-flash",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 Flash",
+    "context_length": 1000000,
+    "created": 1787773060,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.47,
+      "cache_read_mtok": 0.016,
+      "cache_write_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-flash"
+  },
+  "z-ai/glm-5.3-flash": {
+    "id": "z-ai/glm-5.3-flash",
+    "model_id": "glm-5.3-flash",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "context_length": 1048576,
+    "created": 1787752741,
+    "prices": {
+      "input_mtok": 0.075,
+      "output_mtok": 0.25,
+      "cache_read_mtok": 0.015
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+  },
+  "deepseek/deepseek-v4-flash-vision-exp": {
+    "id": "deepseek/deepseek-v4-flash-vision-exp",
+    "model_id": "deepseek-v4-flash-vision-exp",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+    "context_length": 1048576,
+    "created": 1787311563,
+    "prices": {
+      "input_mtok": 0.2156,
+      "output_mtok": 0.6468,
+      "cache_read_mtok": 0.0069
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp"
+  },
+  "z-ai/glm-5.3": {
+    "id": "z-ai/glm-5.3",
+    "model_id": "glm-5.3",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "created": 1787086655,
+    "prices": {
+      "input_mtok": 0.45,
+      "output_mtok": 2.0,
+      "cache_read_mtok": 0.0
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.3"
+  },
+  "qwen/qwen3.8-27b": {
+    "id": "qwen/qwen3.8-27b",
+    "model_id": "qwen3.8-27b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 27B",
+    "context_length": 1024000,
+    "created": 1786722910,
+    "prices": {
+      "input_mtok": 0.06,
+      "output_mtok": 1.96,
+      "cache_read_mtok": 0.059
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-27b"
+  },
+  "google/gemini-3.7-flash": {
+    "id": "google/gemini-3.7-flash",
+    "model_id": "gemini-3.7-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.7 Flash",
+    "context_length": 1048576,
+    "created": 1786640581,
+    "prices": {
+      "input_mtok": 0.75,
+      "output_mtok": 3.75,
+      "cache_read_mtok": 0.075,
+      "cache_write_mtok": 0.041667
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.7-flash"
+  },
+  "qwen/qwen3.8-2.4t-a95b": {
+    "id": "qwen/qwen3.8-2.4t-a95b",
+    "model_id": "qwen3.8-2.4t-a95b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.8 2.4T A95B",
+    "context_length": 1000000,
+    "created": 1786551702,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0,
+      "cache_read_mtok": 0.25
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b"
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+    "id": "deepseek/deepseek-v4-pro-0813",
+    "model_id": "deepseek-v4-pro-0813",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "context_length": 1048576,
+    "created": 1786549364,
+    "prices": {
+      "input_mtok": 1.32,
+      "output_mtok": 3.96,
+      "cache_read_mtok": 0.044
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
+  },
+  "x-ai/grok-4.6": {
+    "id": "x-ai/grok-4.6",
+    "model_id": "grok-4.6",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.6",
+    "context_length": 500000,
+    "created": 1786548957,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0,
+      "cache_read_mtok": 0.5,
+      "overrides": "[{\"completion\": \"0.000012\", \"input_cache_read\": \"0.000001\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.6"
+  },
+  "meta/muse-glimmer-30b": {
+    "id": "meta/muse-glimmer-30b",
+    "model_id": "muse-glimmer-30b",
+    "entity": "Meta",
+    "name": "Meta: Muse Glimmer 30B",
+    "context_length": 131072,
+    "created": 1786302394,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.04
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-glimmer-30b"
+  },
+  "meta/muse-spark-1.2": {
+    "id": "meta/muse-spark-1.2",
+    "model_id": "muse-spark-1.2",
+    "entity": "Meta",
+    "name": "Meta: Muse Spark 1.2",
+    "context_length": 1048576,
+    "created": 1785959287,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 4.25,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-spark-1.2"
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+    "id": "deepseek/deepseek-v4-flash-0731",
+    "model_id": "deepseek-v4-flash-0731",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "context_length": 1048576,
+    "created": 1785478908,
+    "prices": {
+      "input_mtok": 0.06,
+      "output_mtok": 0.18,
+      "cache_read_mtok": 0.015
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731"
+  },
+  "qwen/qwen3.7-flash": {
+    "id": "qwen/qwen3.7-flash",
+    "model_id": "qwen3.7-flash",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.7 Flash",
+    "context_length": 1000000,
+    "created": 1785190561,
+    "prices": {
+      "input_mtok": 0.03,
+      "output_mtok": 0.13,
+      "cache_read_mtok": 0.006,
+      "cache_write_mtok": 0.038,
+      "overrides": "[{\"completion\": \"0.0000004\", \"input_cache_read\": \"0.00000002\", \"input_cache_write\": \"0.000000125\", \"min_prompt_tokens\": 32000, \"prompt\": \"0.0000001\"}, {\"completion\": \"0.0000008\", \"input_cache_read\": \"0.00000004\", \"input_cache_write\": \"0.00000025\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.0000002\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.7-flash"
+  },
+  "anthropic/claude-opus-5": {
+    "id": "anthropic/claude-opus-5",
+    "model_id": "claude-opus-5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 5",
+    "context_length": 1000000,
+    "created": 1784912544,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 25.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-5"
+  },
+  "google/gemini-3.6-flash": {
+    "id": "google/gemini-3.6-flash",
+    "model_id": "gemini-3.6-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.6 Flash",
+    "context_length": 1048576,
+    "created": 1784646733,
+    "prices": {
+      "input_mtok": 0.75,
+      "output_mtok": 3.75,
+      "cache_read_mtok": 0.075,
+      "cache_write_mtok": 0.041667
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.6-flash"
+  },
+  "google/gemini-3.5-flash-lite": {
+    "id": "google/gemini-3.5-flash-lite",
+    "model_id": "gemini-3.5-flash-lite",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.5 Flash Lite",
+    "context_length": 1048576,
+    "created": 1784646726,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 2.5,
+      "cache_read_mtok": 0.03,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.5-flash-lite"
+  },
+  "moonshotai/kimi-k3": {
+    "id": "moonshotai/kimi-k3",
+    "model_id": "kimi-k3",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K3",
+    "context_length": 1048576,
+    "created": 1784215858,
+    "prices": {
+      "input_mtok": 0.192,
+      "output_mtok": 15.9,
+      "cache_read_mtok": 0.182
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k3"
+  },
+  "meta/muse-spark-1.1": {
+    "id": "meta/muse-spark-1.1",
+    "model_id": "muse-spark-1.1",
+    "entity": "Meta",
+    "name": "Meta: Muse Spark 1.1",
+    "context_length": 1048576,
+    "created": 1784215741,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 4.25,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/meta/muse-spark-1.1"
+  },
+  "openai/gpt-5.6-luna-pro": {
+    "id": "openai/gpt-5.6-luna-pro",
+    "model_id": "gpt-5.6-luna-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Luna Pro",
+    "context_length": 1050000,
+    "created": 1783590867,
+    "prices": {
+      "input_mtok": 0.2,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.02,
+      "cache_write_mtok": 0.25,
+      "overrides": "[{\"completion\": \"0.0000018\", \"input_cache_read\": \"0.00000004\", \"input_cache_write\": \"0.0000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.0000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro"
+  },
+  "openai/gpt-5.6-luna": {
+    "id": "openai/gpt-5.6-luna",
+    "model_id": "gpt-5.6-luna",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Luna",
+    "context_length": 1050000,
+    "created": 1783590864,
+    "prices": {
+      "input_mtok": 0.2,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.02,
+      "cache_write_mtok": 0.25,
+      "overrides": "[{\"completion\": \"0.0000018\", \"input_cache_read\": \"0.00000004\", \"input_cache_write\": \"0.0000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.0000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-luna"
+  },
+  "openai/gpt-5.6-terra-pro": {
+    "id": "openai/gpt-5.6-terra-pro",
+    "model_id": "gpt-5.6-terra-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Terra Pro",
+    "context_length": 1050000,
+    "created": 1783590861,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000018\", \"input_cache_read\": \"0.0000004\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro"
+  },
+  "openai/gpt-5.6-terra": {
+    "id": "openai/gpt-5.6-terra",
+    "model_id": "gpt-5.6-terra",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Terra",
+    "context_length": 1050000,
+    "created": 1783590857,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 2.5,
+      "overrides": "[{\"completion\": \"0.000018\", \"input_cache_read\": \"0.0000004\", \"input_cache_write\": \"0.000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-terra"
+  },
+  "openai/gpt-5.6-sol-pro": {
+    "id": "openai/gpt-5.6-sol-pro",
+    "model_id": "gpt-5.6-sol-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Sol Pro",
+    "context_length": 1050000,
+    "created": 1783590854,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 30.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25,
+      "overrides": "[{\"completion\": \"0.000045\", \"input_cache_read\": \"0.000001\", \"input_cache_write\": \"0.0000125\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00001\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro"
+  },
+  "openai/gpt-5.6-sol": {
+    "id": "openai/gpt-5.6-sol",
+    "model_id": "gpt-5.6-sol",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.6 Sol",
+    "context_length": 1050000,
+    "created": 1783590850,
+    "prices": {
+      "input_mtok": 5.5,
+      "output_mtok": 33.0,
+      "cache_read_mtok": 0.55,
+      "cache_write_mtok": 6.875,
+      "overrides": "[{\"completion\": \"0.0000495\", \"input_cache_read\": \"0.0000011\", \"input_cache_write\": \"0.00001375\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000011\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.6-sol"
+  },
+  "x-ai/grok-4.5": {
+    "id": "x-ai/grok-4.5",
+    "model_id": "grok-4.5",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.5",
+    "context_length": 500000,
+    "created": 1783523154,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 6.0,
+      "cache_read_mtok": 0.3,
+      "overrides": "[{\"completion\": \"0.000012\", \"input_cache_read\": \"0.0000006\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.5"
+  },
+  "anthropic/claude-sonnet-5": {
+    "id": "anthropic/claude-sonnet-5",
+    "model_id": "claude-sonnet-5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Sonnet 5",
+    "context_length": 1000000,
+    "created": 1782843083,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 2.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-sonnet-5"
+  },
+  "google/gemini-3.1-flash-lite-image": {
+    "id": "google/gemini-3.1-flash-lite-image",
+    "model_id": "gemini-3.1-flash-lite-image",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+    "context_length": 65536,
+    "created": 1782837225,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 1.5
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image"
+  },
+  "google/gemini-3.1-flash-image": {
+    "id": "google/gemini-3.1-flash-image",
+    "model_id": "gemini-3.1-flash-image",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+    "context_length": 131072,
+    "created": 1781754065,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 3.0
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-image"
+  },
+  "google/gemini-3-pro-image": {
+    "id": "google/gemini-3-pro-image",
+    "model_id": "gemini-3-pro-image",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+    "context_length": 131072,
+    "created": 1781754054,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 0.375
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3-pro-image"
+  },
+  "z-ai/glm-5.2": {
+    "id": "z-ai/glm-5.2",
+    "model_id": "glm-5.2",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.2",
+    "context_length": 1048576,
+    "created": 1781631930,
+    "prices": {
+      "input_mtok": 0.62,
+      "output_mtok": 2.42,
+      "cache_read_mtok": 0.14
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.2"
+  },
+  "moonshotai/kimi-k2.7-code": {
+    "id": "moonshotai/kimi-k2.7-code",
+    "model_id": "kimi-k2.7-code",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K2.7 Code",
+    "context_length": 262144,
+    "created": 1781266361,
+    "prices": {
+      "input_mtok": 0.63,
+      "output_mtok": 3.5,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code"
+  },
+  "anthropic/claude-fable-5": {
+    "id": "anthropic/claude-fable-5",
+    "model_id": "claude-fable-5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Fable 5",
+    "context_length": 1000000,
+    "created": 1781007515,
+    "prices": {
+      "input_mtok": 10.0,
+      "output_mtok": 50.0,
+      "cache_read_mtok": 1.0,
+      "cache_write_mtok": 12.5
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-fable-5"
+  },
+  "qwen/qwen3.7-plus": {
+    "id": "qwen/qwen3.7-plus",
+    "model_id": "qwen3.7-plus",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.7 Plus",
+    "context_length": 1000000,
+    "created": 1780491783,
+    "prices": {
+      "input_mtok": 0.32,
+      "output_mtok": 1.28,
+      "cache_read_mtok": 0.064,
+      "cache_write_mtok": 0.4,
+      "overrides": "[{\"completion\": \"0.00000384\", \"input_cache_read\": \"0.000000192\", \"input_cache_write\": \"0.0000012\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.00000096\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.7-plus"
+  },
+  "minimax/minimax-m3": {
+    "id": "minimax/minimax-m3",
+    "model_id": "minimax-m3",
+    "entity": "MiniMax",
+    "name": "MiniMax: MiniMax M3",
+    "context_length": 1048576,
+    "created": 1780245374,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.06
+    },
+    "doc_url": "https://openrouter.ai/minimax/minimax-m3"
+  },
+  "anthropic/claude-opus-4.8": {
+    "id": "anthropic/claude-opus-4.8",
+    "model_id": "claude-opus-4.8",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 4.8",
+    "context_length": 1000000,
+    "created": 1779905091,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 25.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.8"
+  },
+  "qwen/qwen3.7-max": {
+    "id": "qwen/qwen3.7-max",
+    "model_id": "qwen3.7-max",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.7 Max",
+    "context_length": 1000000,
+    "created": 1779376861,
+    "prices": {
+      "input_mtok": 1.475,
+      "output_mtok": 4.425,
+      "cache_read_mtok": 0.295,
+      "cache_write_mtok": 1.84375
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.7-max"
+  },
+  "google/gemini-3.5-flash": {
+    "id": "google/gemini-3.5-flash",
+    "model_id": "gemini-3.5-flash",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.5 Flash",
+    "context_length": 1048576,
+    "created": 1779193800,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 9.0,
+      "cache_read_mtok": 0.15,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.5-flash"
+  },
+  "google/gemini-3.1-flash-lite": {
+    "id": "google/gemini-3.1-flash-lite",
+    "model_id": "gemini-3.1-flash-lite",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.1 Flash Lite",
+    "context_length": 1048576,
+    "created": 1778168828,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 1.5,
+      "cache_read_mtok": 0.025,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-lite"
+  },
+  "openai/gpt-chat-latest": {
+    "id": "openai/gpt-chat-latest",
+    "model_id": "gpt-chat-latest",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT Chat Latest",
+    "context_length": 400000,
+    "created": 1778000212,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 30.0,
+      "cache_read_mtok": 0.5
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-chat-latest"
+  },
+  "x-ai/grok-4.3": {
+    "id": "x-ai/grok-4.3",
+    "model_id": "grok-4.3",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.3",
+    "context_length": 1000000,
+    "created": 1777591821,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 2.5,
+      "cache_read_mtok": 0.2,
+      "overrides": "[{\"completion\": \"0.000005\", \"input_cache_read\": \"0.0000004\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.0000025\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.3"
+  },
+  "mistralai/mistral-medium-3-5": {
+    "id": "mistralai/mistral-medium-3-5",
+    "model_id": "mistral-medium-3-5",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Medium 3.5",
+    "context_length": 262144,
+    "created": 1777570439,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-medium-3-5"
+  },
+  "qwen/qwen3.5-plus-20260420": {
+    "id": "qwen/qwen3.5-plus-20260420",
+    "model_id": "qwen3.5-plus-20260420",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+    "context_length": 1000000,
+    "created": 1777261368,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.8,
+      "cache_read_mtok": 0.03,
+      "cache_write_mtok": 0.375,
+      "overrides": "[{\"completion\": \"0.00000225\", \"input_cache_read\": \"0.0000000375\", \"input_cache_write\": \"0.00000046875\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.000000375\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-plus-20260420"
+  },
+  "qwen/qwen3.6-flash": {
+    "id": "qwen/qwen3.6-flash",
+    "model_id": "qwen3.6-flash",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.6 Flash",
+    "context_length": 1000000,
+    "created": 1777261362,
+    "prices": {
+      "input_mtok": 0.1875,
+      "output_mtok": 1.125,
+      "cache_read_mtok": 0.01875,
+      "cache_write_mtok": 0.234375,
+      "overrides": "[{\"completion\": \"0.000003\", \"input_cache_read\": \"0.000000075\", \"input_cache_write\": \"0.0000009375\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.00000075\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.6-flash"
+  },
+  "qwen/qwen3.6-35b-a3b": {
+    "id": "qwen/qwen3.6-35b-a3b",
+    "model_id": "qwen3.6-35b-a3b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.6 35B A3B",
+    "context_length": 262144,
+    "created": 1777260255,
+    "prices": {
+      "input_mtok": 0.12,
+      "output_mtok": 0.9,
+      "cache_read_mtok": 0.108
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b"
+  },
+  "qwen/qwen3.6-27b": {
+    "id": "qwen/qwen3.6-27b",
+    "model_id": "qwen3.6-27b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.6 27B",
+    "context_length": 262144,
+    "created": 1777255064,
+    "prices": {
+      "input_mtok": 0.45,
+      "output_mtok": 3.2,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.6-27b"
+  },
+  "openai/gpt-5.5-pro": {
+    "id": "openai/gpt-5.5-pro",
+    "model_id": "gpt-5.5-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.5 Pro",
+    "context_length": 1050000,
+    "created": 1777051896,
+    "prices": {
+      "input_mtok": 30.0,
+      "output_mtok": 180.0,
+      "overrides": "[{\"completion\": \"0.00027\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00006\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.5-pro"
+  },
+  "openai/gpt-5.5": {
+    "id": "openai/gpt-5.5",
+    "model_id": "gpt-5.5",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.5",
+    "context_length": 1050000,
+    "created": 1777051893,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 30.0,
+      "cache_read_mtok": 0.5,
+      "overrides": "[{\"completion\": \"0.000045\", \"input_cache_read\": \"0.000001\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00001\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.5"
+  },
+  "deepseek/deepseek-v4-pro": {
+    "id": "deepseek/deepseek-v4-pro",
+    "model_id": "deepseek-v4-pro",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "context_length": 1048576,
+    "created": 1777000679,
+    "prices": {
+      "input_mtok": 0.89,
+      "output_mtok": 1.5069,
+      "cache_read_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
+  },
+  "deepseek/deepseek-v4-flash": {
+    "id": "deepseek/deepseek-v4-flash",
+    "model_id": "deepseek-v4-flash",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V4 Flash 0423",
+    "context_length": 1048576,
+    "created": 1777000666,
+    "prices": {
+      "input_mtok": 0.09,
+      "output_mtok": 0.18,
+      "cache_read_mtok": 0.018
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+  },
+  "openai/gpt-5.4-image-2": {
+    "id": "openai/gpt-5.4-image-2",
+    "model_id": "gpt-5.4-image-2",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.4 Image 2",
+    "context_length": 272000,
+    "created": 1776797528,
+    "prices": {
+      "input_mtok": 8.0,
+      "output_mtok": 15.0,
+      "cache_read_mtok": 2.0
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.4-image-2"
+  },
+  "moonshotai/kimi-k2.6": {
+    "id": "moonshotai/kimi-k2.6",
+    "model_id": "kimi-k2.6",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K2.6",
+    "context_length": 262144,
+    "created": 1776699402,
+    "prices": {
+      "input_mtok": 0.65,
+      "output_mtok": 3.41,
+      "cache_read_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k2.6"
+  },
+  "anthropic/claude-opus-4.7": {
+    "id": "anthropic/claude-opus-4.7",
+    "model_id": "claude-opus-4.7",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 4.7",
+    "context_length": 1000000,
+    "created": 1776351100,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 25.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.7"
+  },
+  "z-ai/glm-5.1": {
+    "id": "z-ai/glm-5.1",
+    "model_id": "glm-5.1",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5.1",
+    "context_length": 204800,
+    "created": 1775578025,
+    "prices": {
+      "input_mtok": 0.966,
+      "output_mtok": 3.036,
+      "cache_read_mtok": 0.1794
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5.1"
+  },
+  "google/gemma-4-26b-a4b-it": {
+    "id": "google/gemma-4-26b-a4b-it",
+    "model_id": "gemma-4-26b-a4b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 4 26B A4B ",
+    "context_length": 262144,
+    "created": 1775227989,
+    "prices": {
+      "input_mtok": 0.075,
+      "output_mtok": 0.225,
+      "cache_read_mtok": 0.0375
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+  },
+  "google/gemma-4-31b-it": {
+    "id": "google/gemma-4-31b-it",
+    "model_id": "gemma-4-31b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 4 31B",
+    "context_length": 262144,
+    "created": 1775148486,
+    "prices": {
+      "input_mtok": 0.069,
+      "output_mtok": 0.115,
+      "cache_read_mtok": 0.034
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
+  },
+  "qwen/qwen3.6-plus": {
+    "id": "qwen/qwen3.6-plus",
+    "model_id": "qwen3.6-plus",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.6 Plus",
+    "context_length": 1000000,
+    "created": 1775133557,
+    "prices": {
+      "input_mtok": 0.325,
+      "output_mtok": 1.95,
+      "cache_read_mtok": 0.0325,
+      "cache_write_mtok": 0.40625,
+      "overrides": "[{\"completion\": \"0.0000039\", \"input_cache_read\": \"0.00000013\", \"input_cache_write\": \"0.000001625\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.0000013\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.6-plus"
+  },
+  "z-ai/glm-5v-turbo": {
+    "id": "z-ai/glm-5v-turbo",
+    "model_id": "glm-5v-turbo",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5V Turbo",
+    "context_length": 202752,
+    "created": 1775061458,
+    "prices": {
+      "input_mtok": 1.2,
+      "output_mtok": 4.0,
+      "cache_read_mtok": 0.24
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5v-turbo"
+  },
+  "x-ai/grok-4.20-multi-agent": {
+    "id": "x-ai/grok-4.20-multi-agent",
+    "model_id": "grok-4.20-multi-agent",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.20 Multi-Agent",
+    "context_length": 2000000,
+    "created": 1774979158,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 2.5,
+      "cache_read_mtok": 0.2,
+      "overrides": "[{\"completion\": \"0.000005\", \"input_cache_read\": \"0.0000004\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.0000025\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.20-multi-agent"
+  },
+  "x-ai/grok-4.20": {
+    "id": "x-ai/grok-4.20",
+    "model_id": "grok-4.20",
+    "entity": "xAI",
+    "name": "SpaceXSI: Grok 4.20",
+    "context_length": 2000000,
+    "created": 1774979019,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 2.5,
+      "cache_read_mtok": 0.2,
+      "overrides": "[{\"completion\": \"0.000005\", \"input_cache_read\": \"0.0000004\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.0000025\"}]"
+    },
+    "doc_url": "https://openrouter.ai/x-ai/grok-4.20"
+  },
+  "google/lyria-3-pro-preview": {
+    "id": "google/lyria-3-pro-preview",
+    "model_id": "lyria-3-pro-preview",
+    "entity": "Google AI",
+    "name": "Google: Lyria 3 Pro Preview",
+    "context_length": 1048576,
+    "created": 1774907286,
+    "prices": {
+      "input_mtok": 0.0,
+      "output_mtok": 0.0
+    },
+    "doc_url": "https://openrouter.ai/google/lyria-3-pro-preview"
+  },
+  "google/lyria-3-clip-preview": {
+    "id": "google/lyria-3-clip-preview",
+    "model_id": "lyria-3-clip-preview",
+    "entity": "Google AI",
+    "name": "Google: Lyria 3 Clip Preview",
+    "context_length": 1048576,
+    "created": 1774907255,
+    "prices": {
+      "input_mtok": 0.0,
+      "output_mtok": 0.0
+    },
+    "doc_url": "https://openrouter.ai/google/lyria-3-clip-preview"
+  },
+  "minimax/minimax-m2.7": {
+    "id": "minimax/minimax-m2.7",
+    "model_id": "minimax-m2.7",
+    "entity": "MiniMax",
+    "name": "MiniMax: MiniMax M2.7",
+    "context_length": 196608,
+    "created": 1773836697,
+    "prices": {
+      "input_mtok": 0.6,
+      "output_mtok": 1.8
+    },
+    "doc_url": "https://openrouter.ai/minimax/minimax-m2.7"
+  },
+  "openai/gpt-5.4-nano": {
+    "id": "openai/gpt-5.4-nano",
+    "model_id": "gpt-5.4-nano",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.4 Nano",
+    "context_length": 400000,
+    "created": 1773748187,
+    "prices": {
+      "input_mtok": 0.2,
+      "output_mtok": 1.25,
+      "cache_read_mtok": 0.02
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.4-nano"
+  },
+  "openai/gpt-5.4-mini": {
+    "id": "openai/gpt-5.4-mini",
+    "model_id": "gpt-5.4-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.4 Mini",
+    "context_length": 400000,
+    "created": 1773748178,
+    "prices": {
+      "input_mtok": 0.75,
+      "output_mtok": 4.5,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.4-mini"
+  },
+  "mistralai/mistral-small-2603": {
+    "id": "mistralai/mistral-small-2603",
+    "model_id": "mistral-small-2603",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Small 4",
+    "context_length": 262144,
+    "created": 1773695685,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6,
+      "cache_read_mtok": 0.015
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-small-2603"
+  },
+  "qwen/qwen3.5-9b": {
+    "id": "qwen/qwen3.5-9b",
+    "model_id": "qwen3.5-9b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5-9B",
+    "context_length": 262144,
+    "created": 1773152396,
+    "prices": {
+      "input_mtok": 0.085,
+      "output_mtok": 0.125,
+      "cache_read_mtok": 0.0765
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-9b"
+  },
+  "openai/gpt-5.4-pro": {
+    "id": "openai/gpt-5.4-pro",
+    "model_id": "gpt-5.4-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.4 Pro",
+    "context_length": 1050000,
+    "created": 1772734366,
+    "prices": {
+      "input_mtok": 30.0,
+      "output_mtok": 180.0,
+      "overrides": "[{\"completion\": \"0.00027\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.00006\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.4-pro"
+  },
+  "openai/gpt-5.4": {
+    "id": "openai/gpt-5.4",
+    "model_id": "gpt-5.4",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.4",
+    "context_length": 1050000,
+    "created": 1772734352,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 15.0,
+      "cache_read_mtok": 0.25,
+      "overrides": "[{\"completion\": \"0.0000225\", \"input_cache_read\": \"0.0000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000005\"}]"
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.4"
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "id": "google/gemini-3.1-flash-lite-preview",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.1 Flash Lite Preview",
+    "context_length": 1048576,
+    "created": 1772512673,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 1.5,
+      "cache_read_mtok": 0.025,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview"
+  },
+  "google/gemini-3.1-flash-image-preview": {
+    "id": "google/gemini-3.1-flash-image-preview",
+    "model_id": "gemini-3.1-flash-image-preview",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+    "context_length": 65536,
+    "created": 1772119558,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 3.0
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview"
+  },
+  "qwen/qwen3.5-35b-a3b": {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "model_id": "qwen3.5-35b-a3b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5-35B-A3B",
+    "context_length": 262144,
+    "created": 1772053822,
+    "prices": {
+      "input_mtok": 0.14,
+      "output_mtok": 1.0,
+      "cache_read_mtok": 0.05
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b"
+  },
+  "qwen/qwen3.5-27b": {
+    "id": "qwen/qwen3.5-27b",
+    "model_id": "qwen3.5-27b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5-27B",
+    "context_length": 262144,
+    "created": 1772053810,
+    "prices": {
+      "input_mtok": 0.26,
+      "output_mtok": 2.6
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-27b"
+  },
+  "qwen/qwen3.5-122b-a10b": {
+    "id": "qwen/qwen3.5-122b-a10b",
+    "model_id": "qwen3.5-122b-a10b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5-122B-A10B",
+    "context_length": 262144,
+    "created": 1772053789,
+    "prices": {
+      "input_mtok": 0.26,
+      "output_mtok": 2.08
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-122b-a10b"
+  },
+  "qwen/qwen3.5-flash-02-23": {
+    "id": "qwen/qwen3.5-flash-02-23",
+    "model_id": "qwen3.5-flash-02-23",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5-Flash",
+    "context_length": 1000000,
+    "created": 1772053776,
+    "prices": {
+      "input_mtok": 0.065,
+      "output_mtok": 0.26
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-flash-02-23"
+  },
+  "google/gemini-3.1-pro-preview-customtools": {
+    "id": "google/gemini-3.1-pro-preview-customtools",
+    "model_id": "gemini-3.1-pro-preview-customtools",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.1 Pro Preview Custom Tools",
+    "context_length": 1048576,
+    "created": 1772045923,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 0.375,
+      "overrides": "[{\"audio\": \"0.000004\", \"completion\": \"0.000018\", \"input_audio_cache\": \"0.0000004\", \"input_cache_read\": \"0.0000004\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-pro-preview-customtools"
+  },
+  "openai/gpt-5.3-codex": {
+    "id": "openai/gpt-5.3-codex",
+    "model_id": "gpt-5.3-codex",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.3-Codex",
+    "context_length": 400000,
+    "created": 1771959164,
+    "prices": {
+      "input_mtok": 1.75,
+      "output_mtok": 14.0,
+      "cache_read_mtok": 0.175
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.3-codex"
+  },
+  "google/gemini-3.1-pro-preview": {
+    "id": "google/gemini-3.1-pro-preview",
+    "model_id": "gemini-3.1-pro-preview",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3.1 Pro Preview",
+    "context_length": 1048576,
+    "created": 1771509627,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 0.375,
+      "overrides": "[{\"audio\": \"0.000004\", \"completion\": \"0.000018\", \"input_audio_cache\": \"0.0000004\", \"input_cache_read\": \"0.0000004\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.000004\"}]"
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3.1-pro-preview"
+  },
+  "anthropic/claude-sonnet-4.6": {
+    "id": "anthropic/claude-sonnet-4.6",
+    "model_id": "claude-sonnet-4.6",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Sonnet 4.6",
+    "context_length": 1000000,
+    "created": 1771342990,
+    "prices": {
+      "input_mtok": 3.0,
+      "output_mtok": 15.0,
+      "cache_read_mtok": 0.3,
+      "cache_write_mtok": 3.75
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6"
+  },
+  "qwen/qwen3.5-plus-02-15": {
+    "id": "qwen/qwen3.5-plus-02-15",
+    "model_id": "qwen3.5-plus-02-15",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5 Plus 2026-02-15",
+    "context_length": 1000000,
+    "created": 1771229416,
+    "prices": {
+      "input_mtok": 0.26,
+      "output_mtok": 1.56,
+      "overrides": "[{\"completion\": \"0.00000195\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.000000325\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15"
+  },
+  "qwen/qwen3.5-397b-a17b": {
+    "id": "qwen/qwen3.5-397b-a17b",
+    "model_id": "qwen3.5-397b-a17b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "context_length": 262144,
+    "created": 1771223018,
+    "prices": {
+      "input_mtok": 0.45,
+      "output_mtok": 3.0,
+      "cache_read_mtok": 0.22
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b"
+  },
+  "minimax/minimax-m2.5": {
+    "id": "minimax/minimax-m2.5",
+    "model_id": "minimax-m2.5",
+    "entity": "MiniMax",
+    "name": "MiniMax: MiniMax M2.5",
+    "context_length": 65536,
+    "created": 1770908502,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.2,
+      "cache_read_mtok": 0.06
+    },
+    "doc_url": "https://openrouter.ai/minimax/minimax-m2.5"
+  },
+  "z-ai/glm-5": {
+    "id": "z-ai/glm-5",
+    "model_id": "glm-5",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 5",
+    "context_length": 204800,
+    "created": 1770829182,
+    "prices": {
+      "input_mtok": 0.6,
+      "output_mtok": 1.92,
+      "cache_read_mtok": 0.12
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-5"
+  },
+  "anthropic/claude-opus-4.6": {
+    "id": "anthropic/claude-opus-4.6",
+    "model_id": "claude-opus-4.6",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 4.6",
+    "context_length": 1000000,
+    "created": 1770219050,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 25.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.6"
+  },
+  "qwen/qwen3-coder-next": {
+    "id": "qwen/qwen3-coder-next",
+    "model_id": "qwen3-coder-next",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 Coder Next",
+    "context_length": 262144,
+    "created": 1770164101,
+    "prices": {
+      "input_mtok": 0.12,
+      "output_mtok": 0.8,
+      "cache_read_mtok": 0.07
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-coder-next"
+  },
+  "moonshotai/kimi-k2.5": {
+    "id": "moonshotai/kimi-k2.5",
+    "model_id": "kimi-k2.5",
+    "entity": "Moonshot / Kimi",
+    "name": "MoonshotAI: Kimi K2.5",
+    "context_length": 262144,
+    "created": 1769487076,
+    "prices": {
+      "input_mtok": 0.6,
+      "output_mtok": 3.0,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+  },
+  "openai/gpt-audio": {
+    "id": "openai/gpt-audio",
+    "model_id": "gpt-audio",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT Audio",
+    "context_length": 128000,
+    "created": 1768862569,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-audio"
+  },
+  "openai/gpt-audio-mini": {
+    "id": "openai/gpt-audio-mini",
+    "model_id": "gpt-audio-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT Audio Mini",
+    "context_length": 128000,
+    "created": 1768859419,
+    "prices": {
+      "input_mtok": 0.6,
+      "output_mtok": 2.4
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-audio-mini"
+  },
+  "z-ai/glm-4.7-flash": {
+    "id": "z-ai/glm-4.7-flash",
+    "model_id": "glm-4.7-flash",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 4.7 Flash",
+    "context_length": 131072,
+    "created": 1768833913,
+    "prices": {
+      "input_mtok": 0.0605,
+      "output_mtok": 0.4
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-4.7-flash"
+  },
+  "openai/gpt-5.2-codex": {
+    "id": "openai/gpt-5.2-codex",
+    "model_id": "gpt-5.2-codex",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.2-Codex",
+    "context_length": 400000,
+    "created": 1768409315,
+    "prices": {
+      "input_mtok": 1.75,
+      "output_mtok": 14.0,
+      "cache_read_mtok": 0.175
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.2-codex"
+  },
+  "z-ai/glm-4.7": {
+    "id": "z-ai/glm-4.7",
+    "model_id": "glm-4.7",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 4.7",
+    "context_length": 202752,
+    "created": 1766378014,
+    "prices": {
+      "input_mtok": 0.4,
+      "output_mtok": 1.75,
+      "cache_read_mtok": 0.08
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-4.7"
+  },
+  "google/gemini-3-flash-preview": {
+    "id": "google/gemini-3-flash-preview",
+    "model_id": "gemini-3-flash-preview",
+    "entity": "Google AI",
+    "name": "Google: Gemini 3 Flash Preview",
+    "context_length": 1048576,
+    "created": 1765987078,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 3.0,
+      "cache_read_mtok": 0.05,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3-flash-preview"
+  },
+  "openai/gpt-5.2-chat": {
+    "id": "openai/gpt-5.2-chat",
+    "model_id": "gpt-5.2-chat",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.2 Chat",
+    "context_length": 128000,
+    "created": 1765389783,
+    "prices": {
+      "input_mtok": 1.75,
+      "output_mtok": 14.0,
+      "cache_read_mtok": 0.175
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.2-chat"
+  },
+  "openai/gpt-5.2-pro": {
+    "id": "openai/gpt-5.2-pro",
+    "model_id": "gpt-5.2-pro",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.2 Pro",
+    "context_length": 400000,
+    "created": 1765389780,
+    "prices": {
+      "input_mtok": 21.0,
+      "output_mtok": 168.0
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.2-pro"
+  },
+  "openai/gpt-5.2": {
+    "id": "openai/gpt-5.2",
+    "model_id": "gpt-5.2",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.2",
+    "context_length": 400000,
+    "created": 1765389775,
+    "prices": {
+      "input_mtok": 1.75,
+      "output_mtok": 14.0,
+      "cache_read_mtok": 0.175
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.2"
+  },
+  "z-ai/glm-4.6v": {
+    "id": "z-ai/glm-4.6v",
+    "model_id": "glm-4.6v",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 4.6V",
+    "context_length": 131072,
+    "created": 1765207462,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 0.9,
+      "cache_read_mtok": 0.05
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-4.6v"
+  },
+  "openai/gpt-5.1-codex-max": {
+    "id": "openai/gpt-5.1-codex-max",
+    "model_id": "gpt-5.1-codex-max",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.1-Codex-Max",
+    "context_length": 400000,
+    "created": 1764878934,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.125
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.1-codex-max"
+  },
+  "mistralai/ministral-14b-2512": {
+    "id": "mistralai/ministral-14b-2512",
+    "model_id": "ministral-14b-2512",
+    "entity": "Mistral AI",
+    "name": "Mistral: Ministral 3 14B 2512",
+    "context_length": 262144,
+    "created": 1764681735,
+    "prices": {
+      "input_mtok": 0.2,
+      "output_mtok": 0.2,
+      "cache_read_mtok": 0.02
+    },
+    "doc_url": "https://openrouter.ai/mistralai/ministral-14b-2512"
+  },
+  "mistralai/ministral-8b-2512": {
+    "id": "mistralai/ministral-8b-2512",
+    "model_id": "ministral-8b-2512",
+    "entity": "Mistral AI",
+    "name": "Mistral: Ministral 3 8B 2512",
+    "context_length": 262144,
+    "created": 1764681654,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.15,
+      "cache_read_mtok": 0.015
+    },
+    "doc_url": "https://openrouter.ai/mistralai/ministral-8b-2512"
+  },
+  "mistralai/ministral-3b-2512": {
+    "id": "mistralai/ministral-3b-2512",
+    "model_id": "ministral-3b-2512",
+    "entity": "Mistral AI",
+    "name": "Mistral: Ministral 3 3B 2512",
+    "context_length": 131072,
+    "created": 1764681560,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.1,
+      "cache_read_mtok": 0.01
+    },
+    "doc_url": "https://openrouter.ai/mistralai/ministral-3b-2512"
+  },
+  "mistralai/mistral-large-2512": {
+    "id": "mistralai/mistral-large-2512",
+    "model_id": "mistral-large-2512",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Large 3 2512",
+    "context_length": 262144,
+    "created": 1764624472,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 1.5,
+      "cache_read_mtok": 0.05
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-large-2512"
+  },
+  "deepseek/deepseek-v3.2": {
+    "id": "deepseek/deepseek-v3.2",
+    "model_id": "deepseek-v3.2",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3.2",
+    "context_length": 163840,
+    "created": 1764594642,
+    "prices": {
+      "input_mtok": 0.26,
+      "output_mtok": 0.38,
+      "cache_read_mtok": 0.13
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v3.2"
+  },
+  "anthropic/claude-opus-4.5": {
+    "id": "anthropic/claude-opus-4.5",
+    "model_id": "claude-opus-4.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 4.5",
+    "context_length": 200000,
+    "created": 1764010580,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 25.0,
+      "cache_read_mtok": 0.5,
+      "cache_write_mtok": 6.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.5"
+  },
+  "google/gemini-3-pro-image-preview": {
+    "id": "google/gemini-3-pro-image-preview",
+    "model_id": "gemini-3-pro-image-preview",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+    "context_length": 65536,
+    "created": 1763653797,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 12.0,
+      "cache_read_mtok": 0.2,
+      "cache_write_mtok": 0.375
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-3-pro-image-preview"
+  },
+  "openai/gpt-5.1": {
+    "id": "openai/gpt-5.1",
+    "model_id": "gpt-5.1",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.1",
+    "context_length": 400000,
+    "created": 1763060305,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.125
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.1"
+  },
+  "openai/gpt-5.1-codex": {
+    "id": "openai/gpt-5.1-codex",
+    "model_id": "gpt-5.1-codex",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.1-Codex",
+    "context_length": 400000,
+    "created": 1763060298,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.13
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.1-codex"
+  },
+  "openai/gpt-5.1-codex-mini": {
+    "id": "openai/gpt-5.1-codex-mini",
+    "model_id": "gpt-5.1-codex-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5.1-Codex-Mini",
+    "context_length": 400000,
+    "created": 1763057820,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 2.0,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5.1-codex-mini"
+  },
+  "mistralai/voxtral-small-24b-2507": {
+    "id": "mistralai/voxtral-small-24b-2507",
+    "model_id": "voxtral-small-24b-2507",
+    "entity": "Mistral AI",
+    "name": "Mistral: Voxtral Small 24B 2507",
+    "context_length": 32768,
+    "created": 1761835144,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.01
+    },
+    "doc_url": "https://openrouter.ai/mistralai/voxtral-small-24b-2507"
+  },
+  "openai/gpt-oss-safeguard-20b": {
+    "id": "openai/gpt-oss-safeguard-20b",
+    "model_id": "gpt-oss-safeguard-20b",
+    "entity": "OpenAI",
+    "name": "OpenAI: gpt-oss-safeguard-20b",
+    "context_length": 131072,
+    "created": 1761752836,
+    "prices": {
+      "input_mtok": 0.17,
+      "output_mtok": 0.36,
+      "cache_read_mtok": 0.09
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b"
+  },
+  "anthropic/claude-haiku-4.5": {
+    "id": "anthropic/claude-haiku-4.5",
+    "model_id": "claude-haiku-4.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Haiku 4.5",
+    "context_length": 200000,
+    "created": 1760547638,
+    "prices": {
+      "input_mtok": 1.0,
+      "output_mtok": 5.0,
+      "cache_read_mtok": 0.1,
+      "cache_write_mtok": 1.25
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-haiku-4.5"
+  },
+  "qwen/qwen3-vl-8b-instruct": {
+    "id": "qwen/qwen3-vl-8b-instruct",
+    "model_id": "qwen3-vl-8b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 VL 8B Instruct",
+    "context_length": 262144,
+    "created": 1760463308,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 0.75,
+      "cache_read_mtok": 0.12
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-vl-8b-instruct"
+  },
+  "google/gemini-2.5-flash-image": {
+    "id": "google/gemini-2.5-flash-image",
+    "model_id": "gemini-2.5-flash-image",
+    "entity": "Google AI",
+    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
+    "context_length": 32768,
+    "created": 1759870431,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 2.5,
+      "cache_read_mtok": 0.03,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-2.5-flash-image"
+  },
+  "qwen/qwen3-vl-30b-a3b-instruct": {
+    "id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "model_id": "qwen3-vl-30b-a3b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+    "context_length": 262144,
+    "created": 1759794476,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct"
+  },
+  "z-ai/glm-4.6": {
+    "id": "z-ai/glm-4.6",
+    "model_id": "glm-4.6",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 4.6",
+    "context_length": 202752,
+    "created": 1759235576,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 2.0,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-4.6"
+  },
+  "anthropic/claude-sonnet-4.5": {
+    "id": "anthropic/claude-sonnet-4.5",
+    "model_id": "claude-sonnet-4.5",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Sonnet 4.5",
+    "context_length": 1000000,
+    "created": 1759161676,
+    "prices": {
+      "input_mtok": 3.0,
+      "output_mtok": 15.0,
+      "cache_read_mtok": 0.3,
+      "cache_write_mtok": 3.75
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-sonnet-4.5"
+  },
+  "deepseek/deepseek-v3.2-exp": {
+    "id": "deepseek/deepseek-v3.2-exp",
+    "model_id": "deepseek-v3.2-exp",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3.2 Exp",
+    "context_length": 163840,
+    "created": 1759150481,
+    "prices": {
+      "input_mtok": 0.27,
+      "output_mtok": 0.41
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v3.2-exp"
+  },
+  "qwen/qwen3-vl-235b-a22b-instruct": {
+    "id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "model_id": "qwen3-vl-235b-a22b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "context_length": 262144,
+    "created": 1758668687,
+    "prices": {
+      "input_mtok": 0.21,
+      "output_mtok": 1.9,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct"
+  },
+  "deepseek/deepseek-v3.1-terminus": {
+    "id": "deepseek/deepseek-v3.1-terminus",
+    "model_id": "deepseek-v3.1-terminus",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3.1 Terminus",
+    "context_length": 163840,
+    "created": 1758548275,
+    "prices": {
+      "input_mtok": 0.27,
+      "output_mtok": 1.0
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-v3.1-terminus"
+  },
+  "qwen/qwen3-coder-flash": {
+    "id": "qwen/qwen3-coder-flash",
+    "model_id": "qwen3-coder-flash",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 Coder Flash",
+    "context_length": 1000000,
+    "created": 1758115536,
+    "prices": {
+      "input_mtok": 0.195,
+      "output_mtok": 0.975,
+      "cache_read_mtok": 0.039,
+      "cache_write_mtok": 0.24375,
+      "overrides": "[{\"completion\": \"0.000001625\", \"input_cache_read\": \"0.000000065\", \"input_cache_write\": \"0.00000040625\", \"min_prompt_tokens\": 32000, \"prompt\": \"0.000000325\"}, {\"completion\": \"0.0000026\", \"input_cache_read\": \"0.000000104\", \"input_cache_write\": \"0.00000065\", \"min_prompt_tokens\": 128000, \"prompt\": \"0.00000052\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-coder-flash"
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "id": "qwen/qwen3-next-80b-a3b-instruct",
+    "model_id": "qwen3-next-80b-a3b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+    "context_length": 262144,
+    "created": 1757612213,
+    "prices": {
+      "input_mtok": 0.09,
+      "output_mtok": 1.1
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct"
+  },
+  "deepseek/deepseek-chat-v3.1": {
+    "id": "deepseek/deepseek-chat-v3.1",
+    "model_id": "deepseek-chat-v3.1",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3.1",
+    "context_length": 163840,
+    "created": 1755779628,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 0.95,
+      "cache_read_mtok": 0.13
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-chat-v3.1"
+  },
+  "openai/gpt-5": {
+    "id": "openai/gpt-5",
+    "model_id": "gpt-5",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5",
+    "context_length": 400000,
+    "created": 1754587413,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.125
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5"
+  },
+  "openai/gpt-5-mini": {
+    "id": "openai/gpt-5-mini",
+    "model_id": "gpt-5-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5 Mini",
+    "context_length": 400000,
+    "created": 1754587407,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 2.0,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5-mini"
+  },
+  "openai/gpt-5-nano": {
+    "id": "openai/gpt-5-nano",
+    "model_id": "gpt-5-nano",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-5 Nano",
+    "context_length": 400000,
+    "created": 1754587402,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.4,
+      "cache_read_mtok": 0.01
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-5-nano"
+  },
+  "openai/gpt-oss-120b": {
+    "id": "openai/gpt-oss-120b",
+    "model_id": "gpt-oss-120b",
+    "entity": "OpenAI",
+    "name": "OpenAI: gpt-oss-120b",
+    "context_length": 131072,
+    "created": 1754414231,
+    "prices": {
+      "input_mtok": 0.09,
+      "output_mtok": 0.36
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-oss-120b"
+  },
+  "openai/gpt-oss-20b": {
+    "id": "openai/gpt-oss-20b",
+    "model_id": "gpt-oss-20b",
+    "entity": "OpenAI",
+    "name": "OpenAI: gpt-oss-20b",
+    "context_length": 131072,
+    "created": 1754414229,
+    "prices": {
+      "input_mtok": 0.03,
+      "output_mtok": 0.13,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-oss-20b"
+  },
+  "anthropic/claude-opus-4.1": {
+    "id": "anthropic/claude-opus-4.1",
+    "model_id": "claude-opus-4.1",
+    "entity": "Anthropic",
+    "name": "Anthropic: Claude Opus 4.1",
+    "context_length": 200000,
+    "created": 1754411591,
+    "prices": {
+      "input_mtok": 15.0,
+      "output_mtok": 75.0,
+      "cache_read_mtok": 1.5,
+      "cache_write_mtok": 18.75
+    },
+    "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.1"
+  },
+  "mistralai/codestral-2508": {
+    "id": "mistralai/codestral-2508",
+    "model_id": "codestral-2508",
+    "entity": "Mistral AI",
+    "name": "Mistral: Codestral 2508",
+    "context_length": 256000,
+    "created": 1754079630,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 0.9,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/mistralai/codestral-2508"
+  },
+  "qwen/qwen3-coder-30b-a3b-instruct": {
+    "id": "qwen/qwen3-coder-30b-a3b-instruct",
+    "model_id": "qwen3-coder-30b-a3b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+    "context_length": 262144,
+    "created": 1753972379,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
+  },
+  "qwen/qwen3-30b-a3b-instruct-2507": {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507",
+    "model_id": "qwen3-30b-a3b-instruct-2507",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "context_length": 262144,
+    "created": 1753806965,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
+  },
+  "z-ai/glm-4.5-air": {
+    "id": "z-ai/glm-4.5-air",
+    "model_id": "glm-4.5-air",
+    "entity": "GLM / Z.ai",
+    "name": "Z.ai: GLM 4.5 Air",
+    "context_length": 131072,
+    "created": 1753471258,
+    "prices": {
+      "input_mtok": 0.2,
+      "output_mtok": 1.1,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/z-ai/glm-4.5-air"
+  },
+  "qwen/qwen3-coder": {
+    "id": "qwen/qwen3-coder",
+    "model_id": "qwen3-coder",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 Coder 480B A35B",
+    "context_length": 262144,
+    "created": 1753230546,
+    "prices": {
+      "input_mtok": 0.3,
+      "output_mtok": 1.0,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-coder"
+  },
+  "google/gemini-2.5-flash-lite": {
+    "id": "google/gemini-2.5-flash-lite",
+    "model_id": "gemini-2.5-flash-lite",
+    "entity": "Google AI",
+    "name": "Google: Gemini 2.5 Flash Lite",
+    "context_length": 1048576,
+    "created": 1753200276,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.4,
+      "cache_read_mtok": 0.01,
+      "cache_write_mtok": 0.083333
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-2.5-flash-lite"
+  },
+  "qwen/qwen3-235b-a22b-2507": {
+    "id": "qwen/qwen3-235b-a22b-2507",
+    "model_id": "qwen3-235b-a22b-2507",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "context_length": 262144,
+    "created": 1753119555,
+    "prices": {
+      "input_mtok": 0.14,
+      "output_mtok": 0.8,
+      "cache_read_mtok": 0.05
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507"
+  },
+  "mistralai/mistral-small-3.2-24b-instruct": {
+    "id": "mistralai/mistral-small-3.2-24b-instruct",
+    "model_id": "mistral-small-3.2-24b-instruct",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Small 3.2 24B",
+    "context_length": 131072,
+    "created": 1750443016,
+    "prices": {
+      "input_mtok": 0.075,
+      "output_mtok": 0.2
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct"
+  },
+  "google/gemini-2.5-pro-preview": {
+    "id": "google/gemini-2.5-pro-preview",
+    "model_id": "gemini-2.5-pro-preview",
+    "entity": "Google AI",
+    "name": "Google: Gemini 2.5 Pro Preview 06-05",
+    "context_length": 1048576,
+    "created": 1749137257,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 0.125,
+      "cache_write_mtok": 0.375,
+      "overrides": "[{\"audio\": \"0.0000025\", \"completion\": \"0.000015\", \"input_audio_cache\": \"0.00000025\", \"input_cache_read\": \"0.00000025\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.0000025\"}]"
+    },
+    "doc_url": "https://openrouter.ai/google/gemini-2.5-pro-preview"
+  },
+  "deepseek/deepseek-r1-0528": {
+    "id": "deepseek/deepseek-r1-0528",
+    "model_id": "deepseek-r1-0528",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: R1 0528",
+    "context_length": 163840,
+    "created": 1748455170,
+    "prices": {
+      "input_mtok": 0.5,
+      "output_mtok": 2.15,
+      "cache_read_mtok": 0.35
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-r1-0528"
+  },
+  "meta-llama/llama-guard-4-12b": {
+    "id": "meta-llama/llama-guard-4-12b",
+    "model_id": "llama-guard-4-12b",
+    "entity": "Meta",
+    "name": "Meta: Llama Guard 4 12B",
+    "context_length": 163840,
+    "created": 1745975193,
+    "prices": {
+      "input_mtok": 0.18,
+      "output_mtok": 0.18
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-guard-4-12b"
+  },
+  "qwen/qwen3-30b-a3b": {
+    "id": "qwen/qwen3-30b-a3b",
+    "model_id": "qwen3-30b-a3b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 30B A3B",
+    "context_length": 40960,
+    "created": 1745878604,
+    "prices": {
+      "input_mtok": 0.12,
+      "output_mtok": 0.5
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-30b-a3b"
+  },
+  "qwen/qwen3-14b": {
+    "id": "qwen/qwen3-14b",
+    "model_id": "qwen3-14b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 14B",
+    "context_length": 40960,
+    "created": 1745876478,
+    "prices": {
+      "input_mtok": 0.12,
+      "output_mtok": 0.24
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-14b"
+  },
+  "qwen/qwen3-32b": {
+    "id": "qwen/qwen3-32b",
+    "model_id": "qwen3-32b",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen3 32B",
+    "context_length": 131072,
+    "created": 1745875945,
+    "prices": {
+      "input_mtok": 0.08,
+      "output_mtok": 0.28
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen3-32b"
+  },
+  "openai/gpt-4.1": {
+    "id": "openai/gpt-4.1",
+    "model_id": "gpt-4.1",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4.1",
+    "context_length": 1047576,
+    "created": 1744651385,
+    "prices": {
+      "input_mtok": 2.0,
+      "output_mtok": 8.0,
+      "cache_read_mtok": 0.5
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4.1"
+  },
+  "openai/gpt-4.1-mini": {
+    "id": "openai/gpt-4.1-mini",
+    "model_id": "gpt-4.1-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4.1 Mini",
+    "context_length": 1047576,
+    "created": 1744651381,
+    "prices": {
+      "input_mtok": 0.4,
+      "output_mtok": 1.6,
+      "cache_read_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4.1-mini"
+  },
+  "openai/gpt-4.1-nano": {
+    "id": "openai/gpt-4.1-nano",
+    "model_id": "gpt-4.1-nano",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4.1 Nano",
+    "context_length": 1047576,
+    "created": 1744651369,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.4,
+      "cache_read_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4.1-nano"
+  },
+  "meta-llama/llama-4-maverick": {
+    "id": "meta-llama/llama-4-maverick",
+    "model_id": "llama-4-maverick",
+    "entity": "Meta",
+    "name": "Meta: Llama 4 Maverick",
+    "context_length": 524288,
+    "created": 1743881822,
+    "prices": {
+      "input_mtok": 0.35,
+      "output_mtok": 1.0,
+      "cache_read_mtok": 0.17
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-4-maverick"
+  },
+  "meta-llama/llama-4-scout": {
+    "id": "meta-llama/llama-4-scout",
+    "model_id": "llama-4-scout",
+    "entity": "Meta",
+    "name": "Meta: Llama 4 Scout",
+    "context_length": 1310720,
+    "created": 1743881519,
+    "prices": {
+      "input_mtok": 0.1,
+      "output_mtok": 0.3
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-4-scout"
+  },
+  "deepseek/deepseek-chat-v3-0324": {
+    "id": "deepseek/deepseek-chat-v3-0324",
+    "model_id": "deepseek-chat-v3-0324",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3 0324",
+    "context_length": 163840,
+    "created": 1742824755,
+    "prices": {
+      "input_mtok": 0.25,
+      "output_mtok": 1.0
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-chat-v3-0324"
+  },
+  "mistralai/mistral-small-3.1-24b-instruct": {
+    "id": "mistralai/mistral-small-3.1-24b-instruct",
+    "model_id": "mistral-small-3.1-24b-instruct",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Small 3.1 24B",
+    "context_length": 128000,
+    "created": 1742238937,
+    "prices": {
+      "input_mtok": 0.351,
+      "output_mtok": 0.555
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct"
+  },
+  "google/gemma-3-4b-it": {
+    "id": "google/gemma-3-4b-it",
+    "model_id": "gemma-3-4b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 3 4B",
+    "context_length": 131072,
+    "created": 1741905510,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.1
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-3-4b-it"
+  },
+  "google/gemma-3-12b-it": {
+    "id": "google/gemma-3-12b-it",
+    "model_id": "gemma-3-12b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 3 12B",
+    "context_length": 131072,
+    "created": 1741902625,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-3-12b-it"
+  },
+  "cohere/command-a": {
+    "id": "cohere/command-a",
+    "model_id": "command-a",
+    "entity": "Cohere",
+    "name": "Cohere: Command A",
+    "context_length": 256000,
+    "created": 1741894342,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0
+    },
+    "doc_url": "https://openrouter.ai/cohere/command-a"
+  },
+  "google/gemma-3-27b-it": {
+    "id": "google/gemma-3-27b-it",
+    "model_id": "gemma-3-27b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 3 27B",
+    "context_length": 131072,
+    "created": 1741756359,
+    "prices": {
+      "input_mtok": 0.08,
+      "output_mtok": 0.16
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-3-27b-it"
+  },
+  "qwen/qwen2.5-vl-72b-instruct": {
+    "id": "qwen/qwen2.5-vl-72b-instruct",
+    "model_id": "qwen2.5-vl-72b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen2.5 VL 72B Instruct",
+    "context_length": 128000,
+    "created": 1738410311,
+    "prices": {
+      "input_mtok": 0.8,
+      "output_mtok": 1.0,
+      "cache_read_mtok": 0.4
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct"
+  },
+  "qwen/qwen-plus": {
+    "id": "qwen/qwen-plus",
+    "model_id": "qwen-plus",
+    "entity": "Qwen",
+    "name": "Qwen: Qwen-Plus",
+    "context_length": 1000000,
+    "created": 1738409840,
+    "prices": {
+      "input_mtok": 0.26,
+      "output_mtok": 0.78,
+      "cache_read_mtok": 0.052,
+      "cache_write_mtok": 0.325,
+      "overrides": "[{\"completion\": \"0.00000234\", \"input_cache_read\": \"0.000000156\", \"input_cache_write\": \"0.000000975\", \"min_prompt_tokens\": 256000, \"prompt\": \"0.00000078\"}]"
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen-plus"
+  },
+  "mistralai/mistral-small-24b-instruct-2501": {
+    "id": "mistralai/mistral-small-24b-instruct-2501",
+    "model_id": "mistral-small-24b-instruct-2501",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Small 3",
+    "context_length": 32768,
+    "created": 1738255409,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.08
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501"
+  },
+  "deepseek/deepseek-chat": {
+    "id": "deepseek/deepseek-chat",
+    "model_id": "deepseek-chat",
+    "entity": "DeepSeek",
+    "name": "DeepSeek: DeepSeek V3",
+    "context_length": 163840,
+    "created": 1735241320,
+    "prices": {
+      "input_mtok": 0.2574,
+      "output_mtok": 1.0287
+    },
+    "doc_url": "https://openrouter.ai/deepseek/deepseek-chat"
+  },
+  "cohere/command-r7b-12-2024": {
+    "id": "cohere/command-r7b-12-2024",
+    "model_id": "command-r7b-12-2024",
+    "entity": "Cohere",
+    "name": "Cohere: Command R7B (12-2024)",
+    "context_length": 128000,
+    "created": 1734158152,
+    "prices": {
+      "input_mtok": 0.0375,
+      "output_mtok": 0.15
+    },
+    "doc_url": "https://openrouter.ai/cohere/command-r7b-12-2024"
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "model_id": "llama-3.3-70b-instruct",
+    "entity": "Meta",
+    "name": "Meta: Llama 3.3 70B Instruct",
+    "context_length": 131072,
+    "created": 1733506137,
+    "prices": {
+      "input_mtok": 0.59,
+      "output_mtok": 0.79,
+      "cache_read_mtok": 0.295
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct"
+  },
+  "openai/gpt-4o-2024-11-20": {
+    "id": "openai/gpt-4o-2024-11-20",
+    "model_id": "gpt-4o-2024-11-20",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o (2024-11-20)",
+    "context_length": 128000,
+    "created": 1732127594,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 1.25
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o-2024-11-20"
+  },
+  "qwen/qwen-2.5-coder-32b-instruct": {
+    "id": "qwen/qwen-2.5-coder-32b-instruct",
+    "model_id": "qwen-2.5-coder-32b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen2.5 Coder 32B Instruct",
+    "context_length": 32768,
+    "created": 1731368400,
+    "prices": {
+      "input_mtok": 0.66,
+      "output_mtok": 1.0
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct"
+  },
+  "meta-llama/llama-3.2-3b-instruct": {
+    "id": "meta-llama/llama-3.2-3b-instruct",
+    "model_id": "llama-3.2-3b-instruct",
+    "entity": "Meta",
+    "name": "Meta: Llama 3.2 3B Instruct",
+    "context_length": 131072,
+    "created": 1727222400,
+    "prices": {
+      "input_mtok": 0.05,
+      "output_mtok": 0.33
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-3.2-3b-instruct"
+  },
+  "qwen/qwen-2.5-72b-instruct": {
+    "id": "qwen/qwen-2.5-72b-instruct",
+    "model_id": "qwen-2.5-72b-instruct",
+    "entity": "Qwen",
+    "name": "Qwen2.5 72B Instruct",
+    "context_length": 32768,
+    "created": 1726704000,
+    "prices": {
+      "input_mtok": 0.36,
+      "output_mtok": 0.4
+    },
+    "doc_url": "https://openrouter.ai/qwen/qwen-2.5-72b-instruct"
+  },
+  "cohere/command-r-08-2024": {
+    "id": "cohere/command-r-08-2024",
+    "model_id": "command-r-08-2024",
+    "entity": "Cohere",
+    "name": "Cohere: Command R (08-2024)",
+    "context_length": 128000,
+    "created": 1724976000,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6
+    },
+    "doc_url": "https://openrouter.ai/cohere/command-r-08-2024"
+  },
+  "cohere/command-r-plus-08-2024": {
+    "id": "cohere/command-r-plus-08-2024",
+    "model_id": "command-r-plus-08-2024",
+    "entity": "Cohere",
+    "name": "Cohere: Command R+ (08-2024)",
+    "context_length": 128000,
+    "created": 1724976000,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0
+    },
+    "doc_url": "https://openrouter.ai/cohere/command-r-plus-08-2024"
+  },
+  "openai/gpt-4o-2024-08-06": {
+    "id": "openai/gpt-4o-2024-08-06",
+    "model_id": "gpt-4o-2024-08-06",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o (2024-08-06)",
+    "context_length": 128000,
+    "created": 1722902400,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 1.25
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o-2024-08-06"
+  },
+  "meta-llama/llama-3.1-70b-instruct": {
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "model_id": "llama-3.1-70b-instruct",
+    "entity": "Meta",
+    "name": "Meta: Llama 3.1 70B Instruct",
+    "context_length": 131072,
+    "created": 1721692800,
+    "prices": {
+      "input_mtok": 0.72,
+      "output_mtok": 0.72
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct"
+  },
+  "meta-llama/llama-3.1-8b-instruct": {
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "model_id": "llama-3.1-8b-instruct",
+    "entity": "Meta",
+    "name": "Meta: Llama 3.1 8B Instruct",
+    "context_length": 131072,
+    "created": 1721692800,
+    "prices": {
+      "input_mtok": 0.02,
+      "output_mtok": 0.04
+    },
+    "doc_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct"
+  },
+  "mistralai/mistral-nemo": {
+    "id": "mistralai/mistral-nemo",
+    "model_id": "mistral-nemo",
+    "entity": "Mistral AI",
+    "name": "Mistral: Mistral Nemo",
+    "context_length": 131072,
+    "created": 1721347200,
+    "prices": {
+      "input_mtok": 0.029,
+      "output_mtok": 0.03
+    },
+    "doc_url": "https://openrouter.ai/mistralai/mistral-nemo"
+  },
+  "openai/gpt-4o-mini": {
+    "id": "openai/gpt-4o-mini",
+    "model_id": "gpt-4o-mini",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o-mini",
+    "context_length": 128000,
+    "created": 1721260800,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o-mini"
+  },
+  "openai/gpt-4o-mini-2024-07-18": {
+    "id": "openai/gpt-4o-mini-2024-07-18",
+    "model_id": "gpt-4o-mini-2024-07-18",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+    "context_length": 128000,
+    "created": 1721260800,
+    "prices": {
+      "input_mtok": 0.15,
+      "output_mtok": 0.6,
+      "cache_read_mtok": 0.075
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18"
+  },
+  "google/gemma-2-27b-it": {
+    "id": "google/gemma-2-27b-it",
+    "model_id": "gemma-2-27b-it",
+    "entity": "Google AI",
+    "name": "Google: Gemma 2 27B",
+    "context_length": 8192,
+    "created": 1720828800,
+    "prices": {
+      "input_mtok": 0.65,
+      "output_mtok": 0.65
+    },
+    "doc_url": "https://openrouter.ai/google/gemma-2-27b-it"
+  },
+  "openai/gpt-4o": {
+    "id": "openai/gpt-4o",
+    "model_id": "gpt-4o",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o",
+    "context_length": 128000,
+    "created": 1715558400,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 10.0,
+      "cache_read_mtok": 1.25
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o"
+  },
+  "openai/gpt-4o-2024-05-13": {
+    "id": "openai/gpt-4o-2024-05-13",
+    "model_id": "gpt-4o-2024-05-13",
+    "entity": "OpenAI",
+    "name": "OpenAI: GPT-4o (2024-05-13)",
+    "context_length": 128000,
+    "created": 1715558400,
+    "prices": {
+      "input_mtok": 5.0,
+      "output_mtok": 15.0
+    },
+    "doc_url": "https://openrouter.ai/openai/gpt-4o-2024-05-13"
+  }
+}
