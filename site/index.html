@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Signal Tracker — Deterministic Frontier AI & Silent API-Change Monitor</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>AI Signal Tracker</h1>
+          <div class="brand-sub">Deterministic zero-LLM frontier AI news, silent pricing/cache doc-diffs &amp; high-signal voices</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="health-badge" id="btn-health" title="Open Source Health Dashboard">
+          <span class="status-dot ok"></span> Health
+        </button>
+        <button class="btn" id="btn-refresh" title="Refresh snapshot & run Browser Live Fast-Lane">↻ Refresh</button>
+        <button class="btn btn-primary" id="btn-force-crawl" title="Trigger immediate full GitHub Actions crawl via workflow_dispatch">⚡ Force Full Crawl</button>
+        <button class="btn" id="btn-settings" title="Configure GitHub repo, optional PAT & Fast-Lane">⚙ Settings</button>
+        <button class="btn" id="btn-theme" title="Toggle Dark / Light theme">◐ Theme</button>
+      </div>
+    </header>
+
+    <div class="meta-bar">
+      <div class="meta-bar-left">
+        <span id="meta-updated">Initializing…</span>
+        <span class="fastlane-pill" id="meta-fastlane">Live Fast-Lane</span>
+      </div>
+      <div class="meta-bar-right">
+        <a id="link-rss-critical" href="./data/critical.xml" target="_blank" rel="noopener">RSS: Critical Only</a>
+        <span>·</span>
+        <a id="link-rss-all" href="./data/feed.xml" target="_blank" rel="noopener">RSS: All Lanes</a>
+        <span>·</span>
+        <button class="btn btn-sm" id="btn-mark-visit" title="Update Since Last Visit marker to now">Mark Visit Now</button>
+        <button class="btn btn-sm" id="btn-mark-all-read">Mark All Read</button>
+      </div>
+    </div>
+
+    <div class="outage-strip" id="outage-strip" role="status"></div>
+
+    <section class="critical-strip" id="critical-strip" style="display:none;"></section>
+
+    <nav class="tabs-bar" id="tabs-bar" aria-label="Feed lanes"></nav>
+
+    <section class="toolbar">
+      <div class="toolbar-row">
+        <input class="search-input" id="search-input" type="search" placeholder="Search models (gpt-5.6, claude, deepseek, qwen), pricing diffs, people, CVEs…" />
+        <button class="btn btn-sm" id="toggle-paywalled" title="Hide posts marked as Substack Paywalled Previews">Hide Paywalled</button>
+        <button class="btn btn-sm" id="toggle-policy" title="Hide non-critical Policy & Safety posts">Hide Policy</button>
+        <button class="btn btn-sm" id="toggle-unread">Unread Only</button>
+        <button class="btn btn-sm" id="toggle-bookmarks">★ Bookmarked</button>
+      </div>
+      <div class="entity-pills" id="entity-pills"></div>
+    </section>
+
+    <main class="feed-list" id="feed-list">
+      <div class="empty-state">Loading feed…</div>
+    </main>
+
+    <footer class="footer">
+      <span>100% deterministic · $0 LLM cost · Hosted free on GitHub Pages + Actions</span>
+      <span>Add any person or organization via <code>config/sources.yaml</code> or <code>scripts/manage_sources.py</code></span>
+    </footer>
+  </div>
+
+  <!-- Source Health Modal -->
+  <div class="modal-backdrop" id="health-modal" role="dialog" aria-modal="true" aria-labelledby="health-modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="health-modal-title">Source Health Dashboard</h2>
+        <button class="btn btn-sm" data-close-modal="health-modal">Close</button>
+      </div>
+      <div class="modal-body" id="health-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div class="modal-backdrop" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal" style="max-width:540px;">
+      <div class="modal-header">
+        <h2 id="settings-modal-title">Settings &amp; Force Crawl Configuration</h2>
+        <button class="btn btn-sm" data-close-modal="settings-modal">Close</button>
+      </div>
+      <div class="modal-body">
+        <p class="help-note" id="settings-msg">
+          Repository owner &amp; name are auto-detected on GitHub Pages (<code>owner.github.io/repo</code>).
+          An optional fine-grained GitHub PAT (with <strong>Actions: Read and write</strong> permission on this repo only) enables the 1-click <strong>Force Full Crawl</strong> button and raises GitHub API limits. It is stored exclusively in your browser's <code>localStorage</code>.
+        </p>
+        <form id="settings-form">
+          <div class="form-group">
+            <label for="cfg-owner">GitHub Owner / Username</label>
+            <input id="cfg-owner" type="text" placeholder="auto-detected on github.io" />
+          </div>
+          <div class="form-group">
+            <label for="cfg-repo">GitHub Repository Name</label>
+            <input id="cfg-repo" type="text" placeholder="AiResearcher" />
+          </div>
+          <div class="form-group">
+            <label for="cfg-branch">Data Branch Name</label>
+            <input id="cfg-branch" type="text" value="data" />
+          </div>
+          <div class="form-group">
+            <label for="cfg-pat">Optional Fine-Grained PAT (for Force Full Crawl)</label>
+            <input id="cfg-pat" type="password" placeholder="github_pat_..." autocomplete="off" />
+          </div>
+          <div class="form-group" style="display:flex;align-items:center;gap:8px;">
+            <input id="cfg-fastlane" type="checkbox" style="width:auto;" checked />
+            <label for="cfg-fastlane" style="margin:0;">Enable Browser Live Fast-Lane overlay on F5 (HN, OpenAI changelog, OpenRouter, HF, Willison, Rehberger)</label>
+          </div>
+          <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px;">
+            <button type="button" class="btn" data-close-modal="settings-modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save &amp; Reload</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

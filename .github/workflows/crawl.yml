@@ -1,0 +1,91 @@
+name: Deterministic AI News & Doc-Diff Crawler
+
+on:
+  schedule:
+    # Off-peak 30-minute cadence; low-cadence blogs/Substacks self-throttle via interval_minutes
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      force_all:
+        description: 'Force crawl all enabled sources regardless of tiered interval_minutes'
+        required: false
+        default: 'true'
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-tracker-data-branch
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout code (main)
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install crawler dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate source and rule configs
+        run: python scripts/manage_sources.py validate
+
+      - name: Checkout or initialize orphan 'data' branch
+        run: |
+          git fetch --depth=1 origin +refs/heads/data:refs/remotes/origin/data 2>/dev/null || true
+          if git show-ref --verify --quiet refs/remotes/origin/data; then
+            git worktree add -B data data_worktree origin/data
+          else
+            git worktree add --detach data_worktree
+            (cd data_worktree && git checkout --orphan data && (git rm -rf . >/dev/null 2>&1 || true))
+          fi
+
+      - name: Run deterministic crawler
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          OWNER_LC="$(printf '%s' "$OWNER" | LC_ALL=C tr '[:upper:]' '[:lower:]')"
+          REPO_LC="$(printf '%s' "$REPO" | LC_ALL=C tr '[:upper:]' '[:lower:]')"
+          if [ "$REPO_LC" = "${OWNER_LC}.github.io" ]; then
+            SITE_URL="https://${OWNER_LC}.github.io/"
+          else
+            SITE_URL="https://${OWNER_LC}.github.io/${REPO}/"
+          fi
+          FEED_BASE_URL="https://raw.githubusercontent.com/${OWNER}/${REPO}/data"
+          EXTRA_ARGS=()
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_all }}" != "false" ]; then
+            EXTRA_ARGS=(--force-all)
+          fi
+          python -m crawler \
+            --config-dir config \
+            --data-dir data_worktree \
+            --site-url "$SITE_URL" \
+            --feed-base-url "$FEED_BASE_URL" \
+            "${EXTRA_ARGS[@]}"
+
+      - name: Commit & push updated snapshots and feed to orphan 'data' branch
+        run: |
+          cd data_worktree
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(data): crawl snapshot $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            git push origin data
+          fi

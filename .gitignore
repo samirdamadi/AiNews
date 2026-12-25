@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/
+data_local/
+data_worktree/
+site/data/
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/

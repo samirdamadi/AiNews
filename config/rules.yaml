@@ -1,0 +1,414 @@
+# Deterministic Signal-vs-Noise Engine Configuration (Zero LLM)
+# Every rule here is transparent and exposed in each card's score breakdown.
+
+thresholds:
+  # Minimum score required to publish to the main lane (items below go to quarantine.json).
+  # Lane 1 (critical) is NEVER suppressed regardless of score.
+  min_score_by_lane:
+    critical: -999
+    models_labs: 25
+    agents_infra: 25
+    voices: 20
+    community: 30
+    papers: 20
+    status: 10
+
+  # Per-source baseline score by lane
+  base_score_by_lane:
+    critical: 100
+    models_labs: 45
+    agents_infra: 38
+    voices: 42
+    community: 30
+    papers: 35
+    status: 50
+
+  # Additional base boost by source tier
+  tier_boost:
+    "1A": 18
+    "1B": 10
+    "2": 6
+    "oracle": 25
+    "first_party_doc": 25
+    "official_lab": 12
+    "eval_collective": 14
+    "cloud": 5
+    "opt_in": 4
+
+  corroboration_bonus_per_source: 15
+  max_corroboration_bonus: 45
+
+  # Hygiene limits
+  min_valid_year: 2000
+  max_item_age_days: 90
+
+# Impact tags that ALWAYS override PR/marketing noise penalties and can NEVER be suppressed
+protected_impact_tags:
+  - COST_CACHE_BILLING
+  - BREAKING_DEPRECATION
+  - SECURITY
+
+# Additive impact rules matched against title + summary (+ diff text if present)
+impact_rules:
+  COST_CACHE_BILLING:
+    boost: 45
+    patterns:
+      - '(?i)\b(prompt[\s-]?cach(?:e|ing)|context[\s-]?cach(?:e|ing)|kv[\s-]?cach(?:e|ing)|cache[\s-]?write|cache[\s-]?read|cache[\s-]?breakpoint|cached[\s-]?tokens?)\b'
+      - '(?i)\b(surcharge|pricing\s+change|price\s+(?:cut|drop|increase|update|change)|token\s+pric(?:e|ing)|billing\s+change|free\s+(?:quota|tier)\s+(?:remov(?:ed|al|ing)|end(?:s|ed|ing)?|chang(?:e[ds]?|ing))|usage\s+revision)\b'
+      - '(?i)\b(\d+(?:\.\d+)?[×x]\s*(?:write|cache|surcharge|multiplier|input|output)|input_cache_write|cache_write_mtok|prompt_cache_options)\b'
+      - '(?i)\b(rate[\s-]?limits?\s+(?:chang(?:e[ds]?|ing)|reduc(?:e[ds]?|ing|tion)|updat(?:e[ds]?|ing)|new)|tier\s+threshold|batch\s+(?:pricing|discount))\b'
+
+  BREAKING_DEPRECATION:
+    boost: 45
+    patterns:
+      - '(?i)\b(deprecat(?:ed|ing|ion)|retir(?:ed|ing|ement)|sunset(?:ting)?|end[\s-]of[\s-]life|\beol\b|shut(?:ting)?\s+down|will\s+be\s+removed|no\s+longer\s+supported)\b'
+      - '(?i)\b(breaking\s+change|backwards?[\s-]incompatible|migration\s+(?:guide|required|notice)|api\s+compatibility|removed\s+(?:parameter|endpoint|field|model|quota))\b'
+
+  SECURITY:
+    boost: 40
+    patterns:
+      - '(?i)\bCVE-\d{4}-\d{4,7}\b'
+      - '(?i)\b(prompt[\s-]?injection|zero[\s-]?day|0-day|remote\s+code\s+execution|\brce\b|data\s+exfiltrat(?:ion|ing)|sandbox\s+escape|auth(?:entication)?\s+bypass|jailbreak\s+exploit|supply[\s-]?chain\s+attack|vulnerability\s+in)\b'
+
+  NEW_MODEL:
+    boost: 30
+    patterns:
+      - '(?i)\b(introducing|announcing|releasing|launch(?:ing|ed)?|new\s+model|now\s+available|generally\s+available|\bga\b)\b.{0,80}\b(gpt-[\d.]+|claude[\s-][\d.]|gemini[\s-][\d.]|deepseek[\s-][vr\d]|qwen[\d.-]|glm-[\d.]|kimi[\s-][k\d]|minimax|mistral|grok[\s-][\d.]|llama[\s-][\d.]|muse\s+(?:wonder|spark|ember)|o[134]-|sonnet|opus|haiku|flash|pro)\b'
+      - '(?i)\b(gpt-[\d.]+[a-z0-9-]*|claude[\s-](?:opus|sonnet|haiku|[\d.]+)|gemini[\s-][\d.]+|deepseek[\s-](?:v\d|r\d)|qwen[\d.]+|glm-[\d.]+|kimi[\s-]k[\d.]+|grok[\s-][\d.]+|mistral[\s-][\d.]+)\b.{0,60}\b(release|launch|available|preview|system\s+card|weights|model\s+card)\b'
+
+  API_SDK:
+    boost: 20
+    patterns:
+      - '(?i)\b(responses\s+api|chat\s+completions|realtime\s+api|batch\s+api|structured\s+outputs?|function\s+calling|tool\s+(?:calling|use)|sdk\s+v?\d|openapi\s+spec|changelog|release\s+notes|mcp\s+server|model\s+context\s+protocol)\b'
+
+  OPEN_WEIGHTS:
+    boost: 20
+    patterns:
+      - '(?i)\b(open[\s-]?weights?|open[\s-]?source\s+model|apache[\s-]?2\.0|mit\s+license|hugging\s*face|safetensors|gguf|fp8|bf16|vllm|sglang|ollama)\b'
+
+  EVAL_BENCHMARK:
+    boost: 15
+    patterns:
+      - '(?i)\b(system\s+card|model\s+card|evaluation|benchmark|swe-bench|arc-agi|metr|gpqa|aime|hle|humanity''s\s+last\s+exam|red[\s-]?teaming|frontier\s+eval)\b'
+
+  RESEARCH:
+    boost: 12
+    patterns:
+      - '(?i)\b(paper|arxiv|mechanistic\s+interpretability|circuit|scaling\s+law|rlhf|grpo|post-training|pretraining|flashattention|kv[\s-]?cache|diffusion\s+llm|speculative\s+decoding|sparse\s+autoencoder|attention\s+mechanism)\b'
+
+  POLICY:
+    boost: 8
+    patterns:
+      - '(?i)\b(ai\s+(?:policy|regulation|legislation|governance|act)|executive\s+order|export\s+controls?|compute\s+governance|frontier\s+ai\s+safety|national\s+security|copyright\s+ruling|senate|congress)\b'
+
+# Noise penalties (skipped whenever a protected impact tag matches OR lane == critical)
+noise_penalties:
+  - name: pr_case_study
+    penalty: 35
+    pattern: '(?i)\b(case\s+study|customer\s+story|how\s+\w+\s+uses\s+(?:openai|claude|gemini|ai)|success\s+story)\b'
+  - name: webinar_event
+    penalty: 35
+    pattern: '(?i)\b(webinar|register\s+now|join\s+us\s+at|fireside\s+chat|event\s+recap|summit\s+recap|conference\s+recap|livestream\s+invite)\b'
+  - name: podcast_episode
+    penalty: 24
+    respect_exempt_podcast: true
+    pattern: '(?i)\b(podcast\s+episode|listen\s+on\s+(?:spotify|apple)|audio\s+edition|new\s+episode\s+of)\b'
+  - name: corporate_pr_partnership
+    penalty: 34
+    pattern: '(?i)\b(strategic\s+partnership|partners\s+with|announces\s+partnership|collaborates\s+with|teams\s+up\s+with|joins\s+forces)\b'
+  - name: hiring_office
+    penalty: 36
+    pattern: '(?i)\b(we''re\s+hiring|join\s+our\s+team|open\s+roles|office\s+opening|opening\s+(?:a\s+)?new\s+office|expanding\s+to\s+\w+\s+office|meet\s+the\s+team|community\s+spotlight)\b'
+  - name: fluff_prompt_tips
+    penalty: 36
+    pattern: '(?i)\b(tips\s+and\s+prompts|top\s+\d+\s+prompts|prompting\s+tips\s+for\s+beginners|how\s+to\s+use\s+chatgpt\s+for\s+(?:travel|cooking|fitness|dating)|workplace\s+tips)\b'
+  - name: sponsored_promo
+    penalty: 38
+    pattern: '(?i)\b(sponsored\s+post|black\s+friday|cyber\s+monday|merch\s+drop|swag\s+store|discount\s+code)\b'
+
+# Stage 2: Semantic Doc-Diff Engine Rules
+doc_diff:
+  # Lines matching these regexes are stripped BEFORE hashing/diffing to prevent volatile churn
+  volatile_line_patterns:
+    - '(?i)^\s*(last\s+updated|updated\s+on|published\s+on|modified\s+on|fetched\s+at|generated\s+at)\s*[:\-]'
+    - '(?i)^\s*copyright\s+©?\s*\d{4}'
+    - '^\s*<!--.*-->\s*$'
+    - '(?i)^\s*copy\s+page\s*$'
+    - '(?i)^\s*was\s+this\s+page\s+helpful\??\s*$'
+    - '(?i)^\s*edit\s+this\s+page\s*$'
+
+  # High-signal triggers on added/removed lines inside a section diff
+  numeric_rate_table_patterns:
+    - '\$\s*\d+(?:\.\d+)?'
+    - '(?i)\b\d+(?:\.\d+)?\s*[×x]\b'
+    - '\b\d+(?:\.\d+)?\s*%'
+    - '(?i)\b\d+(?:,\d{3})*(?:\.\d+)?\s*(?:k|m|b)?\s*(?:tokens?|tpm|rpm|rpd|tpd|mtok|chars?|bytes?|requests?)\b'
+    - '(?i)\b\d+\s*(?:ms|s|sec|seconds?|m|min|mins|minutes?|h|hr|hrs|hours?|d|days?)\b'
+    - '^\s*\|.+\|.+\|\s*$'
+
+  api_surface_patterns:
+    - '`[^`\n]{3,80}`'
+    - '(?i)\b/v\d+/[a-z0-9_/\-]+\b'
+    - '^#{1,4}\s+\S+'
+
+  behavioral_billing_patterns:
+    - '(?i)\b(default|bill(?:ed|ing)?|charg(?:e|ed|ing)|surcharge|fee|fees|deprecat(?:ed|ing|ion)|retir(?:ed|ing|ement)|remov(?:ed|al|ing)|disabl(?:ed|ing)|no\s+longer|invalidat(?:ed|ing|ion)|retention|ttl|quota|limit(?:s|ed)?|pricing|price|cost(?:s)?|rate|tier(?:s)?|breakpoint(?:s)?|uncached|cach(?:e|ed|ing)|migrat(?:e|ion)|sunset|end[\s-]of[\s-]life|\beol\b|append(?:ed|ing)?|prepend(?:ed|ing)?|precedence|multiplier|discount|free\s+tier|credit(?:s)?|explicit|automatic|breaking)\b'
+    - '(?i)(?:^>\s*\*{0,2}(?:warning|important|caution|note)\*{0,2}|\[!(?:WARNING|IMPORTANT|CAUTION)\]|<(?:Warning|Caution|Important|Callout)\b)'
+
+# Stage 3: Two-tier Weighted BODY_AI_GATE (for mixed-topic writers)
+body_ai_gate:
+  # Strip Substack/newsletter boilerplate before evaluating terms
+  boilerplate_strip_patterns:
+    - '(?is)thanks\s+for\s+reading.*$'
+    - '(?is)subscribe\s+now.*$'
+    - '(?is)share\s+this\s+post.*$'
+    - '(?is)this\s+post\s+is\s+for\s+paid\s+subscribers.*$'
+    - '(?is)brought\s+to\s+you\s+by[^\n]{0,300}'
+    - '(?is)sponsored\s+by[^\n]{0,300}'
+    - '(?is)if\s+you\s+enjoyed\s+this\s+post[^\n]{0,300}'
+
+  # >= 1 strong unambiguous AI term passes immediately
+  strong_terms:
+    - '\bllms?\b'
+    - '\blarge\s+language\s+models?\b'
+    - '\bgpt-[\d.]'
+    - '\bchatgpt\b'
+    - '\bclaude\b'
+    - '\banthropic\b'
+    - '\bopenai\b'
+    - '\bgemini\b'
+    - '\bdeepseek\b'
+    - '\bqwen\b'
+    - '\bglm-[\d.]'
+    - '\bkimi\b'
+    - '\bmistral\b'
+    - '\bgrok\b'
+    - '\bllama[\s-]?[\d.]'
+    - '\bcoding\s+agents?\b'
+    - '\bclaude\s+code\b'
+    - '\bcodex\b'
+    - '\btransformers?\s+(?:architecture|model|layer|block)'
+    - '\btransformer\b'
+    - '\brlhf\b'
+    - '\bgrpo\b'
+    - '\bmcp\b'
+    - '\bmodel\s+context\s+protocol\b'
+    - '\bprompt\s+injection\b'
+    - '\bprompt\s+caching\b'
+    - '\bkv[\s-]?cache\b'
+    - '\bevals\b'
+    - '\bai\s+(?:models?|agents?|labs?|safety|alignment|research|coding|systems?|benchmarks?|evals?|regulation|policy|capabilities|bubble|progress|scaling)\b'
+    - '\bfrontier\s+(?:ai|models?|labs?)\b'
+    - '\breasoning\s+models?\b'
+    - '\bvllm\b'
+    - '\bsglang\b'
+    - '\bollama\b'
+    - '\bhugging\s*face\b'
+    - '\bdiffusion\s+(?:models?|llms?)\b'
+    - '\bfine-?tuning\b'
+    - '\bpre-?training\b'
+    - '\bpost-?training\b'
+    - '\bmechanistic\s+interpretability\b'
+    - '\bsuperintelligence\b'
+    - '\bagi\b'
+    - '\bneural\s+networks?\b'
+    - '\bdeep\s+learning\b'
+    - '\bmachine\s+learning\b'
+    - '\bflashattention\b'
+    - '\bspeculative\s+decoding\b'
+    - '\bchain-of-thought\b'
+    - '\bcontext\s+window\b'
+    - '\bfunction\s+calling\b'
+    - '\btool\s+calling\b'
+    - '\bagentic\b'
+    - '\bswe-bench\b'
+    - '\barc-agi\b'
+
+  # >= 2 distinct medium terms pass (explicitly excludes standalone ambiguous words like model, agent, token, alignment, prompt)
+  medium_terms:
+    - '\blanguage\s+models?\b'
+    - '\bfoundation\s+models?\b'
+    - '\bopen[\s-]?weights?\b'
+    - '\bscaling\s+laws?\b'
+    - '\breinforcement\s+learning\b'
+    - '\btest-time\s+compute\b'
+    - '\bsystem\s+card\b'
+    - '\bmodel\s+card\b'
+    - '\bsynthetic\s+data\b'
+    - '\bquantization\b'
+    - '\bdistillation\b'
+    - '\bembeddings?\b'
+    - '\bhallucinations?\b'
+    - '\bjailbreaks?\b'
+    - '\bred[\s-]?teaming\b'
+    - '\bguardrails?\b'
+    - '\bmixture\s+of\s+experts\b'
+    - '\bmultimodal\b'
+    - '\bvision-language\b'
+    - '\bworld\s+models?\b'
+    - '\bgpu\s+clusters?\b'
+    - '\bcuda\s+kernels?\b'
+    - '\binference\s+(?:engine|cost|speed|latency|server)\b'
+    - '\bagent\s+harness\b'
+    - '\bsub-?agents?\b'
+    - '\btool\s+use\b'
+    - '\bvibe\s+coding\b'
+    - '\bcompute\s+clusters?\b'
+    - '\bweights\s+and\s+biases\b'
+    - '\btokenizer\b'
+    - '\bautoregressive\b'
+    - '\battention\s+heads?\b'
+
+# Community feeds: Megacorp disambiguation & Unknown-Lab breakout
+community_rules:
+  megacorp_names:
+    - '\bmeta\b'
+    - '\bgoogle\b'
+    - '\bapple\b'
+    - '\bmicrosoft\b'
+    - '\bamazon\b'
+    - '\bnvidia\b'
+    - '\bfacebook\b'
+    - '\balphabet\b'
+    - '\btesla\b'
+
+  # Required AI co-occurrence if ONLY a megacorp matched (no dedicated AI lab/product name)
+  ai_concept_patterns:
+    - '(?i)\b(ai|llm|llms|gpt|claude|gemini|deepseek|qwen|glm|kimi|mistral|grok|llama|muse|agent|agents|agentic|prompt|caching|cache|inference|weights|training|pretraining|post-training|rlhf|cuda|tensor|gpu\s+cluster|neural|diffusion|transformer|embedding|benchmark|eval|mcp|codex|copilot|bedrock|vertex|foundry|openrouter|litellm|vllm|sglang|ollama|hugging\s*face|token(?:s|izer)?|context\s+window|reasoning\s+model|chatbot|foundation\s+model|machine\s+learning|deep\s+learning)\b'
+
+  # Dedicated AI labs/products that pass on their own without needing megacorp disambiguation
+  dedicated_ai_entities:
+    - '(?i)\b(openai|anthropic|claude|chatgpt|deepseek|qwen|z\.ai|zhipu|glm-\d|moonshot|kimi|minimax|mistral|xai|grok|cohere|openrouter|litellm|hugging\s*face|vllm|sglang|ollama|perplexity|cursor|windsurf|thinking\s+machines|epoch\s+ai|arc\s+prize|metr|transformer\s+circuits|pydantic\s+ai|langchain|llamaindex|karpathy|amodei|simon\s+willison)\b'
+
+  # Unknown-lab breakout rule (catches breakout models like "Neutrino-2 70B open-weights reasoning model")
+  unknown_lab_breakout:
+    param_count_pattern: '(?i)\b\d+(?:\.\d+)?[BM]\b'
+    technical_cooccurrence_pattern: '(?i)\b(reasoning|open[\s-]?weights?|weights|inference|llm|model|benchmark|sota|outperforms?|beats?|checkpoint|gguf|fp8|bf16|moe|distill(?:ed|ing|ation)?|rl|pretrain(?:ed|ing)?|fine-?tun(?:e[ds]?|ing)|context\s+window|tokens?|release[ds]?)\b'
+    standalone_breakout_pattern: '(?i)\b(open[\s-]?weight\s+(?:llm|model)|new\s+frontier\s+model|outperforms?\s+(?:gpt|claude|gemini|deepseek)|beats?\s+(?:gpt|claude|gemini|deepseek)|sota\s+on\s+(?:swe-bench|arc-agi|gpqa|aime)|released?\s+weights|api\s+pricing\s+(?:cut|change)|prompt\s+caching\s+(?:change|pricing|surcharge))\b'
+
+# Production-stack security CVE escalation (e.g. Rehberger, Thacker -> Lane 1 Critical)
+security_escalation:
+  trigger_patterns:
+    - '(?i)\bCVE-\d{4}-\d{4,7}\b'
+    - '(?i)\b(0-day|zero[\s-]?day|remote\s+code\s+execution|\brce\b|data\s+exfiltrat(?:ion|ing)|exfiltrat(?:e|ed|ing)|sandbox\s+escape|auth(?:entication)?\s+bypass|token\s+theft|ssrf|command\s+injection|arbitrary\s+file|exploit(?:ed|ing|s)?|critical\s+vulnerability|prompt\s+injection\s+(?:leads|allowing|exfiltrat(?:es?|ed|ing|ion)|rce))\b'
+  production_stack_patterns:
+    - '(?i)\b(openai|chatgpt|codex|claude|anthropic|gemini|google\s+ai|ai\s+studio|deepseek|qwen|alibaba\s+model\s+studio|glm|z\.ai|meta\s+ai|grok|xai|mistral|openrouter|kimi|moonshot|minimax|cohere|mcp|model\s+context\s+protocol|litellm|vllm|sglang|ollama|bedrock|vertex|azure\s+openai|ai\s+foundry|copilot|cursor)\b'
+
+# Substack & Feed Hygiene
+hygiene:
+  paywall_markers:
+    - 'this post is for paid subscribers'
+    - 'upgrade to paid'
+    - 'subscribe to continue reading'
+    - 'keep reading with a'
+    - 'already a paid subscriber'
+    - 'class="paywall'
+    - 'paywall-jump'
+    - 'data-component-name="paywall"'
+    - 'this post is for paying subscribers'
+  audio_title_suffixes:
+    - '(audio)'
+    - '[audio]'
+    - '(podcast)'
+    - 'audio version'
+    - 'audio edition'
+
+# Layer A Pricing Oracle Controls
+pricing_oracles:
+  # Ignore tiny routing/FX pricing jitter (< 1%)
+  min_relative_price_change: 0.01
+  # Strip routing suffixes on OpenRouter model IDs
+  openrouter_strip_suffixes:
+    - ':free'
+    - ':batch'
+    - ':nitro'
+    - ':tee'
+    - ':floor'
+    - ':exacto'
+    - ':extended'
+    - ':online'
+  # Canonical first-party OpenRouter provider prefixes
+  openrouter_provider_allowlist:
+    - 'openai/'
+    - 'anthropic/'
+    - 'google/'
+    - 'deepseek/'
+    - 'qwen/'
+    - 'z-ai/'
+    - 'zhipu/'
+    - 'meta-llama/'
+    - 'meta/'
+    - 'x-ai/'
+    - 'mistralai/'
+    - 'moonshotai/'
+    - 'minimax/'
+    - 'cohere/'
+  # Strict first-party LiteLLM provider allowlist (blocks reseller/router commit floods)
+  litellm_provider_allowlist:
+    - 'openai'
+    - 'anthropic'
+    - 'gemini'
+    - 'google'
+    - 'deepseek'
+    - 'dashscope'
+    - 'qwen'
+    - 'zai'
+    - 'zhipu'
+    - 'meta_llama'
+    - 'meta'
+    - 'xai'
+    - 'mistral'
+    - 'moonshot'
+    - 'minimax'
+    - 'cohere'
+  # Primary providers tracked in genai-prices v3 (production stack priority)
+  genai_prices_provider_allowlist:
+    - 'openai'
+    - 'anthropic'
+    - 'google'
+    - 'google-gla'
+    - 'deepseek'
+    - 'alibaba'
+    - 'qwen'
+    - 'dashscope'
+    - 'zhipu'
+    - 'zai'
+    - 'z-ai'
+    - 'meta'
+    - 'xai'
+    - 'x-ai'
+    - 'mistral'
+    - 'moonshot'
+    - 'moonshotai'
+    - 'minimax'
+    - 'cohere'
+
+# Stage 4: 3-Tier Deduplication & Non-Suppressive Corroboration
+deduplication:
+  tier2_window_hours: 72
+  tier3_window_hours: 48
+  tier3_jaccard_threshold: 0.35
+  analysis_pill_window_hours: 72
+  # Lanes/entity_types that attach as analysis pills on official release cards WITHOUT being suppressed from their own lane
+  non_suppressive_lanes:
+    - voices
+  non_suppressive_entity_types:
+    - person
+    - collective
+  # Canonical model ID extraction regexes (normalized to lowercase hyphenated tokens)
+  model_id_patterns:
+    - '(?i)\b(gpt-[\d.]+(?:\s*(?:pro|mini|nano|turbo|astra|codex|realtime|audio))?)\b'
+    - '(?i)\b(o[134](?:-(?:mini|pro|preview))?)\b'
+    - '(?i)\b(claude[\s-]+(?:[\d.]+[\s-]+)?(?:opus|sonnet|haiku)(?:[\s-]+[\d.]+)?)\b'
+    - '(?i)\b(claude[\s-]+[\d.]+)\b'
+    - '(?i)\b(gemini[\s-]+[\d.]+(?:[\s-]+(?:pro|flash|ultra|lite|thinking))?)\b'
+    - '(?i)\b(deepseek[\s-]+(?:v[\d.]+|r[\d.]+|coder[\s-]*[\d.]*|prover[\s-]*[\d.]*))\b'
+    - '(?i)\b(qwen[\s-]*[\d.]+(?:[\s-]+(?:max|plus|turbo|coder|vl|omni|thinking|\d+b))?)\b'
+    - '(?i)\b(glm[\s-]*[\d.]+(?:[\s-]+(?:plus|air|flash|v|z))?)\b'
+    - '(?i)\b(kimi[\s-]+k[\d.]+(?:[\s-]+(?:thinking|instruct))?)\b'
+    - '(?i)\b(minimax[\s-]+(?:m[\d.]+|text[\s-]*[\d.]+|01))\b'
+    - '(?i)\b(grok[\s-]+[\d.]+(?:[\s-]+(?:mini|heavy|fast|code))?)\b'
+    - '(?i)\b(mistral[\s-]+(?:large|medium|small|nemo|codestral|devstral|magistral|[\d.]+)(?:[\s-]+[\d.]+)?)\b'
+    - '(?i)\b(llama[\s-]+[\d.]+(?:[\s-]+(?:scout|maverick|behemoth|\d+b))?)\b'
+    - '(?i)\b(muse[\s-]+(?:wonder|spark|ember))\b'
+    - '(?i)\b(command[\s-]+(?:a|r\+|r)(?:[\s-]+[\d.]+)?)\b'

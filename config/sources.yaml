@@ -1,0 +1,1727 @@
+# ==============================================================================
+# Deterministic AI News & Silent API-Change Tracker — Source Registry
+# ==============================================================================
+# Adding a new person or organization to follow:
+#   - Use `python scripts/manage_sources.py probe <url>` to auto-discover feeds/docs
+#   - Use `python scripts/manage_sources.py add-source ...` or append an entry below
+#   - Run `python scripts/manage_sources.py validate` & `test <source_id>`
+#   - See docs/ADDING_SOURCES.md for full instructions & custom adapter guide.
+# ==============================================================================
+
+sources:
+
+  # ============================================================================
+  # LAYER A — Structured JSON Truth Oracles (Pricing, Cache Multipliers, Deprecations)
+  # ============================================================================
+  - id: oracle_genai_prices
+    name: pydantic/genai-prices v3
+    entity: GenAI Prices Oracle
+    entity_type: oracle
+    tier: oracle
+    lane: critical
+    adapter: genai_prices
+    url: https://raw.githubusercontent.com/pydantic/genai-prices/main/prices/new_data/v3/data.json
+    interval_minutes: 30
+    sla_hours: 168
+    tags: [COST_CACHE_BILLING]
+
+  - id: oracle_openrouter_models
+    name: OpenRouter Models & Cache API
+    entity: OpenRouter
+    entity_type: oracle
+    tier: oracle
+    lane: critical
+    adapter: openrouter_models
+    url: https://openrouter.ai/api/v1/models
+    interval_minutes: 30
+    sla_hours: 168
+    tags: [COST_CACHE_BILLING]
+
+  - id: oracle_litellm_prices
+    name: LiteLLM Pricing & Deprecations Registry
+    entity: LiteLLM Registry
+    entity_type: oracle
+    tier: oracle
+    lane: critical
+    adapter: litellm_prices
+    url: https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
+    interval_minutes: 60
+    sla_hours: 168
+    tags: [COST_CACHE_BILLING, BREAKING_DEPRECATION]
+    options:
+      max_bytes: 26214400
+
+  # ============================================================================
+  # LAYER B — First-Party .md Docs & llms.txt Semantic Diff Watchlist
+  # (Drop any extra production doc URL under a provider's `targets:` in 2 lines!)
+  # ============================================================================
+  - id: openai_docs_watch
+    name: OpenAI API Docs Watchlist
+    entity: OpenAI
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: changelog
+        label: Changelog
+        url: https://developers.openai.com/api/docs/changelog.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+        year_aware_headings: true
+      - key: prompt_caching
+        label: Prompt Caching Guide
+        url: https://developers.openai.com/api/docs/guides/prompt-caching.md
+      - key: pricing
+        label: Pricing
+        url: https://developers.openai.com/api/docs/pricing.md
+      - key: deprecations
+        label: Deprecations
+        url: https://developers.openai.com/api/docs/deprecations.md
+
+  - id: openai_llms_index
+    name: OpenAI Docs llms.txt
+    entity: OpenAI
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://developers.openai.com/api/docs/llms.txt
+    interval_minutes: 60
+
+  - id: anthropic_docs_watch
+    name: Anthropic Claude Docs Watchlist
+    entity: Anthropic
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: release_notes
+        label: Release Notes
+        url: https://platform.claude.com/docs/en/release-notes/overview.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+        year_aware_headings: true
+      - key: prompt_caching
+        label: Prompt Caching Guide
+        url: https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md
+      - key: pricing
+        label: Pricing
+        url: https://platform.claude.com/docs/en/about-claude/pricing.md
+      - key: deprecations
+        label: Model Deprecations
+        url: https://platform.claude.com/docs/en/about-claude/model-deprecations.md
+
+  - id: anthropic_llms_index
+    name: Anthropic Docs llms.txt
+    entity: Anthropic
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://platform.claude.com/llms.txt
+    interval_minutes: 60
+
+  - id: google_ai_docs_watch
+    name: Google AI Studio / Gemini Docs Watchlist
+    entity: Google AI
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: changelog
+        label: Changelog
+        url: https://aistudio.google.com/docs/changelog.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+        year_aware_headings: true
+      - key: caching
+        label: Context Caching Guide
+        url: https://aistudio.google.com/docs/caching.md
+      - key: pricing
+        label: Pricing
+        url: https://aistudio.google.com/docs/pricing.md
+      - key: deprecations
+        label: Deprecations
+        url: https://aistudio.google.com/docs/deprecations.md
+
+  - id: google_ai_llms_index
+    name: Google AI Studio llms.txt
+    entity: Google AI
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://aistudio.google.com/docs/llms.txt
+    interval_minutes: 60
+
+  - id: deepseek_docs_watch
+    name: DeepSeek API Docs Watchlist
+    entity: DeepSeek
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: updates
+        label: API Updates
+        url: https://api-docs.deepseek.com/updates.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+      - key: pricing
+        label: Pricing
+        url: https://api-docs.deepseek.com/quick_start/pricing.md
+      - key: kv_cache
+        label: KV Cache Guide
+        url: https://api-docs.deepseek.com/guides/kv_cache.md
+
+  - id: deepseek_docs_sitemap
+    name: DeepSeek Docs Sitemap
+    entity: DeepSeek
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: sitemap
+    url: https://api-docs.deepseek.com/sitemap.xml
+    interval_minutes: 60
+    options:
+      path_regex: '/(news|updates|guides|quick_start)/'
+      only_emit_new_after_bootstrap: true
+      fetch_html_metadata: true
+      max_items: 8
+
+  - id: qwen_docs_watch
+    name: Qwen (Alibaba Model Studio) Watchlist
+    entity: Qwen
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    tags: [CHINA_AI]
+    targets:
+      - key: newly_released_models
+        label: Newly Released Models
+        url: https://www.alibabacloud.com/help/en/model-studio/newly-released-models
+        format: html
+      - key: removed_free_quotas
+        label: Removed Free Quotas
+        url: https://www.alibabacloud.com/help/en/model-studio/removed-free-quotas
+        format: html
+      - key: model_depreciation
+        label: Model Deprecation
+        url: https://www.alibabacloud.com/help/en/model-studio/model-depreciation
+        format: html
+      - key: api_compatibility
+        label: API Compatibility Upgrade Notice
+        url: https://www.alibabacloud.com/help/en/model-studio/api-compatibility-upgrade-notice
+        format: html
+      - key: context_cache
+        label: Context Cache
+        url: https://www.alibabacloud.com/help/en/model-studio/context-cache
+        format: html
+      - key: model_pricing
+        label: Model Pricing
+        url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
+        format: html
+
+  - id: zai_docs_watch
+    name: GLM / Z.ai Docs Watchlist
+    entity: GLM / Z.ai
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    tags: [CHINA_AI]
+    targets:
+      - key: pricing
+        label: Pricing
+        url: https://docs.z.ai/guides/overview/pricing.md
+      - key: cache
+        label: Context Cache
+        url: https://docs.z.ai/guides/capabilities/cache.md
+      - key: migrate_glm_new
+        label: Migrate to GLM New
+        url: https://docs.z.ai/guides/overview/migrate-to-glm-new.md
+      - key: usage_revision
+        label: Usage Revision Notice
+        url: https://docs.z.ai/devpack/notice/usage-revision.md
+
+  - id: zai_llms_index
+    name: GLM / Z.ai Docs llms.txt
+    entity: GLM / Z.ai
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.z.ai/llms.txt
+    interval_minutes: 60
+    tags: [CHINA_AI]
+
+  - id: meta_docs_watch
+    name: Meta Model API Docs Watchlist
+    entity: Meta
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: models
+        label: Models
+        url: https://dev.meta.ai/docs/models.md
+      - key: pricing_rate_limits
+        label: Pricing & Rate Limits
+        url: https://dev.meta.ai/docs/pricing-rate-limits.md
+      - key: prompt_caching
+        label: Prompt Caching
+        url: https://dev.meta.ai/docs/prompt-caching.md
+
+  - id: meta_llms_index
+    name: Meta Model API llms.txt
+    entity: Meta
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://dev.meta.ai/llms.txt
+    interval_minutes: 60
+
+  - id: xai_docs_watch
+    name: xAI / Grok API Docs Watchlist
+    entity: xAI
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: release_notes
+        label: Release Notes
+        url: https://docs.grok.com/developers/release-notes.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+        year_aware_headings: true
+      - key: pricing
+        label: Pricing
+        url: https://docs.grok.com/developers/pricing.md
+      - key: models
+        label: Models
+        url: https://docs.grok.com/developers/models.md
+
+  - id: xai_llms_index
+    name: xAI / Grok Docs llms.txt
+    entity: xAI
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.grok.com/llms.txt
+    interval_minutes: 60
+
+  - id: mistral_docs_watch
+    name: Mistral AI Docs Watchlist
+    entity: Mistral AI
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 30
+    targets:
+      - key: pricing
+        label: Inference Pricing
+        url: https://docs.mistral.ai/inference/pricing.md
+      - key: prompt_caching
+        label: Prompt Caching
+        url: https://docs.mistral.ai/inference/conversations/advanced/prompt-caching.md
+      - key: deprecated
+        label: Deprecated Models
+        url: https://docs.mistral.ai/resources/deprecated.md
+
+  - id: mistral_llms_index
+    name: Mistral AI Release Notes & Docs (llms.txt)
+    entity: Mistral AI
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.mistral.ai/llms.txt
+    interval_minutes: 60
+    options:
+      bootstrap_dated_limit: 8
+      bootstrap_lane: models_labs
+
+  - id: kimi_docs_watch
+    name: Moonshot (Kimi) Docs Watchlist
+    entity: Moonshot / Kimi
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 60
+    tags: [CHINA_AI]
+    targets:
+      - key: models
+        label: Models
+        url: https://platform.kimi.ai/docs/models.md
+      - key: pricing_chat
+        label: Chat Pricing
+        url: https://platform.kimi.ai/docs/pricing/chat.md
+      - key: context_caching
+        label: Context Caching
+        url: https://platform.kimi.ai/docs/guide/context-caching.md
+
+  - id: kimi_llms_index
+    name: Moonshot (Kimi) Docs llms.txt
+    entity: Moonshot / Kimi
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://platform.kimi.ai/docs/llms.txt
+    interval_minutes: 60
+    tags: [CHINA_AI]
+
+  - id: minimax_docs_watch
+    name: MiniMax Docs Watchlist
+    entity: MiniMax
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 60
+    tags: [CHINA_AI]
+    targets:
+      - key: release_notes_models
+        label: Model Release Notes
+        url: https://platform.minimax.io/docs/release-notes/models.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+      - key: release_notes_apis
+        label: API Release Notes
+        url: https://platform.minimax.io/docs/release-notes/apis.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+      - key: pricing
+        label: Pricing Overview
+        url: https://platform.minimax.io/docs/pricing/overview.md
+      - key: prompt_caching
+        label: Prompt Caching
+        url: https://platform.minimax.io/docs/api-reference/text-prompt-caching.md
+
+  - id: minimax_llms_index
+    name: MiniMax Release Notes & Docs (llms.txt)
+    entity: MiniMax
+    entity_type: organization
+    tier: first_party_doc
+    lane: models_labs
+    adapter: llms_index
+    url: https://platform.minimax.io/docs/llms.txt
+    interval_minutes: 60
+    tags: [CHINA_AI]
+    options:
+      bootstrap_dated_limit: 5
+
+  - id: cohere_docs_watch
+    name: Cohere v2 Changelog Watch
+    entity: Cohere
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: doc_diff
+    interval_minutes: 60
+    targets:
+      - key: changelog
+        label: v2 Changelog
+        url: https://docs.cohere.com/v2/changelog.md
+        extract_changelog_entries: true
+        changelog_lane: models_labs
+
+  # Optional inference providers (flip `enabled: true` to follow)
+  - id: optin_perplexity_llms
+    name: Perplexity API Docs (llms.txt)
+    entity: Perplexity
+    entity_type: organization
+    tier: opt_in
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.perplexity.ai/llms.txt
+    enabled: false
+    interval_minutes: 120
+
+  - id: optin_together_llms
+    name: Together AI Docs (llms.txt)
+    entity: Together AI
+    entity_type: organization
+    tier: opt_in
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.together.ai/llms.txt
+    enabled: false
+    interval_minutes: 120
+
+  - id: optin_fireworks_llms
+    name: Fireworks AI Docs (llms.txt)
+    entity: Fireworks AI
+    entity_type: organization
+    tier: opt_in
+    lane: models_labs
+    adapter: llms_index
+    url: https://docs.fireworks.ai/llms.txt
+    enabled: false
+    interval_minutes: 120
+
+  # ============================================================================
+  # LAYER C — Official Newsrooms, Cloud AI, Open Weights, SDKs/CLIs & Eval Collectives
+  # ============================================================================
+  - id: openai_news_rss
+    name: OpenAI News
+    entity: OpenAI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://openai.com/news/rss.xml
+    interval_minutes: 30
+    sla_hours: 336
+    filter:
+      mode: category_exclude
+      exclude_categories:
+        - Story
+        - OpenAI Academy
+        - Startup
+        - Global Affairs
+
+  - id: openai_forum_announcements
+    name: OpenAI Developer Forum Announcements
+    entity: OpenAI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://community.openai.com/c/announcements/6.rss
+    interval_minutes: 30
+    sla_hours: 504
+
+  - id: anthropic_site_sitemap
+    name: Anthropic News, Engineering & Research
+    entity: Anthropic
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: sitemap
+    url: https://www.anthropic.com/sitemap.xml
+    interval_minutes: 60
+    options:
+      path_regex: '/(news|engineering|research)/[^/]+$'
+      fetch_html_metadata: true
+      max_items: 15
+      max_html_fetches_per_run: 8
+
+  - id: google_ai_blog
+    name: Google AI Blog
+    entity: Google AI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://blog.google/innovation-and-ai/technology/ai/rss/
+    interval_minutes: 60
+    sla_hours: 336
+
+  - id: deepmind_blog
+    name: Google DeepMind Blog
+    entity: Google DeepMind
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://deepmind.google/blog/rss.xml
+    interval_minutes: 60
+    sla_hours: 504
+
+  - id: meta_engineering_ml
+    name: Meta Engineering ML
+    entity: Meta
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://engineering.fb.com/category/ml-applications/feed/
+    interval_minutes: 120
+
+  - id: nvidia_developer_blog
+    name: NVIDIA Developer Blog (AI)
+    entity: NVIDIA
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://developer.nvidia.com/blog/feed/
+    interval_minutes: 120
+    filter:
+      mode: body_ai_gate
+
+  - id: huggingface_blog
+    name: Hugging Face Blog
+    entity: Hugging Face
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: rss
+    url: https://huggingface.co/blog/feed.xml
+    interval_minutes: 60
+    sla_hours: 336
+
+  - id: mistral_news_sitemap
+    name: Mistral AI News
+    entity: Mistral AI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: sitemap
+    url: https://mistral.ai/sitemap.xml
+    interval_minutes: 120
+    options:
+      path_regex: '^https://mistral\.ai/news/[^/]+/?$'
+      fetch_html_metadata: true
+      max_items: 10
+      max_html_fetches_per_run: 6
+
+  - id: xai_news_sitemap
+    name: xAI Blog & News
+    entity: xAI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: sitemap
+    url: https://x.ai/sitemap.xml
+    interval_minutes: 120
+    options:
+      path_regex: '/(blog|news)/[^/]+$'
+      fetch_html_metadata: true
+      max_items: 10
+      max_html_fetches_per_run: 6
+
+  # Cloud AI Platforms (secondary priority so direct-API alerts stay dominant)
+  - id: aws_bedrock_changelog
+    name: AWS Bedrock Changelog
+    entity: AWS Bedrock
+    entity_type: organization
+    tier: cloud
+    lane: models_labs
+    adapter: html_changelog
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-ug-doc-history.html
+    interval_minutes: 120
+    options:
+      parser: aws_doc_history
+      max_items: 12
+
+  - id: azure_ai_updates
+    name: Azure AI Foundry & OpenAI Updates
+    entity: Azure AI
+    entity_type: organization
+    tier: cloud
+    lane: models_labs
+    adapter: rss
+    url: https://www.microsoft.com/releasecommunications/api/v2/azure/rss
+    interval_minutes: 120
+    filter:
+      mode: pass_all
+      title_regex: '(?i)\b(azure\s+openai|ai\s+foundry|foundry\s+models|azure\s+ai\s+(?:studio|services|agent|search)|gpt-|claude|deepseek|mistral|llama)\b'
+      title_regex_include_summary: true
+
+  - id: gcp_gemini_release_notes
+    name: Google Cloud Gemini Release Notes
+    entity: Google Cloud
+    entity_type: organization
+    tier: cloud
+    lane: models_labs
+    adapter: rss
+    url: https://docs.cloud.google.com/feeds/gemini-release-notes.xml
+    interval_minutes: 120
+
+  # Hugging Face Open-Weight Orgs (createdAt <= 14d, quant-variant dedup)
+  - id: hf_deepseek
+    name: Hugging Face — deepseek-ai
+    entity: DeepSeek
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: deepseek-ai
+      max_age_days: 14
+
+  - id: hf_qwen
+    name: Hugging Face — Qwen
+    entity: Qwen
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: Qwen
+      max_age_days: 14
+
+  - id: hf_zai
+    name: Hugging Face — zai-org
+    entity: GLM / Z.ai
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: zai-org
+      max_age_days: 14
+
+  - id: hf_meta_models
+    name: Hugging Face — meta-models
+    entity: Meta
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS]
+    options:
+      org: meta-models
+      max_age_days: 14
+
+  - id: hf_moonshotai
+    name: Hugging Face — moonshotai
+    entity: Moonshot / Kimi
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: moonshotai
+      max_age_days: 14
+
+  - id: hf_minimax
+    name: Hugging Face — MiniMaxAI
+    entity: MiniMax
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: MiniMaxAI
+      max_age_days: 14
+
+  - id: hf_mistralai
+    name: Hugging Face — mistralai
+    entity: Mistral AI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS]
+    options:
+      org: mistralai
+      max_age_days: 14
+
+  - id: hf_bytedance_seed
+    name: Hugging Face — ByteDance-Seed
+    entity: ByteDance Seed
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS, CHINA_AI]
+    options:
+      org: ByteDance-Seed
+      max_age_days: 14
+
+  - id: hf_nvidia
+    name: Hugging Face — nvidia
+    entity: NVIDIA
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS]
+    options:
+      org: nvidia
+      max_age_days: 14
+
+  - id: hf_google
+    name: Hugging Face — google
+    entity: Google AI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: hf_org
+    interval_minutes: 60
+    tags: [OPEN_WEIGHTS]
+    options:
+      org: google
+      max_age_days: 14
+
+  # Official OpenAPI Specs & SDKs (GitHub REST API)
+  - id: gh_openai_openapi
+    name: OpenAI OpenAPI Spec Commits
+    entity: OpenAI
+    entity_type: organization
+    tier: first_party_doc
+    lane: critical
+    adapter: github_commits
+    interval_minutes: 30
+    options:
+      repo: openai/openai-openapi
+      max_items: 8
+
+  - id: gh_openai_python
+    name: openai-python SDK
+    entity: OpenAI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: openai/openai-python
+      escalate_breaking_to_critical: true
+      max_items: 6
+
+  - id: gh_anthropic_sdk_python
+    name: anthropic-sdk-python
+    entity: Anthropic
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: anthropics/anthropic-sdk-python
+      escalate_breaking_to_critical: true
+      max_items: 6
+
+  - id: gh_google_python_genai
+    name: googleapis/python-genai SDK
+    entity: Google AI
+    entity_type: organization
+    tier: official_lab
+    lane: models_labs
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: googleapis/python-genai
+      escalate_breaking_to_critical: true
+      max_items: 6
+
+  # Dedicated Agents & Infra Tab — Coding CLIs & Inference Stacks (GitHub REST API)
+  - id: gh_claude_code
+    name: Claude Code CLI
+    entity: Anthropic
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: anthropics/claude-code
+      max_items: 8
+
+  - id: gh_openai_codex
+    name: OpenAI Codex CLI
+    entity: OpenAI
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: openai/codex
+      tag_exclude_regex: '(?i)(?:alpha|beta|rc\d*|canary|nightly|dev)'
+      max_items: 8
+
+  - id: gh_gemini_cli
+    name: Gemini CLI
+    entity: Google AI
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 60
+    options:
+      repo: google-gemini/gemini-cli
+      max_items: 8
+
+  - id: gh_qwen_code
+    name: Qwen Code CLI
+    entity: Qwen
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 60
+    tags: [CHINA_AI]
+    options:
+      repo: QwenLM/qwen-code
+      max_items: 8
+
+  - id: gh_vllm
+    name: vLLM Inference Engine
+    entity: vLLM
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 120
+    options:
+      repo: vllm-project/vllm
+      max_items: 6
+
+  - id: gh_sglang
+    name: SGLang Inference Engine
+    entity: SGLang
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 120
+    options:
+      repo: sgl-project/sglang
+      max_items: 6
+
+  - id: gh_ollama
+    name: Ollama
+    entity: Ollama
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 120
+    options:
+      repo: ollama/ollama
+      max_items: 6
+
+  - id: gh_mcp
+    name: Model Context Protocol (MCP)
+    entity: MCP
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 120
+    options:
+      repo: modelcontextprotocol/modelcontextprotocol
+      max_items: 6
+
+  - id: gh_vercel_ai
+    name: Vercel AI SDK
+    entity: Vercel AI
+    entity_type: organization
+    tier: official_lab
+    lane: agents_infra
+    adapter: github_releases
+    interval_minutes: 120
+    options:
+      repo: vercel/ai
+      max_items: 6
+
+  # Independent Frontier Eval & Research Collectives
+  - id: collective_transformer_circuits
+    name: Transformer Circuits
+    entity: Transformer Circuits
+    entity_type: collective
+    tier: eval_collective
+    lane: papers
+    adapter: rss
+    url: https://transformer-circuits.pub/feed.xml
+    interval_minutes: 240
+    tags: [RESEARCH]
+
+  - id: collective_arc_prize
+    name: ARC Prize
+    entity: ARC Prize
+    entity_type: collective
+    tier: eval_collective
+    lane: models_labs
+    adapter: rss
+    url: https://arcprize.org/feed.xml
+    interval_minutes: 180
+    tags: [EVAL_BENCHMARK]
+
+  - id: collective_metr
+    name: METR Model Assessments
+    entity: METR
+    entity_type: collective
+    tier: eval_collective
+    lane: models_labs
+    adapter: rss
+    url: https://metr.org/feed.xml
+    interval_minutes: 180
+    tags: [EVAL_BENCHMARK]
+    filter:
+      mode: pass_all
+      url_regex: '/blog/'
+
+  - id: collective_epoch_ai
+    name: Epoch AI
+    entity: Epoch AI
+    entity_type: collective
+    tier: eval_collective
+    lane: papers
+    adapter: rss
+    url: https://epoch.ai/atom.xml
+    interval_minutes: 240
+    tags: [RESEARCH]
+
+  - id: collective_thinking_machines
+    name: Thinking Machines Lab
+    entity: Thinking Machines Lab
+    entity_type: collective
+    tier: eval_collective
+    lane: models_labs
+    adapter: sitemap
+    url: https://thinkingmachines.ai/sitemap.xml
+    interval_minutes: 240
+    options:
+      path_regex: '/(blog|news)/[^/]+/?$'
+      fetch_html_metadata: true
+      max_items: 10
+
+  - id: collective_redwood_research
+    name: Redwood Research
+    entity: Redwood Research
+    entity_type: collective
+    tier: eval_collective
+    lane: papers
+    adapter: rss
+    url: https://blog.redwoodresearch.org/feed
+    interval_minutes: 240
+    tags: [RESEARCH]
+
+  - id: collective_ai_futures
+    name: AI Futures Project
+    entity: AI Futures
+    entity_type: collective
+    tier: eval_collective
+    lane: papers
+    adapter: rss
+    url: https://blog.aifutures.org/feed
+    interval_minutes: 240
+    tags: [RESEARCH, POLICY]
+
+  # Optional Provider Outage Strip
+  - id: status_claude
+    name: Claude API Status
+    entity: Anthropic
+    entity_type: organization
+    lane: status
+    adapter: rss
+    url: https://status.claude.com/history.rss
+    interval_minutes: 30
+    options:
+      max_items: 5
+
+  - id: status_openai
+    name: OpenAI API Status
+    entity: OpenAI
+    entity_type: organization
+    lane: status
+    adapter: rss
+    url: https://status.openai.com/history.rss
+    interval_minutes: 30
+    options:
+      max_items: 5
+
+  - id: status_deepseek
+    name: DeepSeek API Status
+    entity: DeepSeek
+    entity_type: organization
+    lane: status
+    adapter: rss
+    url: https://status.deepseek.com/history.rss
+    interval_minutes: 30
+    options:
+      max_items: 5
+
+  # ============================================================================
+  # LAYER D1 — High-Impact Individual AI Voices & Practitioners
+  # ============================================================================
+  # --- Tier 1A: Frontier Principals, Lab Founders & Core ML/Systems Researchers ---
+  - id: voice_dario_amodei
+    name: Dario Amodei
+    entity: Dario Amodei
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: sitemap
+    url: https://darioamodei.com/sitemap.xml
+    interval_minutes: 360
+    options:
+      path_regex: '/(post|essay)/.+'
+      fetch_html_metadata: true
+      max_items: 12
+
+  - id: voice_sam_altman
+    name: Sam Altman
+    entity: Sam Altman
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://blog.samaltman.com/posts.atom
+    interval_minutes: 360
+
+  - id: voice_karpathy_bearblog
+    name: Andrej Karpathy (Bear Blog)
+    entity: Andrej Karpathy
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://karpathy.bearblog.dev/feed/
+    interval_minutes: 240
+
+  - id: voice_karpathy_github
+    name: Andrej Karpathy (GitHub Blog)
+    entity: Andrej Karpathy
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://karpathy.github.io/feed.xml
+    interval_minutes: 360
+
+  - id: voice_tri_dao
+    name: Tri Dao
+    entity: Tri Dao
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://tridao.me/feed.xml
+    interval_minutes: 360
+    tags: [RESEARCH]
+
+  - id: voice_lilian_weng
+    name: Lilian Weng
+    entity: Lilian Weng
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://lilianweng.github.io/index.xml
+    interval_minutes: 360
+    tags: [RESEARCH]
+
+  - id: voice_sander_dieleman
+    name: Sander Dieleman
+    entity: Sander Dieleman
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://sander.ai/feed.xml
+    interval_minutes: 360
+    tags: [RESEARCH]
+
+  - id: voice_boris_cherny
+    name: Boris Cherny
+    entity: Boris Cherny
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://borischerny.com/feed.xml
+    interval_minutes: 240
+
+  - id: voice_yi_tay
+    name: Yi Tay
+    entity: Yi Tay
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://yitay.net/blog?format=rss
+    interval_minutes: 360
+    tags: [RESEARCH]
+
+  - id: voice_tim_dettmers
+    name: Tim Dettmers
+    entity: Tim Dettmers
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://timdettmers.com/feed/
+    interval_minutes: 360
+    tags: [RESEARCH]
+
+  - id: voice_eugene_yan
+    name: Eugene Yan
+    entity: Eugene Yan
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://eugeneyan.com/rss/
+    interval_minutes: 240
+
+  - id: voice_yoshua_bengio
+    name: Yoshua Bengio
+    entity: Yoshua Bengio
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://yoshuabengio.org/feed/
+    interval_minutes: 360
+
+  - id: voice_jan_leike
+    name: Jan Leike (Musings on Alignment)
+    entity: Jan Leike
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://aligned.substack.com/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_jason_wei
+    name: Jason Wei
+    entity: Jason Wei
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://jasonwei.net/blog?format=rss
+    interval_minutes: 360
+    filter:
+      mode: body_ai_gate
+
+  - id: voice_nicholas_carlini
+    name: Nicholas Carlini
+    entity: Nicholas Carlini
+    entity_type: person
+    tier: "1A"
+    lane: voices
+    adapter: rss
+    url: https://nicholas.carlini.com/writing/feed.xml
+    interval_minutes: 360
+    filter:
+      mode: title_summary_ai_gate
+
+  # --- Tier 1B: Independent Analysts, Evaluators, AI Security & China-AI Voices ---
+  - id: voice_sebastian_raschka
+    name: Sebastian Raschka
+    entity: Sebastian Raschka
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://sebastianraschka.com/rss_feed.xml
+    interval_minutes: 180
+
+  - id: voice_simon_willison
+    name: Simon Willison (AI)
+    entity: Simon Willison
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://simonwillison.net/tags/ai.atom
+    interval_minutes: 30
+    filter:
+      mode: willison_ai
+      min_body_chars: 1800
+
+  - id: voice_johann_rehberger
+    name: Johann Rehberger (Embrace The Red)
+    entity: Johann Rehberger
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://embracethered.com/blog/index.xml
+    interval_minutes: 30
+    tags: [SECURITY]
+    options:
+      escalate_cve_to_critical: true
+
+  - id: voice_joseph_thacker
+    name: Joseph Thacker (rez0)
+    entity: Joseph Thacker
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://rez0.blog/feed.xml
+    interval_minutes: 60
+    tags: [SECURITY]
+    filter:
+      mode: category_include
+      include_categories: [ai, hacking, cybersecurity]
+      rescue_on_protected_impact: true
+    options:
+      escalate_cve_to_critical: true
+
+  - id: voice_nathan_lambert
+    name: Nathan Lambert (Interconnects)
+    entity: Nathan Lambert
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://www.interconnects.ai/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_jack_clark
+    name: Jack Clark (Import AI)
+    entity: Jack Clark
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://importai.substack.com/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_ethan_mollick
+    name: Ethan Mollick (One Useful Thing)
+    entity: Ethan Mollick
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://www.oneusefulthing.org/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_max_woolf
+    name: Max Woolf (minimaxir)
+    entity: Max Woolf
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://minimaxir.com/index.xml
+    interval_minutes: 240
+
+  - id: voice_maxime_labonne
+    name: Maxime Labonne
+    entity: Maxime Labonne
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://maximelabonne.substack.com/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_cameron_wolfe
+    name: Cameron R. Wolfe (Deep Learning Focus)
+    entity: Cameron R. Wolfe
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://cameronrwolfe.substack.com/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_jay_alammar
+    name: Jay Alammar (Language Models)
+    entity: Jay Alammar
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://newsletter.languagemodels.co/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_melanie_mitchell
+    name: Melanie Mitchell (AI Guide)
+    entity: Melanie Mitchell
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://aiguide.substack.com/feed
+    interval_minutes: 240
+    options:
+      is_substack: true
+
+  - id: voice_dwarkesh_patel
+    name: Dwarkesh Patel
+    entity: Dwarkesh Patel
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://www.dwarkesh.com/feed
+    interval_minutes: 240
+    filter:
+      mode: body_ai_gate
+    options:
+      is_substack: true
+      exempt_podcast_penalty: true
+
+  - id: voice_jeffrey_ding
+    name: Jeffrey Ding (ChinAI)
+    entity: Jeffrey Ding
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://chinai.substack.com/feed
+    interval_minutes: 240
+    tags: [CHINA_AI]
+    options:
+      is_substack: true
+
+  - id: voice_grace_shao
+    name: Grace Shao (AI Proem)
+    entity: Grace Shao
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://aiproem.substack.com/feed
+    interval_minutes: 240
+    tags: [CHINA_AI]
+    options:
+      is_substack: true
+
+  - id: voice_zvi_mowshowitz
+    name: Zvi Mowshowitz (Don't Worry About the Vase)
+    entity: Zvi Mowshowitz
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://thezvi.substack.com/feed
+    interval_minutes: 240
+    filter:
+      mode: pass_all
+      title_regex: '(?i)(?:^AI\s*#\d+\s*:|system\s+card)'
+    options:
+      is_substack: true
+
+  - id: voice_dean_ball
+    name: Dean Ball (Hyperdimensional)
+    entity: Dean Ball
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://www.hyperdimensional.co/feed
+    interval_minutes: 240
+    tags: [POLICY]
+    options:
+      is_substack: true
+
+  - id: voice_miles_brundage
+    name: Miles Brundage
+    entity: Miles Brundage
+    entity_type: person
+    tier: "1B"
+    lane: voices
+    adapter: rss
+    url: https://milesbrundage.substack.com/feed
+    interval_minutes: 240
+    tags: [POLICY]
+    options:
+      is_substack: true
+
+  # --- Tier 2: Coding-Agent, Harness & Eval Practitioners (Agents & Infra tab) ---
+  - id: prac_hamel_husain
+    name: Hamel Husain
+    entity: Hamel Husain
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://hamel.dev/index.xml
+    interval_minutes: 240
+
+  - id: prac_shreya_shankar
+    name: Shreya Shankar
+    entity: Shreya Shankar
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://www.sh-reya.com/rss.xml
+    interval_minutes: 240
+
+  - id: prac_phil_schmid
+    name: Phil Schmid
+    entity: Phil Schmid
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://www.philschmid.de/rss
+    interval_minutes: 240
+
+  - id: prac_addy_osmani
+    name: Addy Osmani (Elevate)
+    entity: Addy Osmani
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://addyo.substack.com/feed
+    interval_minutes: 240
+    filter:
+      mode: body_ai_gate
+    options:
+      is_substack: true
+
+  - id: prac_jeremy_howard
+    name: Jeremy Howard (fast.ai)
+    entity: Jeremy Howard
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://www.fast.ai/index.xml
+    interval_minutes: 240
+
+  - id: prac_geoffrey_huntley
+    name: Geoffrey Huntley
+    entity: Geoffrey Huntley
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://ghuntley.com/rss/
+    interval_minutes: 240
+    filter:
+      mode: category_include
+      include_categories: [AI]
+
+  - id: prac_drew_breunig
+    name: Drew Breunig
+    entity: Drew Breunig
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://www.dbreunig.com/feed.xml
+    interval_minutes: 240
+    filter:
+      mode: category_include
+      include_categories: [ai, context engineering, agents, claude, system prompts, harnesses, skills, context]
+
+  - id: prac_steve_yegge
+    name: Steve Yegge
+    entity: Steve Yegge
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://steve-yegge.medium.com/feed
+    interval_minutes: 240
+    filter:
+      mode: category_include
+      category_match: substring
+      include_categories: [ai, artificial-intelligence, llm, claude, agent, model-safety, coding]
+
+  - id: prac_jason_liu
+    name: Jason Liu (jxnl)
+    entity: Jason Liu
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://jxnl.co/feed_rss_created.xml
+    interval_minutes: 240
+    filter:
+      mode: category_include
+      include_categories: [AI, Applied AI, RAG, Codex, evaluation, Coding Agent Series, embedding models, fine-tuning, attention, Workflows]
+
+  - id: prac_armin_ronacher
+    name: Armin Ronacher
+    entity: Armin Ronacher
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://lucumr.pocoo.org/feed.atom
+    interval_minutes: 240
+    filter:
+      mode: body_ai_gate
+
+  - id: prac_jesse_vincent
+    name: Jesse Vincent
+    entity: Jesse Vincent
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://blog.fsck.com/feed/feed.xml
+    interval_minutes: 240
+    filter:
+      mode: body_ai_gate
+
+  - id: prac_harper_reed
+    name: Harper Reed
+    entity: Harper Reed
+    entity_type: person
+    tier: "2"
+    lane: agents_infra
+    adapter: rss
+    url: https://harper.blog/index.xml
+    interval_minutes: 240
+    filter:
+      mode: body_ai_gate
+
+  # --- Opt-In Voices (Majority-Paywalled or Specialized — flip `enabled: true` to follow) ---
+  - id: optin_semianalysis
+    name: SemiAnalysis
+    entity: SemiAnalysis
+    entity_type: organization
+    tier: opt_in
+    lane: voices
+    adapter: rss
+    url: https://www.semianalysis.com/feed
+    enabled: false
+    interval_minutes: 360
+    options:
+      is_substack: true
+
+  - id: optin_timothy_lee
+    name: Timothy B. Lee (Understanding AI)
+    entity: Timothy B. Lee
+    entity_type: person
+    tier: opt_in
+    lane: voices
+    adapter: rss
+    url: https://www.understandingai.org/feed
+    enabled: false
+    interval_minutes: 360
+    filter:
+      mode: body_ai_gate
+    options:
+      is_substack: true
+
+  - id: optin_elvis_saravia
+    name: Elvis Saravia (NLP News)
+    entity: Elvis Saravia
+    entity_type: person
+    tier: opt_in
+    lane: voices
+    adapter: rss
+    url: https://nlp.elvissaravia.com/feed
+    enabled: false
+    interval_minutes: 360
+    options:
+      is_substack: true
+
+  - id: optin_su_jianlin
+    name: Su Jianlin (kexue.fm)
+    entity: Su Jianlin
+    entity_type: person
+    tier: opt_in
+    lane: papers
+    adapter: rss
+    url: https://kexue.fm/feed
+    enabled: false
+    interval_minutes: 360
+    tags: [RESEARCH, CHINA_AI]
+
+  # ============================================================================
+  # LAYER D2 — Community Early-Warning & Research Consensus
+  # ============================================================================
+  - id: comm_hn_algolia
+    name: Hacker News (150+ pts AI)
+    entity: Hacker News
+    entity_type: community
+    lane: community
+    adapter: hn_algolia
+    interval_minutes: 30
+    sla_hours: 48
+    filter:
+      mode: community_gate
+    options:
+      min_points: 150
+      lookback_days: 7
+
+  - id: comm_latent_space_ainews
+    name: Latent Space [AINews]
+    entity: Latent Space
+    entity_type: community
+    lane: community
+    adapter: rss
+    url: https://www.latent.space/feed
+    interval_minutes: 30
+    sla_hours: 120
+    filter:
+      mode: category_include
+      include_categories:
+        - "ainews: weekday roundups"
+      fallback_title_regex: '(?i)^\[AINews\]'
+    options:
+      is_substack: true
+      drop_audio_enclosures: true
+
+  - id: comm_aichangelog
+    name: AI Changelog
+    entity: AI Changelog
+    entity_type: community
+    lane: community
+    adapter: rss
+    url: https://aichangelog.dev/feed.xml
+    interval_minutes: 60
+
+  - id: comm_lobsters_ai
+    name: Lobste.rs AI
+    entity: Lobste.rs
+    entity_type: community
+    lane: community
+    adapter: rss
+    url: https://lobste.rs/t/ai.rss
+    interval_minutes: 60
+    filter:
+      mode: community_gate
+
+  - id: papers_hf_daily
+    name: Hugging Face Daily Papers (50+ upvotes)
+    entity: Hugging Face Papers
+    entity_type: community
+    lane: papers
+    adapter: hf_papers
+    url: https://huggingface.co/api/daily_papers
+    interval_minutes: 60
+    sla_hours: 72
+    tags: [RESEARCH]
+    options:
+      min_upvotes: 50
+      max_per_day: 5
