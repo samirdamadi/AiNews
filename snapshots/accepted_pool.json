@@ -1,7 +1,138 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:45:46Z",
+  "updated_at": "2026-12-26T23:08:25Z",
   "items": [
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T23:08:25Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.034/M\n+ cache_read_mtok: $0.025/M\n- input_mtok: $0.069/M\n+ input_mtok: $0.049/M\n- output_mtok: $0.116/M\n+ output_mtok: $0.082/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.025/M",
+            "+ input_mtok: $0.049/M",
+            "+ output_mtok: $0.082/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.034/M",
+            "- input_mtok: $0.069/M",
+            "- output_mtok: $0.116/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "cf1d42d2b53975b6",
+      "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "canonical_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017#oracle-cf1d42d2b53975b6",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T23:08:25Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "deepseek-v4.1",
+        "deepseek-v4.1-flash-1017"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0025/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.045/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.25/M\n+ output_mtok: $0.3/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0111/M",
+            "+ input_mtok: $0.04/M",
+            "+ output_mtok: $0.3/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0025/M",
+            "- input_mtok: $0.045/M",
+            "- output_mtok: $0.25/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "35b505268161fd1f",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -15,8 +146,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-26T16:19:19Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (426 pts, 159 comments) — https://news.ycombinator.com/item?id=51062875",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (661 pts, 269 comments) — https://news.ycombinator.com/item?id=51062875",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -35,7 +166,7 @@
         {
           "rule": "signal:community_points",
           "delta": 24,
-          "reason": "Community score (426)"
+          "reason": "Community score (661)"
         }
       ],
       "diff_hunks": [],
@@ -47,8 +178,8 @@
       "metadata": {
         "hn_id": "51062875",
         "hn_url": "https://news.ycombinator.com/item?id=51062875",
-        "points": 426,
-        "num_comments": 159
+        "points": 661,
+        "num_comments": 269
       }
     },
     {
@@ -333,12 +464,12 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-26T15:29:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (172 pts, 110 comments) — https://news.ycombinator.com/item?id=51062125",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (213 pts, 128 comments) — https://news.ycombinator.com/item?id=51062125",
       "tags": [],
       "model_ids": [],
       "categories": [],
-      "score": 47,
+      "score": 50,
       "score_breakdown": [
         {
           "rule": "base:community",
@@ -352,8 +483,8 @@
         },
         {
           "rule": "signal:community_points",
-          "delta": 9,
-          "reason": "Community score (172)"
+          "delta": 12,
+          "reason": "Community score (213)"
         }
       ],
       "diff_hunks": [],
@@ -365,8 +496,8 @@
       "metadata": {
         "hn_id": "51062125",
         "hn_url": "https://news.ycombinator.com/item?id=51062125",
-        "points": 172,
-        "num_comments": 110
+        "points": 213,
+        "num_comments": 128
       }
     },
     {
@@ -382,8 +513,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-26T15:20:23Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (228 pts, 122 comments) — https://news.ycombinator.com/item?id=51062008",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (241 pts, 139 comments) — https://news.ycombinator.com/item?id=51062008",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -402,7 +533,7 @@
         {
           "rule": "signal:community_points",
           "delta": 12,
-          "reason": "Community score (228)"
+          "reason": "Community score (241)"
         }
       ],
       "diff_hunks": [],
@@ -414,73 +545,8 @@
       "metadata": {
         "hn_id": "51062008",
         "hn_url": "https://news.ycombinator.com/item?id=51062008",
-        "points": 228,
-        "num_comments": 122
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-26T09:08:27Z",
-      "discovered_at": "2026-12-26T09:08:27Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.044/M\n+ cache_read_mtok: $0.034/M\n- input_mtok: $0.089/M\n+ input_mtok: $0.069/M\n- output_mtok: $0.148/M\n+ output_mtok: $0.116/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.034/M",
-            "+ input_mtok: $0.069/M",
-            "+ output_mtok: $0.116/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.044/M",
-            "- input_mtok: $0.089/M",
-            "- output_mtok: $0.148/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
+        "points": 241,
+        "num_comments": 139
       }
     },
     {
@@ -1092,7 +1158,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-26T07:48:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * ci(sdk): gate releases on credential-free integration tests by @wufei-png in https://github.com/QwenLM/qwen-code/pull/18909 * perf(serve): bound session archive and delete batch concurrency by @wenshao in https://github.com/QwenLM/qwen-code/pull/22152 * fix(web-shell): keep subscription drafts aligned with the selected workspace by…",
       "tags": [
         "API_SDK",
@@ -1137,7 +1203,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-26T07:46:39Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK)…",
       "tags": [
         "API_SDK",
@@ -1182,7 +1248,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-26T07:10:05Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Highlights _See the complete change list below._ ## Breaking Changes - Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/QwenLM/qwen-code/pull/22323)) by @chiga0 ## Complete Change List ### Features -…",
       "tags": [
         "API_SDK",
@@ -1212,6 +1278,55 @@
       "metadata": {
         "repo": "QwenLM/qwen-code",
         "tag": "v0.32.0"
+      }
+    },
+    {
+      "id": "70c6d9d783a0ed0b",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "canonical_url": "https://science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source_id": "comm_hn_algolia",
+      "source_name": "Hacker News (150+ pts AI)",
+      "entity": "Hacker News",
+      "entity_type": "community",
+      "tier": "",
+      "lane": "community",
+      "original_lane": "community",
+      "published_at": "2026-12-26T06:21:09Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (169 pts, 181 comments) — https://news.ycombinator.com/item?id=51058031",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 47,
+      "score_breakdown": [
+        {
+          "rule": "base:community",
+          "delta": 30,
+          "reason": "Lane baseline (community)"
+        },
+        {
+          "rule": "filter:community_gate",
+          "delta": 8,
+          "reason": "Passed community gate: community_ai_gate:strong AI match (llms)"
+        },
+        {
+          "rule": "signal:community_points",
+          "delta": 9,
+          "reason": "Community score (169)"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "hn_id": "51058031",
+        "hn_url": "https://news.ycombinator.com/item?id=51058031",
+        "points": 169,
+        "num_comments": 181
       }
     },
     {
@@ -1313,72 +1428,6 @@
           "BEHAVIORAL_BILLING"
         ],
         "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "cf1d42d2b53975b6",
-      "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-      "canonical_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017#oracle-cf1d42d2b53975b6",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "DeepSeek",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-26T02:25:14Z",
-      "discovered_at": "2026-12-26T02:25:14Z",
-      "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "deepseek-v4.1",
-        "deepseek-v4.1-flash-1017"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0111/M\n+ cache_read_mtok: $0.0025/M\n- input_mtok: $0.04/M\n+ input_mtok: $0.045/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.25/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0025/M",
-            "+ input_mtok: $0.045/M",
-            "+ output_mtok: $0.25/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0111/M",
-            "- input_mtok: $0.04/M",
-            "- output_mtok: $0.3/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
       }
     },
     {
@@ -1502,8 +1551,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T23:17:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (240 pts, 165 comments) — https://news.ycombinator.com/item?id=51054983",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (245 pts, 168 comments) — https://news.ycombinator.com/item?id=51054983",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1522,7 +1571,7 @@
         {
           "rule": "signal:community_points",
           "delta": 12,
-          "reason": "Community score (240)"
+          "reason": "Community score (245)"
         }
       ],
       "diff_hunks": [],
@@ -1534,8 +1583,8 @@
       "metadata": {
         "hn_id": "51054983",
         "hn_url": "https://news.ycombinator.com/item?id=51054983",
-        "points": 240,
-        "num_comments": 165
+        "points": 245,
+        "num_comments": 168
       }
     },
     {
@@ -1682,7 +1731,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-25T20:05:52Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "From Jared Friedman’s announcement on X and follow-up We cooked up something fun for the holiday season with the OpenAI team. Introducing “12 days of Astra”: Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below. We were inspired by the incredible 3D games and worlds everyone’s been…",
       "tags": [],
       "model_ids": [],
@@ -1726,8 +1775,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T19:58:31Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (448 pts, 285 comments) — https://news.ycombinator.com/item?id=51053188",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (460 pts, 289 comments) — https://news.ycombinator.com/item?id=51053188",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1746,7 +1795,7 @@
         {
           "rule": "signal:community_points",
           "delta": 24,
-          "reason": "Community score (448)"
+          "reason": "Community score (460)"
         }
       ],
       "diff_hunks": [],
@@ -1758,8 +1807,8 @@
       "metadata": {
         "hn_id": "51053188",
         "hn_url": "https://news.ycombinator.com/item?id=51053188",
-        "points": 448,
-        "num_comments": 285
+        "points": 460,
+        "num_comments": 289
       }
     },
     {
@@ -2144,8 +2193,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T15:34:21Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (342 pts, 233 comments) — https://news.ycombinator.com/item?id=51050528",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (347 pts, 236 comments) — https://news.ycombinator.com/item?id=51050528",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2164,7 +2213,7 @@
         {
           "rule": "signal:community_points",
           "delta": 18,
-          "reason": "Community score (342)"
+          "reason": "Community score (347)"
         }
       ],
       "diff_hunks": [],
@@ -2176,8 +2225,8 @@
       "metadata": {
         "hn_id": "51050528",
         "hn_url": "https://news.ycombinator.com/item?id=51050528",
-        "points": 342,
-        "num_comments": 233
+        "points": 347,
+        "num_comments": 236
       }
     },
     {
@@ -2193,7 +2242,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T15:10:08Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -2238,7 +2287,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-25T10:21:27Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused…",
       "tags": [
         "API_SDK",
@@ -2290,7 +2339,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-25T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the [Web Search…",
       "tags": [
         "API_SDK"
@@ -2334,8 +2383,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T20:02:13Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (527 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (528 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2354,7 +2403,7 @@
         {
           "rule": "signal:community_points",
           "delta": 24,
-          "reason": "Community score (527)"
+          "reason": "Community score (528)"
         }
       ],
       "diff_hunks": [],
@@ -2366,7 +2415,7 @@
       "metadata": {
         "hn_id": "51042083",
         "hn_url": "https://news.ycombinator.com/item?id=51042083",
-        "points": 527,
+        "points": 528,
         "num_comments": 231
       }
     },
@@ -2483,7 +2532,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-24T12:50:27Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK)…",
       "tags": [
         "API_SDK",
@@ -2528,7 +2577,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-24T12:50:08Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/21645 * feat(managed-local): add MySQL database support for qwen serve --managed by @wenshao in https://github.com/QwenLM/qwen-code/pull/21277 * feat(channels): support extension…",
       "tags": [
         "API_SDK",
@@ -2573,7 +2622,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T12:47:51Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (360 pts, 224 comments) — https://news.ycombinator.com/item?id=51036911",
       "tags": [],
       "model_ids": [],
@@ -2622,7 +2671,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:33:09Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (1281 pts, 755 comments) — https://news.ycombinator.com/item?id=51036170",
       "tags": [],
       "model_ids": [],
@@ -2671,7 +2720,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-24T08:30:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - feat(serve): support --channel in local managed mode via shared managed channel runtime ([#21668](https://github.com/QwenLM/qwen-code/pull/21668)) by @wenshao - feat(acp): Deliver MCP Events in ACP sessions…",
       "tags": [
         "API_SDK",
@@ -2716,7 +2765,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T08:09:05Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
       "tags": [],
       "model_ids": [],
@@ -2755,8 +2804,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T06:01:58Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (753 pts, 358 comments) — https://news.ycombinator.com/item?id=51033885",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (754 pts, 359 comments) — https://news.ycombinator.com/item?id=51033885",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2775,7 +2824,7 @@
         {
           "rule": "signal:community_points",
           "delta": 24,
-          "reason": "Community score (753)"
+          "reason": "Community score (754)"
         }
       ],
       "diff_hunks": [],
@@ -2787,8 +2836,8 @@
       "metadata": {
         "hn_id": "51033885",
         "hn_url": "https://news.ycombinator.com/item?id=51033885",
-        "points": 753,
-        "num_comments": 358
+        "points": 754,
+        "num_comments": 359
       }
     },
     {
@@ -2804,7 +2853,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T05:23:39Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (201 pts, 77 comments) — https://news.ycombinator.com/item?id=51033607",
       "tags": [],
       "model_ids": [],
@@ -2853,7 +2902,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-24T04:43:37Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no…",
       "tags": [
         "API_SDK",
@@ -2914,7 +2963,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-24T03:55:01Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
       "tags": [
         "API_SDK"
@@ -2958,7 +3007,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-24T03:31:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works…",
       "tags": [],
       "model_ids": [],
@@ -3052,7 +3101,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T22:16:52Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258",
       "tags": [
         "API_SDK"
@@ -3096,7 +3145,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T22:10:13Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20",
       "tags": [
         "API_SDK"
@@ -3140,7 +3189,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T22:08:43Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size",
       "tags": [
         "API_SDK"
@@ -3184,7 +3233,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T21:36:39Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Require pagination fields in list models and fine-tuning jobs responses The API now mandates the presence of pagination fields (`first_id`, `last_id`, and `has_more`) in the responses for listing models and paginated fine-tuning jobs. The description for listing models has been simplified, removing details about pagination behavior when disabled.…",
       "tags": [
         "API_SDK"
@@ -3233,7 +3282,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T19:56:25Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (219 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083",
       "tags": [],
       "model_ids": [],
@@ -3282,7 +3331,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T19:46:59Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/openai-compatible@3.0.112",
       "tags": [
         "API_SDK"
@@ -3326,7 +3375,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T19:46:56Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99",
       "tags": [
         "API_SDK"
@@ -3370,7 +3419,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T19:42:32Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - 58718c8: chore: fix declaration types for TypeScript 7.1 compatibility - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/gateway@4.0.180",
       "tags": [
         "API_SDK"
@@ -3414,7 +3463,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T19:26:21Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (574 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707",
       "tags": [],
       "model_ids": [],
@@ -3463,7 +3512,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T19:14:55Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Fix last_id field in models list response example Correct the last_id value in the models list response example to accurately reflect the last model in the data array. This ensures consistency between the first_id, last_id, and the listed models. OpenAI-API-Ref-Source-Revision: 1777941",
       "tags": [
         "API_SDK"
@@ -3512,7 +3561,7 @@
       "lane": "papers",
       "original_lane": "papers",
       "published_at": "2026-12-23T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65…",
       "tags": [
         "EVAL_BENCHMARK",
@@ -3562,7 +3611,7 @@
       "lane": "papers",
       "original_lane": "papers",
       "published_at": "2026-12-23T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses?…",
       "tags": [
         "RESEARCH"
@@ -3606,7 +3655,7 @@
       "lane": "papers",
       "original_lane": "papers",
       "published_at": "2026-12-23T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted…",
       "tags": [
         "RESEARCH"
@@ -3650,7 +3699,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T18:24:50Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Add optional Safety-Identifier header to create client secret endpoint The /realtime/client_secrets POST endpoint now supports an optional `OpenAI-Safety-Identifier` header. This header allows clients to associate a privacy-preserving safety identifier with the created client secret, improving tracking without requiring the client to send the identifier…",
       "tags": [
         "API_SDK"
@@ -3748,7 +3797,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T17:46:50Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (494 pts, 247 comments) — https://news.ycombinator.com/item?id=51026332",
       "tags": [],
       "model_ids": [],
@@ -3797,7 +3846,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T16:13:27Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (261 pts, 368 comments) — https://news.ycombinator.com/item?id=51025030",
       "tags": [],
       "model_ids": [],
@@ -3846,7 +3895,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T14:42:01Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hacker News (351 pts, 71 comments) — https://news.ycombinator.com/item?id=51023701",
       "tags": [
         "NEW_MODEL"
@@ -3904,8 +3953,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T13:43:24Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Hacker News (336 pts, 109 comments) — https://news.ycombinator.com/item?id=51022963",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Hacker News (337 pts, 109 comments) — https://news.ycombinator.com/item?id=51022963",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -3924,7 +3973,7 @@
         {
           "rule": "signal:community_points",
           "delta": 18,
-          "reason": "Community score (336)"
+          "reason": "Community score (337)"
         }
       ],
       "diff_hunks": [],
@@ -3936,7 +3985,7 @@
       "metadata": {
         "hn_id": "51022963",
         "hn_url": "https://news.ycombinator.com/item?id=51022963",
-        "points": 336,
+        "points": 337,
         "num_comments": 109
       }
     },
@@ -4102,7 +4151,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T08:37:51Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Clarify model listing response and adjust pagination fields The List Models endpoint now clearly differentiates responses when pagination is enabled or disabled. The response schema has been updated to make pagination fields optional, reflecting that they are only present when pagination is active. OpenAI-API-Ref-Source-Revision: 1774301",
       "tags": [
         "API_SDK"
@@ -4200,7 +4249,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T07:44:11Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
       "tags": [],
       "model_ids": [],
@@ -4239,7 +4288,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T07:09:56Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Add gain control to Live session audio output settings Users can now specify output gain (in dB) along with voice selection before starting a Live session. Gain adjustments range from -12 to +12 dB and are immutable after session startup. Documentation clarifies that voice, gain, and audio format are all fixed after startup. OpenAI-API-Ref-Source-Revision:…",
       "tags": [
         "API_SDK"
@@ -4436,7 +4485,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-23T03:12:19Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))",
       "tags": [
         "API_SDK"
@@ -4480,7 +4529,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T03:05:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Bug fixes and reliability improvements",
       "tags": [
         "API_SDK"
@@ -4524,7 +4573,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T02:54:42Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Add access_programs field and related schemas for project access control Introduce a new access_programs property in project representations and update requests to manage Cyber access settings. Added new enums and schemas to represent Cyber access states, including standard, Daybreak Blue, Daybreak Red, and organization managed, with guidance on how to…",
       "tags": [
         "API_SDK"
@@ -4573,7 +4622,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T02:21:45Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Simplify project rate limit update API and remove source metadata The project rate limit update endpoint no longer accepts or returns the `source` field, simplifying request and response schemas. Descriptions for the endpoint and error responses are clarified. Fields and schemas related to rate limit source tracking have been removed from the API…",
       "tags": [
         "API_SDK",
@@ -4628,7 +4677,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-23T01:47:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write`…",
       "tags": [
         "API_SDK"
@@ -4672,7 +4721,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-23T01:13:37Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Require pagination metadata in fine-tuning jobs list response The ListPaginatedFineTuningJobsResponse now mandates the presence of pagination fields first_id, last_id, and has_more in addition to object and data. The description for listing models has been simplified and no longer mentions pagination details. OpenAI-API-Ref-Source-Revision: 1770463",
       "tags": [
         "API_SDK"
@@ -4721,7 +4770,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-23T00:37:11Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))",
       "tags": [
         "API_SDK"
@@ -4907,7 +4956,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-23T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "tags": [],
       "model_ids": [],
@@ -4951,7 +5000,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-23T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "tags": [],
       "model_ids": [],
@@ -5376,7 +5425,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T19:29:29Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https://github.com/openai/openai-python/issues/4434)) ([0f1856b](https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5)) * **api:** support image edits by…",
       "tags": [
         "API_SDK"
@@ -5420,7 +5469,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "tags": [],
       "model_ids": [
@@ -5466,7 +5515,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-22T18:45:18Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Bug fixes and reliability improvements",
       "tags": [
         "API_SDK"
@@ -5510,7 +5559,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T18:33:11Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts Send the `resumption-2026-10-08` beta and enable `resumption` to continue a…",
       "tags": [
         "API_SDK"
@@ -5843,8 +5892,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T16:14:25Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4. (368 likes)",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4. (384 likes)",
       "tags": [
         "NEW_MODEL",
         "OPEN_WEIGHTS"
@@ -5883,7 +5932,7 @@
           "NVFP4"
         ],
         "pipeline_tag": "text-generation",
-        "likes": 368
+        "likes": 384
       }
     },
     {
@@ -5997,7 +6046,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T14:02:46Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tags": [],
       "model_ids": [],
@@ -6080,7 +6129,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T12:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags": [],
       "model_ids": [],
@@ -6261,7 +6310,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-22T06:13:22Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same…",
       "tags": [
         "API_SDK",
@@ -6306,7 +6355,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-22T05:55:45Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Bug fixes and reliability improvements",
       "tags": [
         "API_SDK"
@@ -6350,7 +6399,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-22T05:29:12Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Highlights - qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ([#21277](https://github.com/QwenLM/qwen-code/pull/21277)) - qwen channel managed now loads enabled extension channel plugins and falls back to their managed adapter factory,…",
       "tags": [
         "API_SDK",
@@ -6395,7 +6444,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-22T05:08:06Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# Highlights *2256 PRs from 485 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | Qwen4-35B-A3B | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B) | | Mistral-Large-4 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Mistral/Mistral-Large-4) | | Inkling-2-Small | LLM / VLM |…",
       "tags": [
         "API_SDK",
@@ -6448,7 +6497,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T03:18:21Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
       "tags": [
         "RESEARCH"
@@ -6545,7 +6594,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* Claude Enterprise cost and usage reports can now have `null` in `model`, `product`, and `context_window`. This applies to data from November 1, 2026 (UTC), in the [Usage and Cost Analytics API](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api) and the [Claude Enterprise Analytics…",
       "tags": [
         "API_SDK"
@@ -6642,7 +6691,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-22T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "tags": [],
       "model_ids": [],
@@ -6917,7 +6966,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-21T19:35:06Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok - Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to…",
       "tags": [
         "API_SDK"
@@ -6966,7 +7015,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T19:31:37Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add the cmek_not_approved error code to message creation * **api:** remove the…",
       "tags": [
         "API_SDK"
@@ -7179,7 +7228,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T15:39:40Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "We’re extending the frontier of AI beyond our lab with OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. Voyager gives a small group of partners access to emerging AI capabilities so they can tackle longstanding problems and pursue results that were previously out of reach. The first model available…",
       "tags": [],
       "model_ids": [],
@@ -7223,7 +7272,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T14:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "tags": [],
       "model_ids": [],
@@ -7311,7 +7360,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T06:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "tags": [],
       "model_ids": [],
@@ -7355,7 +7404,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T05:44:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "tags": [],
       "model_ids": [],
@@ -7399,7 +7448,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* We’ve launched **[Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)** (`claude-opus-5-6`), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, [Amazon Bedrock…",
       "tags": [
         "API_SDK",
@@ -7689,7 +7738,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "tags": [],
       "model_ids": [
@@ -7817,7 +7866,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.2 Cyber (gpt-6.2-cyber) launched with the Daybreak platform and a 1.1M context window for vetted cybersecurity research, binary analysis, and defensive patch verification",
       "tags": [],
       "model_ids": [
@@ -7858,7 +7907,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Claude Opus 5.6 (claude-opus-5-6) released with a 1M context window, 128K max output, always-on adaptive thinking (default medium effort), upgraded spatial/3D build capabilities, and unchanged $4/$20 pricing",
       "tags": [],
       "model_ids": [
@@ -7900,7 +7949,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Claude Sonnet 5.6 (claude-sonnet-5-6) released alongside Opus 5.6 with a 1M context window, 128K max output, always-on adaptive thinking, and stronger agentic coding at unchanged $2/$10 pricing",
       "tags": [],
       "model_ids": [
@@ -8029,7 +8078,7 @@
       "lane": "papers",
       "original_lane": "papers",
       "published_at": "2026-12-20T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present…",
       "tags": [
         "RESEARCH"
@@ -8046,7 +8095,7 @@
         {
           "rule": "signal:community_points",
           "delta": 3,
-          "reason": "Community score (64)"
+          "reason": "Community score (65)"
         }
       ],
       "diff_hunks": [],
@@ -8057,7 +8106,7 @@
       "quarantine_reason": "",
       "metadata": {
         "arxiv_id": "2612.35524",
-        "upvotes": 64
+        "upvotes": 65
       }
     },
     {
@@ -8416,8 +8465,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-19T10:16:42Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "Build a playable world with GPT-6.3 Astra OpenAI Developers just kicked off the 72-hour Astra Worlds challenge. Take us somewhere we’ve never been. To enter, post a public video walkthrough under 3 minutes. Submit the link to your post on X / Twitter by Monday, December 21 at noon PT . See what others have built in the Astra Worlds gallery . 22 posts - 9…",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "Build a playable world with GPT-6.3 Astra OpenAI Developers just kicked off the 72-hour Astra Worlds challenge. Take us somewhere we’ve never been. To enter, post a public video walkthrough under 3 minutes. Submit the link to your post on X / Twitter by Monday, December 21 at noon PT . See what others have built in the Astra Worlds gallery . 23 posts - 10…",
       "tags": [],
       "model_ids": [
         "gpt-6.3-astra"
@@ -8446,7 +8495,7 @@
       "quarantine_reason": "",
       "metadata": {
         "has_audio_enclosure": false,
-        "body_chars": 385
+        "body_chars": 386
       }
     },
     {
@@ -8462,7 +8511,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-19T09:09:59Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in…",
       "tags": [
         "API_SDK",
@@ -8514,7 +8563,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-19T06:17:33Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
       "tags": [],
       "model_ids": [],
@@ -8594,7 +8643,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T21:48:54Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18) ### Performance Improvements * avoid copying growing text while draining Responses streams ([#4495](https://github.com/openai/openai-python/issues/4495)) ([0512170](https://github.com/openai/openai-python/commit/0512170184dd7b40a053c1330949388dbce9fd60)) * avoid…",
       "tags": [
         "API_SDK"
@@ -8638,7 +8687,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-18T20:34:55Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn - Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt - Added image thumbnails to the fullscreen transcript in Ghostty and…",
       "tags": [
         "API_SDK"
@@ -8723,7 +8772,7 @@
       "lane": "papers",
       "original_lane": "papers",
       "published_at": "2026-12-18T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a…",
       "tags": [
         "COST_CACHE_BILLING",
@@ -8778,7 +8827,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-18T18:43:12Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP tool results Send `mcp-client-2026-11-21` in place of earlier MCP beta headers.…",
       "tags": [
         "API_SDK",
@@ -8881,7 +8930,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T17:09:18Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ([#4469](https://github.com/openai/openai-python/issues/4469)) ([e5c61a9](https://github.com/openai/openai-python/commit/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327)) * **api:**…",
       "tags": [
         "API_SDK"
@@ -8925,7 +8974,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T16:44:26Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-Live-1.2 brings live video and screen sharing to ChatGPT Voice GPT-Live-1.2 can listen, speak, and see at the same time. It adds live camera video and phone screen sharing, improves reasoning and instruction following, and brings 15 new voices to ChatGPT. Meet Live Video in ChatGPT Voice How full-duplex video works GPT-Live-1.2 extends the full-duplex…",
       "tags": [],
       "model_ids": [],
@@ -9010,7 +9059,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T16:29:31Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.12.0](https://github.com/googleapis/python-genai/compare/v3.11.1...v3.12.0) (2026-12-18) ### Features * **interactions:** Update sdk model enum ([63b31ea](https://github.com/googleapis/python-genai/commit/63b31ea41b9454b27c201c8d6839a0fd56e6a385)) * **interactions:** Update sdk model enum…",
       "tags": [
         "API_SDK"
@@ -9054,7 +9103,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T16:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "tags": [],
       "model_ids": [],
@@ -9157,7 +9206,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T11:30:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "tags": [],
       "model_ids": [],
@@ -9201,7 +9250,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "tags": [],
       "model_ids": [],
@@ -9245,7 +9294,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "tags": [],
       "model_ids": [],
@@ -9289,8 +9338,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T05:31:50Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "New Hugging Face model repo `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` [text-generation]. (1116 likes)",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "New Hugging Face model repo `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` [text-generation]. (1144 likes)",
       "tags": [
         "NEW_MODEL",
         "OPEN_WEIGHTS"
@@ -9325,7 +9374,7 @@
         "hf_repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "quant_variants": [],
         "pipeline_tag": "text-generation",
-        "likes": 1116
+        "likes": 1144
       }
     },
     {
@@ -9341,7 +9390,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T03:39:31Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
       "tags": [],
       "model_ids": [],
@@ -9380,7 +9429,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T03:37:56Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#4461](https://github.com/openai/openai-python/issues/4461)) ([563d025](https://github.com/openai/openai-python/commit/563d025d4042686d7bde53a8360a40bc891c2d51)) ### Bug Fixes * check that an upload…",
       "tags": [
         "API_SDK"
@@ -9523,7 +9572,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* We’ve launched images from MCP tools in beta for the MCP connector. With the `mcp-client-2026-11-21` beta header, Claude receives the images that a tool returns, and the response includes them in the `mcp_tool_result` block. See [Get images from MCP tools](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images). * The TLS…",
       "tags": [
         "API_SDK"
@@ -9567,7 +9616,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Gemini Helium (`gemini-helium`) generally available (GA)**: Released [Gemini Helium](/docs/models/gemini-helium) (`gemini-helium`) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and `generateContent`). Succeeding `gemini-4-hydrogen`, Helium delivers best-in-class intelligence with speed and…",
       "tags": [
         "API_SDK"
@@ -9613,7 +9662,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "tags": [],
       "model_ids": [],
@@ -9657,7 +9706,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "tags": [],
       "model_ids": [],
@@ -9699,7 +9748,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "tags": [],
       "model_ids": [
@@ -9787,7 +9836,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Meta released Muse Glimmer 1.5 under Apache 2.0 as a 30B dense multimodal open-weight model with a 1,048,576-token context window optimized for local single-GPU coding agents",
       "tags": [
         "OPEN_WEIGHTS"
@@ -9930,7 +9979,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-Live-1.2 released across ChatGPT and the OpenAI API with full-duplex live video feeds and real-time conversational audio",
       "tags": [],
       "model_ids": [],
@@ -9969,7 +10018,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini Helium (gemini-helium) launched in Google AI Studio and the Gemini API as the faster, more token-efficient successor to Gemini 4 Hydrogen with a 1M context window at $1.50/$7.50 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -10010,7 +10059,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-17T22:05:01Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## MolmoWeb2 Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ``` ollama pull molmoweb2:9b ``` Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on…",
       "tags": [
         "API_SDK",
@@ -10060,7 +10109,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-17T20:49:21Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1",
       "tags": [
         "API_SDK"
@@ -10222,7 +10271,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-17T18:35:15Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request - Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` -…",
       "tags": [
         "API_SDK"
@@ -10266,7 +10315,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T18:17:28Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
       "tags": [],
       "model_ids": [],
@@ -10356,7 +10405,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "EmbeddingGemma for Biomedicine",
       "tags": [],
       "model_ids": [],
@@ -10403,7 +10452,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "tags": [],
       "model_ids": [],
@@ -10448,7 +10497,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T14:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Scrolling collage of various artistic works",
       "tags": [],
       "model_ids": [],
@@ -10621,7 +10670,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T08:45:17Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
       "tags": [],
       "model_ids": [],
@@ -10812,7 +10861,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mistral 5 Flash (mistral-5-flash) launched in public preview with NVIDIA as a 422B/24B-active open-weight MoE model featuring 1M context, 256K max output, native vision, and $0.21/$0.60 per 1M token pricing",
       "tags": [
         "COST_CACHE_BILLING",
@@ -10872,7 +10921,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mistral 5 Nano launched alongside Mistral 5 Flash as a 95B/6.7B-active open-weight MoE model with 1M context, 256K max output, and $0.105/$0.30 per 1M token pricing",
       "tags": [
         "COST_CACHE_BILLING",
@@ -11030,7 +11079,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* Approved companies can now offer [Enterprise Frontier Safeguards](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview) (EFS) to their own eligible customers. Offering EFS is in beta. See [Offer Enterprise Frontier Safeguards to your…",
       "tags": [
         "API_SDK"
@@ -11074,7 +11123,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "tags": [],
       "model_ids": [],
@@ -11247,7 +11296,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T23:25:51Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.11.1](https://github.com/googleapis/python-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * Remove unused Live Interactions fields from generated GenAI SDKs ([1637d2d](https://github.com/googleapis/python-genai/commit/1637d2d412f1b17ee6e563c1b65bc2d415b29474)) ### Documentation * Update discovery doc…",
       "tags": [
         "API_SDK"
@@ -11291,7 +11340,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-16T23:15:14Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's changed - Bug fixes and reliability improvements",
       "tags": [
         "API_SDK"
@@ -11335,7 +11384,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T20:03:38Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -11418,7 +11467,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T17:06:52Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.11.0](https://github.com/googleapis/python-genai/compare/v3.10.0...v3.11.0) (2026-12-16) ### Features * Expose \"auto\" video processing mode in Interactions API SDKs ([db47352](https://github.com/googleapis/python-genai/commit/db47352a07c73da1184d4ef919a6b97e29e532df)) * Publish Live Interactions audio, transcript, standby, and input_mode surface to…",
       "tags": [
         "API_SDK"
@@ -11462,7 +11511,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-16T16:42:17Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no longer sends a beta value by default and…",
       "tags": [
         "API_SDK",
@@ -11512,7 +11561,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T16:00:35Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -11554,7 +11603,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T16:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini Titanium logo on a metallic blue background",
       "tags": [],
       "model_ids": [],
@@ -11699,8 +11748,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T13:29:19Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "New Hugging Face model repo `mistralai/NemoChonk-Nano-95B-A7B-Preview` [image-text-to-text]. (2823 likes)",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "New Hugging Face model repo `mistralai/NemoChonk-Nano-95B-A7B-Preview` [image-text-to-text]. (2845 likes)",
       "tags": [
         "NEW_MODEL",
         "OPEN_WEIGHTS"
@@ -11735,7 +11784,7 @@
         "hf_repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "quant_variants": [],
         "pipeline_tag": "image-text-to-text",
-        "likes": 2823
+        "likes": 2845
       }
     },
     {
@@ -11751,8 +11800,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T13:27:53Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "New Hugging Face model repo `mistralai/NemoChonk-Flash-422B-A24B-Preview` [image-text-to-text]. (1003 likes)",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "New Hugging Face model repo `mistralai/NemoChonk-Flash-422B-A24B-Preview` [image-text-to-text]. (1015 likes)",
       "tags": [
         "NEW_MODEL",
         "OPEN_WEIGHTS"
@@ -11787,7 +11836,7 @@
         "hf_repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
         "quant_variants": [],
         "pipeline_tag": "image-text-to-text",
-        "likes": 1003
+        "likes": 1015
       }
     },
     {
@@ -11852,7 +11901,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T11:04:45Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Hugging Face model repo `google/gmr-v4`. (211 likes)",
       "tags": [
         "NEW_MODEL",
@@ -11904,7 +11953,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T11:03:05Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Hugging Face model repo `google/glr-v4`. (38 likes)",
       "tags": [
         "NEW_MODEL",
@@ -11956,7 +12005,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T11:01:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Hugging Face model repo `google/gnm-expression-mapper-v4`. (18 likes)",
       "tags": [
         "NEW_MODEL",
@@ -12008,7 +12057,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-16T05:10:37Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
       "tags": [
         "RESEARCH"
@@ -12056,7 +12105,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T03:50:17Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Hugging Face model repo `nvidia/Qwen4-35B-A3B-FP4-Local` [image-text-to-text]. (34 likes)",
       "tags": [
         "NEW_MODEL",
@@ -12157,7 +12206,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* [OpenTelemetry export](https://platform.claude.com/docs/en/manage-claude/opentelemetry) is out of beta, and the telemetry destinations API no longer requires the `telemetry-destinations-2026-08-11` beta header. See [Migrate from the beta](https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#moving-from-the-beta). * In the Compliance API…",
       "tags": [
         "API_SDK"
@@ -12201,7 +12250,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Gemini Live 1 (`gemini-live-1`) generally available (GA)**: Released [Gemini Live 1](/docs/models/gemini-live-1), our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the [Live Interactions API](/docs/live-api/live-interactions) (WebRTC and WebSocket) and `BidiGenerateContent` (WebSocket).…",
       "tags": [
         "API_SDK"
@@ -12286,7 +12335,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "tags": [],
       "model_ids": [],
@@ -12328,7 +12377,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-16T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "tags": [],
       "model_ids": [],
@@ -12617,7 +12666,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-15T21:16:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace…",
       "tags": [
         "API_SDK"
@@ -12661,7 +12710,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T20:16:26Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](https://github.com/googleapis/python-genai/commit/db478981c7b37044f4ebb8855a7b4cd90b7fffab)) * **interactions:** Update sdk model enum…",
       "tags": [
         "API_SDK"
@@ -12705,7 +12754,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T18:01:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -12747,7 +12796,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "tags": [],
       "model_ids": [],
@@ -12791,7 +12840,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "tags": [],
       "model_ids": [
@@ -12837,7 +12886,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "a video showing the flow launch film",
       "tags": [],
       "model_ids": [],
@@ -12938,7 +12987,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T17:53:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -12982,7 +13031,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T17:30:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
       "tags": [],
       "model_ids": [
@@ -13072,8 +13121,8 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T15:45:16Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
-      "summary": "New Hugging Face model repo `google/gnm-v4`. (158 likes)",
+      "discovered_at": "2026-12-26T23:08:25Z",
+      "summary": "New Hugging Face model repo `google/gnm-v4`. (159 likes)",
       "tags": [
         "NEW_MODEL",
         "OPEN_WEIGHTS"
@@ -13108,7 +13157,7 @@
         "hf_repo": "google/gnm-v4",
         "quant_variants": [],
         "pipeline_tag": "",
-        "likes": 158
+        "likes": 159
       }
     },
     {
@@ -13166,7 +13215,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T15:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
       "tags": [],
       "model_ids": [],
@@ -13213,7 +13262,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T14:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "tags": [],
       "model_ids": [],
@@ -13307,7 +13356,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T09:55:26Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -13393,7 +13442,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "tags": [],
       "model_ids": [],
@@ -13435,7 +13484,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-15T07:03:53Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
       "tags": [],
       "model_ids": [],
@@ -13474,7 +13523,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T06:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "tags": [],
       "model_ids": [],
@@ -13518,7 +13567,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Gemini 4 Argon deprecation**: `gemini-4-argon` is [deprecated](/docs/deprecations#gemini-4-models) and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to [`gemini-4-carbon`](/docs/models/gemini-4-carbon) at [Gemini Carbon…",
       "tags": [
         "API_SDK",
@@ -13726,7 +13775,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with `limited` network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see [Claude API restrictions in limited…",
       "tags": [
         "API_SDK"
@@ -13999,7 +14048,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-14T20:48:44Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ``` ollama run nemotron-3.5-decision \"Our…",
       "tags": [
         "API_SDK",
@@ -14049,7 +14098,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T20:12:18Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meetings to the product filter of the usage and cost reports * **api:** add named…",
       "tags": [
         "API_SDK"
@@ -14093,7 +14142,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T20:00:33Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Hugging Face model repo `nvidia/Qwen4-35B-A3B-NVFP4` [text-generation] with quant variants: NVFP4. (495 likes)",
       "tags": [
         "NEW_MODEL",
@@ -14149,7 +14198,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T20:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "tags": [],
       "model_ids": [],
@@ -14191,7 +14240,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T19:35:44Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS. Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities. You can interrupt it, give feedback, and change…",
       "tags": [],
       "model_ids": [],
@@ -14235,7 +14284,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "tags": [],
       "model_ids": [],
@@ -14279,7 +14328,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "tags": [],
       "model_ids": [],
@@ -14619,7 +14668,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T12:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "tags": [],
       "model_ids": [],
@@ -14799,7 +14848,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "DeepSeek-V4.1-Flash-1214 released as a drop-in upgrade under deepseek-flash (with MIT open weights on Hugging Face), adding parallel tool calling, faster end-to-end agent execution, and large benchmark gains (Terminal-Bench 4.1: 61.1 vs 39.2; OSWorld V2.1 offline: 83.3 vs 74.9; THU-ResearchMath: 65.7 vs 42.7) at unchanged API pricing",
       "tags": [
         "API_SDK",
@@ -14903,7 +14952,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* The [Plugins API](https://platform.claude.com/docs/en/manage-claude/plugins-api) is out of beta and no longer requires the `ce-plugins-2026-09-01` beta header. A request without the header must include a valid `anthropic-version` header. Its response has `content_scan.reason` values with underscores in place of hyphens, such as `credential_exposure` for…",
       "tags": [
         "API_SDK"
@@ -14947,7 +14996,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use `deepseek-flash` to access the latest model. **Performance–time Pareto improvement** Compared with…",
       "tags": [
         "API_SDK"
@@ -15179,7 +15228,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "tags": [],
       "model_ids": [],
@@ -15221,7 +15270,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "tags": [],
       "model_ids": [],
@@ -15263,7 +15312,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "tags": [],
       "model_ids": [],
@@ -15934,7 +15983,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-12T04:30:34Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
       "tags": [
         "EVAL_BENCHMARK"
@@ -15982,7 +16031,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-12T01:57:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
       "tags": [
         "OPEN_WEIGHTS"
@@ -16028,7 +16077,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-12T00:40:38Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -16386,7 +16435,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T20:30:16Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "We’re introducing GPT‑6.3 Astra , our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. Introducing GPT-6.3 Astra GPT‑6.3 Astra brings significant improvements across coding, visual design, engineering, and professional work, alongside native audio and video understanding and a new persistent mode for long-running…",
       "tags": [
         "NEW_MODEL"
@@ -16545,7 +16594,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T19:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "tags": [],
       "model_ids": [],
@@ -16647,7 +16696,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T14:59:34Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "tags": [],
       "model_ids": [],
@@ -16834,7 +16883,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)**: Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See [Upcoming Gemini 4…",
       "tags": [
         "API_SDK",
@@ -16987,7 +17036,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Succeeded as OpenAI's flagship by GPT-6.3 Astra at the same base token pricing",
       "tags": [
         "COST_CACHE_BILLING"
@@ -17036,7 +17085,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* The [Compliance API](https://platform.claude.com/docs/en/manage-claude/compliance-api) can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See [Delete a project or file in the new projects…",
       "tags": [
         "API_SDK"
@@ -17080,7 +17129,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "tags": [],
       "model_ids": [
@@ -17212,7 +17261,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.3 Astra released across ChatGPT and the OpenAI API (gpt-6.3-astra) with a 1,050,000-token context window, 128K max output, native audio/video processing, and persistent working mode",
       "tags": [],
       "model_ids": [
@@ -17254,7 +17303,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-11T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing kept at $8.00 per 1M input tokens and $40.00 per 1M output tokens (cached input $0.40) up to 272K input tokens; Fast mode at 2x and async background requests discounted up to 30%–40%",
       "tags": [],
       "model_ids": [
@@ -17399,7 +17448,7 @@
       "lane": "critical",
       "original_lane": "critical",
       "published_at": "2026-12-10T18:10:09Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Project tags in the Admin API ### Bug Fixes * **client:** record the created…",
       "tags": [
         "API_SDK",
@@ -17444,7 +17493,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T17:06:40Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -17486,7 +17535,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "tags": [],
       "model_ids": [],
@@ -17530,7 +17579,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "tags": [],
       "model_ids": [],
@@ -17574,7 +17623,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "tags": [],
       "model_ids": [],
@@ -17619,7 +17668,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T16:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "A barn in a grass field",
       "tags": [],
       "model_ids": [],
@@ -17708,7 +17757,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T13:59:25Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "tags": [],
       "model_ids": [],
@@ -17750,7 +17799,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T12:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "tags": [],
       "model_ids": [],
@@ -17834,7 +17883,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "tags": [],
       "model_ids": [
@@ -17880,7 +17929,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Gemini Transcribe 1 (`gemini-transcribe-1`)**: Released [Gemini Transcribe 1](/docs/models/gemini-transcribe-1) on the [Interactions API](/docs/transcribe) and [`generateContent`](/docs/transcribe?generate-content=true) API as a drop-in upgrade from `gemini-3.5-transcribe`. Supports up to 8 hours of audio and word-level timestamps, 8-speaker…",
       "tags": [
         "API_SDK"
@@ -17979,7 +18028,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
       "tags": [],
       "model_ids": [],
@@ -18149,7 +18198,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-09T23:41:53Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.9.0](https://github.com/googleapis/python-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([21d0dbd](https://github.com/googleapis/python-genai/commit/21d0dbd27ac6e9c7e82f361c033d401c9e19d50c)) * Expose `Agent.environment`, `Agent.environment_id`, and `AgentEnvironment` in the GenAI SDKs…",
       "tags": [
         "API_SDK"
@@ -18193,7 +18242,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-09T22:30:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "tags": [],
       "model_ids": [
@@ -18382,7 +18431,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-09T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "tags": [],
       "model_ids": [],
@@ -18473,7 +18522,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-09T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "tags": [],
       "model_ids": [],
@@ -18519,7 +18568,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-09T03:39:36Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -18769,7 +18818,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-08T22:45:44Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426 * chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428 * fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in…",
       "tags": [
         "API_SDK"
@@ -18981,7 +19030,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "tags": [],
       "model_ids": [],
@@ -19027,7 +19076,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T17:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "tags": [],
       "model_ids": [],
@@ -19072,7 +19121,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T14:20:38Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -19114,7 +19163,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T14:20:38Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -19200,7 +19249,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-08T11:07:57Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly…",
       "tags": [
         "API_SDK",
@@ -19252,7 +19301,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T02:53:29Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## [3.8.0](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata` ([8b2a15a](https://github.com/googleapis/python-genai/commit/8b2a15a861bd33bfc186309cca4c417c800c8a6e)) * Add image config, metadata, and citation fields to Interactions API…",
       "tags": [
         "API_SDK"
@@ -19296,7 +19345,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-08T00:11:48Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Abstract: To discover what deep learning is missing, let’s see how far we can go with deep learning missing. We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, a test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global Workspace Theory and 3 universal principles from Cognitive…",
       "tags": [
         "EVAL_BENCHMARK"
@@ -19349,7 +19398,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Managed Agents Dashboard in Google AI Studio**: Launched the [Managed Agents Dashboard](https://aistudio.google.com/agent-dashboard) (**Observe > Agents**) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project. Inspect multi-turn **Interactions** (including tool calls and token usage), edit…",
       "tags": [
         "API_SDK"
@@ -19435,7 +19484,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-08T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Meta Superintelligence Labs released Muse Ember 1.1 as a fast, low-cost proprietary subagent and coding model with a 1M context window",
       "tags": [],
       "model_ids": [
@@ -19476,7 +19525,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-08T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "API pricing set at a flat $0.07 per 1M input tokens and $0.35 per 1M output tokens (cached input $0.002) across the full 1M context window, removing v1.0 long-prompt surcharges",
       "tags": [],
       "model_ids": [
@@ -19625,7 +19674,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-07T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Abstract intersecting boxes",
       "tags": [
         "EVAL_BENCHMARK"
@@ -19810,7 +19859,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-07T11:15:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -19854,7 +19903,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-07T09:17:40Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1",
       "tags": [
         "API_SDK"
@@ -19993,7 +20042,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-05T16:41:42Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations…",
       "tags": [
         "API_SDK",
@@ -20043,7 +20092,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-04T22:25:32Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. **What changes when you upgrade** * **Unsupported settings are rejected.** Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed…",
       "tags": [
         "API_SDK",
@@ -20343,7 +20392,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-04T03:20:31Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in…",
       "tags": [
         "API_SDK",
@@ -20445,7 +20494,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Durable implicit caching (SSD) for Gemini 4 models**: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See [Implicit…",
       "tags": [
         "API_SDK"
@@ -20491,7 +20540,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Year of Symbolic Modeling and the ARC Prize 2026 winners.",
       "tags": [
         "EVAL_BENCHMARK"
@@ -20735,7 +20784,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-03T18:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mid-conversation instruction and tool changes preview",
       "tags": [],
       "model_ids": [],
@@ -20937,7 +20986,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-12-03T05:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Dwarkesh Patel’s video “Mr. Amodei, tear down this wall” is worth watching.",
       "tags": [
         "SECURITY"
@@ -20983,7 +21032,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "* **Mid-conversation system instructions (Public Preview)**: The Interactions API now supports `system_input` steps (`v1beta`). Send new system instructions or update function tools (`added_tools` and `removed_tools`) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (`gemini-4-carbon`,…",
       "tags": [
         "API_SDK",
@@ -21442,7 +21491,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-02T15:33:31Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life your dot could catch a higher…",
       "tags": [],
       "model_ids": [],
@@ -21591,7 +21640,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-02T05:40:47Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "## What's Changed * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380 * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370 * fix(cli): expand Windows home-relative paths using tilde and backslash by…",
       "tags": [
         "API_SDK"
@@ -21877,7 +21926,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-01T17:01:46Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -21919,7 +21968,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-01T16:58:29Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "tags": [],
       "model_ids": [],
@@ -22011,7 +22060,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-01T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Sudden sharp increases in usage on a model can return a `429` with code `slow_down`. See [Rate limits](/developers/rate-limits#ramp-limits).",
       "tags": [
         "API_SDK"
@@ -22933,7 +22982,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-26T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in VS Code Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -23416,7 +23465,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:49:39Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces the need to cre",
       "tags": [],
       "model_ids": [],
@@ -23464,7 +23513,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T13:07:53Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "tags": [],
       "model_ids": [],
@@ -23658,7 +23707,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T16:59:40Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "tags": [],
       "model_ids": [],
@@ -23993,7 +24042,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-20T04:12:19Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hi developers, GPT-Live-1.1 is now available in the API! You can use it to build voice agents that speak with more natural and consistent accents across languages, understand precise details like letters and numbers, follow instructions, and complete tasks more reliably. New: standby for quieter moments Standby is a new GPT-Live API configuration available…",
       "tags": [],
       "model_ids": [],
@@ -24121,7 +24170,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-19T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in VS Code Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -24163,7 +24212,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-19T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "`grok-build-0.1` reached end of life on November 19, 2026 and is no longer served on the API.",
       "tags": [
         "API_SDK",
@@ -24213,7 +24262,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-18T21:35:43Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [
         "NEW_MODEL"
@@ -24264,7 +24313,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-18T21:35:43Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [
         "NEW_MODEL"
@@ -24451,7 +24500,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-18T18:13:42Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -24765,7 +24814,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini 4 Neon released as the balanced mid-tier model in Google's element-named Gemini 4 family with a 1M context window",
       "tags": [],
       "model_ids": [
@@ -24806,7 +24855,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-18T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $3.00 per 1M input tokens and $15.00 per 1M output tokens; cached input $0.15 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -24891,7 +24940,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-17T18:00:37Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Starting today, GPT-6.2 Astra and Sol are available in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu users. GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Developers can…",
       "tags": [
         "NEW_MODEL"
@@ -25091,7 +25140,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.2 Astra released as the successor to GPT-6 Astra with stronger reasoning and coding reliability across a 1,050,000-token context window and 128K max output",
       "tags": [],
       "model_ids": [
@@ -25133,7 +25182,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "API pricing cut 20% from GPT-6 Astra to $8.00 per 1M input tokens and $40.00 per 1M output tokens (cached input $0.40) up to 272K input tokens",
       "tags": [],
       "model_ids": [
@@ -25175,7 +25224,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.2 Sol released alongside GPT-6.2 Astra with improved agentic coding and tool-use reliability across a 1,050,000-token context window",
       "tags": [],
       "model_ids": [
@@ -25217,7 +25266,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing maintained at $2.00 per 1M input tokens and $10.00 per 1M output tokens (cached input $0.10) up to 272K input tokens",
       "tags": [],
       "model_ids": [
@@ -25258,7 +25307,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Succeeded by GPT-6.2 Sol at the same standard token rates",
       "tags": [],
       "model_ids": [
@@ -25300,7 +25349,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Succeeded by GPT-6.2 Astra (and later GPT-6.3 Astra on December 11, 2026) at 20% lower standard input/output pricing",
       "tags": [],
       "model_ids": [
@@ -25343,7 +25392,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-11-16T23:22:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most models get a bigger cache and more throughput - in most cases you…",
       "tags": [
         "API_SDK",
@@ -25867,7 +25916,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-13T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file…",
       "tags": [
         "API_SDK"
@@ -26005,7 +26054,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-12T18:00:50Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [
         "NEW_MODEL"
@@ -26056,7 +26105,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-12T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini 4 Hydrogen released for fast everyday tasks and high-volume workflows with a 1M context window",
       "tags": [],
       "model_ids": [
@@ -26097,7 +26146,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-12T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $1.50 per 1M input tokens and $7.50 per 1M output tokens; cached input $0.075 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -26317,7 +26366,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-11T15:00:15Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
       "tags": [],
       "model_ids": [],
@@ -26359,7 +26408,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-11T08:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in IntelliJ Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -26401,7 +26450,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-10T21:16:54Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Introducing Businesses in ChatGPT in beta Claim your business, manage your information, and get insights on how people engage with you. Eligible businesses can also build a Business Agent to answer customers’ questions and help them explore what you offer. OpenAI Introducing Businesses in ChatGPT Manage your business information, get insights about how…",
       "tags": [],
       "model_ids": [],
@@ -26730,7 +26779,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-10T16:03:47Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [
         "NEW_MODEL"
@@ -26781,7 +26830,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-10T12:02:28Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
       "tags": [],
       "model_ids": [],
@@ -26823,7 +26872,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-10T11:13:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
       "tags": [],
       "model_ids": [],
@@ -26961,7 +27010,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-10T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini 4 Carbon released as Google's flagship heavy reasoning model with a 1M context window",
       "tags": [],
       "model_ids": [
@@ -27002,7 +27051,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-10T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $4.00 per 1M input tokens and $20.00 per 1M output tokens; cached input $0.20 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -27043,7 +27092,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-09T19:51:47Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
       "tags": [],
       "model_ids": [],
@@ -27085,7 +27134,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-09T19:42:41Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "By popular demand: Get your own classic handheld gaming device, then build and flash your own games using the ModRetro Chromatic plugin in Codex. Design levels, animate sprites, and playtest your games directly on your handheld. OpenAI ModRetro Chromatic: Codex Edition | OpenAI Supply Co. Meet ModRetro Chromatic: Codex Edition. Create your own games with…",
       "tags": [],
       "model_ids": [],
@@ -27436,7 +27485,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-09T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Succeeded by Claude Fable 5.2 at 20% lower token pricing ($8.00 input / $40.00 output)",
       "tags": [
         "COST_CACHE_BILLING"
@@ -27528,7 +27577,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-09T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Claude Fable 5.2 (claude-fable-5-2) released with a 1M context window and up to 128K output tokens for frontier reasoning and long-horizon agentic workloads",
       "tags": [],
       "model_ids": [],
@@ -27567,7 +27616,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-11-09T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Pricing cut 20% from Fable 5.1 to $8.00 per 1M input tokens and $40.00 per 1M output tokens; cache reads $0.20 per 1M tokens (5m write $10.00, 1h write $16.00); Fast Mode at $16.00 input / $80.00 output",
       "tags": [],
       "model_ids": [],
@@ -27708,7 +27757,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-05T17:05:16Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -27838,7 +27887,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-04T23:49:58Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Introducing ChatGPT Images 2.6 plus GPT-Image-2.6 Flare and Sunburst coming to the API with 50% faster image generation. GPT-Image-2.6: Faster image generation with Flare and Sunburst Now with GIFs and reference images. Introducing ChatGPT Images 2.6 GIFS! With ChatGPT Images 2.6, turn a prompt or image into an animated GIF. Adjust the speed, edit…",
       "tags": [],
       "model_ids": [],
@@ -28062,7 +28111,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-03T17:01:49Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
       "tags": [],
       "model_ids": [],
@@ -28209,7 +28258,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-11-02T22:14:10Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# Highlights *1007 PRs from 257 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | Muse Spark Open | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Meta/MuseSparkOpen) | | Beam-1.0 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Reflection/Beam-1_0) | | MiniMax-M3.1-Flash | LLM / VLM |…",
       "tags": [
         "API_SDK",
@@ -28348,7 +28397,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-01T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Requests to `grok-imagine-image-quality` and `grok-imagine-image-pro` are now served by `grok-imagine-image-2.0-low`: `grok-imagine-image-2.0` with `quality` set to `low`, at a lower per-image price. No request changes are needed. `usage.cost_in_usd_ticks` on each response reflects the lower price, and gRPC responses (xAI SDK) report…",
       "tags": [
         "API_SDK",
@@ -28571,7 +28620,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-30T14:18:30Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
       "tags": [],
       "model_ids": [],
@@ -28753,7 +28802,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-29T07:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in VS Code Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -28795,7 +28844,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-29T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Open weights (mistralai/Mistral-Large-4-1T-A52B) published on Hugging Face following additional reinforcement learning for coding and cybersecurity",
       "tags": [
         "OPEN_WEIGHTS"
@@ -28985,7 +29034,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-28T23:38:59Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "API credits, now in ChatGPT Pro and Business plans Start building: Claim your API credits in ChatGPT billing: https://chatgpt.com/settings/billing Use the OpenAI Developers plugin in ChatGPT or Codex to create an API key and start your next project: https://chatgpt.com/plugins/openai-developers?open_in_app Credit amounts depend on the plan. Pro plans get…",
       "tags": [],
       "model_ids": [],
@@ -29029,7 +29078,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-28T17:00:58Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -29115,7 +29164,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-27T16:01:38Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
       "tags": [],
       "model_ids": [],
@@ -29295,7 +29344,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-26T18:32:49Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.1 Terra understands what’s on screen, takes action across apps, writes naturally, and is a more capable model for your whole workday with the efficiency to take on more of it. GPT-6.1 Terra continues to advance the cost-intelligence frontier across our model families. Introducing GPT-6 Terra It’s a significant step up over GPT‑5.6 Terra, with 50%…",
       "tags": [
         "NEW_MODEL"
@@ -29435,7 +29484,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-26T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.1 Terra released for Chat Completions and the Responses API with a 1,050,000-token context window, visual reasoning, and computer-use support",
       "tags": [
         "API_SDK"
@@ -29483,7 +29532,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-26T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $1.00 per 1M input tokens and $5.00 per 1M output tokens (cached input $0.05) up to 272K input tokens",
       "tags": [],
       "model_ids": [
@@ -29765,7 +29814,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-22T20:51:08Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "The Decisions API is officially out of beta and ready to add near real-time decisions to your production workflows! Build faster, more cost-efficient apps and agents that can classify text and images, evaluate inputs, and determine what happens next without generating a full model response. OpenAI Build more responsive apps with the Decisions API Fast,…",
       "tags": [],
       "model_ids": [],
@@ -29906,7 +29955,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-22T14:30:24Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
       "tags": [],
       "model_ids": [],
@@ -30038,7 +30087,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-21T12:15:52Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI and Google Cloud are partnering to bring OpenAI’s frontier models and Codex agentic workflows into Google Cloud’s Model Garden. The integration will give customers native access to these models to power complex agentic workflows at scale, backed by Google Cloud’s data governance and high-performance infrastructure. […] For organizations in regulated…",
       "tags": [],
       "model_ids": [],
@@ -30478,7 +30527,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-10-19T02:55:19Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# Highlights *950 PRs from 245 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | Clef / Clef Flash | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Cloudflare/clef) | | PPLX-Decider v1 / v1.1 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Perplexity/PPLX-Decider-v1.1-27B) | | EmbeddingGemma 2 |…",
       "tags": [
         "API_SDK",
@@ -30581,7 +30630,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-10-18T06:50:48Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs on `Cloudflare/clef-omni` (#61064),…",
       "tags": [
         "API_SDK",
@@ -30724,7 +30773,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "DeepSeek's web and API search capabilities are powered by our in-house DeepSeek search engine, which reliably handles hundreds of millions of search requests from around the world every day. DeepSeek Search is an AI-native general-purpose search engine that indexes hundreds of billions of web pages, supports multilingual search, and returns highly…",
       "tags": [
         "API_SDK"
@@ -30768,7 +30817,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "DeepSeek V4.1 Flash has been upgraded to DeepSeek-V4.1-Flash-1017. The official web and APP models have also been updated to the new version. The API calling method and pricing remain unchanged — simply use `deepseek-flash` to access the latest model. **Performance–cost Pareto improvement** Compared with the previous DeepSeek V4.1, the new model delivers…",
       "tags": [
         "API_SDK"
@@ -30814,7 +30863,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-17T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "DeepSeek-V4.1-Flash-1017 snapshot rolled out under the deepseek-flash API endpoint with improved reasoning and coding stability",
       "tags": [],
       "model_ids": [
@@ -31100,7 +31149,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-15T19:11:50Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "New voices. Better accents. And less “checking…” GPT-Live-1.1 is an update for ChatGPT, Codex, and dots, introducing 13 new voices and considerably better performance in French, German, Hindi, Mexican Spanish, Korean, Japanese, and many other non-English languages. Delegation is now more natural, and steerability has also improved. Continuous improvements…",
       "tags": [],
       "model_ids": [],
@@ -31144,7 +31193,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-15T16:08:03Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
       "tags": [],
       "model_ids": [],
@@ -31558,7 +31607,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-14T02:00:14Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
       "tags": [],
       "model_ids": [],
@@ -31706,7 +31755,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-13T19:43:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -31750,7 +31799,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-13T16:01:58Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -31794,7 +31843,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-13T16:01:52Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -31838,7 +31887,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-13T07:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in IntelliJ Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -31924,7 +31973,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-13T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Gemini 4 Argon launched as the initial model in the Gemini 4 generation with a 1M context window",
       "tags": [
         "NEW_MODEL"
@@ -31972,7 +32021,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-13T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $4.00 per 1M input tokens and $20.00 per 1M output tokens; cached input $0.20 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -32106,7 +32155,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-12T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Meta Superintelligence Labs launched Muse Wonder as its proprietary frontier model with a 1M context window alongside the subscription-only Muse Wonder Full tier",
       "tags": [
         "NEW_MODEL"
@@ -32154,7 +32203,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-12T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Standard API pricing set at $4.00 per 1M input tokens and $20.00 per 1M output tokens; cached input $0.20 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -32511,7 +32560,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-09T07:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Announcement Sale of Gemini Code Assist subscriptions is ending. Starting October 9, 2026, new Gemini Code Assist Standard and Enterprise subscriptions can no longer be purchased. Existing subscriptions will continue to auto-renew through the rest of 2026, but auto-renewal will end in 2027. For more information, see Gemini Code Assist Standard and…",
       "tags": [],
       "model_ids": [],
@@ -32600,7 +32649,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-08T18:45:17Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Build faster with Ultrafast Near-Astra intelligence at up to 8x faster speeds than Sol Standard, so you can build as fast as the ideas come. API pricing for GPT-6.1 Sol in Ultrafast mode is $12 per million input tokens and $60 per million output tokens which is just 1.2x the cost of Astra. Built for work where speed and intelligence make a difference:…",
       "tags": [],
       "model_ids": [
@@ -32688,7 +32737,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-08T07:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Other Bug fixes in VS Code Various bug fixes and minor product enhancements.",
       "tags": [],
       "model_ids": [],
@@ -32821,7 +32870,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-07T19:13:17Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Intelligent UI in ChatGPT delivers fast, interactive answers that make everyday questions more visual, complex topics easier to grasp, and interactive tools for your task available on the spot. What you can do With Intelligent UI, GPT‑6 can now compose responses using text, visuals, and interactive elements, choosing how they fit together based on your…",
       "tags": [],
       "model_ids": [
@@ -32966,7 +33015,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-07T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Claude Haiku 5.5 released to complete the Claude 5.5 lineup with low-latency execution, tool use, and a 1M context window",
       "tags": [
         "API_SDK"
@@ -33110,7 +33159,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-07T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Tiered API pricing set at $0.10 per 1M input tokens and $0.50 per 1M output tokens up to 100K input tokens ($0.50 input / $2.50 output above 100K); cache reads $0.01 per 1M tokens",
       "tags": [],
       "model_ids": [
@@ -33151,7 +33200,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-06T20:53:59Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Let your app choose the right model, tool, or action in near real-time with Decisions API, now available to all developers in public beta. The Decisions API makes decisions up to 10x faster than GPT-6 Luna through the Responses API. Introducing the Decisions API Powered by GPT-6 Luna, it accepts text and image inputs and supports 3 kinds of outputs:…",
       "tags": [
         "API_SDK",
@@ -33210,7 +33259,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-06T19:57:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [],
@@ -33252,7 +33301,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-06T18:41:08Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "It’s now easier to qualify for higher OpenAI API rate limits. Five paid usage tiers become three: Build, Launch, and Grow. You can qualify for Grow, our new highest tier, with $500 in total API payments—down from $1,000 for the previous highest tier. If you’re on a paid tier, your organization moves to its new tier automatically. No action needed. More…",
       "tags": [],
       "model_ids": [],
@@ -33579,7 +33628,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-10-06T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Mistral Large 4 launched in public API preview as a 1T total / 52B active MoE hybrid instruct-and-reasoning model with a 1M context window and native vision",
       "tags": [],
       "model_ids": [
@@ -33709,7 +33758,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-05T17:33:29Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "It looks like the OpenAI team decided that the flood of DevDay announcements was not enough. Starting today, there will be one clear improvement each day for most of all Codex or Work users. On days without one, everyone gets a full reset instead and sometimes we get both. We’ll keep this topic updated each day. Click on any announcement to jump straight…",
       "tags": [],
       "model_ids": [],
@@ -33753,7 +33802,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-05T17:16:18Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "OpenAI has shared how it plans to implement text provenance under the EU AI Act. Starting today, API customers worldwide can opt in to text watermarking for select models. Over the coming weeks, OpenAI will also add an invisible watermark to eligible ChatGPT and Codex text generated in the EU. It will remain off by default in the API and will not become a…",
       "tags": [
         "POLICY"
@@ -34020,7 +34069,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-10-05T06:44:55Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the gate GEMM with expert selection (#56266); decoder…",
       "tags": [
         "API_SDK",
@@ -34317,7 +34366,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-10-02T01:09:04Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "# Highlights *779 PRs from 227 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | DeepSeek-V4.1 Flash | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1) | | GigaChat 3.5 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/GigaChat/GigaChat3.5) | | IQuest-Q1 | LLM / VLM |…",
       "tags": [
         "API_SDK",
@@ -34369,7 +34418,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-02T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "`grok-voice-transcribe-1.0` is deprecated and reaches end of life on October 2, 2026. All requests to that slug are routed to `grok-voice-transcribe-2.0` at the same price, with higher accuracy. See the [Speech to Text docs](/developers/model-capabilities/audio/speech-to-text).",
       "tags": [
         "API_SDK",
@@ -34603,7 +34652,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-01T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "`grok-voice-2.0` is deprecated. To upgrade, set `model` to `grok-voice-3.0` or `grok-voice-latest`, at the same price. See [Upgrading from Grok Voice 2.0](/developers/model-capabilities/audio/speech-to-speech#upgrading-from-grok-voice-20).",
       "tags": [
         "API_SDK",
@@ -34653,7 +34702,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-01T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "You can now set content guidelines on text API requests. Add a `guidelines` array to a Chat Completions or Responses API request to set how Grok handles content in the `nsfw`, `violence`, and `profanity` categories. Grok follows the guidelines as it writes its response. See [Custom Moderation…",
       "tags": [
         "API_SDK"
@@ -34702,7 +34751,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-10-01T00:00:00Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "`grok-voice-3.0` is now available with Speech to Speech, at the same price as Grok Voice 2.0. `grok-voice-latest` now points to `grok-voice-3.0`, so sessions that use the alias are upgraded automatically. The API is unchanged. To get started, see the [Speech to Speech docs](/developers/model-capabilities/audio/speech-to-speech).",
       "tags": [
         "API_SDK"
@@ -34792,7 +34841,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-09-30T22:30:59Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "GPT-6.1 Sol is one of the very interesting Dev Day releases for the API because of the price performance developers get from this model. GPT-6.1 Sol is getting close to Astra on complex work while costing less. The DevDay roundup puts that into perspective: improved coding and computer-use performance, with standard token prices at one-fifth of Astra’s.…",
       "tags": [],
       "model_ids": [
@@ -34892,7 +34941,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-09-30T20:01:45Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "",
       "tags": [],
       "model_ids": [
@@ -34936,7 +34985,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-09-30T15:03:07Z",
-      "discovered_at": "2026-12-26T19:45:46Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
       "tags": [],
       "model_ids": [],
@@ -36118,7 +36167,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-09-21T14:23:46Z",
-      "discovered_at": "2026-12-26T15:44:36Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "In one of my classes I asked the question I was afraid to ask but I just needed the answer to: “Who is afraid of not getting a job after graduating?” About eighty percent of the 150 people in the room raised their hands. That is roughly 120 students answering, in one motion, that they […] The post dlab Open Source Week: Frontier AI on Your Own Hardware…",
       "tags": [
         "RESEARCH"
@@ -39151,7 +39200,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-08-20T04:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "How I used GPT-5.6 Daybreak Blue to find an on-demand NetHack 5.0 crash, duplicate items, farm krakens, and get the high score on NAO.",
       "tags": [
         "SECURITY"
@@ -41117,7 +41166,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-07-17T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "I built a K-5 learning app for homeschool, co-op, and hybrid-school families.",
       "tags": [
         "SECURITY"
@@ -41805,7 +41854,7 @@
       "lane": "critical",
       "original_lane": "voices",
       "published_at": "2026-07-01T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "This past December, it became feasible for any skilled hacker to scale up a hacking agent, spending hundreds in token cost to find thousands in bounties. I call this the “Bug Bounty Singularity”. This is the story of JD (xssdoctor) and I building a hackbot which found 126 bugs in the last 5 months.",
       "tags": [
         "SECURITY"
@@ -41858,7 +41907,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-07-01T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "I have been thinking about the downstream impacts of AI systems having strong cybersecurity capabilities.",
       "tags": [
         "SECURITY"
@@ -41990,7 +42039,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-06-30T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "My first public launch: a simple 10-day email course that bottles up everything parents need to know about keeping their kids safe in an AI-powered world.",
       "tags": [
         "SECURITY"
@@ -44942,7 +44991,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-04-10T22:55:13Z",
-      "discovered_at": "2026-12-26T15:44:36Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this case I am sharing a photo in the hopes that it might dissuade the next person from throwing a Molotov cocktail at our house, no matter what they think about me. The first person did it last night, at 3:45 am in the…",
       "tags": [],
       "model_ids": [],
@@ -45989,7 +46038,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-03-20T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "Hey y’all,",
       "tags": [
         "SECURITY"
@@ -46479,7 +46528,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-03-06T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "A few weeks ago I wrote about how AI is going to impact bug bounty. That post was mostly predictions. This one is about what’s actually happening right now.",
       "tags": [
         "SECURITY"
@@ -46797,7 +46846,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-02-24T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "I have a lot of thoughts on how AI will affect things, including bug bounty. And most of it is speculation, of course, but I have to put this out into the world because I want to know if this is correct in a year or two.",
       "tags": [
         "SECURITY"
@@ -48504,7 +48553,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-01-27T12:32:00Z",
-      "discovered_at": "2026-12-26T15:44:36Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "If you look at how people cook coding agents today, they have an industrial kitchen: large-scale reinforcement learning systems with many components for efficiency spanning hundreds of GPUs, complex repository mixing, and large teams working on all angles to optimize the data pipeline for training. For the family of Open Coding Agents we released today […]…",
       "tags": [
         "RESEARCH"
@@ -49257,7 +49306,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-01-13T12:56:37Z",
-      "discovered_at": "2026-12-26T15:44:36Z",
+      "discovered_at": "2026-12-26T23:08:25Z",
       "summary": "If you are reading this, you probably feel the FOMO. Maybe you have seen the Twitter threads about coding agents completing entire features in minutes. Maybe a colleague mentioned they are “10x more productive” now — or “Influencers” saying AGI is here and you need to learn their particular thing now. Maybe you tried Claude […] The post Use Agents or Be…",
       "tags": [
         "RESEARCH"
