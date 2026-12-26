@@ -4,7 +4,7 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 15:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:46:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Qwen Context Cache changed: How billing works</title>
@@ -13,9 +13,9 @@
       <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Context Cache [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- How billing works ---
 @@ -4,4 +4,4 @@
@@ -49,9 +49,9 @@
       <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Model Pricing [BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- Singapore ---
 @@ -9,3 +9,4 @@

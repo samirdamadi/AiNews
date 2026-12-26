@@ -4,7 +4,7 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 15:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:46:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Qwen Context Cache changed: How billing works</title>
@@ -13,9 +13,9 @@
       <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Context Cache [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- How billing works ---
 @@ -4,4 +4,4 @@
@@ -49,9 +49,9 @@
       <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Model Pricing [BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- Singapore ---
 @@ -9,3 +9,4 @@
@@ -92,6 +92,26 @@
 - cache_read_mtok: $0.1/M
 - input_mtok: $0.1/M
 + input_mtok: $0.09/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
+      <link>https://github.com/CyberTofue/Superintelligence-1</link>
+      <guid isPermaLink="false">68e66e3d81062c22</guid>
+      <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (172 pts, 110 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+    </item>
+    <item>
+      <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
+      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+      <guid isPermaLink="false">4841d549aecf6119</guid>
+      <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (228 pts, 122 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -239,7 +259,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (232 pts, 160 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
+<p>Hacker News (240 pts, 165 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -277,7 +297,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (432 pts, 274 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (448 pts, 285 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -378,10 +398,10 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (336 pts, 227 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
+<p>Hacker News (342 pts, 233 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
     </item>
     <item>
-      <title>The Grug Brained AI-Developer: An LLM appendix</title>
+      <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
       <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
       <guid isPermaLink="false">71beacbcc71d3cac</guid>
       <pubDate>Fri, 25 Dec 2026 15:10:08 +0000</pubDate>
@@ -421,7 +441,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (525 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
+<p>Hacker News (527 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
     </item>
     <item>
       <title>Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5</title>
@@ -476,7 +496,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
-<p>Hacker News (358 pts, 224 comments) — https://news.ycombinator.com/item?id=51036911</p>
+<p>Hacker News (360 pts, 224 comments) — https://news.ycombinator.com/item?id=51036911</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51033607">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -487,7 +507,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1277 pts, 750 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
+<p>Hacker News (1281 pts, 755 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.31.1</title>
@@ -519,7 +539,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (752 pts, 357 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
+<p>Hacker News (753 pts, 358 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
     </item>
     <item>
       <title>Ollama: v0.40.26</title>
@@ -619,7 +639,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (218 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
+<p>Hacker News (219 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: @ai-sdk/zai@3.0.76</title>
@@ -662,7 +682,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (573 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
+<p>Hacker News (574 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
@@ -739,7 +759,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (493 pts, 247 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
+<p>Hacker News (494 pts, 247 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
     </item>
     <item>
       <title>Tell HN: Anthropic doesn't need you forever</title>
@@ -780,7 +800,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (601 pts, 189 comments) — https://news.ycombinator.com/item?id=51022703</p>]]></description>
+<p>Hacker News (602 pts, 189 comments) — https://news.ycombinator.com/item?id=51022703</p>]]></description>
     </item>
     <item>
       <title>Ask HN: What is your experience with DeepSeek harness?</title>
@@ -943,27 +963,6 @@
       <category>API_SDK</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
 <p>## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))</p>]]></description>
-    </item>
-    <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid isPermaLink="false">02510d10dc7e5194</guid>
-      <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (839 pts, 116 comments) — https://news.ycombinator.com/item?id=51016411</p>]]></description>
-    </item>
-    <item>
-      <title>Will Nvidia’s Rubin accelerate the AI compute buildout?</title>
-      <link>https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout</link>
-      <guid isPermaLink="false">5ab998d0d4274e36</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>Epoch AI</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Epoch AI · Score 61 · Tags: RESEARCH</strong></p>
-<p>Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.</p>]]></description>
     </item>
   </channel>
 </rss>
