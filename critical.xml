@@ -4,20 +4,26 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 09:09:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:45:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Singapore</title>
-      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49</link>
-      <guid isPermaLink="false">42c51603502e6426</guid>
-      <pubDate>Sat, 26 Dec 2026 09:08:27 +0000</pubDate>
+      <title>Qwen Context Cache changed: How billing works</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works</link>
+      <guid isPermaLink="false">c3c645ccd9f51a64</guid>
+      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
       <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
-<p>Semantic doc diff detected in 35 section(s) of Model Pricing [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
-<pre>--- Singapore ---
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Context Cache [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- How billing works ---
+@@ -4,4 +4,4 @@
+ - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.
+ - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.
+-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 h
+
+--- Singapore ---
 @@ -1,5 +1,5 @@
  #### Singapore
  
@@ -33,16 +39,59 @@
 -| **Model ID** | **Input unit price** | **Output unit price** |
 +| Model ID | Input unit price | Output unit price |
  | --- | --- | --- |
- | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
-
---- Singapore ---
-@@ -1,5 +1,5 @@
- #### Singapore
- 
--| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
-+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
- | --- | --- | --- | --- | --- |
- | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |</pre>]]></description>
+ | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |</pre>
+<p>Corroborated by: <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49">Qwen Docs (Model Pricing)</a></p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Model Pricing changed: Singapore</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-17</link>
+      <guid isPermaLink="false">37714be164c0b691</guid>
+      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Model Pricing [BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- Singapore ---
+@@ -9,3 +9,4 @@
+ | mindlab/macaron-v1.1-venti-max | International | $4 | $20 | None |
+ | mindlab/macaron-v1.1-venti-ultra | International | $4 | $20 | None |
++In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra.
+ </pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
+      <guid isPermaLink="false">1031d7c95646aa60</guid>
+      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-30b-a3b-instruct-2507: cache_read_mtok, input_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-30b-a3b-instruct-2507 ---
+- cache_read_mtok: $0.1/M
+- input_mtok: $0.1/M
++ input_mtok: $0.09/M</pre>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -117,24 +166,6 @@
 - output_mtok: $0.21/M
 + output_mtok: $0.1/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Sat, 26 Dec 2026 02:25:14 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.5 397B A17B (cache_read_mtok, input_mtok, output_mtok)</title>

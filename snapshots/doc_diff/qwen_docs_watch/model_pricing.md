@@ -1172,6 +1172,7 @@ Billing rule: You are billed for input tokens and output tokens. Input tokens th
 | mindlab/macaron-v1.1-venti-pro | International | $2 | $10 | None |
 | mindlab/macaron-v1.1-venti-max | International | $4 | $20 | None |
 | mindlab/macaron-v1.1-venti-ultra | International | $4 | $20 | None |
+In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra.
 
 ## Image Generation
 Billing rule: You are billed for the input images and the **number of images** successfully generated. For models that do not specify a price for input images, input is free of charge and only output is billed.
