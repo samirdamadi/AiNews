@@ -2323,14 +2323,14 @@ Billing rule:
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
 | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
 | qwen-audio-3.0-asr-flash | International | $0.000035/second | Not billed | None |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** | **Output unit price** |
+| Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
 | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
 | qwen-audio-3.0-asr-flash | $0.00003/second | Not billed |
@@ -2343,14 +2343,14 @@ Billing rule:
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
 | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |
 | qwen-audio-3.0-asr-flash-streaming | International | $0.00009/second | Not billed | None |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** | **Output unit price** |
+| Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
 | qwen-audio-3.1-asr-flash-streaming | 0.848 USD/million tokens | 0.636 USD/million tokens |
 | qwen-audio-3.0-asr-flash-streaming | $0.000047/second | Not billed |
@@ -2370,14 +2370,14 @@ Billing rule:
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
 | qwen-audio-3.1-asr-flash-filetrans | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
 | qwen-audio-3.0-asr-flash-filetrans | International | $0.000035/second | Not billed | None |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** | **Output unit price** |
+| Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
 | qwen-audio-3.1-asr-flash-filetrans | 0.113 USD/million tokens | 0.382 USD/million tokens |
 | qwen-audio-3.0-asr-flash-filetrans | $0.000032/second | Not billed |
@@ -2410,21 +2410,21 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- |
 | qwen3-asr-flash-filetrans | International | $0.000035/s | No free quota |
 | qwen3-asr-flash | International | $0.000035/s | No free quota |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** |
+| Model ID | Input unit price |
 | --- | --- |
 | qwen3-asr-flash-filetrans | $0.000032/s |
 | qwen3-asr-flash | $0.000032/s |
 
 #### United States (Virginia)
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** |
+| Model ID | Service Deployment Scope | Input unit price |
 | --- | --- | --- |
 | qwen3-asr-flash | United States | $0.000035/second |
 
@@ -2434,13 +2434,13 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- |
 | qwen3-asr-flash-realtime | International | $0.000090/s | No free quota |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** |
+| Model ID | Input unit price |
 | --- | --- |
 | qwen3-asr-flash-realtime | $0.000047/s |
 
@@ -2452,14 +2452,14 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- |
 | fun-asr | International | $0.000035/s | No free quota |
 | fun-asr-flash-2026-06-15 | International | $0.000035/s | 36,000 s (10 hours) |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** |
+| Model ID | Input unit price |
 | --- | --- |
 | fun-asr | $0.000032/s |
 | fun-asr-flash-2026-06-15 | $0.00003/s |
@@ -2469,13 +2469,13 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
 | fun-asr-realtime | International | $0.00009/second | 36,000 s (10 hours) |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** |
+| Model ID | Input unit price |
 | --- | --- |
 | fun-asr-realtime | $0.000047/s |
 | fun-asr-realtime-2026-02-28 | $0.000047/s |
@@ -2490,7 +2490,7 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** |
+| Model ID | Input unit price |
 | --- | --- |
 | paraformer-v2 | $0.000012/s |
 | paraformer-8k-v2 | $0.000012/s |
@@ -2500,7 +2500,7 @@ Billing rule: Billing is based on the number of seconds of input audio; output i
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |
+| Model ID | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |
 | --- | --- | --- |
 | paraformer-realtime-v2 | $0.000035/second | None |
 | paraformer-realtime-8k-v2 | $0.000035/second | None |
@@ -2518,11 +2518,11 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 
 #### Singapore
 
-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
 | qwen-audio-3.1-tts-flash | 0.23 USD | 1.87 USD | 1 million tokens |
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
 | qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |
 | qwen-audio-3.0-tts-plus | International | $0.2 | None |
@@ -2530,11 +2530,11 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |
+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |
 | --- | --- | --- |
 | qwen-audio-3.1-tts-flash | 0.212 USD | 1.696 USD |
 
-| **Model ID** | **Input unit price (per 10,000 characters)** | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- |
 | qwen-audio-3.1-tts-plus | $0.2 |  |
 | qwen-audio-3.0-tts-plus | $0.19253 |  |
@@ -2552,7 +2552,7 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 #### Singapore
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
 | cosyvoice-v3-plus | International | $0.26 | No free quota |
 | cosyvoice-v3-flash | International | $0.13 | 10,000 characters |
@@ -2560,7 +2560,7 @@ Billing rule: Fees are charged based on the number of characters in the input te
 #### China (Beijing)
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Input unit price (per 10,000 characters)** |
+| Model ID | Input unit price (per 10,000 characters) |
 | --- | --- |
 | cosyvoice-v3.5-plus | $0.22 |
 | cosyvoice-v3.5-flash | $0.116 |
@@ -2576,7 +2576,7 @@ Billing rule: Fees are charged based on the number of characters in the input te
 #### Qwen3-TTS-Flash
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- |
 | qwen3-tts-flash | International | $0.1 | No free quota |
 
@@ -2585,14 +2585,14 @@ Billing rule: Fees are charged based on the number of characters in the input te
 #### Qwen3-TTS-Flash
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price (per 10,000 characters)** |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price (per 10,000 characters) |
 | --- | --- | --- | --- |
 | qwen3-tts-flash | the Chinese mainland | $0.114682 | Not billed |
 
 #### Qwen-TTS
 Billing rule: Billed by input tokens and output tokens.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |
+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |
 | --- | --- | --- | --- |
 | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |
 
@@ -2604,7 +2604,7 @@ Billing rule: Billed by input tokens and output tokens.
 #### Qwen3-TTS-Flash-Realtime
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- |
 | qwen3-tts-flash-realtime | International | $0.13 | No free quota |
 
@@ -2613,7 +2613,7 @@ Billing rule: Fees are charged based on the number of characters in the input te
 #### Qwen3-TTS-Flash-Realtime
 Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price** |
+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price |
 | --- | --- | --- | --- |
 | qwen3-tts-flash-realtime | the Chinese mainland | $0.143353 | Not billed |
 
@@ -2666,9 +2666,9 @@ In multi-turn conversations, consistent with text LLMs, the model maintains the 
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
-| **Text** | **Audio** | **Text** | **Audio** |
+| Text | Audio | Text | Audio |
 | qwen-audio-3.1-realtime-plus | International | $0.8 | $6.4 | $6.4 | $24 | 1 million tokens |
 | qwen-audio-3.1-realtime-flash | International | $0.23 | $0.93 | $0.7 | $1.87 | 1 million tokens |
 | qwen-audio-3.0-realtime-plus | International | $0.8 | $6.4 | $6.4 | $24 | None |
@@ -2676,9 +2676,9 @@ In multi-turn conversations, consistent with text LLMs, the model maintains the 
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |
+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |
 | --- | --- | --- |
-| **Text** | **Audio** | **Text** | **Audio** |
+| Text | Audio | Text | Audio |
 | qwen-audio-3.1-realtime-plus | $0.707 | $5.653 | $5.653 | $21.2 |
 | qwen-audio-3.1-realtime-flash | $0.212 | $0.848 | $0.636 | $1.696 |
 | qwen-audio-3.0-realtime-plus | $0.688 | $5.501 | $5.501 | $20.628 |
@@ -2708,18 +2708,18 @@ Billing rule: billed by input tokens and output tokens. For the token calculatio
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- | --- | --- |
-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |
+| Input: Audio | Input: Image | Output: Text | Output: Audio |
 | qwen3.8-livetranslate-flash-realtime | International | $7.5 | $0.55 | $20 | $30 | 1 million tokens |
 | qwen3.5-livetranslate-flash-realtime | International | $7.5 | $0.55 | $20 | $30 | None |
 | qwen3.5-livetranslate-flash-realtime-2026-05-19 | International | $7.5 | $0.55 | $20 | $30 | None |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |
+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |
 | --- | --- | --- |
-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |
+| Input: Audio | Input: Image | Output: Text | Output: Audio |
 | qwen3.8-livetranslate-flash-realtime | $5.653 | $0.466 | $14.133 | $22.613 |
 | qwen3.5-livetranslate-flash-realtime | $5.501 | $0.454 | $13.752 | $22.003 |
 | qwen3.5-livetranslate-flash-realtime-2026-05-19 | $5.501 | $0.454 | $13.752 | $22.003 |
@@ -2730,17 +2730,17 @@ Billing rule: billed by input tokens and output tokens. For the token calculatio
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |
+| Input: Audio | Input: Image | Output: Text | Output: Audio |
 | qwen3-livetranslate-flash | International | $1.577 | $0.631 | $1.577 | $6.308 | No free quota |
 | qwen3-livetranslate-flash-2025-12-01 | International | $1.577 | $0.631 | $1.577 | $6.308 | None |
 
 #### China (Beijing)
 
-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |
+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |
 | --- | --- | --- |
-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |
+| Input: Audio | Input: Image | Output: Text | Output: Audio |
 | qwen3-livetranslate-flash | $1.434 | $0.573 | $1.434 | $5.734 |
 | qwen3-livetranslate-flash-2025-12-01 | $1.434 | $0.573 | $1.434 | $5.734 |
 
@@ -2752,13 +2752,13 @@ Billing rule: billed by the number of newly created voices.
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Unit price (per voice)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| Model ID | Service Deployment Scope | Unit price (per voice) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
 | qwen-voice-enrollment | International | $0.01 | 1000 voices/account |
 
 #### China (Beijing)
 
-| **Model ID** | **Unit price (per voice)** |
+| Model ID | Unit price (per voice) |
 | --- | --- |
 | qwen-voice-enrollment | $0.01 |
 
@@ -2770,7 +2770,7 @@ Billing rule: billed by the number of seconds of output audio; input is not bill
 
 #### China (Beijing)
 
-| **Model ID** | **Output unit price (per second)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |
+| Model ID | Output unit price (per second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |
 | --- | --- | --- |
 | fun-music-preview | $0.000695 | None |
 | fun-music-v1 | $0.000275 | None |

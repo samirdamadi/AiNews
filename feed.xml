@@ -4,8 +4,100 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 02:25:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:09:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Singapore</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49</link>
+      <guid isPermaLink="false">42c51603502e6426</guid>
+      <pubDate>Sat, 26 Dec 2026 09:08:27 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 35 section(s) of Model Pricing [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Singapore ---
+@@ -1,5 +1,5 @@
+ #### Singapore
+ 
+-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
++| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- |
+ | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
+
+--- China (Beijing) ---
+@@ -1,5 +1,5 @@
+ #### China (Beijing)
+ 
+-| **Model ID** | **Input unit price** | **Output unit price** |
++| Model ID | Input unit price | Output unit price |
+ | --- | --- | --- |
+ | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
+
+--- Singapore ---
+@@ -1,5 +1,5 @@
+ #### Singapore
+ 
+-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
++| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- |
+ | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Sat, 26 Dec 2026 09:08:27 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.044/M
++ cache_read_mtok: $0.034/M
+- input_mtok: $0.089/M
++ input_mtok: $0.069/M
+- output_mtok: $0.148/M
++ output_mtok: $0.116/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0</link>
+      <guid isPermaLink="false">d757d2e271a7abea</guid>
+      <pubDate>Sat, 26 Dec 2026 07:48:04 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## What&#x27;s Changed * ci(sdk): gate releases on credential-free integration tests by @wufei-png in https://github.com/QwenLM/qwen-code/pull/18909 * perf(serve): bound session archive and delete batch concurrency by @wenshao in https://github.com/QwenLM/qwen-code/pull/22152 * fix(web-shell): keep subscription drafts aligned with the selected workspace by…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: SDK TypeScript Release v0.1.62 (sdk-typescript-v0.1.62)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62</link>
+      <guid isPermaLink="false">f7ad0b01fb20de5f</guid>
+      <pubDate>Sat, 26 Dec 2026 07:46:39 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK)…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Release v0.32.0</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0</link>
+      <guid isPermaLink="false">64160e2d8309e081</guid>
+      <pubDate>Sat, 26 Dec 2026 07:10:05 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Highlights _See the complete change list below._ ## Breaking Changes - Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/QwenLM/qwen-code/pull/22323)) by @chiga0 ## Complete Change List ### Features -…</p>]]></description>
+    </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
       <link>https://developers.openai.com/api/docs/changelog.md#jun-13</link>
@@ -13,10 +105,10 @@
       <pubDate>Sat, 26 Dec 2026 02:25:14 +0000</pubDate>
       <category>critical</category>
       <category>OpenAI</category>
+      <category>API_SDK</category>
       <category>BREAKING_DEPRECATION</category>
       <category>NEW_MODEL</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 220 · Tags: BREAKING_DEPRECATION, NEW_MODEL, API_SDK</strong></p>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 220 · Tags: API_SDK, BREAKING_DEPRECATION, NEW_MODEL</strong></p>
 <p>Semantic doc diff detected in 2 section(s) of Changelog [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- Jun 13 ---
 @@ -3,4 +3,4 @@
@@ -99,6 +191,26 @@
 + output_mtok: $3.6/M</pre>]]></description>
     </item>
     <item>
+      <title>2026 Year in Review</title>
+      <link>https://eugeneyan.com/writing/2026-review</link>
+      <guid isPermaLink="false">d00dd199531ccf08</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voices</category>
+      <category>Eugene Yan</category>
+      <description><![CDATA[<p><strong>[VOICES] Eugene Yan · Score 60</strong></p>
+<p>Our first child, a new job at Anthropic, no more braces, and a bigger apartment.</p>]]></description>
+    </item>
+    <item>
+      <title>Evil Attractor States in LLMs</title>
+      <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
+      <guid isPermaLink="false">b21903ecb9b058b9</guid>
+      <pubDate>Fri, 25 Dec 2026 23:17:07 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (188 pts, 118 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
+    </item>
+    <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
       <guid isPermaLink="false">c2a157bb76cef9e4</guid>
@@ -117,24 +229,6 @@
 + output_mtok: $0.1688/M</pre>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Fri, 25 Dec 2026 22:13:22 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.034/M
-+ cache_read_mtok: $0.044/M
-- input_mtok: $0.069/M
-+ input_mtok: $0.089/M
-- output_mtok: $0.115/M
-+ output_mtok: $0.148/M</pre>]]></description>
-    </item>
-    <item>
       <title>12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits</title>
       <link>https://community.openai.com/t/12-days-of-astra-build-something-awesome-in-3d-and-compete-for-8-5k-in-openai-api-credits/1448277</link>
       <guid isPermaLink="false">2de760feaca3f998</guid>
@@ -151,8 +245,8 @@
       <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (227 pts, 130 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
+<p>Hacker News (360 pts, 234 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -252,8 +346,8 @@
       <pubDate>Fri, 25 Dec 2026 15:34:21 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (260 pts, 173 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (306 pts, 205 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
     </item>
     <item>
       <title>The Grug Brained AI-Developer: An LLM appendix</title>
@@ -296,7 +390,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (517 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
+<p>Hacker News (521 pts, 231 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
     </item>
     <item>
       <title>Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5</title>
@@ -351,7 +445,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
-<p>Hacker News (354 pts, 222 comments) — https://news.ycombinator.com/item?id=51036911</p>
+<p>Hacker News (358 pts, 224 comments) — https://news.ycombinator.com/item?id=51036911</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51033607">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -362,7 +456,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1270 pts, 748 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
+<p>Hacker News (1273 pts, 749 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.31.1</title>
@@ -394,7 +488,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (747 pts, 352 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
+<p>Hacker News (750 pts, 353 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
     </item>
     <item>
       <title>Ollama: v0.40.26</title>
@@ -494,7 +588,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (217 pts, 108 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
+<p>Hacker News (218 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: @ai-sdk/zai@3.0.76</title>
@@ -537,7 +631,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (572 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
+<p>Hacker News (573 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
@@ -614,7 +708,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (492 pts, 244 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
+<p>Hacker News (493 pts, 245 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
     </item>
     <item>
       <title>Tell HN: Anthropic doesn't need you forever</title>
@@ -624,7 +718,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (261 pts, 366 comments) — https://news.ycombinator.com/item?id=51025030</p>]]></description>
+<p>Hacker News (261 pts, 367 comments) — https://news.ycombinator.com/item?id=51025030</p>]]></description>
     </item>
     <item>
       <title>GLM-5.4 Weights Released</title>
@@ -655,7 +749,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (601 pts, 188 comments) — https://news.ycombinator.com/item?id=51022703</p>]]></description>
+<p>Hacker News (601 pts, 189 comments) — https://news.ycombinator.com/item?id=51022703</p>]]></description>
     </item>
     <item>
       <title>Ask HN: What is your experience with DeepSeek harness?</title>
@@ -696,7 +790,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1644 pts, 741 comments) — https://news.ycombinator.com/item?id=51019938</p>]]></description>
+<p>Hacker News (1645 pts, 742 comments) — https://news.ycombinator.com/item?id=51019938</p>]]></description>
     </item>
     <item>
       <title>[AINews] The $100M market for your company's data</title>
@@ -727,7 +821,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (532 pts, 194 comments) — https://news.ycombinator.com/item?id=51019176</p>]]></description>
+<p>Hacker News (532 pts, 195 comments) — https://news.ycombinator.com/item?id=51019176</p>]]></description>
     </item>
     <item>
       <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
@@ -859,70 +953,6 @@
       <category>OpenAI</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
 <p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>]]></description>
-    </item>
-    <item>
-      <title>A Sonnet for Another Machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <guid isPermaLink="false">c4cc8f1ab983e246</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>models_labs</category>
-      <category>OpenAI</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
-<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>]]></description>
-    </item>
-    <item>
-      <title>Tools for building a golden library for all of mathematics</title>
-      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
-      <guid isPermaLink="false">7d89d144fac44513</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>models_labs</category>
-      <category>Anthropic</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] Anthropic · Score 57</strong></p>
-<p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</p>]]></description>
-    </item>
-    <item>
-      <title>AWS Bedrock: Added EU geographic cross-Region inference for Claude Fable 5.2 and Claude Mythos 5.2</title>
-      <link>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html</link>
-      <guid isPermaLink="false">bbe22daeeae0b9f7</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>models_labs</category>
-      <category>AWS Bedrock</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] AWS Bedrock · Score 50 · Tags: API_SDK</strong></p>
-<p>Claude Fable 5.2 and Claude Mythos 5.2 are now available through EU geographic cross-Region inference (the eu.anthropic.claude-fable-5-2 and eu.anthropic.claude-mythos-5-2 inference profiles), so inference requests are processed within the EU. Updated the Claude Fable 5.2 and Claude Mythos 5.2 model cards and the model Region availability reference.</p>]]></description>
-    </item>
-    <item>
-      <title>How US adults used AI for the 2026 midterms</title>
-      <link>https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms</link>
-      <guid isPermaLink="false">90d0e808fbca669e</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>Epoch AI</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Epoch AI · Score 49 · Tags: RESEARCH</strong></p>
-<p>Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.</p>]]></description>
-    </item>
-    <item>
-      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid isPermaLink="false">6b08460486e702a8</guid>
-      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (417 pts, 128 comments) — https://news.ycombinator.com/item?id=51014479</p>]]></description>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
-      <link>https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the</link>
-      <guid isPermaLink="false">7ecc94bd4e7b8e29</guid>
-      <pubDate>Tue, 22 Dec 2026 21:29:01 +0000</pubDate>
-      <category>voices</category>
-      <category>Zvi Mowshowitz</category>
-      <category>EVAL_BENCHMARK</category>
-      <category>NEW_MODEL</category>
-      <description><![CDATA[<p><strong>[VOICES] Zvi Mowshowitz · Score 97 · Tags: EVAL_BENCHMARK, NEW_MODEL</strong></p>
-<p>From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.</p>]]></description>
     </item>
   </channel>
 </rss>

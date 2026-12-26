@@ -1,8 +1,669 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:25:14Z",
-  "total_diffs": 6,
+  "generated_at": "2026-12-26T09:08:27Z",
+  "total_diffs": 7,
   "items": [
+    {
+      "id": "42c51603502e6426",
+      "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Singapore",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/model-pricing#diff-4101e55f1d7f",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Model Pricing)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T09:08:27Z",
+      "discovered_at": "2026-12-26T09:08:27Z",
+      "summary": "Semantic doc diff detected in 35 section(s) of Model Pricing [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "qwen3",
+        "qwen3.5",
+        "qwen3.8"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Singapore",
+          "anchor": "singapore-49",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-46",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-50",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-47",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash-streaming | 0.848 USD/million tokens | 0.636 USD/million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-51",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash-filetrans | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-48",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash-filetrans | 0.113 USD/million tokens | 0.382 USD/million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-53",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-asr-flash-filetrans | International | $0.000035/s | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-50",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** |\n+| Model ID | Input unit price |\n | --- | --- |\n | qwen3-asr-flash-filetrans | $0.000032/s |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "United States (Virginia)",
+          "anchor": "united-states-virginia-30",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** |\n+| Model ID | Service Deployment Scope | Input unit price |\n | --- | --- | --- |\n | qwen3-asr-flash | United States | $0.000035/second |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-54",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-asr-flash-realtime | International | $0.000090/s | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-51",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** |\n+| Model ID | Input unit price |\n | --- | --- |\n | qwen3-asr-flash-realtime | $0.000047/s |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-55",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | fun-asr | International | $0.000035/s | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-52",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** |\n+| Model ID | Input unit price |\n | --- | --- |\n | fun-asr | $0.000032/s |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-56",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n | fun-asr-realtime | International | $0.00009/second | 36,000 s (10 hours) |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-53",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** |\n+| Model ID | Input unit price |\n | --- | --- |\n | fun-asr-realtime | $0.000047/s |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-54",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** |\n+| Model ID | Input unit price |\n | --- | --- |\n | paraformer-v2 | $0.000012/s |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-55",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |\n+| Model ID | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |\n | --- | --- | --- |\n | paraformer-realtime-v2 | $0.000035/second | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-57",
+          "unified_diff": "@@ -1,9 +1,9 @@\n #### Singapore\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n | qwen-audio-3.1-tts-flash | 0.23 USD | 1.87 USD | 1 million tokens |\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n | qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-56",
+          "unified_diff": "@@ -1,9 +1,9 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- |\n | qwen-audio-3.1-tts-flash | 0.212 USD | 1.696 USD |\n \n-| **Model ID** | **Input unit price (per 10,000 characters)** | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- |\n | qwen-audio-3.1-tts-plus | $0.2 |  |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| **Model ID** | **Input unit price (per 10,000 characters)** | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-58",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n | cosyvoice-v3-plus | International | $0.26 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-57",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Input unit price (per 10,000 characters)** |\n+| Model ID | Input unit price (per 10,000 characters) |\n | --- | --- |\n | cosyvoice-v3.5-plus | $0.22 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per 10,000 characters) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per 10,000 characters)** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash",
+          "anchor": "qwen3-tts-flash",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | International | $0.1 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash",
+          "anchor": "qwen3-tts-flash-1",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price (per 10,000 characters)** |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price (per 10,000 characters) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | the Chinese mainland | $0.114682 | Not billed |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price (per 10,000 characters) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price (per 10,000 characters)** |"
+          ]
+        },
+        {
+          "section": "Qwen-TTS",
+          "anchor": "qwen-tts-1",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Billed by input tokens and output tokens.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash-Realtime",
+          "anchor": "qwen3-tts-flash-realtime",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | International | $0.13 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash-Realtime",
+          "anchor": "qwen3-tts-flash-realtime-1",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price** |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | the Chinese mainland | $0.143353 | Not billed |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-63",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n-| **Text** | **Audio** | **Text** | **Audio** |\n+| Text | Audio | Text | Audio |\n | qwen-audio-3.1-realtime-plus | International | $0.8 | $6.4 | $6.4 | $24 | 1 million tokens |\n | qwen-audio-3.1-realtime-flash | International | $0.23 | $0.93 | $0.7 | $1.87 | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| Text | Audio | Text | Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| **Text** | **Audio** | **Text** | **Audio** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-62",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- |\n-| **Text** | **Audio** | **Text** | **Audio** |\n+| Text | Audio | Text | Audio |\n | qwen-audio-3.1-realtime-plus | $0.707 | $5.653 | $5.653 | $21.2 |\n | qwen-audio-3.1-realtime-flash | $0.212 | $0.848 | $0.636 | $1.696 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| Text | Audio | Text | Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| **Text** | **Audio** | **Text** | **Audio** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-65",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- | --- |\n-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |\n+| Input: Audio | Input: Image | Output: Text | Output: Audio |\n | qwen3.8-livetranslate-flash-realtime | International | $7.5 | $0.55 | $20 | $30 | 1 million tokens |\n | qwen3.5-livetranslate-flash-realtime | International | $7.5 | $0.55 | $20 | $30 | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |",
+            "| Input: Audio | Input: Image | Output: Text | Output: Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |",
+            "| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-64",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- |\n-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |\n+| Input: Audio | Input: Image | Output: Text | Output: Audio |\n | qwen3.8-livetranslate-flash-realtime | $5.653 | $0.466 | $14.133 | $22.613 |\n | qwen3.5-livetranslate-flash-realtime | $5.501 | $0.454 | $13.752 | $22.003 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| Input: Audio | Input: Image | Output: Text | Output: Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-66",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |\n+| Input: Audio | Input: Image | Output: Text | Output: Audio |\n | qwen3-livetranslate-flash | International | $1.577 | $0.631 | $1.577 | $6.308 | No free quota |\n | qwen3-livetranslate-flash-2025-12-01 | International | $1.577 | $0.631 | $1.577 | $6.308 | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| Input: Audio | Input: Image | Output: Text | Output: Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-65",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- |\n-| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |\n+| Input: Audio | Input: Image | Output: Text | Output: Audio |\n | qwen3-livetranslate-flash | $1.434 | $0.573 | $1.434 | $5.734 |\n | qwen3-livetranslate-flash-2025-12-01 | $1.434 | $0.573 | $1.434 | $5.734 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| Input: Audio | Input: Image | Output: Text | Output: Audio |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| **Input: Audio** | **Input: Image** | **Output: Text** | **Output: Audio** |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-67",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Unit price (per voice)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Unit price (per voice) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n | qwen-voice-enrollment | International | $0.01 | 1000 voices/account |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Unit price (per voice) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Unit price (per voice)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-66",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Unit price (per voice)** |\n+| Model ID | Unit price (per voice) |\n | --- | --- |\n | qwen-voice-enrollment | $0.01 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Unit price (per voice) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Unit price (per voice)** |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-67",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Output unit price (per second)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |\n+| Model ID | Output unit price (per second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |\n | --- | --- | --- |\n | fun-music-preview | $0.000695 | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Output unit price (per second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Output unit price (per second)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj) |"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "model_pricing",
+        "doc_target_label": "Model Pricing",
+        "triggers": [
+          "BEHAVIORAL_BILLING",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T09:08:27Z",
+      "discovered_at": "2026-12-26T09:08:27Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.044/M\n+ cache_read_mtok: $0.034/M\n- input_mtok: $0.089/M\n+ input_mtok: $0.069/M\n- output_mtok: $0.148/M\n+ output_mtok: $0.116/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.034/M",
+            "+ input_mtok: $0.069/M",
+            "+ output_mtok: $0.116/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.044/M",
+            "- input_mtok: $0.089/M",
+            "- output_mtok: $0.148/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "0b19ef25e7bbb486",
       "title": "OpenAI Changelog changed: Jun 13, Nov 6",
@@ -383,71 +1044,6 @@
             "- cache_read_mtok: $0.0375/M",
             "- input_mtok: $0.075/M",
             "- output_mtok: $0.225/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-25T22:13:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.034/M\n+ cache_read_mtok: $0.044/M\n- input_mtok: $0.069/M\n+ input_mtok: $0.089/M\n- output_mtok: $0.115/M\n+ output_mtok: $0.148/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.044/M",
-            "+ input_mtok: $0.089/M",
-            "+ output_mtok: $0.148/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.034/M",
-            "- input_mtok: $0.069/M",
-            "- output_mtok: $0.115/M"
           ]
         }
       ],
