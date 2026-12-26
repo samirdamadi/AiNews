@@ -1,8 +1,96 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:13:22Z",
-  "total_quarantined": 268,
+  "generated_at": "2026-12-26T02:25:14Z",
+  "total_quarantined": 271,
   "items": [
+    {
+      "id": "dceafb698dc0f3a3",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "canonical_url": "https://news.ycombinator.com/item?id=51053147",
+      "source_id": "comm_hn_algolia",
+      "source_name": "Hacker News (150+ pts AI)",
+      "entity": "Hacker News",
+      "entity_type": "community",
+      "tier": "",
+      "lane": "community",
+      "original_lane": "community",
+      "published_at": "2026-12-25T19:53:20Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (171 pts, 343 comments) — https://news.ycombinator.com/item?id=51053147",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 30,
+      "score_breakdown": [
+        {
+          "rule": "base:community",
+          "delta": 30,
+          "reason": "Lane baseline (community)"
+        },
+        {
+          "rule": "filter:community_gate",
+          "delta": 0,
+          "reason": "Quarantined: community_non_ai"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": true,
+      "quarantine_reason": "community_non_ai",
+      "metadata": {
+        "hn_id": "51053147",
+        "hn_url": "https://news.ycombinator.com/item?id=51053147",
+        "points": 171,
+        "num_comments": 343
+      }
+    },
+    {
+      "id": "56e648daac94cf07",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "canonical_url": "https://typesafe.ai/blog/jev-1-16",
+      "source_id": "comm_hn_algolia",
+      "source_name": "Hacker News (150+ pts AI)",
+      "entity": "Hacker News",
+      "entity_type": "community",
+      "tier": "",
+      "lane": "community",
+      "original_lane": "community",
+      "published_at": "2026-12-25T19:15:02Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (152 pts, 81 comments) — https://news.ycombinator.com/item?id=51052794",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 30,
+      "score_breakdown": [
+        {
+          "rule": "base:community",
+          "delta": 30,
+          "reason": "Lane baseline (community)"
+        },
+        {
+          "rule": "filter:community_gate",
+          "delta": 0,
+          "reason": "Quarantined: community_non_ai"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": true,
+      "quarantine_reason": "community_non_ai",
+      "metadata": {
+        "hn_id": "51052794",
+        "hn_url": "https://news.ycombinator.com/item?id=51052794",
+        "points": 152,
+        "num_comments": 81
+      }
+    },
     {
       "id": "722db0912ab47878",
       "title": "Freenet 1.0",
@@ -16,8 +104,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T18:01:56Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (445 pts, 151 comments) — https://news.ycombinator.com/item?id=51052051",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (759 pts, 256 comments) — https://news.ycombinator.com/item?id=51052051",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -43,8 +131,8 @@
       "metadata": {
         "hn_id": "51052051",
         "hn_url": "https://news.ycombinator.com/item?id=51052051",
-        "points": 445,
-        "num_comments": 151
+        "points": 759,
+        "num_comments": 256
       }
     },
     {
@@ -60,8 +148,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T15:49:54Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (231 pts, 90 comments) — https://news.ycombinator.com/item?id=51050669",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (296 pts, 111 comments) — https://news.ycombinator.com/item?id=51050669",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -82,8 +170,8 @@
       "metadata": {
         "hn_id": "51050669",
         "hn_url": "https://news.ycombinator.com/item?id=51050669",
-        "points": 231,
-        "num_comments": 90
+        "points": 296,
+        "num_comments": 111
       }
     },
     {
@@ -99,8 +187,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T14:59:10Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (458 pts, 360 comments) — https://news.ycombinator.com/item?id=51050196",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (528 pts, 416 comments) — https://news.ycombinator.com/item?id=51050196",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -126,8 +214,8 @@
       "metadata": {
         "hn_id": "51050196",
         "hn_url": "https://news.ycombinator.com/item?id=51050196",
-        "points": 458,
-        "num_comments": 360
+        "points": 528,
+        "num_comments": 416
       }
     },
     {
@@ -143,8 +231,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T14:24:43Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (260 pts, 78 comments) — https://news.ycombinator.com/item?id=51049880",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (279 pts, 101 comments) — https://news.ycombinator.com/item?id=51049880",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -170,8 +258,8 @@
       "metadata": {
         "hn_id": "51049880",
         "hn_url": "https://news.ycombinator.com/item?id=51049880",
-        "points": 260,
-        "num_comments": 78
+        "points": 279,
+        "num_comments": 101
       }
     },
     {
@@ -187,8 +275,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T13:35:44Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (533 pts, 179 comments) — https://news.ycombinator.com/item?id=51049398",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (582 pts, 191 comments) — https://news.ycombinator.com/item?id=51049398",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -209,8 +297,52 @@
       "metadata": {
         "hn_id": "51049398",
         "hn_url": "https://news.ycombinator.com/item?id=51049398",
-        "points": 533,
-        "num_comments": 179
+        "points": 582,
+        "num_comments": 191
+      }
+    },
+    {
+      "id": "3e343181073477df",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "canonical_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "source_id": "comm_hn_algolia",
+      "source_name": "Hacker News (150+ pts AI)",
+      "entity": "Hacker News",
+      "entity_type": "community",
+      "tier": "",
+      "lane": "community",
+      "original_lane": "community",
+      "published_at": "2026-12-25T12:52:34Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (152 pts, 53 comments) — https://news.ycombinator.com/item?id=51048999",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 30,
+      "score_breakdown": [
+        {
+          "rule": "base:community",
+          "delta": 30,
+          "reason": "Lane baseline (community)"
+        },
+        {
+          "rule": "filter:community_gate",
+          "delta": 0,
+          "reason": "Quarantined: community_non_ai"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": true,
+      "quarantine_reason": "community_non_ai",
+      "metadata": {
+        "hn_id": "51048999",
+        "hn_url": "https://news.ycombinator.com/item?id=51048999",
+        "points": 152,
+        "num_comments": 53
       }
     },
     {
@@ -226,8 +358,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T12:47:03Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (161 pts, 64 comments) — https://news.ycombinator.com/item?id=51048950",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (171 pts, 72 comments) — https://news.ycombinator.com/item?id=51048950",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -253,8 +385,8 @@
       "metadata": {
         "hn_id": "51048950",
         "hn_url": "https://news.ycombinator.com/item?id=51048950",
-        "points": 161,
-        "num_comments": 64
+        "points": 171,
+        "num_comments": 72
       }
     },
     {
@@ -270,8 +402,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T12:45:18Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (786 pts, 357 comments) — https://news.ycombinator.com/item?id=51048937",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (824 pts, 374 comments) — https://news.ycombinator.com/item?id=51048937",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -297,8 +429,8 @@
       "metadata": {
         "hn_id": "51048937",
         "hn_url": "https://news.ycombinator.com/item?id=51048937",
-        "points": 786,
-        "num_comments": 357
+        "points": 824,
+        "num_comments": 374
       }
     },
     {
@@ -314,8 +446,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T11:44:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (339 pts, 502 comments) — https://news.ycombinator.com/item?id=51048515",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (348 pts, 534 comments) — https://news.ycombinator.com/item?id=51048515",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -341,8 +473,8 @@
       "metadata": {
         "hn_id": "51048515",
         "hn_url": "https://news.ycombinator.com/item?id=51048515",
-        "points": 339,
-        "num_comments": 502
+        "points": 348,
+        "num_comments": 534
       }
     },
     {
@@ -358,8 +490,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T11:12:12Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (228 pts, 148 comments) — https://news.ycombinator.com/item?id=51048325",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (236 pts, 158 comments) — https://news.ycombinator.com/item?id=51048325",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -385,8 +517,8 @@
       "metadata": {
         "hn_id": "51048325",
         "hn_url": "https://news.ycombinator.com/item?id=51048325",
-        "points": 228,
-        "num_comments": 148
+        "points": 236,
+        "num_comments": 158
       }
     },
     {
@@ -402,8 +534,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T05:34:38Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (1402 pts, 437 comments) — https://news.ycombinator.com/item?id=51046440",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (1429 pts, 454 comments) — https://news.ycombinator.com/item?id=51046440",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -429,8 +561,8 @@
       "metadata": {
         "hn_id": "51046440",
         "hn_url": "https://news.ycombinator.com/item?id=51046440",
-        "points": 1402,
-        "num_comments": 437
+        "points": 1429,
+        "num_comments": 454
       }
     },
     {
@@ -446,8 +578,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T04:43:34Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (156 pts, 51 comments) — https://news.ycombinator.com/item?id=51046210",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (162 pts, 54 comments) — https://news.ycombinator.com/item?id=51046210",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -473,8 +605,8 @@
       "metadata": {
         "hn_id": "51046210",
         "hn_url": "https://news.ycombinator.com/item?id=51046210",
-        "points": 156,
-        "num_comments": 51
+        "points": 162,
+        "num_comments": 54
       }
     },
     {
@@ -490,8 +622,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T03:05:17Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (247 pts, 155 comments) — https://news.ycombinator.com/item?id=51045657",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (258 pts, 167 comments) — https://news.ycombinator.com/item?id=51045657",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -517,8 +649,8 @@
       "metadata": {
         "hn_id": "51045657",
         "hn_url": "https://news.ycombinator.com/item?id=51045657",
-        "points": 247,
-        "num_comments": 155
+        "points": 258,
+        "num_comments": 167
       }
     },
     {
@@ -534,8 +666,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T02:58:54Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (266 pts, 138 comments) — https://news.ycombinator.com/item?id=51045612",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (272 pts, 143 comments) — https://news.ycombinator.com/item?id=51045612",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -561,8 +693,8 @@
       "metadata": {
         "hn_id": "51045612",
         "hn_url": "https://news.ycombinator.com/item?id=51045612",
-        "points": 266,
-        "num_comments": 138
+        "points": 272,
+        "num_comments": 143
       }
     },
     {
@@ -578,8 +710,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-25T02:49:27Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (188 pts, 72 comments) — https://news.ycombinator.com/item?id=51045551",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (191 pts, 77 comments) — https://news.ycombinator.com/item?id=51045551",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -605,8 +737,8 @@
       "metadata": {
         "hn_id": "51045551",
         "hn_url": "https://news.ycombinator.com/item?id=51045551",
-        "points": 188,
-        "num_comments": 72
+        "points": 191,
+        "num_comments": 77
       }
     },
     {
@@ -622,8 +754,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T21:58:46Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (345 pts, 105 comments) — https://news.ycombinator.com/item?id=51043296",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (345 pts, 107 comments) — https://news.ycombinator.com/item?id=51043296",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -650,7 +782,7 @@
         "hn_id": "51043296",
         "hn_url": "https://news.ycombinator.com/item?id=51043296",
         "points": 345,
-        "num_comments": 105
+        "num_comments": 107
       }
     },
     {
@@ -666,8 +798,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T21:42:31Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (434 pts, 131 comments) — https://news.ycombinator.com/item?id=51043148",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (438 pts, 133 comments) — https://news.ycombinator.com/item?id=51043148",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -693,8 +825,8 @@
       "metadata": {
         "hn_id": "51043148",
         "hn_url": "https://news.ycombinator.com/item?id=51043148",
-        "points": 434,
-        "num_comments": 131
+        "points": 438,
+        "num_comments": 133
       }
     },
     {
@@ -710,8 +842,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T20:40:16Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (165 pts, 42 comments) — https://news.ycombinator.com/item?id=51042528",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (166 pts, 42 comments) — https://news.ycombinator.com/item?id=51042528",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -737,7 +869,7 @@
       "metadata": {
         "hn_id": "51042528",
         "hn_url": "https://news.ycombinator.com/item?id=51042528",
-        "points": 165,
+        "points": 166,
         "num_comments": 42
       }
     },
@@ -754,8 +886,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T19:48:05Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (702 pts, 278 comments) — https://news.ycombinator.com/item?id=51041924",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (708 pts, 287 comments) — https://news.ycombinator.com/item?id=51041924",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -781,8 +913,8 @@
       "metadata": {
         "hn_id": "51041924",
         "hn_url": "https://news.ycombinator.com/item?id=51041924",
-        "points": 702,
-        "num_comments": 278
+        "points": 708,
+        "num_comments": 287
       }
     },
     {
@@ -798,7 +930,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T19:22:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
       "tags": [],
       "model_ids": [],
@@ -835,8 +967,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T17:56:56Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (156 pts, 145 comments) — https://news.ycombinator.com/item?id=51040683",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (157 pts, 147 comments) — https://news.ycombinator.com/item?id=51040683",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -862,8 +994,8 @@
       "metadata": {
         "hn_id": "51040683",
         "hn_url": "https://news.ycombinator.com/item?id=51040683",
-        "points": 156,
-        "num_comments": 145
+        "points": 157,
+        "num_comments": 147
       }
     },
     {
@@ -879,8 +1011,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T17:05:01Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (287 pts, 135 comments) — https://news.ycombinator.com/item?id=51040075",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (288 pts, 136 comments) — https://news.ycombinator.com/item?id=51040075",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -906,8 +1038,8 @@
       "metadata": {
         "hn_id": "51040075",
         "hn_url": "https://news.ycombinator.com/item?id=51040075",
-        "points": 287,
-        "num_comments": 135
+        "points": 288,
+        "num_comments": 136
       }
     },
     {
@@ -923,8 +1055,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T15:58:26Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (1616 pts, 465 comments) — https://news.ycombinator.com/item?id=51039205",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (1625 pts, 468 comments) — https://news.ycombinator.com/item?id=51039205",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -950,8 +1082,8 @@
       "metadata": {
         "hn_id": "51039205",
         "hn_url": "https://news.ycombinator.com/item?id=51039205",
-        "points": 1616,
-        "num_comments": 465
+        "points": 1625,
+        "num_comments": 468
       }
     },
     {
@@ -967,8 +1099,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T15:42:51Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (547 pts, 243 comments) — https://news.ycombinator.com/item?id=51039008",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (548 pts, 243 comments) — https://news.ycombinator.com/item?id=51039008",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -994,7 +1126,7 @@
       "metadata": {
         "hn_id": "51039008",
         "hn_url": "https://news.ycombinator.com/item?id=51039008",
-        "points": 547,
+        "points": 548,
         "num_comments": 243
       }
     },
@@ -1011,7 +1143,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T14:10:34Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (195 pts, 39 comments) — https://news.ycombinator.com/item?id=51037898",
       "tags": [],
       "model_ids": [],
@@ -1055,7 +1187,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:45:46Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (581 pts, 4 comments) — https://news.ycombinator.com/item?id=51036267",
       "tags": [],
       "model_ids": [],
@@ -1099,8 +1231,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:35:41Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (1208 pts, 6 comments) — https://news.ycombinator.com/item?id=51036197",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (1210 pts, 6 comments) — https://news.ycombinator.com/item?id=51036197",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1126,7 +1258,7 @@
       "metadata": {
         "hn_id": "51036197",
         "hn_url": "https://news.ycombinator.com/item?id=51036197",
-        "points": 1208,
+        "points": 1210,
         "num_comments": 6
       }
     },
@@ -1143,7 +1275,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:28:35Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (218 pts, 2 comments) — https://news.ycombinator.com/item?id=51036136",
       "tags": [],
       "model_ids": [],
@@ -1187,8 +1319,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:23:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (975 pts, 1127 comments) — https://news.ycombinator.com/item?id=51036098",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (981 pts, 1134 comments) — https://news.ycombinator.com/item?id=51036098",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1214,8 +1346,8 @@
       "metadata": {
         "hn_id": "51036098",
         "hn_url": "https://news.ycombinator.com/item?id=51036098",
-        "points": 975,
-        "num_comments": 1127
+        "points": 981,
+        "num_comments": 1134
       }
     },
     {
@@ -1231,8 +1363,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T11:07:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (296 pts, 100 comments) — https://news.ycombinator.com/item?id=51035998",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (297 pts, 100 comments) — https://news.ycombinator.com/item?id=51035998",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1258,7 +1390,7 @@
       "metadata": {
         "hn_id": "51035998",
         "hn_url": "https://news.ycombinator.com/item?id=51035998",
-        "points": 296,
+        "points": 297,
         "num_comments": 100
       }
     },
@@ -1275,8 +1407,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T10:33:33Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (210 pts, 30 comments) — https://news.ycombinator.com/item?id=51035762",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (212 pts, 31 comments) — https://news.ycombinator.com/item?id=51035762",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1302,8 +1434,8 @@
       "metadata": {
         "hn_id": "51035762",
         "hn_url": "https://news.ycombinator.com/item?id=51035762",
-        "points": 210,
-        "num_comments": 30
+        "points": 212,
+        "num_comments": 31
       }
     },
     {
@@ -1319,8 +1451,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T10:20:46Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (257 pts, 107 comments) — https://news.ycombinator.com/item?id=51035653",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (259 pts, 107 comments) — https://news.ycombinator.com/item?id=51035653",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1346,7 +1478,7 @@
       "metadata": {
         "hn_id": "51035653",
         "hn_url": "https://news.ycombinator.com/item?id=51035653",
-        "points": 257,
+        "points": 259,
         "num_comments": 107
       }
     },
@@ -1363,7 +1495,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T08:12:25Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (287 pts, 106 comments) — https://news.ycombinator.com/item?id=51034783",
       "tags": [],
       "model_ids": [],
@@ -1407,8 +1539,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T03:58:11Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (229 pts, 108 comments) — https://news.ycombinator.com/item?id=51032936",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (231 pts, 110 comments) — https://news.ycombinator.com/item?id=51032936",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1434,8 +1566,8 @@
       "metadata": {
         "hn_id": "51032936",
         "hn_url": "https://news.ycombinator.com/item?id=51032936",
-        "points": 229,
-        "num_comments": 108
+        "points": 231,
+        "num_comments": 110
       }
     },
     {
@@ -1451,8 +1583,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T02:13:48Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (461 pts, 480 comments) — https://news.ycombinator.com/item?id=51032133",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (464 pts, 483 comments) — https://news.ycombinator.com/item?id=51032133",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1478,8 +1610,8 @@
       "metadata": {
         "hn_id": "51032133",
         "hn_url": "https://news.ycombinator.com/item?id=51032133",
-        "points": 461,
-        "num_comments": 480
+        "points": 464,
+        "num_comments": 483
       }
     },
     {
@@ -1495,8 +1627,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-24T01:38:28Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (245 pts, 158 comments) — https://news.ycombinator.com/item?id=51031812",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (245 pts, 159 comments) — https://news.ycombinator.com/item?id=51031812",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1523,7 +1655,7 @@
         "hn_id": "51031812",
         "hn_url": "https://news.ycombinator.com/item?id=51031812",
         "points": 245,
-        "num_comments": 158
+        "num_comments": 159
       }
     },
     {
@@ -1539,8 +1671,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T23:53:32Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (657 pts, 286 comments) — https://news.ycombinator.com/item?id=51030873",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (659 pts, 287 comments) — https://news.ycombinator.com/item?id=51030873",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1566,8 +1698,8 @@
       "metadata": {
         "hn_id": "51030873",
         "hn_url": "https://news.ycombinator.com/item?id=51030873",
-        "points": 657,
-        "num_comments": 286
+        "points": 659,
+        "num_comments": 287
       }
     },
     {
@@ -1583,8 +1715,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T23:51:07Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (561 pts, 204 comments) — https://news.ycombinator.com/item?id=51030851",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (563 pts, 204 comments) — https://news.ycombinator.com/item?id=51030851",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1610,7 +1742,7 @@
       "metadata": {
         "hn_id": "51030851",
         "hn_url": "https://news.ycombinator.com/item?id=51030851",
-        "points": 561,
+        "points": 563,
         "num_comments": 204
       }
     },
@@ -1627,8 +1759,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T23:50:16Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (325 pts, 559 comments) — https://news.ycombinator.com/item?id=51030842",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (331 pts, 574 comments) — https://news.ycombinator.com/item?id=51030842",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1654,8 +1786,8 @@
       "metadata": {
         "hn_id": "51030842",
         "hn_url": "https://news.ycombinator.com/item?id=51030842",
-        "points": 325,
-        "num_comments": 559
+        "points": 331,
+        "num_comments": 574
       }
     },
     {
@@ -1671,8 +1803,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T23:10:10Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (256 pts, 264 comments) — https://news.ycombinator.com/item?id=51030446",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (257 pts, 266 comments) — https://news.ycombinator.com/item?id=51030446",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1698,8 +1830,8 @@
       "metadata": {
         "hn_id": "51030446",
         "hn_url": "https://news.ycombinator.com/item?id=51030446",
-        "points": 256,
-        "num_comments": 264
+        "points": 257,
+        "num_comments": 266
       }
     },
     {
@@ -1715,8 +1847,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T22:12:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (172 pts, 78 comments) — https://news.ycombinator.com/item?id=51029680",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (174 pts, 78 comments) — https://news.ycombinator.com/item?id=51029680",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1742,7 +1874,7 @@
       "metadata": {
         "hn_id": "51029680",
         "hn_url": "https://news.ycombinator.com/item?id=51029680",
-        "points": 172,
+        "points": 174,
         "num_comments": 78
       }
     },
@@ -1759,8 +1891,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T21:18:15Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (274 pts, 171 comments) — https://news.ycombinator.com/item?id=51029028",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (274 pts, 173 comments) — https://news.ycombinator.com/item?id=51029028",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1787,7 +1919,7 @@
         "hn_id": "51029028",
         "hn_url": "https://news.ycombinator.com/item?id=51029028",
         "points": 274,
-        "num_comments": 171
+        "num_comments": 173
       }
     },
     {
@@ -1803,7 +1935,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T21:04:41Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (165 pts, 61 comments) — https://news.ycombinator.com/item?id=51028871",
       "tags": [],
       "model_ids": [],
@@ -1847,8 +1979,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T20:57:30Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (333 pts, 29 comments) — https://news.ycombinator.com/item?id=51028780",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (334 pts, 29 comments) — https://news.ycombinator.com/item?id=51028780",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1874,7 +2006,7 @@
       "metadata": {
         "hn_id": "51028780",
         "hn_url": "https://news.ycombinator.com/item?id=51028780",
-        "points": 333,
+        "points": 334,
         "num_comments": 29
       }
     },
@@ -1891,8 +2023,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T20:50:59Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (211 pts, 113 comments) — https://news.ycombinator.com/item?id=51028723",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (212 pts, 113 comments) — https://news.ycombinator.com/item?id=51028723",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1918,7 +2050,7 @@
       "metadata": {
         "hn_id": "51028723",
         "hn_url": "https://news.ycombinator.com/item?id=51028723",
-        "points": 211,
+        "points": 212,
         "num_comments": 113
       }
     },
@@ -1935,8 +2067,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T20:49:18Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (433 pts, 400 comments) — https://news.ycombinator.com/item?id=51028704",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (436 pts, 403 comments) — https://news.ycombinator.com/item?id=51028704",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -1962,8 +2094,8 @@
       "metadata": {
         "hn_id": "51028704",
         "hn_url": "https://news.ycombinator.com/item?id=51028704",
-        "points": 433,
-        "num_comments": 400
+        "points": 436,
+        "num_comments": 403
       }
     },
     {
@@ -1979,8 +2111,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T20:34:29Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (264 pts, 140 comments) — https://news.ycombinator.com/item?id=51028540",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (268 pts, 142 comments) — https://news.ycombinator.com/item?id=51028540",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2006,8 +2138,8 @@
       "metadata": {
         "hn_id": "51028540",
         "hn_url": "https://news.ycombinator.com/item?id=51028540",
-        "points": 264,
-        "num_comments": 140
+        "points": 268,
+        "num_comments": 142
       }
     },
     {
@@ -2023,8 +2155,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T20:02:11Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (235 pts, 57 comments) — https://news.ycombinator.com/item?id=51028154",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (236 pts, 57 comments) — https://news.ycombinator.com/item?id=51028154",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2050,7 +2182,7 @@
       "metadata": {
         "hn_id": "51028154",
         "hn_url": "https://news.ycombinator.com/item?id=51028154",
-        "points": 235,
+        "points": 236,
         "num_comments": 57
       }
     },
@@ -2067,8 +2199,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T19:17:45Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (1888 pts, 672 comments) — https://news.ycombinator.com/item?id=51027595",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (1898 pts, 681 comments) — https://news.ycombinator.com/item?id=51027595",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2094,8 +2226,8 @@
       "metadata": {
         "hn_id": "51027595",
         "hn_url": "https://news.ycombinator.com/item?id=51027595",
-        "points": 1888,
-        "num_comments": 672
+        "points": 1898,
+        "num_comments": 681
       }
     },
     {
@@ -2111,7 +2243,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T17:58:39Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (188 pts, 68 comments) — https://news.ycombinator.com/item?id=51026488",
       "tags": [],
       "model_ids": [],
@@ -2155,8 +2287,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T17:13:48Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (1443 pts, 168 comments) — https://news.ycombinator.com/item?id=51025885",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (1447 pts, 168 comments) — https://news.ycombinator.com/item?id=51025885",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2182,7 +2314,7 @@
       "metadata": {
         "hn_id": "51025885",
         "hn_url": "https://news.ycombinator.com/item?id=51025885",
-        "points": 1443,
+        "points": 1447,
         "num_comments": 168
       }
     },
@@ -2199,7 +2331,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T16:29:20Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (423 pts, 152 comments) — https://news.ycombinator.com/item?id=51025260",
       "tags": [],
       "model_ids": [],
@@ -2243,7 +2375,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T15:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "tags": [],
       "model_ids": [],
@@ -2285,8 +2417,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T14:39:11Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (196 pts, 121 comments) — https://news.ycombinator.com/item?id=51023662",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (197 pts, 121 comments) — https://news.ycombinator.com/item?id=51023662",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2312,7 +2444,7 @@
       "metadata": {
         "hn_id": "51023662",
         "hn_url": "https://news.ycombinator.com/item?id=51023662",
-        "points": 196,
+        "points": 197,
         "num_comments": 121
       }
     },
@@ -2329,8 +2461,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T14:00:19Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (353 pts, 420 comments) — https://news.ycombinator.com/item?id=51023153",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (353 pts, 421 comments) — https://news.ycombinator.com/item?id=51023153",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2357,7 +2489,7 @@
         "hn_id": "51023153",
         "hn_url": "https://news.ycombinator.com/item?id=51023153",
         "points": 353,
-        "num_comments": 420
+        "num_comments": 421
       }
     },
     {
@@ -2373,7 +2505,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T13:24:42Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (213 pts, 345 comments) — https://news.ycombinator.com/item?id=51022760",
       "tags": [],
       "model_ids": [],
@@ -2417,7 +2549,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T13:18:34Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (610 pts, 171 comments) — https://news.ycombinator.com/item?id=51022690",
       "tags": [],
       "model_ids": [],
@@ -2461,8 +2593,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T12:35:09Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (191 pts, 138 comments) — https://news.ycombinator.com/item?id=51022204",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (193 pts, 139 comments) — https://news.ycombinator.com/item?id=51022204",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2488,8 +2620,8 @@
       "metadata": {
         "hn_id": "51022204",
         "hn_url": "https://news.ycombinator.com/item?id=51022204",
-        "points": 191,
-        "num_comments": 138
+        "points": 193,
+        "num_comments": 139
       }
     },
     {
@@ -2505,7 +2637,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T09:36:47Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (210 pts, 91 comments) — https://news.ycombinator.com/item?id=51020661",
       "tags": [],
       "model_ids": [],
@@ -2549,7 +2681,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T07:44:01Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (222 pts, 42 comments) — https://news.ycombinator.com/item?id=51019777",
       "tags": [],
       "model_ids": [],
@@ -2593,7 +2725,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T07:10:24Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (375 pts, 185 comments) — https://news.ycombinator.com/item?id=51019482",
       "tags": [],
       "model_ids": [],
@@ -2637,7 +2769,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T07:02:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (185 pts, 133 comments) — https://news.ycombinator.com/item?id=51019417",
       "tags": [],
       "model_ids": [],
@@ -2681,7 +2813,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T05:33:56Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (162 pts, 170 comments) — https://news.ycombinator.com/item?id=51018766",
       "tags": [],
       "model_ids": [],
@@ -2725,7 +2857,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T04:44:21Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (363 pts, 50 comments) — https://news.ycombinator.com/item?id=51018472",
       "tags": [],
       "model_ids": [],
@@ -2769,7 +2901,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T02:59:09Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (307 pts, 189 comments) — https://news.ycombinator.com/item?id=51017768",
       "tags": [],
       "model_ids": [],
@@ -2813,8 +2945,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T01:42:43Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (929 pts, 221 comments) — https://news.ycombinator.com/item?id=51017091",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (929 pts, 222 comments) — https://news.ycombinator.com/item?id=51017091",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -2841,7 +2973,7 @@
         "hn_id": "51017091",
         "hn_url": "https://news.ycombinator.com/item?id=51017091",
         "points": 929,
-        "num_comments": 221
+        "num_comments": 222
       }
     },
     {
@@ -2857,7 +2989,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-23T00:08:06Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (185 pts, 15 comments) — https://news.ycombinator.com/item?id=51016173",
       "tags": [],
       "model_ids": [],
@@ -2901,7 +3033,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T22:48:24Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (180 pts, 112 comments) — https://news.ycombinator.com/item?id=51015197",
       "tags": [],
       "model_ids": [],
@@ -2940,7 +3072,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T22:25:31Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -2985,7 +3117,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T21:37:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (161 pts, 120 comments) — https://news.ycombinator.com/item?id=51014069",
       "tags": [],
       "model_ids": [],
@@ -3029,7 +3161,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T21:02:33Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (247 pts, 167 comments) — https://news.ycombinator.com/item?id=51013474",
       "tags": [],
       "model_ids": [],
@@ -3073,7 +3205,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T20:37:35Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (626 pts, 318 comments) — https://news.ycombinator.com/item?id=51013015",
       "tags": [],
       "model_ids": [],
@@ -3117,7 +3249,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T20:33:31Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (529 pts, 229 comments) — https://news.ycombinator.com/item?id=51012951",
       "tags": [],
       "model_ids": [],
@@ -3161,7 +3293,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T19:46:26Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (1704 pts, 1069 comments) — https://news.ycombinator.com/item?id=51012156",
       "tags": [],
       "model_ids": [],
@@ -3205,8 +3337,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T19:28:08Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (506 pts, 263 comments) — https://news.ycombinator.com/item?id=51011848",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (506 pts, 264 comments) — https://news.ycombinator.com/item?id=51011848",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -3233,7 +3365,7 @@
         "hn_id": "51011848",
         "hn_url": "https://news.ycombinator.com/item?id=51011848",
         "points": 506,
-        "num_comments": 263
+        "num_comments": 264
       }
     },
     {
@@ -3249,8 +3381,8 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T19:03:56Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (252 pts, 47 comments) — https://news.ycombinator.com/item?id=51011477",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Hacker News (254 pts, 47 comments) — https://news.ycombinator.com/item?id=51011477",
       "tags": [],
       "model_ids": [],
       "categories": [],
@@ -3276,7 +3408,7 @@
       "metadata": {
         "hn_id": "51011477",
         "hn_url": "https://news.ycombinator.com/item?id=51011477",
-        "points": 252,
+        "points": 254,
         "num_comments": 47
       }
     },
@@ -3293,7 +3425,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T18:36:05Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Hacker News (179 pts, 201 comments) — https://news.ycombinator.com/item?id=51011081",
       "tags": [],
       "model_ids": [],
@@ -3325,50 +3457,6 @@
       }
     },
     {
-      "id": "92e71ff134f30e72",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "canonical_url": "https://fastcompany.com/91648185/palmpilot-apps",
-      "source_id": "comm_hn_algolia",
-      "source_name": "Hacker News (150+ pts AI)",
-      "entity": "Hacker News",
-      "entity_type": "community",
-      "tier": "",
-      "lane": "community",
-      "original_lane": "community",
-      "published_at": "2026-12-22T17:40:08Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Hacker News (297 pts, 215 comments) — https://news.ycombinator.com/item?id=51010247",
-      "tags": [],
-      "model_ids": [],
-      "categories": [],
-      "score": 30,
-      "score_breakdown": [
-        {
-          "rule": "base:community",
-          "delta": 30,
-          "reason": "Lane baseline (community)"
-        },
-        {
-          "rule": "filter:community_gate",
-          "delta": 0,
-          "reason": "Quarantined: community_non_ai"
-        }
-      ],
-      "diff_hunks": [],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": true,
-      "quarantine_reason": "community_non_ai",
-      "metadata": {
-        "hn_id": "51010247",
-        "hn_url": "https://news.ycombinator.com/item?id=51010247",
-        "points": 297,
-        "num_comments": 215
-      }
-    },
-    {
       "id": "6cc5b677581418e1",
       "title": "Proofs and Prompts",
       "url": "https://proofsandprompts.com/",
@@ -3381,7 +3469,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T16:44:21Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3421,7 +3509,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T10:59:44Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [
         "RESEARCH"
@@ -3474,7 +3562,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-22T10:13:44Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3518,7 +3606,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-21T19:58:55Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
       "tags": [],
       "model_ids": [],
@@ -3560,7 +3648,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T17:59:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
       "tags": [],
       "model_ids": [],
@@ -3613,7 +3701,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T17:58:24Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
       "tags": [],
       "model_ids": [],
@@ -3666,7 +3754,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T16:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
       "tags": [],
       "model_ids": [],
@@ -3723,7 +3811,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-21T16:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
       "tags": [],
       "model_ids": [],
@@ -3760,7 +3848,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "tags": [],
       "model_ids": [
@@ -3812,7 +3900,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-20T02:30:47Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3857,7 +3945,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-19T16:34:31Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3903,7 +3991,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-19T02:15:37Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3947,7 +4035,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T23:29:52Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -3991,7 +4079,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T18:22:05Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
       "tags": [],
       "model_ids": [],
@@ -4044,7 +4132,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T17:59:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
       "tags": [],
       "model_ids": [],
@@ -4086,7 +4174,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-18T15:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
       "tags": [],
       "model_ids": [],
@@ -4123,7 +4211,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-18T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "tags": [],
       "model_ids": [
@@ -4176,7 +4264,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T20:08:36Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -4220,7 +4308,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T19:46:21Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
       "tags": [],
       "model_ids": [],
@@ -4273,7 +4361,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T17:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "tags": [],
       "model_ids": [],
@@ -4322,7 +4410,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-17T16:34:18Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
       "tags": [],
       "model_ids": [],
@@ -4375,7 +4463,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T15:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
       "tags": [],
       "model_ids": [],
@@ -4417,7 +4505,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T14:07:52Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "tags": [],
       "model_ids": [],
@@ -4454,7 +4542,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-17T02:22:56Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
       "tags": [],
       "model_ids": [],
@@ -4491,7 +4579,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-16T12:11:31Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics. Notably, secp256k1 is weaker to this attack…",
       "tags": [],
       "model_ids": [],
@@ -4537,7 +4625,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-15T22:52:29Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures. Comments",
       "tags": [],
       "model_ids": [],
@@ -4579,7 +4667,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-15T22:02:29Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
       "tags": [],
       "model_ids": [],
@@ -4624,7 +4712,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-15T21:51:03Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
       "tags": [],
       "model_ids": [],
@@ -4661,7 +4749,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-15T19:03:39Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
       "tags": [],
       "model_ids": [],
@@ -4714,7 +4802,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-14T18:39:50Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
       "tags": [],
       "model_ids": [],
@@ -4767,7 +4855,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-14T09:48:46Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -4811,7 +4899,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-14T06:21:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -4855,7 +4943,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-12-12T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery consoles. Models for a while have also been really quite good at debugging networking equipment. Except that when that is your actual internet, then…",
       "tags": [],
       "model_ids": [],
@@ -4902,7 +4990,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-11T17:05:35Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -4942,7 +5030,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T15:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "tags": [],
       "model_ids": [],
@@ -4991,7 +5079,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-10T14:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "tags": [],
       "model_ids": [],
@@ -5040,7 +5128,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-09T18:13:23Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
       "tags": [],
       "model_ids": [],
@@ -5093,7 +5181,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-08T18:30:10Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
       "tags": [],
       "model_ids": [],
@@ -5144,7 +5232,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-08T00:14:13Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -5189,7 +5277,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-07T18:20:41Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
       "tags": [],
       "model_ids": [],
@@ -5247,7 +5335,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-07T17:34:29Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
       "tags": [],
       "model_ids": [],
@@ -5300,7 +5388,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-07T16:52:26Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
       "tags": [],
       "model_ids": [],
@@ -5353,7 +5441,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-06T11:46:49Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -5400,7 +5488,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-03T19:45:25Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -5445,7 +5533,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-03T19:21:32Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
       "tags": [],
       "model_ids": [],
@@ -5495,7 +5583,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-03T17:00:34Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
       "tags": [],
       "model_ids": [],
@@ -5551,7 +5639,7 @@
       "lane": "community",
       "original_lane": "community",
       "published_at": "2026-12-02T18:31:50Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Comments",
       "tags": [],
       "model_ids": [],
@@ -5596,7 +5684,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-02T17:19:07Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandw",
       "tags": [],
       "model_ids": [],
@@ -5648,7 +5736,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-12-01T17:26:20Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
       "tags": [],
       "model_ids": [],
@@ -5700,7 +5788,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-30T22:16:45Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
       "tags": [],
       "model_ids": [],
@@ -5753,7 +5841,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-30T21:03:47Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
       "tags": [],
       "model_ids": [],
@@ -5806,7 +5894,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-30T19:59:11Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
       "tags": [],
       "model_ids": [],
@@ -5858,7 +5946,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-30T19:57:41Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
       "tags": [],
       "model_ids": [],
@@ -5911,7 +5999,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-30T17:41:29Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
       "tags": [],
       "model_ids": [],
@@ -5962,7 +6050,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-25T23:14:20Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Equal-Cost Multi-Path (ECMP) routing for Azure Virtual Network is now available in public preview, enabling customers to distribute traffic across multiple network appliances using a single user-defined route (UDR). Customers can configure 2 to 16 next-h",
       "tags": [],
       "model_ids": [],
@@ -6016,7 +6104,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-25T21:53:30Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available, and we’ll no longer provide customer service for Java 8,",
       "tags": [
         "BREAKING_DEPRECATION"
@@ -6076,7 +6164,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-11-25T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Rust has a curious feature that I don’t think the language would land today, if it was not there for a long time: mutex poisoning. When some Rust code panics while holding a std::sync::Mutex , the mutex is poisoned . That means that any further call to lock() returns a PoisonError . The motivation for this feature is that an object might have some internal…",
       "tags": [],
       "model_ids": [],
@@ -6123,7 +6211,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T17:48:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Site Recovery now supports Zone-to-Zone Disaster Recovery (Zonal DR) for Azure Ultra disks. Customers can protect performance-intensive virtual machines across Availability Zones against zonal disruptions by replication and recovering them to anothe",
       "tags": [],
       "model_ids": [],
@@ -6177,7 +6265,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:52:07Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri",
       "tags": [],
       "model_ids": [],
@@ -6230,7 +6318,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:50:47Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
       "tags": [],
       "model_ids": [],
@@ -6283,7 +6371,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:45:59Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
       "tags": [],
       "model_ids": [],
@@ -6336,7 +6424,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:43:40Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
       "tags": [],
       "model_ids": [],
@@ -6389,7 +6477,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-24T16:42:20Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
       "tags": [],
       "model_ids": [],
@@ -6442,7 +6530,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:16:32Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca",
       "tags": [],
       "model_ids": [],
@@ -6495,7 +6583,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:15:04Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir",
       "tags": [],
       "model_ids": [],
@@ -6548,7 +6636,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:13:44Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model that answers the",
       "tags": [],
       "model_ids": [],
@@ -6601,7 +6689,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:12:25Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.",
       "tags": [],
       "model_ids": [],
@@ -6654,7 +6742,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:11:23Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent traces. Use annotated conversation traces to build eval",
       "tags": [],
       "model_ids": [],
@@ -6707,7 +6795,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:10:07Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to test potential fi",
       "tags": [],
       "model_ids": [],
@@ -6760,7 +6848,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T21:08:46Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
       "tags": [],
       "model_ids": [],
@@ -6813,7 +6901,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T20:32:57Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced routing mode acros",
       "tags": [
         "API_SDK"
@@ -6873,7 +6961,7 @@
       "lane": "models_labs",
       "original_lane": "models_labs",
       "published_at": "2026-11-23T20:31:40Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route only to supported",
       "tags": [],
       "model_ids": [],
@@ -6926,7 +7014,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-11-09T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "For our last movie night we watched Princess Mononoke . I remembered loving that movie when I was younger, but watching it as an adult made me once again realize how Miyazaki has a way of expressing diverging sides without picking one. The film shows people, animals and spirits with legitimate and largely incompatible needs, and each faction is further…",
       "tags": [],
       "model_ids": [],
@@ -6973,7 +7061,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-10-29T16:48:39Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Preparing to interview Robert Caro.",
       "tags": [],
       "model_ids": [],
@@ -7020,7 +7108,7 @@
       "lane": "agents_infra",
       "original_lane": "agents_infra",
       "published_at": "2026-09-29T00:00:00Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Serde is an amazing serialization library for Rust and it has been a huge reason why I felt productive with it for years. However already while at Sentry I got quite frustrated with some of the limitations with it but actually replacing Serde is tricky because of the might that it has in the ecosystem. Also because it’s quite hard to actually do better…",
       "tags": [],
       "model_ids": [],
@@ -7067,7 +7155,7 @@
       "lane": "voices",
       "original_lane": "voices",
       "published_at": "2026-08-31T20:36:53Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "The OpenAI/Hugging Face attack, clearly explained",
       "tags": [],
       "model_ids": [],
@@ -7089,6 +7177,102 @@
       "metadata": {
         "has_audio_enclosure": true,
         "body_chars": 87
+      }
+    },
+    {
+      "id": "081dca748981832c",
+      "title": "The Last Technical Interview",
+      "url": "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564?source=rss-c1ec701babb7------2",
+      "canonical_url": "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564",
+      "source_id": "prac_steve_yegge",
+      "source_name": "Steve Yegge",
+      "entity": "Steve Yegge",
+      "entity_type": "person",
+      "tier": "2",
+      "lane": "agents_infra",
+      "original_lane": "agents_infra",
+      "published_at": "2026-05-29T18:03:53Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Today we will pour one out for the vaunted technical interview process, which is on its last leg. And we’ll talk a little about what’s replacing it. This post has been almost 35 years in the making; that’s how long I have been conducting technical interviews. And for a few of those decades, I also worked to try to improve the process itself. I’ve had to…",
+      "tags": [],
+      "model_ids": [],
+      "categories": [
+        "interview",
+        "hiring-process",
+        "hiring-strategy",
+        "talent-assessment"
+      ],
+      "score": 44,
+      "score_breakdown": [
+        {
+          "rule": "base:agents_infra",
+          "delta": 38,
+          "reason": "Lane baseline (agents_infra)"
+        },
+        {
+          "rule": "tier:2",
+          "delta": 6,
+          "reason": "Source tier boost (2)"
+        },
+        {
+          "rule": "filter:category_include",
+          "delta": 0,
+          "reason": "Quarantined: category_not_included:['interview', 'hiring-process', 'hiring-strategy', 'talent-assessment']"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": true,
+      "quarantine_reason": "category_not_included:['interview', 'hiring-process', 'hiring-strategy', 'talent-assessment']",
+      "metadata": {
+        "has_audio_enclosure": false,
+        "body_chars": 25291
+      }
+    },
+    {
+      "id": "92e71ff134f30e72",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "canonical_url": "https://fastcompany.com/91648185/palmpilot-apps",
+      "source_id": "comm_hn_algolia",
+      "source_name": "Hacker News (150+ pts AI)",
+      "entity": "Hacker News",
+      "entity_type": "community",
+      "tier": "",
+      "lane": "community",
+      "original_lane": "community",
+      "published_at": "2026-12-22T17:40:08Z",
+      "discovered_at": "2026-12-25T22:13:22Z",
+      "summary": "Hacker News (297 pts, 215 comments) — https://news.ycombinator.com/item?id=51010247",
+      "tags": [],
+      "model_ids": [],
+      "categories": [],
+      "score": 30,
+      "score_breakdown": [
+        {
+          "rule": "base:community",
+          "delta": 30,
+          "reason": "Lane baseline (community)"
+        },
+        {
+          "rule": "filter:community_gate",
+          "delta": 0,
+          "reason": "Quarantined: community_non_ai"
+        }
+      ],
+      "diff_hunks": [],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": true,
+      "quarantine_reason": "community_non_ai",
+      "metadata": {
+        "hn_id": "51010247",
+        "hn_url": "https://news.ycombinator.com/item?id=51010247",
+        "points": 297,
+        "num_comments": 215
       }
     },
     {
@@ -7140,58 +7324,6 @@
       "metadata": {
         "has_audio_enclosure": false,
         "body_chars": 2021
-      }
-    },
-    {
-      "id": "081dca748981832c",
-      "title": "The Last Technical Interview",
-      "url": "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564?source=rss-c1ec701babb7------2",
-      "canonical_url": "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564",
-      "source_id": "prac_steve_yegge",
-      "source_name": "Steve Yegge",
-      "entity": "Steve Yegge",
-      "entity_type": "person",
-      "tier": "2",
-      "lane": "agents_infra",
-      "original_lane": "agents_infra",
-      "published_at": "2026-05-29T18:03:53Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Today we will pour one out for the vaunted technical interview process, which is on its last leg. And we’ll talk a little about what’s replacing it. This post has been almost 35 years in the making; that’s how long I have been conducting technical interviews. And for a few of those decades, I also worked to try to improve the process itself. I’ve had to…",
-      "tags": [],
-      "model_ids": [],
-      "categories": [
-        "interview",
-        "hiring-process",
-        "hiring-strategy",
-        "talent-assessment"
-      ],
-      "score": 44,
-      "score_breakdown": [
-        {
-          "rule": "base:agents_infra",
-          "delta": 38,
-          "reason": "Lane baseline (agents_infra)"
-        },
-        {
-          "rule": "tier:2",
-          "delta": 6,
-          "reason": "Source tier boost (2)"
-        },
-        {
-          "rule": "filter:category_include",
-          "delta": 0,
-          "reason": "Quarantined: category_not_included:['interview', 'hiring-process', 'hiring-strategy', 'talent-assessment']"
-        }
-      ],
-      "diff_hunks": [],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": true,
-      "quarantine_reason": "category_not_included:['interview', 'hiring-process', 'hiring-strategy', 'talent-assessment']",
-      "metadata": {
-        "has_audio_enclosure": false,
-        "body_chars": 25291
       }
     },
     {

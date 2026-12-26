@@ -1,8 +1,109 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:13:22Z",
-  "total_diffs": 3,
+  "generated_at": "2026-12-26T02:25:14Z",
+  "total_diffs": 6,
   "items": [
+    {
+      "id": "0b19ef25e7bbb486",
+      "title": "OpenAI Changelog changed: Jun 13, Nov 6",
+      "url": "https://developers.openai.com/api/docs/changelog.md#jun-13",
+      "canonical_url": "https://developers.openai.com/api/docs/changelog#diff-fb3ad5a46b8e",
+      "source_id": "openai_docs_watch",
+      "source_name": "OpenAI Docs (Changelog)",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T02:25:14Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Semantic doc diff detected in 2 section(s) of Changelog [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
+      "tags": [
+        "API_SDK",
+        "BREAKING_DEPRECATION",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gpt-3",
+        "gpt-3.5",
+        "gpt-3.5-turbo",
+        "gpt-4",
+        "gpt-4-turbo"
+      ],
+      "categories": [],
+      "score": 220,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:BREAKING_DEPRECATION",
+          "delta": 45,
+          "reason": "Matched BREAKING_DEPRECATION rule"
+        },
+        {
+          "rule": "impact:NEW_MODEL",
+          "delta": 30,
+          "reason": "Matched NEW_MODEL rule"
+        },
+        {
+          "rule": "impact:API_SDK",
+          "delta": 20,
+          "reason": "Matched API_SDK rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Jun 13",
+          "anchor": "jun-13",
+          "unified_diff": "@@ -3,4 +3,4 @@\n Feature · API: v1/responses\n \n-[New reusable prompts](https://developers.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts).\n+[New reusable prompts](https://platform.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts).\n ",
+          "triggers": [
+            "API_SURFACE"
+          ],
+          "added_lines": [
+            "[New reusable prompts](https://platform.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts)."
+          ],
+          "removed_lines": [
+            "[New reusable prompts](https://developers.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts)."
+          ]
+        },
+        {
+          "section": "Nov 6",
+          "anchor": "nov-6",
+          "unified_diff": "@@ -3,5 +3,5 @@\n Update\n \n-Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3-5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)\n+Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3.5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)\n \n Deprecated the Chat Completions `functions` parameter [in favor of `tools`](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create#%28resource%29%20chat.completions%20%3E%20%28method%29%20create%20%3E%20%28params%29%200.non_streaming%20%3E%20%28param%29%20tools%20%3E%20%28schema%29)",
+          "triggers": [
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3.5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)"
+          ],
+          "removed_lines": [
+            "Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3-5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "changelog",
+        "doc_target_label": "Changelog",
+        "triggers": [
+          "API_SURFACE",
+          "BEHAVIORAL_BILLING"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
     {
       "id": "cf1d42d2b53975b6",
       "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
@@ -15,8 +116,8 @@
       "tier": "oracle",
       "lane": "critical",
       "original_lane": "critical",
-      "published_at": "2026-12-25T22:13:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
+      "published_at": "2026-12-26T02:25:14Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
       "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.",
       "tags": [
         "COST_CACHE_BILLING"
@@ -44,19 +145,19 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0025/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.045/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.25/M\n+ output_mtok: $0.3/M",
+          "unified_diff": "- cache_read_mtok: $0.0111/M\n+ cache_read_mtok: $0.0025/M\n- input_mtok: $0.04/M\n+ input_mtok: $0.045/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.25/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.0111/M",
-            "+ input_mtok: $0.04/M",
-            "+ output_mtok: $0.3/M"
+            "+ cache_read_mtok: $0.0025/M",
+            "+ input_mtok: $0.045/M",
+            "+ output_mtok: $0.25/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.0025/M",
-            "- input_mtok: $0.045/M",
-            "- output_mtok: $0.25/M"
+            "- cache_read_mtok: $0.0111/M",
+            "- input_mtok: $0.04/M",
+            "- output_mtok: $0.3/M"
           ]
         },
         {
@@ -89,6 +190,138 @@
           "kind": "corroboration"
         }
       ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T02:25:14Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.015/M",
+            "+ input_mtok: $0.15/M",
+            "+ output_mtok: $0.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0075/M",
+            "- input_mtok: $0.075/M",
+            "- output_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "33200f2b09f625a1",
+      "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.5 397B A17B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
+      "canonical_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b#oracle-33200f2b09f625a1",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T02:25:14Z",
+      "discovered_at": "2026-12-26T02:25:14Z",
+      "summary": "Changed on OpenRouter for qwen/qwen3.5-397b-a17b: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "qwen3.5-397b",
+        "qwen3.5-397b-a17b"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: qwen/qwen3.5-397b-a17b",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.22/M\n+ cache_read_mtok: $0.3/M\n- input_mtok: $0.45/M\n+ input_mtok: $0.5/M\n- output_mtok: $3/M\n+ output_mtok: $3.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.3/M",
+            "+ input_mtok: $0.5/M",
+            "+ output_mtok: $3.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.22/M",
+            "- input_mtok: $0.45/M",
+            "- output_mtok: $3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
       "analysis_links": [],
       "is_paywalled": false,
       "quarantined": false,
