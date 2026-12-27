@@ -4,8 +4,51 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 16:40:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:07:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+      <guid isPermaLink="false">f8e528927608eaaf</guid>
+      <pubDate>Sun, 27 Dec 2026 21:06:39 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok, overrides.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+- cache_read_mtok: $0.003/M
++ cache_read_mtok: $0.018/M
+- input_mtok: $0.15/M
++ input_mtok: $0.02/M
+- output_mtok: $0.6/M
++ output_mtok: $0.1/M
+- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0025/M
++ cache_read_mtok: $0.0111/M
+- input_mtok: $0.045/M
++ input_mtok: $0.04/M
+- output_mtok: $0.25/M
++ output_mtok: $0.3/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
+    <item>
+      <title>Cohere pricing/cache tier changed for embed-multilingual-light-v3.0 (input_cost_per_token)</title>
+      <link>https://docs.cohere.com/v2/changelog</link>
+      <guid isPermaLink="false">76a61370161b12a0</guid>
+      <pubDate>Sun, 27 Dec 2026 21:06:39 +0000</pubDate>
+      <category>critical</category>
+      <category>Cohere</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Cohere · Score 125 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+<p>LiteLLM first-party cost fields updated for `embed-multilingual-light-v3.0`: input_cost_per_token.</p>
+<pre>--- LiteLLM Registry: embed-multilingual-light-v3.0 ---
+- input_cost_per_token: $100/M
++ input_cost_per_token: $0.1/M</pre>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
@@ -42,41 +85,14 @@
 + output_mtok: $0.3/M</pre>]]></description>
     </item>
     <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="false">f8e528927608eaaf</guid>
-      <pubDate>Sun, 27 Dec 2026 16:40:17 +0000</pubDate>
-      <category>critical</category>
-      <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok, overrides.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
-- cache_read_mtok: $0.018/M
-+ cache_read_mtok: $0.003/M
-- input_mtok: $0.02/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.1/M
-+ output_mtok: $0.6/M
-+ overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0025/M
-+ cache_read_mtok: $0.0111/M
-- input_mtok: $0.045/M
-+ input_mtok: $0.04/M
-- output_mtok: $0.25/M
-+ output_mtok: $0.3/M</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
-    </item>
-    <item>
       <title>Dedicated cryptanalysis safeguards for Gemini</title>
       <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
       <guid isPermaLink="false">2727b0e610009a6b</guid>
       <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
       <category>models_labs</category>
       <category>Google DeepMind</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] Google DeepMind · Score 57</strong></p>]]></description>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Google DeepMind · Score 72</strong></p>
+<p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51074534">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
       <title>ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)</title>
@@ -331,7 +347,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (243 pts, 158 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+<p>Hacker News (245 pts, 158 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -341,7 +357,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (266 pts, 147 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
+<p>Hacker News (271 pts, 147 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
@@ -387,7 +403,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (215 pts, 220 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
+<p>Hacker News (215 pts, 225 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
     </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
@@ -454,7 +470,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (251 pts, 171 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
+<p>Hacker News (253 pts, 172 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -492,7 +508,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (472 pts, 298 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (473 pts, 300 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -702,7 +718,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1282 pts, 757 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
+<p>Hacker News (1284 pts, 757 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.31.1</title>
@@ -734,7 +750,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (756 pts, 360 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
+<p>Hacker News (757 pts, 360 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
     </item>
     <item>
       <title>Ollama: v0.40.26</title>
@@ -976,16 +992,6 @@
       <category>NEW_MODEL</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 89 · Tags: NEW_MODEL</strong></p>
 <p>Hacker News (351 pts, 71 comments) — https://news.ycombinator.com/item?id=51023701</p>]]></description>
-    </item>
-    <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="false">d1ffbd5669ae375e</guid>
-      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (337 pts, 109 comments) — https://news.ycombinator.com/item?id=51022963</p>]]></description>
     </item>
   </channel>
 </rss>

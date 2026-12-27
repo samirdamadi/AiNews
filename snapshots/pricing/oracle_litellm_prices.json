@@ -1694,7 +1694,7 @@
     "max_input_tokens": 512,
     "max_output_tokens": null,
     "costs_mtok": {
-      "input_cost_per_token": 100.0,
+      "input_cost_per_token": 0.1,
       "output_cost_per_token": 0.0
     }
   },
