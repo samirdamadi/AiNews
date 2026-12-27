@@ -1,8 +1,136 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T02:38:33Z",
-  "total_diffs": 12,
+  "generated_at": "2026-12-27T09:30:19Z",
+  "total_diffs": 14,
   "items": [
+    {
+      "id": "9f577d213487fe05",
+      "title": "Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)",
+      "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "canonical_url": "https://openrouter.ai/meta/muse-glimmer-1.5#oracle-9f577d213487fe05",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Meta",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-27T09:30:19Z",
+      "discovered_at": "2026-12-27T09:30:19Z",
+      "summary": "Changed on OpenRouter for meta/muse-glimmer-1.5: cache_read_mtok, input_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "muse-glimmer-1.5"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: meta/muse-glimmer-1.5",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.04/M\n+ cache_read_mtok: $0.039/M\n- input_mtok: $0.3/M\n+ input_mtok: $0.29/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.039/M",
+            "+ input_mtok: $0.29/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.04/M",
+            "- input_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "67f088191979cdbc",
+      "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.1 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/z-ai/glm-5.1",
+      "canonical_url": "https://openrouter.ai/z-ai/glm-5.1#oracle-67f088191979cdbc",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "GLM / Z.ai",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-27T09:30:19Z",
+      "discovered_at": "2026-12-27T09:30:19Z",
+      "summary": "Changed on OpenRouter for z-ai/glm-5.1: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "glm-5.1"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: z-ai/glm-5.1",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.1794/M\n+ cache_read_mtok: $0.312/M\n- input_mtok: $0.966/M\n+ input_mtok: $1.95/M\n- output_mtok: $3.036/M\n+ output_mtok: $6.2/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.312/M",
+            "+ input_mtok: $1.95/M",
+            "+ output_mtok: $6.2/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.1794/M",
+            "- input_mtok: $0.966/M",
+            "- output_mtok: $3.036/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "78fad7880a6b89b9",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",

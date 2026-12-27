@@ -4,8 +4,42 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:30:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)</title>
+      <link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
+      <guid isPermaLink="false">9f577d213487fe05</guid>
+      <pubDate>Sun, 27 Dec 2026 09:30:19 +0000</pubDate>
+      <category>critical</category>
+      <category>Meta</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Meta · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for meta/muse-glimmer-1.5: cache_read_mtok, input_mtok.</p>
+<pre>--- OpenRouter: meta/muse-glimmer-1.5 ---
+- cache_read_mtok: $0.04/M
++ cache_read_mtok: $0.039/M
+- input_mtok: $0.3/M
++ input_mtok: $0.29/M</pre>]]></description>
+    </item>
+    <item>
+      <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.1 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/z-ai/glm-5.1</link>
+      <guid isPermaLink="false">67f088191979cdbc</guid>
+      <pubDate>Sun, 27 Dec 2026 09:30:19 +0000</pubDate>
+      <category>critical</category>
+      <category>GLM / Z.ai</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] GLM / Z.ai · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for z-ai/glm-5.1: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: z-ai/glm-5.1 ---
+- cache_read_mtok: $0.1794/M
++ cache_read_mtok: $0.312/M
+- input_mtok: $0.966/M
++ input_mtok: $1.95/M
+- output_mtok: $3.036/M
++ output_mtok: $6.2/M</pre>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>

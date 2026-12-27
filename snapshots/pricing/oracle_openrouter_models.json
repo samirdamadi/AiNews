@@ -67,9 +67,9 @@
     "context_length": 1048576,
     "created": 1797630757,
     "prices": {
-      "input_mtok": 0.3,
+      "input_mtok": 0.29,
       "output_mtok": 1.2,
-      "cache_read_mtok": 0.04
+      "cache_read_mtok": 0.039
     },
     "doc_url": "https://openrouter.ai/meta/muse-glimmer-1.5"
   },
@@ -1736,9 +1736,9 @@
     "context_length": 204800,
     "created": 1775578025,
     "prices": {
-      "input_mtok": 0.966,
-      "output_mtok": 3.036,
-      "cache_read_mtok": 0.1794
+      "input_mtok": 1.95,
+      "output_mtok": 6.2,
+      "cache_read_mtok": 0.312
     },
     "doc_url": "https://openrouter.ai/z-ai/glm-5.1"
   },
