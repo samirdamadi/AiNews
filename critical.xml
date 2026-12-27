@@ -4,25 +4,88 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 23:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:39:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
       <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Sat, 26 Dec 2026 23:08:25 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
 <p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
 <pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.034/M
-+ cache_read_mtok: $0.025/M
-- input_mtok: $0.069/M
-+ input_mtok: $0.049/M
-- output_mtok: $0.116/M
-+ output_mtok: $0.082/M</pre>]]></description>
+- cache_read_mtok: $0.025/M
+- input_mtok: $0.049/M
++ input_mtok: $0.2/M
+- output_mtok: $0.082/M
++ output_mtok: $0.4/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 3 27B (cache_read_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-3-27b-it</link>
+      <guid isPermaLink="false">f29195e1903c23d1</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-3-27b-it: cache_read_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-3-27b-it ---
++ cache_read_mtok: $0.04/M
+- output_mtok: $0.16/M
++ output_mtok: $0.45/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI OpenRouter pricing/limits changed for Mistral: Mistral Large 3 2512 (cache_read_mtok)</title>
+      <link>https://openrouter.ai/mistralai/mistral-large-2512</link>
+      <guid isPermaLink="false">6c21867cde52c00c</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Mistral AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Mistral AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for mistralai/mistral-large-2512: cache_read_mtok.</p>
+<pre>--- OpenRouter: mistralai/mistral-large-2512 ---
+- cache_read_mtok: $0.05/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+      <guid isPermaLink="false">6ba170794db63c39</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3.8-27b: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3.8-27b ---
+- cache_read_mtok: $0.059/M
++ cache_read_mtok: $0.02/M
+- input_mtok: $0.06/M
++ input_mtok: $0.04/M
+- output_mtok: $1.96/M
++ output_mtok: $2.3/M</pre>]]></description>
     </item>
     <item>
       <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -104,24 +167,6 @@
  | mindlab/macaron-v1.1-venti-ultra | International | $4 | $20 | None |
 +In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra.
  </pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok)</title>

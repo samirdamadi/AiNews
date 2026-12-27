@@ -544,9 +544,9 @@
     "context_length": 1048576,
     "created": 1792379569,
     "prices": {
-      "input_mtok": 0.075,
-      "output_mtok": 0.3,
-      "cache_read_mtok": 0.0075,
+      "input_mtok": 0.15,
+      "output_mtok": 0.6,
+      "cache_read_mtok": 0.015,
       "overrides": "[{\"completion\": \"0.0000003\", \"input_cache_read\": \"0.0000000075\", \"prompt\": \"0.000000075\", \"utc_end\": 100, \"utc_start\": 1500}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000015\", \"prompt\": \"0.00000015\", \"utc_end\": 1500, \"utc_start\": 100}]"
     },
     "doc_url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
@@ -1031,9 +1031,9 @@
     "context_length": 1024000,
     "created": 1786722910,
     "prices": {
-      "input_mtok": 0.06,
-      "output_mtok": 1.96,
-      "cache_read_mtok": 0.059
+      "input_mtok": 0.04,
+      "output_mtok": 2.3,
+      "cache_read_mtok": 0.02
     },
     "doc_url": "https://openrouter.ai/qwen/qwen3.8-27b"
   },
@@ -1764,9 +1764,8 @@
     "context_length": 262144,
     "created": 1775148486,
     "prices": {
-      "input_mtok": 0.049,
-      "output_mtok": 0.082,
-      "cache_read_mtok": 0.025
+      "input_mtok": 0.2,
+      "output_mtok": 0.4
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
   },
@@ -2397,8 +2396,7 @@
     "created": 1764624472,
     "prices": {
       "input_mtok": 0.5,
-      "output_mtok": 1.5,
-      "cache_read_mtok": 0.05
+      "output_mtok": 1.5
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-large-2512"
   },
@@ -3104,7 +3102,8 @@
     "created": 1741756359,
     "prices": {
       "input_mtok": 0.08,
-      "output_mtok": 0.16
+      "output_mtok": 0.45,
+      "cache_read_mtok": 0.04
     },
     "doc_url": "https://openrouter.ai/google/gemma-3-27b-it"
   },

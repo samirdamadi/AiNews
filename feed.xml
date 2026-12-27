@@ -4,25 +4,154 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 23:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:39:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
       <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Sat, 26 Dec 2026 23:08:25 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
 <p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
 <pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.034/M
-+ cache_read_mtok: $0.025/M
-- input_mtok: $0.069/M
-+ input_mtok: $0.049/M
-- output_mtok: $0.116/M
-+ output_mtok: $0.082/M</pre>]]></description>
+- cache_read_mtok: $0.025/M
+- input_mtok: $0.049/M
++ input_mtok: $0.2/M
+- output_mtok: $0.082/M
++ output_mtok: $0.4/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 3 27B (cache_read_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-3-27b-it</link>
+      <guid isPermaLink="false">f29195e1903c23d1</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-3-27b-it: cache_read_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-3-27b-it ---
++ cache_read_mtok: $0.04/M
+- output_mtok: $0.16/M
++ output_mtok: $0.45/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI OpenRouter pricing/limits changed for Mistral: Mistral Large 3 2512 (cache_read_mtok)</title>
+      <link>https://openrouter.ai/mistralai/mistral-large-2512</link>
+      <guid isPermaLink="false">6c21867cde52c00c</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Mistral AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Mistral AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for mistralai/mistral-large-2512: cache_read_mtok.</p>
+<pre>--- OpenRouter: mistralai/mistral-large-2512 ---
+- cache_read_mtok: $0.05/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+      <guid isPermaLink="false">6ba170794db63c39</guid>
+      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3.8-27b: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3.8-27b ---
+- cache_read_mtok: $0.059/M
++ cache_read_mtok: $0.02/M
+- input_mtok: $0.06/M
++ input_mtok: $0.04/M
+- output_mtok: $1.96/M
++ output_mtok: $2.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@6.0.354</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%406.0.354</link>
+      <guid isPermaLink="false">62c49e767ec9b0c5</guid>
+      <pubDate>Sun, 27 Dec 2026 00:24:08 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [40353e3] - Updated dependencies [a709691] - @ai-sdk/gateway@3.0.259</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/zai@1.0.15</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%401.0.15</link>
+      <guid isPermaLink="false">2eec0a454d2c442f</guid>
+      <pubDate>Sun, 27 Dec 2026 00:23:59 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/xai@2.0.107</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%402.0.107</link>
+      <guid isPermaLink="false">e672bcbfc05f40ed</guid>
+      <pubDate>Sun, 27 Dec 2026 00:23:56 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@5.0.304</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%405.0.304</link>
+      <guid isPermaLink="false">04fe579c671e209e</guid>
+      <pubDate>Sun, 27 Dec 2026 00:21:35 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [78b94c3] - Updated dependencies [43fef7f] - Updated dependencies [0797bb1] - Updated dependencies [aee54b5] - @ai-sdk/gateway@2.0.195 - @ai-sdk/provider-utils@3.0.49</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/workflow@2.0.143</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.143</link>
+      <guid isPermaLink="false">8ec970da2237f890</guid>
+      <pubDate>Sun, 27 Dec 2026 00:18:53 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@7.1.21</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.21</link>
+      <guid isPermaLink="false">9ba1b000c8fcff43</guid>
+      <pubDate>Sun, 27 Dec 2026 00:16:50 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - 5c62c90: fix(ai): keep raw input on new dynamic tool parts so input streaming can resume, and share static and dynamic tool part updates to reduce bundle size - Updated dependencies [359f0de] - Updated dependencies [731e76e] - Updated dependencies [f95e48f] - Updated dependencies [37d7414] - @ai-sdk/gateway@4.0.181</p>]]></description>
     </item>
     <item>
       <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -106,24 +235,6 @@
  </pre>]]></description>
     </item>
     <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
-    </item>
-    <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok)</title>
       <link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
       <guid isPermaLink="false">1031d7c95646aa60</guid>
@@ -146,7 +257,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (213 pts, 128 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+<p>Hacker News (220 pts, 137 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -156,7 +267,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (241 pts, 139 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
+<p>Hacker News (249 pts, 142 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
@@ -202,7 +313,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (169 pts, 181 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
+<p>Hacker News (191 pts, 198 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
     </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
@@ -269,7 +380,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (245 pts, 168 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
+<p>Hacker News (246 pts, 171 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -307,7 +418,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (460 pts, 289 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (464 pts, 289 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -408,7 +519,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (347 pts, 236 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
+<p>Hacker News (348 pts, 239 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
     </item>
     <item>
       <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
@@ -549,7 +660,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (754 pts, 359 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
+<p>Hacker News (755 pts, 359 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
     </item>
     <item>
       <title>Ollama: v0.40.26</title>
@@ -592,9 +703,9 @@
       <pubDate>Wed, 23 Dec 2026 22:32:56 +0000</pubDate>
       <category>papers</category>
       <category>AI Futures</category>
-      <category>POLICY</category>
       <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] AI Futures · Score 57 · Tags: POLICY, RESEARCH</strong></p>
+      <category>POLICY</category>
+      <description><![CDATA[<p><strong>[PAPERS] AI Futures · Score 57 · Tags: RESEARCH, POLICY</strong></p>
 <p>High-level thoughts on AI policy priorities</p>]]></description>
     </item>
     <item>
@@ -649,7 +760,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (219 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
+<p>Hacker News (220 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: @ai-sdk/zai@3.0.76</title>
@@ -692,7 +803,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (574 pts, 231 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
+<p>Hacker News (575 pts, 232 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
@@ -862,106 +973,6 @@
       <category>Latent Space</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
 <p>December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Add gain control to Live session audio output settings</title>
-      <link>https://github.com/openai/openai-openapi/commit/9792b2e3c11c9ce810d30be527b2058e84111d94</link>
-      <guid isPermaLink="false">7c7b7f71945ab739</guid>
-      <pubDate>Wed, 23 Dec 2026 07:09:56 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Add gain control to Live session audio output settings Users can now specify output gain (in dB) along with voice selection before starting a Live session. Gain adjustments range from -12 to +12 dB and are immutable after session startup. Documentation clarifies that voice, gain, and audio format are all fixed after startup. OpenAI-API-Ref-Source-Revision:…</p>]]></description>
-    </item>
-    <item>
-      <title>Moonshot Kimi 3.2 Flash</title>
-      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
-      <guid isPermaLink="false">c2ca78ee228ce205</guid>
-      <pubDate>Wed, 23 Dec 2026 06:27:34 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (532 pts, 198 comments) — https://news.ycombinator.com/item?id=51019176</p>]]></description>
-    </item>
-    <item>
-      <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
-      <link>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</link>
-      <guid isPermaLink="false">ffbe82595741ba4e</guid>
-      <pubDate>Wed, 23 Dec 2026 03:38:26 +0000</pubDate>
-      <category>papers</category>
-      <category>Redwood Research</category>
-      <category>EVAL_BENCHMARK</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Redwood Research · Score 64 · Tags: EVAL_BENCHMARK, RESEARCH</strong></p>
-<p>Today, METR released their reports on the state of alignment and control at Anthropic.</p>]]></description>
-    </item>
-    <item>
-      <title>openai-python SDK: v3.76.1</title>
-      <link>https://github.com/openai/openai-python/releases/tag/v3.76.1</link>
-      <guid isPermaLink="false">2174f6b0bd004cc4</guid>
-      <pubDate>Wed, 23 Dec 2026 03:12:19 +0000</pubDate>
-      <category>models_labs</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
-<p>## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))</p>]]></description>
-    </item>
-    <item>
-      <title>Claude Code CLI: v2.1.357</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
-      <guid isPermaLink="false">28f68eeba1c3a606</guid>
-      <pubDate>Wed, 23 Dec 2026 03:05:04 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Anthropic</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Anthropic · Score 50 · Tags: API_SDK</strong></p>
-<p>## What&#x27;s changed - Bug fixes and reliability improvements</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Add access_programs field and related schemas for project access control</title>
-      <link>https://github.com/openai/openai-openapi/commit/ea1e685ee9a50ac22f0e4789d74ff07bb9a2ee5a</link>
-      <guid isPermaLink="false">d51e24f04bfb0be6</guid>
-      <pubDate>Wed, 23 Dec 2026 02:54:42 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Add access_programs field and related schemas for project access control Introduce a new access_programs property in project representations and update requests to manage Cyber access settings. Added new enums and schemas to represent Cyber access states, including standard, Daybreak Blue, Daybreak Red, and organization managed, with guidance on how to…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Simplify project rate limit update API and remove source metadata</title>
-      <link>https://github.com/openai/openai-openapi/commit/b7b41b89affec178221a1c4d40e9af13c2ad7e7f</link>
-      <guid isPermaLink="false">23f1a2ff9bb2d295</guid>
-      <pubDate>Wed, 23 Dec 2026 02:21:45 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 190 · Tags: API_SDK, COST_CACHE_BILLING</strong></p>
-<p>Simplify project rate limit update API and remove source metadata The project rate limit update endpoint no longer accepts or returns the `source` field, simplifying request and response schemas. Descriptions for the endpoint and error responses are clarified. Fields and schemas related to rate limit source tracking have been removed from the API…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI Codex CLI: 0.180.0 (rust-v0.180.0)</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
-      <guid isPermaLink="false">66a481d8b6cc1bf7</guid>
-      <pubDate>Wed, 23 Dec 2026 01:47:07 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] OpenAI · Score 50 · Tags: API_SDK</strong></p>
-<p>## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write`…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Require pagination metadata in fine-tuning jobs list response</title>
-      <link>https://github.com/openai/openai-openapi/commit/9c0c935fd59caca88a4a039e282f238fd558eed8</link>
-      <guid isPermaLink="false">deb5d17f37b1a1f7</guid>
-      <pubDate>Wed, 23 Dec 2026 01:13:37 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Require pagination metadata in fine-tuning jobs list response The ListPaginatedFineTuningJobsResponse now mandates the presence of pagination fields first_id, last_id, and has_more in addition to object and data. The description for listing models has been simplified and no longer mentions pagination details. OpenAI-API-Ref-Source-Revision: 1770463</p>]]></description>
     </item>
   </channel>
 </rss>
