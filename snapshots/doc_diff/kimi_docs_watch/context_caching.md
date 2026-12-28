@@ -133,7 +133,7 @@ For streaming Chat Completions API requests, set `stream_options.include_usage=t
 
 > [accordion] Which models support Cache Write?
 >
-> `kimi-k3.1-pro` and `kimi-k3` support Cache Write.
+> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.
 
 > [accordion] How are cache hits billed? Does renewal cost extra?
 >

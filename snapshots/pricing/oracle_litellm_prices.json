@@ -3005,7 +3005,7 @@
     "model_id": "gpt-4o-mini-realtime-preview-2024-12-17",
     "provider": "openai",
     "entity": "OpenAI",
-    "deprecation_date": "2027-01-20",
+    "deprecation_date": "2026-05-07",
     "successor_model": "gpt-realtime-2.1-mini",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
     "max_input_tokens": 128000,

@@ -38,7 +38,7 @@
     "https://platform.kimi.ai/docs/guide/use-reasoning-effort.md": {
       "title": "Reasoning Effort",
       "url": "https://platform.kimi.ai/docs/guide/use-reasoning-effort.md",
-      "description": "Use `reasoning_effort` values `low`, `high`, and `max` to balance Kimi K3.1 Pro reasoning depth, latency, and token usage."
+      "description": "Adjust model reasoning depth, latency, and token usage with `reasoning_effort`."
     },
     "https://platform.kimi.ai/docs/guide/engage-in-multi-turn-conversations-using-kimi-api.md": {
       "title": "Set Parameters for Multi-turn Chat",

@@ -4,8 +4,323 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 08:21:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:29:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -&gt; gpt-realtime-2.1-mini</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">8e09426e50408945</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>BREAKING_DEPRECATION</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 200 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING, NEW_MODEL</strong></p>
+<p>LiteLLM registry recorded deprecation_date=2026-05-07 for `gpt-4o-mini-realtime-preview-2024-12-17` with successor `gpt-realtime-2.1-mini`.</p>
+<pre>--- LiteLLM Deprecation: gpt-4o-mini-realtime-preview-2024-12-17 ---
+- deprecation_date: 2027-01-20
++ deprecation_date: 2026-05-07
++ successor_model: gpt-realtime-2.1-mini</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI Changelog changed: [Added] December 22, 2026</title>
+      <link>https://aistudio.google.com/docs/changelog.md#12-22-2026</link>
+      <guid isPermaLink="false">10c5bf8608c30700</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>BREAKING_DEPRECATION</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: BREAKING_DEPRECATION, API_SDK</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Changelog [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- [Added] December 22, 2026 ---
++## December 22, 2026 {#12-22-2026}
++
++*   **Agent templates, stateful managed agents, and `base_environment`
++    deprecation (effective January 15, 2027)**: Released versioned
++    [Agent templates](/docs/custom-agents#agent-templates)
++    (`/v1beta/agents/templates`), `PATCH /v1beta/agents/{id}`, and persistent
++    agent-owned environments (`environment` and `environment_id` on `Agent`) on
++    `v1beta`. Managed agents created with `environment` or from a `template`
++    provision a persistent sandbox reused automatically across interactions
++    (omit `environment` on `interactions.create` to resume it, and deleting the
++    agent deletes its owned environment).
++
++    `Agent.base_environment` is now deprecated and scheduled for removal on
++    **January 15, 2027**. Existing `base_environment` calls continue to work
++    unchanged during the transition window, but cannot be combined with
++    `environment` or `template` on the same create call. Review
++    [Migrating from `base_environment`](/docs/custom-agents#migrating-from-base-environment)
++    before switching: single-user persistent agents can switch to `environment`,
++    while multi-user or multi-tenant agents should </pre>]]></description>
+    </item>
+    <item>
+      <title>Moonshot / Kimi Context Caching changed: FAQ</title>
+      <link>https://platform.kimi.ai/docs/guide/context-caching.md#faq</link>
+      <guid isPermaLink="false">3a7c5e6f4c18ca0f</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Moonshot / Kimi</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 185 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- FAQ ---
+@@ -3,5 +3,5 @@
+ &gt; [accordion] Which models support Cache Write?
+ &gt;
+-&gt; `kimi-k3.1-pro` and `kimi-k3` support Cache Write.
++&gt; K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.
+ 
+ &gt; [accordion] How are cache hits billed? Does renewal cost extra?
+
+--- How billing works ---
+@@ -4,4 +4,4 @@
+ - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.
+ - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.
+-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 h
+
+--- Singapore ---
+@@ -1,5 +1,5 @@
+ #### Singapore
+ 
+-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
++| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- |
+ | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |</pre>
+<p>Corroborated by: <a href="https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works">Qwen Docs (Context Cache)</a>, <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49">Qwen Docs (Model Pricing)</a></p>]]></description>
+    </item>
+    <item>
+      <title>Google AI Deprecations changed: [Added] Deprecated features and fields</title>
+      <link>https://aistudio.google.com/docs/deprecations.md#managed-agents-deprecated-fields</link>
+      <guid isPermaLink="false">da1d1464c59ccf5c</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 170 · Tags: BREAKING_DEPRECATION</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Deprecations [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- [Added] Deprecated features and fields ---
++### Deprecated features and fields {#managed-agents-deprecated-fields}
++
++&lt;table&gt;
++&lt;thead&gt;
++&lt;tr&gt;
++&lt;th&gt;
++
++Feature or field
++
++&lt;/th&gt;
++&lt;th&gt;
++
++Deprecation date
++
++&lt;/th&gt;
++&lt;th&gt;
++
++Removal date
++
++&lt;/th&gt;
++&lt;th&gt;
++
++Recommended replacement
++
++&lt;/th&gt;
++&lt;/tr&gt;
++&lt;/thead&gt;
++&lt;tbody&gt;
++&lt;tr&gt;
++&lt;th&gt;
++
++`Agent.base_environment` (`v1beta`)
++
++&lt;/th&gt;
++&lt;th&gt;
++
++December 22, 2026
++
++&lt;/th&gt;
++&lt;th&gt;
+... (+15 more lines)</pre>]]></description>
+    </item>
+    <item>
+      <title>Moonshot / Kimi Chat Pricing changed: K3 Series Models</title>
+      <link>https://platform.kimi.ai/docs/pricing/chat.md#k3-series-models</link>
+      <guid isPermaLink="false">765d7cb5507f2484</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Moonshot / Kimi</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 155 · Tags: COST_CACHE_BILLING, CHINA_AI, NEW_MODEL</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Chat Pricing [API_SURFACE]. Inspect before/after diff hunk below.</p>
+<pre>--- K3 Series Models ---
+@@ -1,5 +1,5 @@
+ ### K3 Series Models
+ 
+-All K3 series models support a 1,048,576-token context window. **`kimi-k3.2-flash` isn&#x27;t available on the Kimi API Platform yet. Please [contact sales](https://www.kimi.ai/contact-sales) for access.**
++All K3 series models support a 1,048,576-token context window.
+ 
+ &lt;table&gt;</pre>]]></description>
+    </item>
+    <item>
+      <title>Moonshot / Kimi Models changed: Multi-modal Model</title>
+      <link>https://platform.kimi.ai/docs/models.md#multi-modal-model</link>
+      <guid isPermaLink="false">8967e35ca56ae3d8</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Moonshot / Kimi</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 125 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Models [API_SURFACE, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Multi-modal Model ---
+@@ -3,4 +3,5 @@
+ | Model Name | Description |
+ | - | - |
++| `kimi-k3.2-flash` | Kimi&#x27;s first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use. |
+ | `kimi-k3.1-pro` | The first model of the new K3.1 series and Kimi&#x27;s most capable flagship to date: a 3T-class model with native visual understanding and a 1M-token context window, delivering substantial improvements in coding, 3D creation, and financial research and modeling. |
+ | `kimi-k3.1-pro-highspeed` | The high-speed variant of Kimi K3.1 Pro — same intelligence, about 2-3× the speed. |</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
+- cache_read_mtok: $0.0375/M
++ cache_read_mtok: $0.03188/M
+- input_mtok: $0.075/M
++ input_mtok: $0.06375/M
+- output_mtok: $0.225/M
++ output_mtok: $0.1913/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+      <guid isPermaLink="false">cf1d42d2b53975b6</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0029/M
++ cache_read_mtok: $0.0111/M
+- input_mtok: $0.098/M
++ input_mtok: $0.04/M
+- output_mtok: $0.294/M
++ output_mtok: $0.3/M
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+- cache_read_mtok: $0.003/M
++ cache_read_mtok: $0.018/M
+- input_mtok: $0.15/M
++ input_mtok: $0.02/M
+- output_mtok: $0.6/M
++ output_mtok: $0.1/M
+- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
+    <item>
+      <title>Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)</title>
+      <link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
+      <guid isPermaLink="false">9f577d213487fe05</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Meta</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Meta · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for meta/muse-glimmer-1.5: cache_read_mtok, input_mtok.</p>
+<pre>--- OpenRouter: meta/muse-glimmer-1.5 ---
+- cache_read_mtok: $0.039/M
++ cache_read_mtok: $0.04/M
+- input_mtok: $0.29/M
++ input_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 Coder 30B A3B Instruct (input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct</link>
+      <guid isPermaLink="false">798ca96b44f8d723</guid>
+      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-coder-30b-a3b-instruct: input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-coder-30b-a3b-instruct ---
+- input_mtok: $0.15/M
++ input_mtok: $0.07/M
+- output_mtok: $0.6/M
++ output_mtok: $0.28/M</pre>]]></description>
+    </item>
+    <item>
+      <title>6 ways to stick to your 2027 resolutions with Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+      <guid isPermaLink="false">3b4b10a10b3e2a59</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Google AI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Google AI · Score 57</strong></p>
+<p>Animation with varying color backgrounds and &quot;2027&quot;. Instead of the 0 there are different products, one at a time, and a Google search bar over each product</p>]]></description>
+    </item>
+    <item>
+      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
+      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
+      <guid isPermaLink="false">138322e44c5e96d3</guid>
+      <pubDate>Mon, 28 Dec 2026 15:06:00 +0000</pubDate>
+      <category>voices</category>
+      <category>Sebastian Raschka</category>
+      <category>OPEN_WEIGHTS</category>
+      <description><![CDATA[<p><strong>[VOICES] Sebastian Raschka · Score 72 · Tags: OPEN_WEIGHTS</strong></p>
+<p>Of the 110 open-weight LLMs I looked at in 2026, 88% of those below 100B parameters use GQA, and 68% of those at 500B or above use MLA.</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic is stealing researchers' work and banning their accounts?</title>
+      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+      <guid isPermaLink="false">d63acf7be6109a88</guid>
+      <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (1320 pts, 431 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+    </item>
+    <item>
+      <title>Joining Thinking Machines</title>
+      <link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
+      <guid isPermaLink="false">a9a06fdf5bd3ff38</guid>
+      <pubDate>Mon, 28 Dec 2026 08:42:48 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (170 pts, 60 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
+    </item>
     <item>
       <title>DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)</title>
       <link>https://api-docs.deepseek.com/quick_start/pricing</link>
@@ -13,9 +328,9 @@
       <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 170 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 185 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>Updated fields in genai-prices v3 for deepseek-chat: [start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok, [start_date=2025-09-29].cache_read_mtok, [start_date=2025-09-29].input_mtok, [start_date=2025-09-29].output_mtok, [start_date=2026-04-24].cache_read_mtok, [start_date=2026-04-24].input_mtok, [start_date=2026-04-24].output_mtok, [start_date=2026-04-26].cache_read_mtok, [start_date=2026-04-26].input_mtok, [start_date=2026-04-26].output_mtok, price_comments. Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.d</p>
 <pre>--- genai-prices v3: deepseek/deepseek-chat ---
 + [start_date=2025-09-05].cache_read_mtok: 0.07
@@ -45,7 +360,12 @@
 + [start_date=2026-04-26].cache_read_mtok: 0.0028
 + [start_date=2026-04-26].input_mtok: 0.14
 + [start_date=2026-04-26].output_mtok: 0.28
-+ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).</pre>]]></description>
++ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
+
+--- OpenRouter: deepseek/deepseek-v4-pro ---
+- input_mtok: $0.89/M
++ input_mtok: $0.8688/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
       <title>Qwen Model Pricing changed: China (Beijing)</title>
@@ -54,9 +374,9 @@
       <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- China (Beijing) ---
 @@ -3,8 +3,8 @@
@@ -80,9 +400,9 @@
       <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>DeepSeek</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=0.135/M, output=0.55/M. The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.</p>
 <pre>--- genai-prices v3: deepseek/deepseek-chat-v3-0324 ---
 + Model added: DeepSeek V3 0324 (`deepseek-chat-v3-0324`)
@@ -102,9 +422,9 @@
       <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>DeepSeek</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=0.135/M, output=0.55/M. The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.</p>
 <pre>--- genai-prices v3: deepseek/deepseek-r1 ---
 + Model added: DeepSeek R1 (`deepseek-r1`)
@@ -124,9 +444,9 @@
       <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>MiniMax</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=1.6/M, output=6.2/M</p>
 <pre>--- genai-prices v3: minimax/MiniMax-M4-Highspeed ---
 + Model added: MiniMax-M4-Highspeed (`MiniMax-M4-Highspeed`)
@@ -151,24 +471,6 @@
 + input_mtok: $0.2/M
 - output_mtok: $0.082/M
 + output_mtok: $0.4/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.02813/M
-+ cache_read_mtok: $0.0375/M
-- input_mtok: $0.05625/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.1688/M
-+ output_mtok: $0.225/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: SDK TypeScript Release v0.1.63 (sdk-typescript-v0.1.63)</title>
@@ -213,8 +515,8 @@
       <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (293 pts, 86 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (326 pts, 104 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
@@ -224,25 +526,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1137 pts, 323 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
+<p>Hacker News (2443 pts, 682 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -263,34 +547,6 @@
 + output_mtok: $1.96/M</pre>]]></description>
     </item>
     <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
-      <guid isPermaLink="false">cf1d42d2b53975b6</guid>
-      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
-      <category>critical</category>
-      <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0111/M
-+ cache_read_mtok: $0.0029/M
-- input_mtok: $0.04/M
-+ input_mtok: $0.098/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.294/M
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
-- cache_read_mtok: $0.003/M
-+ cache_read_mtok: $0.018/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.02/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.1/M
-- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
-    </item>
-    <item>
       <title>Anthropic engineer argues Claude should have conditional lethal authority</title>
       <link>https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes</link>
       <guid isPermaLink="false">adc6487a138cf371</guid>
@@ -298,7 +554,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (151 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
+<p>Hacker News (154 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer: "Claude should be allowed to kill in some circumstances"</title>
@@ -307,8 +563,8 @@
       <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (311 pts, 267 comments) — https://news.ycombinator.com/item?id=51079241</p>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (559 pts, 407 comments) — https://news.ycombinator.com/item?id=51079241</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51080089">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -355,22 +611,6 @@
       <category>Lobste.rs</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Lobste.rs · Score 38</strong></p>
 <p>With Anna&#x27;s Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn&#x27;t had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to…</p>]]></description>
-    </item>
-    <item>
-      <title>Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)</title>
-      <link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
-      <guid isPermaLink="false">9f577d213487fe05</guid>
-      <pubDate>Sun, 27 Dec 2026 09:30:19 +0000</pubDate>
-      <category>critical</category>
-      <category>Meta</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Meta · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for meta/muse-glimmer-1.5: cache_read_mtok, input_mtok.</p>
-<pre>--- OpenRouter: meta/muse-glimmer-1.5 ---
-- cache_read_mtok: $0.04/M
-+ cache_read_mtok: $0.039/M
-- input_mtok: $0.3/M
-+ input_mtok: $0.29/M</pre>]]></description>
     </item>
     <item>
       <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.1 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -505,42 +745,6 @@
 <p>Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering. It felt this way because the way we wrote software throughout most of 2026 was more or less the same and the code we produced looked similar too. But the shift in…</p>]]></description>
     </item>
     <item>
-      <title>Qwen Context Cache changed: How billing works</title>
-      <link>https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works</link>
-      <guid isPermaLink="false">c3c645ccd9f51a64</guid>
-      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>CHINA_AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 170 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
-<p>Semantic doc diff detected in 1 section(s) of Context Cache [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
-<pre>--- How billing works ---
-@@ -4,4 +4,4 @@
- - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.
- - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.
--- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 h
-
---- Singapore ---
-@@ -1,5 +1,5 @@
- #### Singapore
- 
--| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
-+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
- | --- | --- | --- | --- | --- |
- | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
-
---- China (Beijing) ---
-@@ -1,5 +1,5 @@
- #### China (Beijing)
- 
--| **Model ID** | **Input unit price** | **Output unit price** |
-+| Model ID | Input unit price | Output unit price |
- | --- | --- | --- |
- | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |</pre>
-<p>Corroborated by: <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49">Qwen Docs (Model Pricing)</a></p>]]></description>
-    </item>
-    <item>
       <title>Qwen Model Pricing changed: Singapore</title>
       <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-17</link>
       <guid isPermaLink="false">37714be164c0b691</guid>
@@ -580,8 +784,8 @@
       <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (247 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
+<p>Hacker News (251 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -591,7 +795,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (276 pts, 147 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
+<p>Hacker News (277 pts, 145 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
@@ -637,7 +841,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (218 pts, 230 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
+<p>Hacker News (218 pts, 232 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
     </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
@@ -724,7 +928,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (478 pts, 301 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (479 pts, 301 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -825,7 +1029,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (349 pts, 244 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
+<p>Hacker News (349 pts, 247 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
     </item>
     <item>
       <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
@@ -957,116 +1161,6 @@
       <category>Latent Space</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
 <p>December 23, 2026 — How three labs supervise the agents helping build their next models.</p>]]></description>
-    </item>
-    <item>
-      <title>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
-      <link>https://www.fermionresearch.com/research/neutrino-2/</link>
-      <guid isPermaLink="false">51205e4b4a57ebbb</guid>
-      <pubDate>Thu, 24 Dec 2026 06:01:58 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (757 pts, 360 comments) — https://news.ycombinator.com/item?id=51033885</p>]]></description>
-    </item>
-    <item>
-      <title>Ollama: v0.40.26</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
-      <guid isPermaLink="false">03d0127893709be2</guid>
-      <pubDate>Thu, 24 Dec 2026 04:43:37 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Ollama</category>
-      <category>API_SDK</category>
-      <category>COST_CACHE_BILLING</category>
-      <category>OPEN_WEIGHTS</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Ollama · Score 135 · Tags: API_SDK, COST_CACHE_BILLING, OPEN_WEIGHTS</strong></p>
-<p>## What&#x27;s Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no…</p>]]></description>
-    </item>
-    <item>
-      <title>Claude Code CLI: v2.1.358</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
-      <guid isPermaLink="false">5043a30fb4842aa9</guid>
-      <pubDate>Thu, 24 Dec 2026 03:55:01 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Anthropic</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Anthropic · Score 50 · Tags: API_SDK</strong></p>
-<p>## What&#x27;s changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn&#x27;t written out, such as `cd out &amp;&amp; rm -rf *`, instead of asking or refusing</p>]]></description>
-    </item>
-    <item>
-      <title>Sound generation in ChatGPT and Codex</title>
-      <link>https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015</link>
-      <guid isPermaLink="false">473736ad93bc2ab4</guid>
-      <pubDate>Thu, 24 Dec 2026 03:31:04 +0000</pubDate>
-      <category>models_labs</category>
-      <category>OpenAI</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
-<p>Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works…</p>]]></description>
-    </item>
-    <item>
-      <title>Brake before reaching the cliff</title>
-      <link>https://blog.aifutures.org/p/brake-before-reaching-the-cliff</link>
-      <guid isPermaLink="false">adbb602fd83770c3</guid>
-      <pubDate>Wed, 23 Dec 2026 22:32:56 +0000</pubDate>
-      <category>papers</category>
-      <category>AI Futures</category>
-      <category>RESEARCH</category>
-      <category>POLICY</category>
-      <description><![CDATA[<p><strong>[PAPERS] AI Futures · Score 57 · Tags: RESEARCH, POLICY</strong></p>
-<p>High-level thoughts on AI policy priorities</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: ai@6.0.353</title>
-      <link>https://github.com/vercel/ai/releases/tag/ai%406.0.353</link>
-      <guid isPermaLink="false">d90156f0f4ca8c06</guid>
-      <pubDate>Wed, 23 Dec 2026 22:16:52 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: @ai-sdk/workflow@2.0.142</title>
-      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.142</link>
-      <guid isPermaLink="false">f9550f63d71af5af</guid>
-      <pubDate>Wed, 23 Dec 2026 22:10:13 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: ai@7.1.20</title>
-      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.20</link>
-      <guid isPermaLink="false">e96724a5cd893a7e</guid>
-      <pubDate>Wed, 23 Dec 2026 22:08:43 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Require pagination fields in list models and fine-tuning jobs responses</title>
-      <link>https://github.com/openai/openai-openapi/commit/62d7cac5fbb5ed2cc44ebe113812ed4b490a18a4</link>
-      <guid isPermaLink="false">6e432664d82dc25c</guid>
-      <pubDate>Wed, 23 Dec 2026 21:36:39 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Require pagination fields in list models and fine-tuning jobs responses The API now mandates the presence of pagination fields (`first_id`, `last_id`, and `has_more`) in the responses for listing models and paginated fine-tuning jobs. The description for listing models has been simplified, removing details about pagination behavior when disabled.…</p>]]></description>
-    </item>
-    <item>
-      <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
-      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-      <guid isPermaLink="false">dc265be687491325</guid>
-      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (220 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
     </item>
   </channel>
 </rss>

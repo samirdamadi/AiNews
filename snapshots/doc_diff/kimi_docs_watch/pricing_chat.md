@@ -10,7 +10,7 @@
 
 ### K3 Series Models
 
-All K3 series models support a 1,048,576-token context window. **`kimi-k3.2-flash` isn't available on the Kimi API Platform yet. Please [contact sales](https://www.kimi.ai/contact-sales) for access.**
+All K3 series models support a 1,048,576-token context window.
 
 <table>
   <thead>

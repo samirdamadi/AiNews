@@ -67,9 +67,9 @@
     "context_length": 1048576,
     "created": 1797630757,
     "prices": {
-      "input_mtok": 0.29,
+      "input_mtok": 0.3,
       "output_mtok": 1.2,
-      "cache_read_mtok": 0.039
+      "cache_read_mtok": 0.04
     },
     "doc_url": "https://openrouter.ai/meta/muse-glimmer-1.5"
   },
@@ -544,9 +544,9 @@
     "context_length": 1048576,
     "created": 1792379569,
     "prices": {
-      "input_mtok": 0.15,
-      "output_mtok": 0.6,
-      "cache_read_mtok": 0.015,
+      "input_mtok": 0.075,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.0075,
       "overrides": "[{\"completion\": \"0.0000003\", \"input_cache_read\": \"0.0000000075\", \"prompt\": \"0.000000075\", \"utc_end\": 100, \"utc_start\": 1500}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000015\", \"prompt\": \"0.00000015\", \"utc_end\": 1500, \"utc_start\": 100}]"
     },
     "doc_url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
@@ -559,9 +559,9 @@
     "context_length": 1048576,
     "created": 1792225624,
     "prices": {
-      "input_mtok": 0.098,
-      "output_mtok": 0.294,
-      "cache_read_mtok": 0.0029
+      "input_mtok": 0.04,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.0111
     },
     "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
   },
@@ -1665,8 +1665,8 @@
     "context_length": 1048576,
     "created": 1777000679,
     "prices": {
-      "input_mtok": 0.89,
-      "output_mtok": 1.5069,
+      "input_mtok": 0.8688,
+      "output_mtok": 1.5217,
       "cache_read_mtok": 0.2
     },
     "doc_url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
@@ -1750,9 +1750,9 @@
     "context_length": 262144,
     "created": 1775227989,
     "prices": {
-      "input_mtok": 0.075,
-      "output_mtok": 0.225,
-      "cache_read_mtok": 0.0375
+      "input_mtok": 0.06375,
+      "output_mtok": 0.19125,
+      "cache_read_mtok": 0.031875
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
   },
@@ -1952,34 +1952,6 @@
       "overrides": "[{\"completion\": \"0.0000225\", \"input_cache_read\": \"0.0000005\", \"min_prompt_tokens\": 272000, \"prompt\": \"0.000005\"}]"
     },
     "doc_url": "https://openrouter.ai/openai/gpt-5.4"
-  },
-  "google/gemini-3.1-flash-lite-preview": {
-    "id": "google/gemini-3.1-flash-lite-preview",
-    "model_id": "gemini-3.1-flash-lite-preview",
-    "entity": "Google AI",
-    "name": "Google: Gemini 3.1 Flash Lite Preview",
-    "context_length": 1048576,
-    "created": 1772512673,
-    "prices": {
-      "input_mtok": 0.25,
-      "output_mtok": 1.5,
-      "cache_read_mtok": 0.025,
-      "cache_write_mtok": 0.083333
-    },
-    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview"
-  },
-  "google/gemini-3.1-flash-image-preview": {
-    "id": "google/gemini-3.1-flash-image-preview",
-    "model_id": "gemini-3.1-flash-image-preview",
-    "entity": "Google AI",
-    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-    "context_length": 65536,
-    "created": 1772119558,
-    "prices": {
-      "input_mtok": 0.5,
-      "output_mtok": 3.0
-    },
-    "doc_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview"
   },
   "qwen/qwen3.5-35b-a3b": {
     "id": "qwen/qwen3.5-35b-a3b",
@@ -2429,21 +2401,6 @@
     },
     "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.5"
   },
-  "google/gemini-3-pro-image-preview": {
-    "id": "google/gemini-3-pro-image-preview",
-    "model_id": "gemini-3-pro-image-preview",
-    "entity": "Google AI",
-    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-    "context_length": 65536,
-    "created": 1763653797,
-    "prices": {
-      "input_mtok": 2.0,
-      "output_mtok": 12.0,
-      "cache_read_mtok": 0.2,
-      "cache_write_mtok": 0.375
-    },
-    "doc_url": "https://openrouter.ai/google/gemini-3-pro-image-preview"
-  },
   "openai/gpt-5.1": {
     "id": "openai/gpt-5.1",
     "model_id": "gpt-5.1",
@@ -2789,8 +2746,8 @@
     "context_length": 262144,
     "created": 1753972379,
     "prices": {
-      "input_mtok": 0.15,
-      "output_mtok": 0.6
+      "input_mtok": 0.07,
+      "output_mtok": 0.28
     },
     "doc_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
   },
@@ -2876,22 +2833,6 @@
       "output_mtok": 0.2
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct"
-  },
-  "google/gemini-2.5-pro-preview": {
-    "id": "google/gemini-2.5-pro-preview",
-    "model_id": "gemini-2.5-pro-preview",
-    "entity": "Google AI",
-    "name": "Google: Gemini 2.5 Pro Preview 06-05",
-    "context_length": 1048576,
-    "created": 1749137257,
-    "prices": {
-      "input_mtok": 1.25,
-      "output_mtok": 10.0,
-      "cache_read_mtok": 0.125,
-      "cache_write_mtok": 0.375,
-      "overrides": "[{\"audio\": \"0.0000025\", \"completion\": \"0.000015\", \"input_audio_cache\": \"0.00000025\", \"input_cache_read\": \"0.00000025\", \"min_prompt_tokens\": 200000, \"prompt\": \"0.0000025\"}]"
-    },
-    "doc_url": "https://openrouter.ai/google/gemini-2.5-pro-preview"
   },
   "deepseek/deepseek-r1-0528": {
     "id": "deepseek/deepseek-r1-0528",

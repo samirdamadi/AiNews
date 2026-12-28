@@ -12,6 +12,7 @@ Click [here](https://platform.kimi.ai/docs/pricing/chat.md) to see more details 
 
 | Model Name | Description |
 | - | - |
+| `kimi-k3.2-flash` | Kimi's first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use. |
 | `kimi-k3.1-pro` | The first model of the new K3.1 series and Kimi's most capable flagship to date: a 3T-class model with native visual understanding and a 1M-token context window, delivering substantial improvements in coding, 3D creation, and financial research and modeling. |
 | `kimi-k3.1-pro-highspeed` | The high-speed variant of Kimi K3.1 Pro — same intelligence, about 2-3× the speed. |
 | `kimi-k3` | Kimi's previous-generation flagship and the world's first open-source 3T-class model (2.8 trillion parameters); with native visual understanding and a 1M-token context window, designed for frontier intelligence scenarios such as long-horizon coding, knowledge work, and deep reasoning. |
