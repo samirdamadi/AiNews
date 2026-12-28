@@ -4,35 +4,89 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:07:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:17:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="false">f8e528927608eaaf</guid>
-      <pubDate>Sun, 27 Dec 2026 21:06:39 +0000</pubDate>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.034/M
++ cache_read_mtok: $0.025/M
+- input_mtok: $0.069/M
++ input_mtok: $0.049/M
+- output_mtok: $0.116/M
++ output_mtok: $0.082/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+      <guid isPermaLink="false">6ba170794db63c39</guid>
+      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3.8-27b: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3.8-27b ---
+- cache_read_mtok: $0.02/M
++ cache_read_mtok: $0.059/M
+- input_mtok: $0.04/M
++ input_mtok: $0.06/M
+- output_mtok: $2.3/M
++ output_mtok: $1.96/M</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+      <guid isPermaLink="false">cf1d42d2b53975b6</guid>
+      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
       <category>critical</category>
       <category>DeepSeek</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok, overrides.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0111/M
++ cache_read_mtok: $0.0029/M
+- input_mtok: $0.04/M
++ input_mtok: $0.098/M
+- output_mtok: $0.3/M
++ output_mtok: $0.294/M
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
 - cache_read_mtok: $0.003/M
 + cache_read_mtok: $0.018/M
 - input_mtok: $0.15/M
 + input_mtok: $0.02/M
 - output_mtok: $0.6/M
 + output_mtok: $0.1/M
-- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0025/M
-+ cache_read_mtok: $0.0111/M
-- input_mtok: $0.045/M
-+ input_mtok: $0.04/M
-- output_mtok: $0.25/M
-+ output_mtok: $0.3/M</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
+- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
       <title>Cohere pricing/cache tier changed for embed-multilingual-light-v3.0 (input_cost_per_token)</title>
@@ -41,48 +95,13 @@
       <pubDate>Sun, 27 Dec 2026 21:06:39 +0000</pubDate>
       <category>critical</category>
       <category>Cohere</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Cohere · Score 125 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Cohere · Score 125 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>LiteLLM first-party cost fields updated for `embed-multilingual-light-v3.0`: input_cost_per_token.</p>
 <pre>--- LiteLLM Registry: embed-multilingual-light-v3.0 ---
 - input_cost_per_token: $100/M
 + input_cost_per_token: $0.1/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Sun, 27 Dec 2026 16:40:17 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-+ cache_read_mtok: $0.034/M
-- input_mtok: $0.2/M
-+ input_mtok: $0.069/M
-- output_mtok: $0.4/M
-+ output_mtok: $0.116/M</pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Sun, 27 Dec 2026 16:40:17 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
     </item>
     <item>
       <title>Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)</title>
@@ -145,24 +164,6 @@
 <p>Changed on OpenRouter for mistralai/mistral-large-2512: cache_read_mtok.</p>
 <pre>--- OpenRouter: mistralai/mistral-large-2512 ---
 - cache_read_mtok: $0.05/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/qwen/qwen3.8-27b</link>
-      <guid isPermaLink="false">6ba170794db63c39</guid>
-      <pubDate>Sun, 27 Dec 2026 02:38:33 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for qwen/qwen3.8-27b: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: qwen/qwen3.8-27b ---
-- cache_read_mtok: $0.059/M
-+ cache_read_mtok: $0.02/M
-- input_mtok: $0.06/M
-+ input_mtok: $0.04/M
-- output_mtok: $1.96/M
-+ output_mtok: $2.3/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen Context Cache changed: How billing works</title>
