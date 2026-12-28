@@ -1,8 +1,386 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:16:21Z",
-  "total_diffs": 15,
+  "generated_at": "2026-12-28T08:21:13Z",
+  "total_diffs": 20,
   "items": [
+    {
+      "id": "0e3045a681a33fd7",
+      "title": "DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "canonical_url": "https://api-docs.deepseek.com/quick_start/pricing#oracle-0e3045a681a33fd7",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Updated fields in genai-prices v3 for deepseek-chat: [start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok, [start_date=2025-09-29].cache_read_mtok, [start_date=2025-09-29].input_mtok, [start_date=2025-09-29].output_mtok, [start_date=2026-04-24].cache_read_mtok, [start_date=2026-04-24].input_mtok, [start_date=2026-04-24].output_mtok, [start_date=2026-04-26].cache_read_mtok, [start_date=2026-04-26].input_mtok, [start_date=2026-04-26].output_mtok, price_comments. Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.d",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "deepseek-v4"
+      ],
+      "categories": [],
+      "score": 170,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:BREAKING_DEPRECATION",
+          "delta": 45,
+          "reason": "Matched BREAKING_DEPRECATION rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: deepseek/deepseek-chat",
+          "anchor": "",
+          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929). `start_date` has day granularity, so the new prices apply from 00:00 UTC on those days: 2025-09-05 before 16:00 UTC is overpriced and 2025-09-29 before 10:00 UTC is underpriced. From 2026-04-24 until its retirement on 2026-07-24 DeepSeek routed this name to `deepseek-v4-flash` (https://api-docs.deepseek.com/updates), so it has that model's rates: https://web.archive.org/web/20260425165822/https://api-docs.deepseek.com/quick_start/pricing. Cache hits were cut to a tenth at 2026-04-26 12:15 UTC, so they are underpriced earlier that day.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
+            "+ [start_date=2025-09-05].input_mtok: 0.56",
+            "+ [start_date=2025-09-05].output_mtok: 1.68",
+            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
+            "+ [start_date=2025-09-29].input_mtok: 0.28",
+            "+ [start_date=2025-09-29].output_mtok: 0.42",
+            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
+            "+ [start_date=2026-04-24].input_mtok: 0.14",
+            "+ [start_date=2026-04-24].output_mtok: 0.28",
+            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
+            "+ [start_date=2026-04-26].input_mtok: 0.14",
+            "+ [start_date=2026-04-26].output_mtok: 0.28"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "genai-prices v3: deepseek/deepseek-reasoner",
+          "anchor": "",
+          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
+            "+ [start_date=2025-09-05].input_mtok: 0.56",
+            "+ [start_date=2025-09-05].output_mtok: 1.68",
+            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
+            "+ [start_date=2025-09-29].input_mtok: 0.28",
+            "+ [start_date=2025-09-29].output_mtok: 0.42",
+            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
+            "+ [start_date=2026-04-24].input_mtok: 0.14",
+            "+ [start_date=2026-04-24].output_mtok: 0.28",
+            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
+            "+ [start_date=2026-04-26].input_mtok: 0.14",
+            "+ [start_date=2026-04-26].output_mtok: 0.28"
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "cb4511d82f511759",
+      "title": "Qwen Model Pricing changed: China (Beijing)",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#china-beijing-34",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/model-pricing#diff-93def1e00d0a",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Model Pricing)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Semantic doc diff detected in 1 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-34",
+          "unified_diff": "@@ -3,8 +3,8 @@\n | **Model ID** | **Output video resolution** | **Output unit price** |\n | --- | --- | --- |\n-| wan2.7-t2v-2026-06-12 | 720P | $0.086012/s |\n-| 1080P | $0.143353/s |\n-| wan2.7-t2v-2026-04-25 | 720P | $0.086012/s |\n-| 1080P | $0.143353/s |\n+| wan2.7-t2v-2026-06-12 | 720P | $0.082513/s |\n+| 1080P | $0.137521/s |\n+| wan2.7-t2v-2026-04-25 | 720P | $0.082513/s |\n+| 1080P | $0.137521/s |\n | wan2.7-t2v | 720P | $0.086012/s |\n | 1080P | $0.143353/s |",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| wan2.7-t2v-2026-06-12 | 720P | $0.082513/s |",
+            "| 1080P | $0.137521/s |",
+            "| wan2.7-t2v-2026-04-25 | 720P | $0.082513/s |",
+            "| 1080P | $0.137521/s |"
+          ],
+          "removed_lines": [
+            "| wan2.7-t2v-2026-06-12 | 720P | $0.086012/s |",
+            "| 1080P | $0.143353/s |",
+            "| wan2.7-t2v-2026-04-25 | 720P | $0.086012/s |",
+            "| 1080P | $0.143353/s |"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "model_pricing",
+        "doc_target_label": "Model Pricing",
+        "triggers": [
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "44ebeca386fba506",
+      "title": "DeepSeek pricing added for DeepSeek V3 0324",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "canonical_url": "https://api-docs.deepseek.com/quick_start/pricing#oracle-44ebeca386fba506",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Added to genai-prices v3: input=0.135/M, output=0.55/M. The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "deepseek-chat-v3-0324",
+        "deepseek-v3"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: deepseek/deepseek-chat-v3-0324",
+          "anchor": "",
+          "unified_diff": "+ Model added: DeepSeek V3 0324 (`deepseek-chat-v3-0324`)\n+ context_window: 64,000\n+ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.07\n+ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.27\n+ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 1.1\n+ cache_read_mtok: 0.035\n+ input_mtok: 0.135\n+ output_mtok: 0.55\n+ comment: The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: DeepSeek V3 0324 (`deepseek-chat-v3-0324`)",
+            "+ context_window: 64,000",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.07",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.27",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 1.1",
+            "+ cache_read_mtok: 0.035",
+            "+ input_mtok: 0.135",
+            "+ output_mtok: 0.55",
+            "+ comment: The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "d4cdb564905ae5af",
+      "title": "DeepSeek pricing added for DeepSeek R1",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "canonical_url": "https://api-docs.deepseek.com/quick_start/pricing#oracle-d4cdb564905ae5af",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Added to genai-prices v3: input=0.135/M, output=0.55/M. The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "deepseek-r1"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: deepseek/deepseek-r1",
+          "anchor": "",
+          "unified_diff": "+ Model added: DeepSeek R1 (`deepseek-r1`)\n+ context_window: 64,000\n+ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.14\n+ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.55\n+ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 2.19\n+ cache_read_mtok: 0.035\n+ input_mtok: 0.135\n+ output_mtok: 0.55\n+ comment: The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: DeepSeek R1 (`deepseek-r1`)",
+            "+ context_window: 64,000",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.14",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.55",
+            "+ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 2.19",
+            "+ cache_read_mtok: 0.035",
+            "+ input_mtok: 0.135",
+            "+ output_mtok: 0.55",
+            "+ comment: The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "55e1b4ae532fb3c7",
+      "title": "MiniMax pricing added for MiniMax-M4-Highspeed",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "canonical_url": "https://platform.minimax.io/docs/pricing/overview#oracle-55e1b4ae532fb3c7",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Added to genai-prices v3: input=1.6/M, output=6.2/M",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "minimax-m4",
+        "minimax-m4-highspeed"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: minimax/MiniMax-M4-Highspeed",
+          "anchor": "",
+          "unified_diff": "+ Model added: MiniMax-M4-Highspeed (`MiniMax-M4-Highspeed`)\n+ context_window: 1,000,000\n+ cache_read_mtok: 0.1\n+ input_mtok: 1.6\n+ output_mtok: 6.2",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: MiniMax-M4-Highspeed (`MiniMax-M4-Highspeed`)",
+            "+ context_window: 1,000,000",
+            "+ cache_read_mtok: 0.1",
+            "+ input_mtok: 1.6",
+            "+ output_mtok: 6.2"
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "78fad7880a6b89b9",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
@@ -15,8 +393,8 @@
       "tier": "oracle",
       "lane": "critical",
       "original_lane": "critical",
-      "published_at": "2026-12-28T01:16:21Z",
-      "discovered_at": "2026-12-28T01:16:21Z",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
       "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
       "tags": [
         "COST_CACHE_BILLING"
@@ -42,19 +420,83 @@
         {
           "section": "OpenRouter: google/gemma-4-31b-it",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.034/M\n+ cache_read_mtok: $0.025/M\n- input_mtok: $0.069/M\n+ input_mtok: $0.049/M\n- output_mtok: $0.116/M\n+ output_mtok: $0.082/M",
+          "unified_diff": "- cache_read_mtok: $0.025/M\n- input_mtok: $0.049/M\n+ input_mtok: $0.2/M\n- output_mtok: $0.082/M\n+ output_mtok: $0.4/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.025/M",
-            "+ input_mtok: $0.049/M",
-            "+ output_mtok: $0.082/M"
+            "+ input_mtok: $0.2/M",
+            "+ output_mtok: $0.4/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.034/M",
-            "- input_mtok: $0.069/M",
-            "- output_mtok: $0.116/M"
+            "- cache_read_mtok: $0.025/M",
+            "- input_mtok: $0.049/M",
+            "- output_mtok: $0.082/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c2a157bb76cef9e4",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T08:21:13Z",
+      "discovered_at": "2026-12-28T08:21:13Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-26b-a4b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.02813/M\n+ cache_read_mtok: $0.0375/M\n- input_mtok: $0.05625/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.1688/M\n+ output_mtok: $0.225/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0375/M",
+            "+ input_mtok: $0.075/M",
+            "+ output_mtok: $0.225/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.02813/M",
+            "- input_mtok: $0.05625/M",
+            "- output_mtok: $0.1688/M"
           ]
         }
       ],
@@ -1066,71 +1508,6 @@
             "- cache_read_mtok: $0.22/M",
             "- input_mtok: $0.45/M",
             "- output_mtok: $3/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "c2a157bb76cef9e4",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-25T22:13:22Z",
-      "discovered_at": "2026-12-25T22:13:22Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-26b-a4b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0375/M\n+ cache_read_mtok: $0.02813/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.05625/M\n- output_mtok: $0.225/M\n+ output_mtok: $0.1688/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.02813/M",
-            "+ input_mtok: $0.05625/M",
-            "+ output_mtok: $0.1688/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0375/M",
-            "- input_mtok: $0.075/M",
-            "- output_mtok: $0.225/M"
           ]
         }
       ],

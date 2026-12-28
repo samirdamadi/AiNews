@@ -1837,10 +1837,10 @@ Unit prices vary by output video resolution (480P/720P/1080P). Failed requests d
 
 | **Model ID** | **Output video resolution** | **Output unit price** |
 | --- | --- | --- |
-| wan2.7-t2v-2026-06-12 | 720P | $0.086012/s |
-| 1080P | $0.143353/s |
-| wan2.7-t2v-2026-04-25 | 720P | $0.086012/s |
-| 1080P | $0.143353/s |
+| wan2.7-t2v-2026-06-12 | 720P | $0.082513/s |
+| 1080P | $0.137521/s |
+| wan2.7-t2v-2026-04-25 | 720P | $0.082513/s |
+| 1080P | $0.137521/s |
 | wan2.7-t2v | 720P | $0.086012/s |
 | 1080P | $0.143353/s |
 | wan2.6-t2v | 720P | $0.086012/s |

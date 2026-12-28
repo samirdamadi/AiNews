@@ -695,9 +695,38 @@
       "output_mtok": 0.55,
       "[end_time=16:30:00Z,start_time=00:30:00Z].input_mtok": 0.27,
       "[end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok": 0.07,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].output_mtok": 1.1,
+      "[start_date=2025-09-05].input_mtok": 0.56,
+      "[start_date=2025-09-05].cache_read_mtok": 0.07,
+      "[start_date=2025-09-05].output_mtok": 1.68,
+      "[start_date=2025-09-29].input_mtok": 0.28,
+      "[start_date=2025-09-29].cache_read_mtok": 0.028,
+      "[start_date=2025-09-29].output_mtok": 0.42,
+      "[start_date=2026-04-24].input_mtok": 0.14,
+      "[start_date=2026-04-24].cache_read_mtok": 0.028,
+      "[start_date=2026-04-24].output_mtok": 0.28,
+      "[start_date=2026-04-26].input_mtok": 0.14,
+      "[start_date=2026-04-26].cache_read_mtok": 0.0028,
+      "[start_date=2026-04-26].output_mtok": 0.28
+    },
+    "price_comments": "Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929). `start_date` has day granularity, so the new prices apply from 00:00 UTC on those days: 2025-09-05 before 16:00 UTC is overpriced and 2025-09-29 before 10:00 UTC is underpriced. From 2026-04-24 until its retirement on 2026-07-24 DeepSeek routed this name to `deepseek-v4-flash` (https://api-docs.deepseek.com/updates), so it has that model's rates: https://web.archive.org/web/20260425165822/https://api-docs.deepseek.com/quick_start/pricing. Cache hits were cut to a tenth at 2026-04-26 12:15 UTC, so they are underpriced earlier that day.",
+    "doc_url": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "deepseek/deepseek-chat-v3-0324": {
+    "provider_id": "deepseek",
+    "entity": "DeepSeek",
+    "model_id": "deepseek-chat-v3-0324",
+    "name": "DeepSeek V3 0324",
+    "context_window": 64000,
+    "prices": {
+      "input_mtok": 0.135,
+      "cache_read_mtok": 0.035,
+      "output_mtok": 0.55,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].input_mtok": 0.27,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok": 0.07,
       "[end_time=16:30:00Z,start_time=00:30:00Z].output_mtok": 1.1
     },
-    "price_comments": "",
+    "price_comments": "The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.",
     "doc_url": "https://api-docs.deepseek.com/quick_start/pricing"
   },
   "deepseek/deepseek-flash": {
@@ -720,11 +749,11 @@
     "price_comments": "Released 2026-09-10 (https://api-docs.deepseek.com/updates). Peak is \"UTC 01:00-04:00\" and \"UTC 06:00-10:00\" Monday to Friday, everything else is off-peak. Weekends and Chinese public holidays are off-peak all day, which needs a day-of-week condition, so on those days the peak prices here are an upper bound. See https://github.com/pydantic/genai-prices/issues/582.",
     "doc_url": "https://api-docs.deepseek.com/quick_start/pricing"
   },
-  "deepseek/deepseek-reasoner": {
+  "deepseek/deepseek-r1": {
     "provider_id": "deepseek",
     "entity": "DeepSeek",
-    "model_id": "deepseek-reasoner",
-    "name": "Deepseek R1",
+    "model_id": "deepseek-r1",
+    "name": "DeepSeek R1",
     "context_window": 64000,
     "prices": {
       "input_mtok": 0.135,
@@ -734,7 +763,36 @@
       "[end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok": 0.14,
       "[end_time=16:30:00Z,start_time=00:30:00Z].output_mtok": 2.19
     },
-    "price_comments": "",
+    "price_comments": "The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.",
+    "doc_url": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "deepseek/deepseek-reasoner": {
+    "provider_id": "deepseek",
+    "entity": "DeepSeek",
+    "model_id": "deepseek-reasoner",
+    "name": "DeepSeek Reasoner",
+    "context_window": 64000,
+    "prices": {
+      "input_mtok": 0.135,
+      "cache_read_mtok": 0.035,
+      "output_mtok": 0.55,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].input_mtok": 0.55,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok": 0.14,
+      "[end_time=16:30:00Z,start_time=00:30:00Z].output_mtok": 2.19,
+      "[start_date=2025-09-05].input_mtok": 0.56,
+      "[start_date=2025-09-05].cache_read_mtok": 0.07,
+      "[start_date=2025-09-05].output_mtok": 1.68,
+      "[start_date=2025-09-29].input_mtok": 0.28,
+      "[start_date=2025-09-29].cache_read_mtok": 0.028,
+      "[start_date=2025-09-29].output_mtok": 0.42,
+      "[start_date=2026-04-24].input_mtok": 0.14,
+      "[start_date=2026-04-24].cache_read_mtok": 0.028,
+      "[start_date=2026-04-24].output_mtok": 0.28,
+      "[start_date=2026-04-26].input_mtok": 0.14,
+      "[start_date=2026-04-26].cache_read_mtok": 0.0028,
+      "[start_date=2026-04-26].output_mtok": 0.28
+    },
+    "price_comments": "Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).",
     "doc_url": "https://api-docs.deepseek.com/quick_start/pricing"
   },
   "deepseek/deepseek-v3.1-terminus": {
@@ -2608,6 +2666,20 @@
       "output_mtok": 3.1
     },
     "price_comments": "Rates from the MiniMax pay-as-you-go LLM table (https://platform.minimax.io/docs/pricing/overview, read 2026-12-06). The page lists one flat rate with no length tiers and no cache-write rate. 1M context window from https://platform.minimax.io/docs/guides/models-intro.md and https://github.com/MiniMax-AI/MiniMax-M4.",
+    "doc_url": "https://platform.minimax.io/docs/pricing/overview"
+  },
+  "minimax/MiniMax-M4-Highspeed": {
+    "provider_id": "minimax",
+    "entity": "MiniMax",
+    "model_id": "MiniMax-M4-Highspeed",
+    "name": "MiniMax-M4-Highspeed",
+    "context_window": 1000000,
+    "prices": {
+      "input_mtok": 1.6,
+      "cache_read_mtok": 0.1,
+      "output_mtok": 6.2
+    },
+    "price_comments": "",
     "doc_url": "https://platform.minimax.io/docs/pricing/overview"
   },
   "minimax/minimax-01": {

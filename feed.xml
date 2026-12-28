@@ -4,25 +4,227 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 01:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:21:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)</title>
+      <link>https://api-docs.deepseek.com/quick_start/pricing</link>
+      <guid isPermaLink="false">0e3045a681a33fd7</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 170 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+<p>Updated fields in genai-prices v3 for deepseek-chat: [start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok, [start_date=2025-09-29].cache_read_mtok, [start_date=2025-09-29].input_mtok, [start_date=2025-09-29].output_mtok, [start_date=2026-04-24].cache_read_mtok, [start_date=2026-04-24].input_mtok, [start_date=2026-04-24].output_mtok, [start_date=2026-04-26].cache_read_mtok, [start_date=2026-04-26].input_mtok, [start_date=2026-04-26].output_mtok, price_comments. Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.d</p>
+<pre>--- genai-prices v3: deepseek/deepseek-chat ---
++ [start_date=2025-09-05].cache_read_mtok: 0.07
++ [start_date=2025-09-05].input_mtok: 0.56
++ [start_date=2025-09-05].output_mtok: 1.68
++ [start_date=2025-09-29].cache_read_mtok: 0.028
++ [start_date=2025-09-29].input_mtok: 0.28
++ [start_date=2025-09-29].output_mtok: 0.42
++ [start_date=2026-04-24].cache_read_mtok: 0.028
++ [start_date=2026-04-24].input_mtok: 0.14
++ [start_date=2026-04-24].output_mtok: 0.28
++ [start_date=2026-04-26].cache_read_mtok: 0.0028
++ [start_date=2026-04-26].input_mtok: 0.14
++ [start_date=2026-04-26].output_mtok: 0.28
++ comment: Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929). `start_date` has day granularity, so the new prices apply from 00:00 UTC on those days: 2025-09-05 before 16:00 UTC is overpriced and 2025-09-29 before 10:00 UTC is underpriced. From 2026-04-24 until its retirement on 2026-07-24 DeepSeek routed this name to `deepseek-v4-flash` (https://api-docs.deepseek.com/updates), so it has that model&#x27;s rates: https://web.archive.org/web/20260425165822/https://api-docs.deepseek.com/quick_start/pricing. Cache hits w
+
+--- genai-prices v3: deepseek/deepseek-reasoner ---
++ [start_date=2025-09-05].cache_read_mtok: 0.07
++ [start_date=2025-09-05].input_mtok: 0.56
++ [start_date=2025-09-05].output_mtok: 1.68
++ [start_date=2025-09-29].cache_read_mtok: 0.028
++ [start_date=2025-09-29].input_mtok: 0.28
++ [start_date=2025-09-29].output_mtok: 0.42
++ [start_date=2026-04-24].cache_read_mtok: 0.028
++ [start_date=2026-04-24].input_mtok: 0.14
++ [start_date=2026-04-24].output_mtok: 0.28
++ [start_date=2026-04-26].cache_read_mtok: 0.0028
++ [start_date=2026-04-26].input_mtok: 0.14
++ [start_date=2026-04-26].output_mtok: 0.28
++ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Model Pricing changed: China (Beijing)</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#china-beijing-34</link>
+      <guid isPermaLink="false">cb4511d82f511759</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- China (Beijing) ---
+@@ -3,8 +3,8 @@
+ | **Model ID** | **Output video resolution** | **Output unit price** |
+ | --- | --- | --- |
+-| wan2.7-t2v-2026-06-12 | 720P | $0.086012/s |
+-| 1080P | $0.143353/s |
+-| wan2.7-t2v-2026-04-25 | 720P | $0.086012/s |
+-| 1080P | $0.143353/s |
++| wan2.7-t2v-2026-06-12 | 720P | $0.082513/s |
++| 1080P | $0.137521/s |
++| wan2.7-t2v-2026-04-25 | 720P | $0.082513/s |
++| 1080P | $0.137521/s |
+ | wan2.7-t2v | 720P | $0.086012/s |
+ | 1080P | $0.143353/s |</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek pricing added for DeepSeek V3 0324</title>
+      <link>https://api-docs.deepseek.com/quick_start/pricing</link>
+      <guid isPermaLink="false">44ebeca386fba506</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>NEW_MODEL</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+<p>Added to genai-prices v3: input=0.135/M, output=0.55/M. The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.</p>
+<pre>--- genai-prices v3: deepseek/deepseek-chat-v3-0324 ---
++ Model added: DeepSeek V3 0324 (`deepseek-chat-v3-0324`)
++ context_window: 64,000
++ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.07
++ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.27
++ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 1.1
++ cache_read_mtok: 0.035
++ input_mtok: 0.135
++ output_mtok: 0.55
++ comment: The V3 rates, without the later `deepseek-chat` prices, which are for V3.1 and newer models.</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek pricing added for DeepSeek R1</title>
+      <link>https://api-docs.deepseek.com/quick_start/pricing</link>
+      <guid isPermaLink="false">d4cdb564905ae5af</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>NEW_MODEL</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+<p>Added to genai-prices v3: input=0.135/M, output=0.55/M. The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.</p>
+<pre>--- genai-prices v3: deepseek/deepseek-r1 ---
++ Model added: DeepSeek R1 (`deepseek-r1`)
++ context_window: 64,000
++ [end_time=16:30:00Z,start_time=00:30:00Z].cache_read_mtok: 0.14
++ [end_time=16:30:00Z,start_time=00:30:00Z].input_mtok: 0.55
++ [end_time=16:30:00Z,start_time=00:30:00Z].output_mtok: 2.19
++ cache_read_mtok: 0.035
++ input_mtok: 0.135
++ output_mtok: 0.55
++ comment: The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax pricing added for MiniMax-M4-Highspeed</title>
+      <link>https://platform.minimax.io/docs/pricing/overview</link>
+      <guid isPermaLink="false">55e1b4ae532fb3c7</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>NEW_MODEL</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+<p>Added to genai-prices v3: input=1.6/M, output=6.2/M</p>
+<pre>--- genai-prices v3: minimax/MiniMax-M4-Highspeed ---
++ Model added: MiniMax-M4-Highspeed (`MiniMax-M4-Highspeed`)
++ context_window: 1,000,000
++ cache_read_mtok: 0.1
++ input_mtok: 1.6
++ output_mtok: 6.2</pre>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
       <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
 <p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
 <pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.034/M
-+ cache_read_mtok: $0.025/M
-- input_mtok: $0.069/M
-+ input_mtok: $0.049/M
-- output_mtok: $0.116/M
-+ output_mtok: $0.082/M</pre>]]></description>
+- cache_read_mtok: $0.025/M
+- input_mtok: $0.049/M
++ input_mtok: $0.2/M
+- output_mtok: $0.082/M
++ output_mtok: $0.4/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
+- cache_read_mtok: $0.02813/M
++ cache_read_mtok: $0.0375/M
+- input_mtok: $0.05625/M
++ input_mtok: $0.075/M
+- output_mtok: $0.1688/M
++ output_mtok: $0.225/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: SDK TypeScript Release v0.1.63 (sdk-typescript-v0.1.63)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63</link>
+      <guid isPermaLink="false">f00af4d027acd0d4</guid>
+      <pubDate>Mon, 28 Dec 2026 04:10:08 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Qwen Code Desktop v0.33.1 (desktop-v0.33.1)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1</link>
+      <guid isPermaLink="false">fe1847d603cf2771</guid>
+      <pubDate>Mon, 28 Dec 2026 04:07:45 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## What&#x27;s Changed * test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549 * test(managed-agent): gate FG12d inherited-stdout drain past 5 s timeout by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22536 * feat(qwen): Write providers and model routing back…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Release v0.33.1</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1</link>
+      <guid isPermaLink="false">a479c93835d02b89</guid>
+      <pubDate>Mon, 28 Dec 2026 03:28:24 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models.…</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic trying to hide submissions on HN wrt kill authority for Claude</title>
+      <link>https://news.ycombinator.com/item?id=51080871</link>
+      <guid isPermaLink="false">cd8b09c23c2d6b76</guid>
+      <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
+<p>Hacker News (293 pts, 86 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="false">38c20b5c0202dcdd</guid>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (1137 pts, 323 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
     </item>
     <item>
       <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -87,6 +289,27 @@
 + output_mtok: $0.1/M
 - overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic engineer argues Claude should have conditional lethal authority</title>
+      <link>https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes</link>
+      <guid isPermaLink="false">adc6487a138cf371</guid>
+      <pubDate>Mon, 28 Dec 2026 00:07:54 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (151 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic engineer: "Claude should be allowed to kill in some circumstances"</title>
+      <link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
+      <guid isPermaLink="false">79fde2080eddfc28</guid>
+      <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (311 pts, 267 comments) — https://news.ycombinator.com/item?id=51079241</p>
+<p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51080089">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
       <title>Cohere pricing/cache tier changed for embed-multilingual-light-v3.0 (input_cost_per_token)</title>
@@ -358,7 +581,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (247 pts, 159 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+<p>Hacker News (247 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -368,7 +591,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (275 pts, 147 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
+<p>Hacker News (276 pts, 147 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
@@ -414,7 +637,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (216 pts, 229 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
+<p>Hacker News (218 pts, 230 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
     </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
@@ -481,25 +704,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (253 pts, 172 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Fri, 25 Dec 2026 22:13:22 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.0375/M
-+ cache_read_mtok: $0.02813/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.05625/M
-- output_mtok: $0.225/M
-+ output_mtok: $0.1688/M</pre>]]></description>
+<p>Hacker News (254 pts, 172 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
     </item>
     <item>
       <title>12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits</title>
@@ -519,7 +724,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (477 pts, 300 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (478 pts, 301 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -862,136 +1067,6 @@
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
 <p>Hacker News (220 pts, 109 comments) — https://news.ycombinator.com/item?id=51028083</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: @ai-sdk/zai@3.0.76</title>
-      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.76</link>
-      <guid isPermaLink="false">901b94bba576990f</guid>
-      <pubDate>Wed, 23 Dec 2026 19:46:59 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/openai-compatible@3.0.112</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: @ai-sdk/xai@5.0.70</title>
-      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.70</link>
-      <guid isPermaLink="false">59f23515950a9ea1</guid>
-      <pubDate>Wed, 23 Dec 2026 19:46:56 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: ai@7.1.19</title>
-      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.19</link>
-      <guid isPermaLink="false">2fa89a4da1e9e925</guid>
-      <pubDate>Wed, 23 Dec 2026 19:42:32 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - b6942d3: fix: parse API responses with the secure JSON helpers instead of `response.json()` - 58718c8: chore: fix declaration types for TypeScript 7.1 compatibility - Updated dependencies [b6942d3] - @ai-sdk/provider-utils@5.0.99 - @ai-sdk/gateway@4.0.180</p>]]></description>
-    </item>
-    <item>
-      <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
-      <link>https://news.ycombinator.com/item?id=51027707</link>
-      <guid isPermaLink="false">d1f4cbf5054a3fd9</guid>
-      <pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (575 pts, 232 comments) — https://news.ycombinator.com/item?id=51027707</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Fix last_id field in models list response example</title>
-      <link>https://github.com/openai/openai-openapi/commit/28ff5a9527865fc093d1ba747fe47c11fbcb3952</link>
-      <guid isPermaLink="false">6fc9ba2c1610a1cb</guid>
-      <pubDate>Wed, 23 Dec 2026 19:14:55 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Fix last_id field in models list response example Correct the last_id value in the models list response example to accurately reflect the last model in the data array. This ensures consistency between the first_id, last_id, and the listed models. OpenAI-API-Ref-Source-Revision: 1777941</p>]]></description>
-    </item>
-    <item>
-      <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
-      <link>https://huggingface.co/papers/2612.41291</link>
-      <guid isPermaLink="false">79b37c58bd2863de</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>Hugging Face Papers</category>
-      <category>RESEARCH</category>
-      <category>EVAL_BENCHMARK</category>
-      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 62 · Tags: RESEARCH, EVAL_BENCHMARK</strong></p>
-<p>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65…</p>]]></description>
-    </item>
-    <item>
-      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
-      <link>https://huggingface.co/papers/2612.41450</link>
-      <guid isPermaLink="false">e44802fde83e96a9</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>Hugging Face Papers</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 44 · Tags: RESEARCH</strong></p>
-<p>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses?…</p>]]></description>
-    </item>
-    <item>
-      <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
-      <link>https://huggingface.co/papers/2612.31967</link>
-      <guid isPermaLink="false">6c669c18f2c0cd0e</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>Hugging Face Papers</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 38 · Tags: RESEARCH</strong></p>
-<p>Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI OpenAPI Spec Commits: Add optional Safety-Identifier header to create client secret endpoint</title>
-      <link>https://github.com/openai/openai-openapi/commit/ac5c8796636cee8324592851eecf5337d8b704cd</link>
-      <guid isPermaLink="false">e326cff6ee980c79</guid>
-      <pubDate>Wed, 23 Dec 2026 18:24:50 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
-<p>Add optional Safety-Identifier header to create client secret endpoint The /realtime/client_secrets POST endpoint now supports an optional `OpenAI-Safety-Identifier` header. This header allows clients to associate a privacy-preserving safety identifier with the created client secret, improving tracking without requiring the client to send the identifier…</p>]]></description>
-    </item>
-    <item>
-      <title>[Paper] Chain-of-Thought Controllability Evaluations are Underelicited</title>
-      <link>https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability</link>
-      <guid isPermaLink="false">0251ff588663a6b4</guid>
-      <pubDate>Wed, 23 Dec 2026 18:22:52 +0000</pubDate>
-      <category>papers</category>
-      <category>Redwood Research</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[PAPERS] Redwood Research · Score 61 · Tags: RESEARCH</strong></p>
-<p>Developers should apply and report elicitation procedures for CoT controllability.</p>]]></description>
-    </item>
-    <item>
-      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
-      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
-      <guid isPermaLink="false">f3dfcdffe110479f</guid>
-      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (494 pts, 247 comments) — https://news.ycombinator.com/item?id=51026332</p>]]></description>
-    </item>
-    <item>
-      <title>Tell HN: Anthropic doesn't need you forever</title>
-      <link>https://news.ycombinator.com/item?id=51025030</link>
-      <guid isPermaLink="false">ca1e54eeaf646c49</guid>
-      <pubDate>Wed, 23 Dec 2026 16:13:27 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (261 pts, 368 comments) — https://news.ycombinator.com/item?id=51025030</p>]]></description>
     </item>
   </channel>
 </rss>
