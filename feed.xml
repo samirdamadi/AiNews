@@ -4,8 +4,121 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 10:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:08:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)</title>
+      <link>https://ai.google.dev/gemini-api/docs/pricing</link>
+      <guid isPermaLink="false">9efc319bf1089693</guid>
+      <pubDate>Tue, 29 Dec 2026 18:07:48 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 170 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Updated fields in genai-prices v3 for gemini-2.5-flash-lite: price_comments. Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority ra</p>
+<pre>--- genai-prices v3: google/gemini-2.5-flash-lite ---
+- comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.
++ comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Tue, 29 Dec 2026 18:07:48 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI new doc published: Reserved Throughput</title>
+      <link>https://docs.mistral.ai/inference/reserved-throughput.md</link>
+      <guid isPermaLink="false">c5132c45057cc6ca</guid>
+      <pubDate>Tue, 29 Dec 2026 18:07:48 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Mistral AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Mistral AI · Score 70 · Tags: API_SDK</strong></p>
+<p>Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority.</p>]]></description>
+    </item>
+    <item>
+      <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+      <guid isPermaLink="false">d37f76770a0fcd85</guid>
+      <pubDate>Tue, 29 Dec 2026 17:48:51 +0000</pubDate>
+      <category>community</category>
+      <category>Lobste.rs</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Lobste.rs · Score 38</strong></p>
+<p>Comments</p>]]></description>
+    </item>
+    <item>
+      <title>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
+      <link>https://github.com/simeronAI/marlin</link>
+      <guid isPermaLink="false">5ada36c5b2112622</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (197 pts, 58 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
+    </item>
+    <item>
+      <title>60 of our biggest announcements in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="false">ca608f43579f17a5</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Google AI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Google AI · Score 57</strong></p>
+<p>Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals</p>]]></description>
+    </item>
+    <item>
+      <title>The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">c7591b8eb6a5f7ce</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Google AI</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Google AI · Score 57</strong></p>
+<p>TK</p>]]></description>
+    </item>
+    <item>
+      <title>I'm starting to feel like I need a lawyer present when talking to Claude</title>
+      <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
+      <guid isPermaLink="false">9e0e8f4e509ef860</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (510 pts, 213 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
+    </item>
+    <item>
+      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid isPermaLink="false">fb89cf26c0114f80</guid>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (880 pts, 499 comments) — https://news.ycombinator.com/item?id=51104011</p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="false">fb2fd1621850f499</guid>
+      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (463 pts, 184 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
@@ -150,24 +263,6 @@
 <p>Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days.</p>]]></description>
     </item>
     <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
-    </item>
-    <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 235B A22B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/qwen/qwen3-235b-a22b-2507</link>
       <guid isPermaLink="false">25679e355315d1b7</guid>
@@ -281,7 +376,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (637 pts, 436 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
+<p>Hacker News (1026 pts, 719 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.34.0</title>
@@ -303,7 +398,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (494 pts, 95 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
+<p>Hacker News (523 pts, 106 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
     </item>
     <item>
       <title>Check if Claude Desktop's hidden device check ran on your computer</title>
@@ -313,7 +408,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (953 pts, 327 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
+<p>Hacker News (1106 pts, 372 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
     </item>
     <item>
       <title>The Mind of a DeepSeek Engineer</title>
@@ -323,7 +418,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (611 pts, 294 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
+<p>Hacker News (840 pts, 405 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
     </item>
     <item>
       <title>OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -&gt; gpt-realtime-2.1-mini</title>
@@ -545,7 +640,7 @@
       <category>OPEN_WEIGHTS</category>
       <category>NEW_MODEL</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
-<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (565 likes)</p>]]></description>
+<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (585 likes)</p>]]></description>
     </item>
     <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
@@ -555,7 +650,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (164 pts, 26 comments) — https://news.ycombinator.com/item?id=51091536</p>]]></description>
+<p>Hacker News (168 pts, 27 comments) — https://news.ycombinator.com/item?id=51091536</p>]]></description>
     </item>
     <item>
       <title>6 ways to stick to your 2027 resolutions with Search</title>
@@ -586,7 +681,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (210 pts, 47 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
+<p>Hacker News (220 pts, 48 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
     </item>
     <item>
       <title>Anthropic is stealing researchers' work and banning their accounts?</title>
@@ -596,7 +691,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1984 pts, 571 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+<p>Hacker News (2027 pts, 587 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
     </item>
     <item>
       <title>Joining Thinking Machines</title>
@@ -605,8 +700,8 @@
       <pubDate>Mon, 28 Dec 2026 08:42:48 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (198 pts, 79 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (204 pts, 83 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
     </item>
     <item>
       <title>DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)</title>
@@ -650,8 +745,8 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- input_mtok: $0.8688/M
-+ input_mtok: $0.89/M</pre>
+- input_mtok: $0.89/M
++ input_mtok: $0.8789/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
@@ -786,7 +881,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (340 pts, 110 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
+<p>Hacker News (343 pts, 114 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
@@ -796,7 +891,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (3006 pts, 788 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
+<p>Hacker News (3048 pts, 807 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -834,7 +929,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (619 pts, 437 comments) — https://news.ycombinator.com/item?id=51079241</p>
+<p>Hacker News (624 pts, 444 comments) — https://news.ycombinator.com/item?id=51079241</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51080089">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -851,6 +946,17 @@
 <pre>--- LiteLLM Registry: embed-multilingual-light-v3.0 ---
 - input_cost_per_token: $100/M
 + input_cost_per_token: $0.1/M</pre>]]></description>
+    </item>
+    <item>
+      <title>LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</title>
+      <link>https://huggingface.co/papers/2612.44721</link>
+      <guid isPermaLink="false">9381d580612fa619</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>Hugging Face Papers</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Hugging Face Papers · Score 38 · Tags: RESEARCH</strong></p>
+<p>We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to…</p>]]></description>
     </item>
     <item>
       <title>How to hand Claude Code bigger work</title>
@@ -1055,7 +1161,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (252 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+<p>Hacker News (253 pts, 161 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -1066,139 +1172,6 @@
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
 <p>Hacker News (278 pts, 143 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0</link>
-      <guid isPermaLink="false">d757d2e271a7abea</guid>
-      <pubDate>Sat, 26 Dec 2026 07:48:04 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## What&#x27;s Changed * ci(sdk): gate releases on credential-free integration tests by @wufei-png in https://github.com/QwenLM/qwen-code/pull/18909 * perf(serve): bound session archive and delete batch concurrency by @wenshao in https://github.com/QwenLM/qwen-code/pull/22152 * fix(web-shell): keep subscription drafts aligned with the selected workspace by…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: SDK TypeScript Release v0.1.62 (sdk-typescript-v0.1.62)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62</link>
-      <guid isPermaLink="false">f7ad0b01fb20de5f</guid>
-      <pubDate>Sat, 26 Dec 2026 07:46:39 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK)…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Release v0.32.0</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0</link>
-      <guid isPermaLink="false">64160e2d8309e081</guid>
-      <pubDate>Sat, 26 Dec 2026 07:10:05 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Highlights _See the complete change list below._ ## Breaking Changes - Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/QwenLM/qwen-code/pull/22323)) by @chiga0 ## Complete Change List ### Features -…</p>]]></description>
-    </item>
-    <item>
-      <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-      <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-      <guid isPermaLink="false">70c6d9d783a0ed0b</guid>
-      <pubDate>Sat, 26 Dec 2026 06:21:09 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (219 pts, 235 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
-      <link>https://developers.openai.com/api/docs/changelog.md#jun-13</link>
-      <guid isPermaLink="false">0b19ef25e7bbb486</guid>
-      <pubDate>Sat, 26 Dec 2026 02:25:14 +0000</pubDate>
-      <category>critical</category>
-      <category>OpenAI</category>
-      <category>API_SDK</category>
-      <category>BREAKING_DEPRECATION</category>
-      <category>NEW_MODEL</category>
-      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 220 · Tags: API_SDK, BREAKING_DEPRECATION, NEW_MODEL</strong></p>
-<p>Semantic doc diff detected in 2 section(s) of Changelog [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
-<pre>--- Jun 13 ---
-@@ -3,4 +3,4 @@
- Feature · API: v1/responses
- 
--[New reusable prompts](https://developers.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts).
-+[New reusable prompts](https://platform.openai.com/chat/edit) are now available in the dashboard and [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create). Via API, you can now reference templates created in the dashboard via the `prompt` parameter (with a prompt `id`, optional `version`) and supply dynamic `variables` that can include strings, images, or file inputs. Reusable prompts are not available in Chat Completions. [Learn more](https://developers.openai.com/api/docs/guides/text.md?api-mode=responses#reusable-prompts).
- 
-
---- Nov 6 ---
-@@ -3,5 +3,5 @@
- Update
- 
--Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3-5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)
-+Released [GPT-4 Turbo preview](https://developers.openai.com/api/docs/models/gpt-4-turbo), [updated GPT-3.5 Turbo](https://developers.openai.com/api/docs/models/gpt-3.5-turbo), [GPT-4 Turbo with Vision](https://developers.openai.com/api/docs/guides/images-vision.md), [Assistants API](https://developers.openai.com/api/docs/assistants/migration.md), [DALL·E 3 in the API](https://developers.openai.com/api/docs/models/dall-e-3), and [text-to-speech API](https://developers.openai.com/api/docs/guides/text-to-speech.md)
- 
- Deprecated the Chat Completions `functions` parameter [in favor of `tools`](https://developers.openai.com/api/reference/resources/c</pre>]]></description>
-    </item>
-    <item>
-      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.5 397B A17B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/qwen/qwen3.5-397b-a17b</link>
-      <guid isPermaLink="false">33200f2b09f625a1</guid>
-      <pubDate>Sat, 26 Dec 2026 02:25:14 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for qwen/qwen3.5-397b-a17b: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: qwen/qwen3.5-397b-a17b ---
-- cache_read_mtok: $0.22/M
-+ cache_read_mtok: $0.3/M
-- input_mtok: $0.45/M
-+ input_mtok: $0.5/M
-- output_mtok: $3/M
-+ output_mtok: $3.6/M</pre>]]></description>
-    </item>
-    <item>
-      <title>2026 Year in Review</title>
-      <link>https://eugeneyan.com/writing/2026-review</link>
-      <guid isPermaLink="false">d00dd199531ccf08</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>voices</category>
-      <category>Eugene Yan</category>
-      <description><![CDATA[<p><strong>[VOICES] Eugene Yan · Score 60</strong></p>
-<p>Our first child, a new job at Anthropic, no more braces, and a bigger apartment.</p>]]></description>
-    </item>
-    <item>
-      <title>Evil Attractor States in LLMs</title>
-      <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
-      <guid isPermaLink="false">b21903ecb9b058b9</guid>
-      <pubDate>Fri, 25 Dec 2026 23:17:07 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (254 pts, 172 comments) — https://news.ycombinator.com/item?id=51054983</p>]]></description>
-    </item>
-    <item>
-      <title>12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits</title>
-      <link>https://community.openai.com/t/12-days-of-astra-build-something-awesome-in-3d-and-compete-for-8-5k-in-openai-api-credits/1448277</link>
-      <guid isPermaLink="false">2de760feaca3f998</guid>
-      <pubDate>Fri, 25 Dec 2026 20:05:52 +0000</pubDate>
-      <category>models_labs</category>
-      <category>OpenAI</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57</strong></p>
-<p>From Jared Friedman’s announcement on X and follow-up We cooked up something fun for the holiday season with the OpenAI team. Introducing “12 days of Astra”: Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below. We were inspired by the incredible 3D games and worlds everyone’s been…</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-      <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-      <guid isPermaLink="false">d15960bbe6e0306b</guid>
-      <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (480 pts, 302 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
   </channel>
 </rss>

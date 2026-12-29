@@ -1,8 +1,137 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T10:05:59Z",
-  "total_diffs": 28,
+  "generated_at": "2026-12-29T18:07:48Z",
+  "total_diffs": 29,
   "items": [
+    {
+      "id": "9efc319bf1089693",
+      "title": "Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-9efc319bf1089693",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T18:07:48Z",
+      "discovered_at": "2026-12-29T18:07:48Z",
+      "summary": "Updated fields in genai-prices v3 for gemini-2.5-flash-lite: price_comments. Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority ra",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite"
+      ],
+      "categories": [],
+      "score": 170,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-2.5-flash-lite",
+          "anchor": "",
+          "unified_diff": "- comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.\n+ comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T18:07:48Z",
+      "discovered_at": "2026-12-29T18:07:48Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0075/M",
+            "+ input_mtok: $0.075/M",
+            "+ output_mtok: $0.3/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.015/M",
+            "- input_mtok: $0.15/M",
+            "- output_mtok: $0.6/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "78fad7880a6b89b9",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
@@ -318,72 +447,6 @@
           "BEHAVIORAL_BILLING"
         ],
         "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-29T02:38:20Z",
-      "discovered_at": "2026-12-29T02:38:20Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.015/M",
-            "+ input_mtok: $0.15/M",
-            "+ output_mtok: $0.6/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0075/M",
-            "- input_mtok: $0.075/M",
-            "- output_mtok: $0.3/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
       }
     },
     {
@@ -1270,15 +1333,15 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4-pro",
           "anchor": "",
-          "unified_diff": "- input_mtok: $0.8688/M\n+ input_mtok: $0.89/M",
+          "unified_diff": "- input_mtok: $0.89/M\n+ input_mtok: $0.8789/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ input_mtok: $0.89/M"
+            "+ input_mtok: $0.8789/M"
           ],
           "removed_lines": [
-            "- input_mtok: $0.8688/M"
+            "- input_mtok: $0.89/M"
           ]
         }
       ],

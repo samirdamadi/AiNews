@@ -860,6 +860,11 @@
       "url": "https://docs.mistral.ai/inference/regional-inference.md",
       "description": "Process inference requests in the European Union or the United States through regional endpoints, configured with the SDK or curl."
     },
+    "https://docs.mistral.ai/inference/reserved-throughput.md": {
+      "title": "Reserved Throughput",
+      "url": "https://docs.mistral.ai/inference/reserved-throughput.md",
+      "description": "Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority."
+    },
     "https://docs.mistral.ai/inference/sampling.md": {
       "title": "Sampling",
       "url": "https://docs.mistral.ai/inference/sampling.md",
