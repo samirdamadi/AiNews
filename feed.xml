@@ -4,8 +4,102 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 18:08:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:44:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Tue, 29 Dec 2026 23:44:25 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.042/M
++ cache_read_mtok: $0.052/M
+- input_mtok: $0.083/M
++ input_mtok: $0.103/M
+- output_mtok: $0.139/M
++ output_mtok: $0.173/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
+      <pubDate>Tue, 29 Dec 2026 23:44:25 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
+- cache_read_mtok: $0.0375/M
++ cache_read_mtok: $0.03188/M
+- input_mtok: $0.075/M
++ input_mtok: $0.06375/M
+- output_mtok: $0.225/M
++ output_mtok: $0.1913/M</pre>]]></description>
+    </item>
+    <item>
+      <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.2 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/z-ai/glm-5.2</link>
+      <guid isPermaLink="false">2a83301a2543a136</guid>
+      <pubDate>Tue, 29 Dec 2026 23:44:25 +0000</pubDate>
+      <category>critical</category>
+      <category>GLM / Z.ai</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] GLM / Z.ai · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for z-ai/glm-5.2: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: z-ai/glm-5.2 ---
+- cache_read_mtok: $0.14/M
++ cache_read_mtok: $0.055/M
+- input_mtok: $0.62/M
++ input_mtok: $0.065/M
+- output_mtok: $2.42/M
++ output_mtok: $5.2/M</pre>]]></description>
+    </item>
+    <item>
+      <title>2026 Interconnects year in review</title>
+      <link>https://www.interconnects.ai/p/2026-interconnects-year-in-review</link>
+      <guid isPermaLink="false">57ca00cc12fb0e38</guid>
+      <pubDate>Tue, 29 Dec 2026 21:40:05 +0000</pubDate>
+      <category>voices</category>
+      <category>Nathan Lambert</category>
+      <description><![CDATA[<p><strong>[VOICES] Nathan Lambert · Score 52</strong></p>
+<p>Four years writing every week about AI.</p>]]></description>
+    </item>
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="false">7d9a3cb48ecc2bf6</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <category>voices</category>
+      <category>Simon Willison</category>
+      <description><![CDATA[<p><strong>[VOICES] Simon Willison · Score 58</strong></p>
+<p>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video…</p>]]></description>
+    </item>
+    <item>
+      <title>Can You Master a Tool You Can’t Understand?</title>
+      <link>https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html</link>
+      <guid isPermaLink="false">9df0c0b404a4db09</guid>
+      <pubDate>Tue, 29 Dec 2026 20:12:00 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Drew Breunig</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Drew Breunig · Score 44</strong></p>
+<p>I chased a hunch about Claude’s compaction and found a major change. But how many model releases does it take to turn expertise into superstition?</p>]]></description>
+    </item>
+    <item>
+      <title>Why Anthropic is a bad company</title>
+      <link>https://osano.ai/words/anthropic-is-evil</link>
+      <guid isPermaLink="false">8af21ce7b7110ca9</guid>
+      <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (592 pts, 251 comments) — https://news.ycombinator.com/item?id=51107845</p>]]></description>
+    </item>
     <item>
       <title>Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)</title>
       <link>https://ai.google.dev/gemini-api/docs/pricing</link>
@@ -66,8 +160,18 @@
       <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (417 pts, 110 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
+    </item>
+    <item>
+      <title>What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?</title>
+      <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
+      <guid isPermaLink="false">67d6d11512aa051a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (197 pts, 58 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
+<p>Hacker News (177 pts, 26 comments) — https://news.ycombinator.com/item?id=51104907</p>]]></description>
     </item>
     <item>
       <title>60 of our biggest announcements in 2026</title>
@@ -87,7 +191,7 @@
       <category>models_labs</category>
       <category>Google AI</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] Google AI · Score 57</strong></p>
-<p>TK</p>]]></description>
+<p>Curved arc highlighting Frontier &amp; creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.</p>]]></description>
     </item>
     <item>
       <title>I'm starting to feel like I need a lawyer present when talking to Claude</title>
@@ -97,17 +201,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (510 pts, 213 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
-    </item>
-    <item>
-      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <guid isPermaLink="false">fb89cf26c0114f80</guid>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (880 pts, 499 comments) — https://news.ycombinator.com/item?id=51104011</p>]]></description>
+<p>Hacker News (880 pts, 393 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
     </item>
     <item>
       <title>Anthropic removes Claude feature that silently scanned your devices</title>
@@ -117,43 +211,17 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (463 pts, 184 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
+<p>Hacker News (621 pts, 243 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.04/M
-+ cache_read_mtok: $0.042/M
-- input_mtok: $0.08/M
-+ input_mtok: $0.083/M
-- output_mtok: $0.133/M
-+ output_mtok: $0.139/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.03188/M
-+ cache_read_mtok: $0.0375/M
-- input_mtok: $0.06375/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.1913/M
-+ output_mtok: $0.225/M</pre>]]></description>
+      <title>Anthropic has lost the plot</title>
+      <link>https://garymarcus.substack.com/p/anthropic-has-lost-the-plot</link>
+      <guid isPermaLink="false">b46cfb845a02177a</guid>
+      <pubDate>Tue, 29 Dec 2026 10:49:54 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (183 pts, 46 comments) — https://news.ycombinator.com/item?id=51101800</p>]]></description>
     </item>
     <item>
       <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -376,7 +444,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1026 pts, 719 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
+<p>Hacker News (1084 pts, 756 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.34.0</title>
@@ -398,7 +466,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (523 pts, 106 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
+<p>Hacker News (527 pts, 109 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
     </item>
     <item>
       <title>Check if Claude Desktop's hidden device check ran on your computer</title>
@@ -408,7 +476,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1106 pts, 372 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
+<p>Hacker News (1125 pts, 383 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
     </item>
     <item>
       <title>The Mind of a DeepSeek Engineer</title>
@@ -418,7 +486,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (840 pts, 405 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
+<p>Hacker News (867 pts, 414 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
     </item>
     <item>
       <title>OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -&gt; gpt-realtime-2.1-mini</title>
@@ -640,7 +708,7 @@
       <category>OPEN_WEIGHTS</category>
       <category>NEW_MODEL</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
-<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (585 likes)</p>]]></description>
+<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (611 likes)</p>]]></description>
     </item>
     <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
@@ -681,7 +749,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (220 pts, 48 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
+<p>Hacker News (225 pts, 49 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
     </item>
     <item>
       <title>Anthropic is stealing researchers' work and banning their accounts?</title>
@@ -691,7 +759,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (2027 pts, 587 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+<p>Hacker News (2041 pts, 591 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
     </item>
     <item>
       <title>Joining Thinking Machines</title>
@@ -701,7 +769,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (204 pts, 83 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
+<p>Hacker News (204 pts, 84 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
     </item>
     <item>
       <title>DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)</title>
@@ -881,7 +949,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (343 pts, 114 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
+<p>Hacker News (345 pts, 116 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
@@ -891,7 +959,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (3048 pts, 807 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
+<p>Hacker News (3066 pts, 807 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -929,7 +997,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (624 pts, 444 comments) — https://news.ycombinator.com/item?id=51079241</p>
+<p>Hacker News (629 pts, 444 comments) — https://news.ycombinator.com/item?id=51079241</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51080089">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -1017,6 +1085,16 @@
 <p>Comments</p>]]></description>
     </item>
     <item>
+      <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+      <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+      <guid isPermaLink="false">3eed59387c32cdd6</guid>
+      <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
+<p>Hacker News (151 pts, 82 comments) — https://news.ycombinator.com/item?id=51070459</p>]]></description>
+    </item>
+    <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 3 27B (cache_read_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-3-27b-it</link>
       <guid isPermaLink="false">f29195e1903c23d1</guid>
@@ -1087,91 +1165,6 @@
       <category>API_SDK</category>
       <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
 <p>### Patch Changes - Updated dependencies [78b94c3] - Updated dependencies [43fef7f] - Updated dependencies [0797bb1] - Updated dependencies [aee54b5] - @ai-sdk/gateway@2.0.195 - @ai-sdk/provider-utils@3.0.49</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: @ai-sdk/workflow@2.0.143</title>
-      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.143</link>
-      <guid isPermaLink="false">8ec970da2237f890</guid>
-      <pubDate>Sun, 27 Dec 2026 00:18:53 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21</p>]]></description>
-    </item>
-    <item>
-      <title>Vercel AI SDK: ai@7.1.21</title>
-      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.21</link>
-      <guid isPermaLink="false">9ba1b000c8fcff43</guid>
-      <pubDate>Sun, 27 Dec 2026 00:16:50 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Vercel AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
-<p>### Patch Changes - 5c62c90: fix(ai): keep raw input on new dynamic tool parts so input streaming can resume, and share static and dynamic tool part updates to reduce bundle size - Updated dependencies [359f0de] - Updated dependencies [731e76e] - Updated dependencies [f95e48f] - Updated dependencies [37d7414] - @ai-sdk/gateway@4.0.181</p>]]></description>
-    </item>
-    <item>
-      <title>Endings and Beginnings</title>
-      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
-      <guid isPermaLink="false">df1685638520d681</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Armin Ronacher</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Armin Ronacher · Score 49</strong></p>
-<p>Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering. It felt this way because the way we wrote software throughout most of 2026 was more or less the same and the code we produced looked similar too. But the shift in…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Model Pricing changed: Singapore</title>
-      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-17</link>
-      <guid isPermaLink="false">37714be164c0b691</guid>
-      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>CHINA_AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
-<p>Semantic doc diff detected in 1 section(s) of Model Pricing [BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
-<pre>--- Singapore ---
-@@ -9,3 +9,4 @@
- | mindlab/macaron-v1.1-venti-max | International | $4 | $20 | None |
- | mindlab/macaron-v1.1-venti-ultra | International | $4 | $20 | None |
-+In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra.
- </pre>]]></description>
-    </item>
-    <item>
-      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok)</title>
-      <link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
-      <guid isPermaLink="false">1031d7c95646aa60</guid>
-      <pubDate>Sat, 26 Dec 2026 15:44:36 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for qwen/qwen3-30b-a3b-instruct-2507: cache_read_mtok, input_mtok.</p>
-<pre>--- OpenRouter: qwen/qwen3-30b-a3b-instruct-2507 ---
-- cache_read_mtok: $0.1/M
-- input_mtok: $0.1/M
-+ input_mtok: $0.09/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
-      <link>https://github.com/CyberTofue/Superintelligence-1</link>
-      <guid isPermaLink="false">68e66e3d81062c22</guid>
-      <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (253 pts, 161 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
-    </item>
-    <item>
-      <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
-      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-      <guid isPermaLink="false">4841d549aecf6119</guid>
-      <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (278 pts, 143 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
   </channel>
 </rss>

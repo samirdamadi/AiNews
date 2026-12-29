@@ -1401,9 +1401,9 @@
     "context_length": 1048576,
     "created": 1781631930,
     "prices": {
-      "input_mtok": 0.62,
-      "output_mtok": 2.42,
-      "cache_read_mtok": 0.14
+      "input_mtok": 0.065,
+      "output_mtok": 5.2,
+      "cache_read_mtok": 0.055
     },
     "doc_url": "https://openrouter.ai/z-ai/glm-5.2"
   },
@@ -1750,9 +1750,9 @@
     "context_length": 262144,
     "created": 1775227989,
     "prices": {
-      "input_mtok": 0.075,
-      "output_mtok": 0.225,
-      "cache_read_mtok": 0.0375
+      "input_mtok": 0.06375,
+      "output_mtok": 0.19125,
+      "cache_read_mtok": 0.031875
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
   },
@@ -1764,9 +1764,9 @@
     "context_length": 262144,
     "created": 1775148486,
     "prices": {
-      "input_mtok": 0.083,
-      "output_mtok": 0.139,
-      "cache_read_mtok": 0.042
+      "input_mtok": 0.103,
+      "output_mtok": 0.173,
+      "cache_read_mtok": 0.052
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
   },
