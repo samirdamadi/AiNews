@@ -1,8 +1,295 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:28:43Z",
-  "total_diffs": 26,
+  "generated_at": "2026-12-29T02:38:20Z",
+  "total_diffs": 28,
   "items": [
+    {
+      "id": "3de89cbdadb3fa84",
+      "title": "Google AI Deprecations changed: Gemini 3 models",
+      "url": "https://aistudio.google.com/docs/deprecations.md#gemini-3-models",
+      "canonical_url": "https://aistudio.google.com/docs/deprecations#diff-19cea13d718c",
+      "source_id": "google_ai_docs_watch",
+      "source_name": "Google AI Docs (Deprecations)",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T02:38:20Z",
+      "discovered_at": "2026-12-29T02:38:20Z",
+      "summary": "Semantic doc diff detected in 1 section(s) of Deprecations [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-3",
+        "gemini-3.5-flash",
+        "gemini-3.6",
+        "gemini-3.6-flash"
+      ],
+      "categories": [],
+      "score": 200,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:BREAKING_DEPRECATION",
+          "delta": 45,
+          "reason": "Matched BREAKING_DEPRECATION rule"
+        },
+        {
+          "rule": "impact:NEW_MODEL",
+          "delta": 30,
+          "reason": "Matched NEW_MODEL rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Gemini 3 models",
+          "anchor": "gemini-3-models",
+          "unified_diff": "@@ -201,5 +201,24 @@\n <td>\n \n-`gemini-3.6-flash` (`gemini-3.5-flash` is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to `gemini-3.6-flash`)\n+`gemini-3.6-flash`\n+\n+`gemini-3.5-flash` is deprecated and no longer available in Google AI\n+Studio. The endpoint stays active and automatically routes API requests to\n+`gemini-3.6-flash`. Automatic routing introduces three breaking API changes:\n+\n+*   Requests ending with a `model` turn (including prefilled `model` turns\n+    or a `model` turn followed by an empty `user` turn) fail with an HTTP\n+    `400` error.\n+*   Gemini 3.6 Flash silently ignores in-range `temperature` and `top_p`\n+    values, plus `top_k` in the GenerateContent API. Out-of-range values and\n+    Interactions API `top_k` requests return HTTP `400`.\n+*   Prompts that require raw structured text, such as XML or YAML, before\n+    tool calls can trigger a `MALFORMED_FUNCTION_CALL` finish reason (or a\n+    `malformed_tool_call` error in the Interactions API).\n+\n+Review\n+[API changes and parameter updates](/docs/whats-new-gemini-3.6#api-changes-and-parameter-updates)\n+and\n+[Workarounds for pre-tool text requirements](/docs/function-calling#workarounds-for-pre-tool-text-requirements).\n \n </td>",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "`gemini-3.6-flash`",
+            "",
+            "`gemini-3.5-flash` is deprecated and no longer available in Google AI",
+            "Studio. The endpoint stays active and automatically routes API requests to",
+            "`gemini-3.6-flash`. Automatic routing introduces three breaking API changes:",
+            "",
+            "*   Requests ending with a `model` turn (including prefilled `model` turns",
+            "    or a `model` turn followed by an empty `user` turn) fail with an HTTP",
+            "    `400` error.",
+            "*   Gemini 3.6 Flash silently ignores in-range `temperature` and `top_p`",
+            "    values, plus `top_k` in the GenerateContent API. Out-of-range values and",
+            "    Interactions API `top_k` requests return HTTP `400`."
+          ],
+          "removed_lines": [
+            "`gemini-3.6-flash` (`gemini-3.5-flash` is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to `gemini-3.6-flash`)"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "deprecations",
+        "doc_target_label": "Deprecations",
+        "triggers": [
+          "API_SURFACE",
+          "BEHAVIORAL_BILLING"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T02:38:20Z",
+      "discovered_at": "2026-12-29T02:38:20Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.015/M",
+            "+ input_mtok: $0.15/M",
+            "+ output_mtok: $0.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0075/M",
+            "- input_mtok: $0.075/M",
+            "- output_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T02:38:20Z",
+      "discovered_at": "2026-12-29T02:38:20Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "+ cache_read_mtok: $0.04/M\n- input_mtok: $0.2/M\n+ input_mtok: $0.08/M\n- output_mtok: $0.4/M\n+ output_mtok: $0.133/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.04/M",
+            "+ input_mtok: $0.08/M",
+            "+ output_mtok: $0.133/M"
+          ],
+          "removed_lines": [
+            "- input_mtok: $0.2/M",
+            "- output_mtok: $0.4/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "25679e355315d1b7",
+      "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 235B A22B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
+      "canonical_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507#oracle-25679e355315d1b7",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T02:38:20Z",
+      "discovered_at": "2026-12-29T02:38:20Z",
+      "summary": "Changed on OpenRouter for qwen/qwen3-235b-a22b-2507: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "qwen3-235b",
+        "qwen3-235b-a22b-2507"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: qwen/qwen3-235b-a22b-2507",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.05/M\n- input_mtok: $0.14/M\n+ input_mtok: $0.09/M\n- output_mtok: $0.8/M\n+ output_mtok: $0.55/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_mtok: $0.09/M",
+            "+ output_mtok: $0.55/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.05/M",
+            "- input_mtok: $0.14/M",
+            "- output_mtok: $0.8/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "8e09426e50408945",
       "title": "OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -> gpt-realtime-2.1-mini",
@@ -660,72 +947,6 @@
       }
     },
     {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0075/M",
-            "+ input_mtok: $0.075/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.015/M",
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "cf1d42d2b53975b6",
       "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
@@ -1049,15 +1270,15 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4-pro",
           "anchor": "",
-          "unified_diff": "- input_mtok: $0.89/M\n+ input_mtok: $0.8688/M",
+          "unified_diff": "- input_mtok: $0.8688/M\n+ input_mtok: $0.89/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ input_mtok: $0.8688/M"
+            "+ input_mtok: $0.89/M"
           ],
           "removed_lines": [
-            "- input_mtok: $0.89/M"
+            "- input_mtok: $0.8688/M"
           ]
         }
       ],
@@ -1353,70 +1574,6 @@
       "quarantine_reason": "",
       "metadata": {
         "oracle": "genai_prices",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T08:21:13Z",
-      "discovered_at": "2026-12-28T08:21:13Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.025/M\n- input_mtok: $0.049/M\n+ input_mtok: $0.2/M\n- output_mtok: $0.082/M\n+ output_mtok: $0.4/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ input_mtok: $0.2/M",
-            "+ output_mtok: $0.4/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.025/M",
-            "- input_mtok: $0.049/M",
-            "- output_mtok: $0.082/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
         "diff_kind": "pricing_oracle_diff"
       }
     },

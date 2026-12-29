@@ -4,8 +4,108 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 19:29:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:38:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI Deprecations changed: Gemini 3 models</title>
+      <link>https://aistudio.google.com/docs/deprecations.md#gemini-3-models</link>
+      <guid isPermaLink="false">3de89cbdadb3fa84</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>BREAKING_DEPRECATION</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 200 · Tags: BREAKING_DEPRECATION, NEW_MODEL</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Deprecations [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- Gemini 3 models ---
+@@ -201,5 +201,24 @@
+ &lt;td&gt;
+ 
+-`gemini-3.6-flash` (`gemini-3.5-flash` is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to `gemini-3.6-flash`)
++`gemini-3.6-flash`
++
++`gemini-3.5-flash` is deprecated and no longer available in Google AI
++Studio. The endpoint stays active and automatically routes API requests to
++`gemini-3.6-flash`. Automatic routing introduces three breaking API changes:
++
++*   Requests ending with a `model` turn (including prefilled `model` turns
++    or a `model` turn followed by an empty `user` turn) fail with an HTTP
++    `400` error.
++*   Gemini 3.6 Flash silently ignores in-range `temperature` and `top_p`
++    values, plus `top_k` in the GenerateContent API. Out-of-range values and
++    Interactions API `top_k` requests return HTTP `400`.
++*   Prompts that require raw structured text, such as XML or YAML, before
++    tool calls can trigger a `MALFORMED_FUNCTION_CALL` finish reason (or a
++    `malformed_tool_call` error in the Interactions API).
++
++Review
++[API changes and parameter updates](/docs/whats-new-gemini-3.6#api-changes-and-parameter-updates)
++and
++[Workarounds for pre-tool text requirem</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI new doc published: Rate limits</title>
+      <link>https://docs.mistral.ai/inference/rate-limits.md</link>
+      <guid isPermaLink="false">1f281171f6b18e62</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Mistral AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Mistral AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days.</p>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
++ cache_read_mtok: $0.04/M
+- input_mtok: $0.2/M
++ input_mtok: $0.08/M
+- output_mtok: $0.4/M
++ output_mtok: $0.133/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 235B A22B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-235b-a22b-2507</link>
+      <guid isPermaLink="false">25679e355315d1b7</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-235b-a22b-2507: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-235b-a22b-2507 ---
+- cache_read_mtok: $0.05/M
+- input_mtok: $0.14/M
++ input_mtok: $0.09/M
+- output_mtok: $0.8/M
++ output_mtok: $0.55/M</pre>]]></description>
+    </item>
     <item>
       <title>OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -&gt; gpt-realtime-2.1-mini</title>
       <link>https://developers.openai.com/api/docs/deprecations</link>
@@ -30,9 +130,9 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>BREAKING_DEPRECATION</category>
       <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: BREAKING_DEPRECATION, API_SDK</strong></p>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: API_SDK, BREAKING_DEPRECATION</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Changelog [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- [Added] December 22, 2026 ---
 +## December 22, 2026 {#12-22-2026}
@@ -62,9 +162,9 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Moonshot / Kimi</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 185 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 185 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- FAQ ---
 @@ -3,5 +3,5 @@
@@ -151,10 +251,10 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Moonshot / Kimi</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
+      <category>COST_CACHE_BILLING</category>
       <category>NEW_MODEL</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 155 · Tags: COST_CACHE_BILLING, CHINA_AI, NEW_MODEL</strong></p>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 155 · Tags: CHINA_AI, COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Chat Pricing [API_SURFACE]. Inspect before/after diff hunk below.</p>
 <pre>--- K3 Series Models ---
 @@ -1,5 +1,5 @@
@@ -201,24 +301,6 @@
 + input_mtok: $0.06375/M
 - output_mtok: $0.225/M
 + output_mtok: $0.1913/M</pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
     </item>
     <item>
       <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -322,8 +404,8 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- input_mtok: $0.89/M
-+ input_mtok: $0.8688/M</pre>
+- input_mtok: $0.8688/M
++ input_mtok: $0.89/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
@@ -413,23 +495,6 @@
 + cache_read_mtok: 0.1
 + input_mtok: 1.6
 + output_mtok: 6.2</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.025/M
-- input_mtok: $0.049/M
-+ input_mtok: $0.2/M
-- output_mtok: $0.082/M
-+ output_mtok: $0.4/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>

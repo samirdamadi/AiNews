@@ -365,6 +365,11 @@
       "url": "https://docs.mistral.ai/api/endpoint/beta/observability/datasets/records.md",
       "description": "(beta) Observability API - dataset records."
     },
+    "https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md": {
+      "title": "Beta Observability Destinations",
+      "url": "https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md",
+      "description": "(beta) Observability - Destinations API."
+    },
     "https://docs.mistral.ai/api/endpoint/beta/observability/evaluations.md": {
       "title": "Beta Observability Evaluations",
       "url": "https://docs.mistral.ai/api/endpoint/beta/observability/evaluations.md",
@@ -844,6 +849,11 @@
       "title": "Quickstart: send your first API request",
       "url": "https://docs.mistral.ai/inference/quickstarts/send-your-first-request.md",
       "description": "Install the Mistral SDK and get your first answer from a Mistral model in Python, TypeScript, or curl, in about 5 minutes."
+    },
+    "https://docs.mistral.ai/inference/rate-limits.md": {
+      "title": "Rate limits",
+      "url": "https://docs.mistral.ai/inference/rate-limits.md",
+      "description": "Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days."
     },
     "https://docs.mistral.ai/inference/regional-inference.md": {
       "title": "Regional inference",
@@ -2225,16 +2235,6 @@
       "url": "https://docs.mistral.ai/resources/release-notes.md",
       "description": "The latest updates, improvements, and fixes from Mistral AI."
     },
-    "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md": {
-      "title": "Vibe and Vibe Studio: one unified platform",
-      "url": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md",
-      "description": "2027-02-02 · What's new · Major release, Studio, Vibe Work, Vibe Code"
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md": {
-      "title": "DeepSeek V4.1 Flash 1214 available on the Mistral API",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md",
-      "description": "2026-12-22 · What's new · Models, API"
-    },
     "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family.md": {
       "title": "Voxtral 3.1 audio model family in Public Preview",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family.md",
@@ -2350,44 +2350,14 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2026-11-12-spending-limits-in-admin-panel.md",
       "description": "2026-11-12 · What's new · Major release, Studio, API"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-studio-apps-in-vibe-code-web.md": {
-      "title": "Studio apps in Vibe Code Web",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-studio-apps-in-vibe-code-web.md",
-      "description": ""
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-agents-write-an-agent-once-run-it-anywhere.md": {
+      "title": "Managed Agents: write an agent once, run it anywhere",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-agents-write-an-agent-once-run-it-anywhere.md",
+      "description": "2026-11-05 · What's new · Studio, API"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-online-evaluations-catch-regressions-on-live-traffic.md": {
-      "title": "Online evaluations: catch regressions on live traffic",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-online-evaluations-catch-regressions-on-live-traffic.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-webhooks-and-triggers-react-to-events-in-your-tools.md": {
-      "title": "Webhooks and triggers: react to events in your tools",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-webhooks-and-triggers-react-to-events-in-your-tools.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-tracing-for-managed-agents.md": {
-      "title": "Tracing for managed agents",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-tracing-for-managed-agents.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-build-datasets-from-production-telemetry.md": {
-      "title": "Build datasets from production telemetry",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-build-datasets-from-production-telemetry.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-datasets-for-evaluations.md": {
-      "title": "Managed datasets for evaluations",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-datasets-for-evaluations.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-offline-evaluations-with-the-evaluation-sdk.md": {
-      "title": "Offline evaluations with the Evaluation SDK",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-offline-evaluations-with-the-evaluation-sdk.md",
-      "description": ""
-    },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-mistral-apps-cli-scaffold-develop-and-deploy-studio-apps.md": {
-      "title": "Mistral Apps CLI: scaffold, develop, and deploy Studio apps",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-mistral-apps-cli-scaffold-develop-and-deploy-studio-apps.md",
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-workflow-builder-describe-your-automation-in-natural-language.md": {
+      "title": "Workflow builder: describe your automation in natural language",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-workflow-builder-describe-your-automation-in-natural-language.md",
       "description": ""
     },
     "https://docs.mistral.ai/resources/release-notes/2026-11-05-http-api-connectors-connect-any-web-api.md": {
@@ -2395,15 +2365,45 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-http-api-connectors-connect-any-web-api.md",
       "description": ""
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-workflow-builder-describe-your-automation-in-natural-language.md": {
-      "title": "Workflow builder: describe your automation in natural language",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-workflow-builder-describe-your-automation-in-natural-language.md",
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-mistral-apps-cli-scaffold-develop-and-deploy-studio-apps.md": {
+      "title": "Mistral Apps CLI: scaffold, develop, and deploy Studio apps",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-mistral-apps-cli-scaffold-develop-and-deploy-studio-apps.md",
       "description": ""
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-agents-write-an-agent-once-run-it-anywhere.md": {
-      "title": "Managed Agents: write an agent once, run it anywhere",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-agents-write-an-agent-once-run-it-anywhere.md",
-      "description": "2026-11-05 · What's new · Studio, API"
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-offline-evaluations-with-the-evaluation-sdk.md": {
+      "title": "Offline evaluations with the Evaluation SDK",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-offline-evaluations-with-the-evaluation-sdk.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-datasets-for-evaluations.md": {
+      "title": "Managed datasets for evaluations",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-managed-datasets-for-evaluations.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-build-datasets-from-production-telemetry.md": {
+      "title": "Build datasets from production telemetry",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-build-datasets-from-production-telemetry.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-tracing-for-managed-agents.md": {
+      "title": "Tracing for managed agents",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-tracing-for-managed-agents.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-webhooks-and-triggers-react-to-events-in-your-tools.md": {
+      "title": "Webhooks and triggers: react to events in your tools",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-webhooks-and-triggers-react-to-events-in-your-tools.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-online-evaluations-catch-regressions-on-live-traffic.md": {
+      "title": "Online evaluations: catch regressions on live traffic",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-online-evaluations-catch-regressions-on-live-traffic.md",
+      "description": ""
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-11-05-studio-apps-in-vibe-code-web.md": {
+      "title": "Studio apps in Vibe Code Web",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-11-05-studio-apps-in-vibe-code-web.md",
+      "description": ""
     },
     "https://docs.mistral.ai/resources/release-notes/2026-10-30-managed-search-index-a-managed-vector-index-for-agents-and-workflows.md": {
       "title": "Managed search index: a managed vector index for agents and workflows",
@@ -2450,14 +2450,14 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2026-10-06-mistral-large-4-public-preview.md",
       "description": "2026-10-06 · What's new · Models"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-09-29-leanstral-1-5-deprecation.md": {
-      "title": "Deprecation notice: Leanstral 1.5 (labs-leanstral-1-5)",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-09-29-leanstral-1-5-deprecation.md",
-      "description": "2026-09-29 · Deprecation · Models"
-    },
     "https://docs.mistral.ai/resources/release-notes/2026-09-29-ocr-4-0-deprecation.md": {
       "title": "Deprecation notice: OCR 4.0 (mistral-ocr-4-0)",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-09-29-ocr-4-0-deprecation.md",
+      "description": "2026-09-29 · Deprecation · Models"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-09-29-leanstral-1-5-deprecation.md": {
+      "title": "Deprecation notice: Leanstral 1.5 (labs-leanstral-1-5)",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-09-29-leanstral-1-5-deprecation.md",
       "description": "2026-09-29 · Deprecation · Models"
     },
     "https://docs.mistral.ai/resources/release-notes/2026-09-29-zai-glm-5-2-deprecation.md": {
@@ -2515,15 +2515,15 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2026-07-31-enhanced-search-and-filtering-for-workflows.md",
       "description": "2026-07-31 · Improvement · Studio"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-api-block-confidence-scores.md": {
-      "title": "OCR API: block-level confidence score granularity",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-api-block-confidence-scores.md",
-      "description": "2026-07-16 · Improvement · API"
-    },
     "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-4-1-release.md": {
       "title": "Mistral OCR 4.1 released",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-4-1-release.md",
       "description": "2026-07-16 · What's new · Models"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-api-block-confidence-scores.md": {
+      "title": "OCR API: block-level confidence score granularity",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-api-block-confidence-scores.md",
+      "description": "2026-07-16 · Improvement · API"
     },
     "https://docs.mistral.ai/resources/release-notes/2026-06-30-leanstral-1-5-release.md": {
       "title": "Leanstral 1.5 released",
@@ -2575,30 +2575,30 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2026-03-16-leanstral-release.md",
       "description": "2026-03-16 · What's new · Models"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-03-12-custom-guardrails-for-agents-and-conversations.md": {
-      "title": "Custom Guardrails support for Agents, Conversations, and Chat Completions",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-03-12-custom-guardrails-for-agents-and-conversations.md",
-      "description": "2026-03-12 · What's new · API, Studio"
-    },
     "https://docs.mistral.ai/resources/release-notes/2026-03-12-mistral-moderation-2603-release.md": {
       "title": "Mistral Moderation 2 (26.03) released",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-03-12-mistral-moderation-2603-release.md",
       "description": "2026-03-12 · What's new · Models"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-03-12-custom-guardrails-for-agents-and-conversations.md": {
+      "title": "Custom Guardrails support for Agents, Conversations, and Chat Completions",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-03-12-custom-guardrails-for-agents-and-conversations.md",
+      "description": "2026-03-12 · What's new · API, Studio"
     },
     "https://docs.mistral.ai/resources/release-notes/2026-02-04-voxtral-mini-transcribe-2-and-realtime.md": {
       "title": "Voxtral Mini Transcribe 2, Voxtral Mini Transcribe Realtime, context biasing, and diarization",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-02-04-voxtral-mini-transcribe-2-and-realtime.md",
       "description": "2026-02-04 · What's new · Models, API"
     },
-    "https://docs.mistral.ai/resources/release-notes/2026-01-27-document-annotations-8-page-limit-removed.md": {
-      "title": "Document Annotations update: 8-page limit removed",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-01-27-document-annotations-8-page-limit-removed.md",
-      "description": "2026-01-27 · Improvement · API"
-    },
     "https://docs.mistral.ai/resources/release-notes/2026-01-27-vibe-2-0-and-devstral-2-paid-api.md": {
       "title": "Vibe 2.0 released and Devstral 2.0 moves to paid API access",
       "url": "https://docs.mistral.ai/resources/release-notes/2026-01-27-vibe-2-0-and-devstral-2-paid-api.md",
       "description": "2026-01-27 · What's new · Vibe Code, Models"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2026-01-27-document-annotations-8-page-limit-removed.md": {
+      "title": "Document Annotations update: 8-page limit removed",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-01-27-document-annotations-8-page-limit-removed.md",
+      "description": "2026-01-27 · Improvement · API"
     },
     "https://docs.mistral.ai/resources/release-notes/2026-01-19-inline-batching-api.md": {
       "title": "Inline batching available in the Batch API",
@@ -2650,15 +2650,15 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2025-07-30-codestral-2508-release.md",
       "description": "2025-07-30 · What's new · Models"
     },
-    "https://docs.mistral.ai/resources/release-notes/2025-07-24-document-library-api-and-audio-sdk-support.md": {
-      "title": "Document Library API and SDK audio/transcription support",
-      "url": "https://docs.mistral.ai/resources/release-notes/2025-07-24-document-library-api-and-audio-sdk-support.md",
-      "description": "2025-07-24 · What's new · API, Studio"
-    },
     "https://docs.mistral.ai/resources/release-notes/2025-07-24-magistral-1-1-release.md": {
       "title": "Magistral Medium 1.1 and Magistral Small 1.1 released",
       "url": "https://docs.mistral.ai/resources/release-notes/2025-07-24-magistral-1-1-release.md",
       "description": "2025-07-24 · What's new · Models"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2025-07-24-document-library-api-and-audio-sdk-support.md": {
+      "title": "Document Library API and SDK audio/transcription support",
+      "url": "https://docs.mistral.ai/resources/release-notes/2025-07-24-document-library-api-and-audio-sdk-support.md",
+      "description": "2025-07-24 · What's new · API, Studio"
     },
     "https://docs.mistral.ai/resources/release-notes/2025-07-15-voxtral-audio-models-and-transcription-api.md": {
       "title": "Voxtral audio models and Transcription API released",
@@ -2785,15 +2785,15 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2024-09-13-le-chat-prompt-exfiltration-mitigation.md",
       "description": "2024-09-13 · Security · Vibe Work"
     },
-    "https://docs.mistral.ai/resources/release-notes/2024-07-29-agents-api-release.md": {
-      "title": "Agents API released",
-      "url": "https://docs.mistral.ai/resources/release-notes/2024-07-29-agents-api-release.md",
-      "description": "2024-07-29 · What's new · API, Studio"
-    },
     "https://docs.mistral.ai/resources/release-notes/2024-07-29-python-and-js-sdks-v1.md": {
       "title": "Python and JavaScript SDKs v1.0 released",
       "url": "https://docs.mistral.ai/resources/release-notes/2024-07-29-python-and-js-sdks-v1.md",
       "description": "2024-07-29 · What's new · API"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2024-07-29-agents-api-release.md": {
+      "title": "Agents API released",
+      "url": "https://docs.mistral.ai/resources/release-notes/2024-07-29-agents-api-release.md",
+      "description": "2024-07-29 · What's new · API, Studio"
     },
     "https://docs.mistral.ai/resources/release-notes/2024-07-24-mistral-large-2-release.md": {
       "title": "Mistral Large 2 released",
@@ -2850,34 +2850,34 @@
       "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-mistral-large-and-mistral-small-api-endpoints.md",
       "description": "2024-02-26 · What's new · Models, API"
     },
-    "https://docs.mistral.ai/resources/release-notes/2024-02-26-le-chat-launch.md": {
-      "title": "Introducing Le Chat",
-      "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-le-chat-launch.md",
-      "description": "2024-02-26 · What's new · Vibe Work"
+    "https://docs.mistral.ai/resources/release-notes/2024-02-26-function-calling-and-json-mode.md": {
+      "title": "Function calling and JSON mode in the API",
+      "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-function-calling-and-json-mode.md",
+      "description": "2024-02-26 · What's new · API"
     },
     "https://docs.mistral.ai/resources/release-notes/2024-02-26-la-plateforme-multi-currency-and-enterprise-admin.md": {
       "title": "La Plateforme: multi-currency billing and enterprise admin management",
       "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-la-plateforme-multi-currency-and-enterprise-admin.md",
       "description": "2024-02-26 · What's new · Cloud, Studio"
     },
-    "https://docs.mistral.ai/resources/release-notes/2024-02-26-function-calling-and-json-mode.md": {
-      "title": "Function calling and JSON mode in the API",
-      "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-function-calling-and-json-mode.md",
-      "description": "2024-02-26 · What's new · API"
+    "https://docs.mistral.ai/resources/release-notes/2024-02-26-le-chat-launch.md": {
+      "title": "Introducing Le Chat",
+      "url": "https://docs.mistral.ai/resources/release-notes/2024-02-26-le-chat-launch.md",
+      "description": "2024-02-26 · What's new · Vibe Work"
     },
     "https://docs.mistral.ai/resources/release-notes/2024-01-16-token-usage-in-streaming-requests.md": {
       "title": "Token usage information in streaming responses",
       "url": "https://docs.mistral.ai/resources/release-notes/2024-01-16-token-usage-in-streaming-requests.md",
       "description": "2024-01-16 · Improvement · API"
     },
-    "https://docs.mistral.ai/resources/release-notes/2024-01-11-guardrailing-safe-prompt-documentation-fix.md": {
-      "title": "Guardrailing documentation fix: safe_prompt parameter",
-      "url": "https://docs.mistral.ai/resources/release-notes/2024-01-11-guardrailing-safe-prompt-documentation-fix.md",
-      "description": "2024-01-11 · Improvement · API"
-    },
     "https://docs.mistral.ai/resources/release-notes/2024-01-11-strict-api-parameter-validation.md": {
       "title": "Strict API parameter validation",
       "url": "https://docs.mistral.ai/resources/release-notes/2024-01-11-strict-api-parameter-validation.md",
+      "description": "2024-01-11 · Improvement · API"
+    },
+    "https://docs.mistral.ai/resources/release-notes/2024-01-11-guardrailing-safe-prompt-documentation-fix.md": {
+      "title": "Guardrailing documentation fix: safe_prompt parameter",
+      "url": "https://docs.mistral.ai/resources/release-notes/2024-01-11-guardrailing-safe-prompt-documentation-fix.md",
       "description": "2024-01-11 · Improvement · API"
     },
     "https://docs.mistral.ai/resources/sdks.md": {
@@ -3093,7 +3093,7 @@
     "https://docs.mistral.ai/studio/agents/getting-started.md": {
       "title": "Get started",
       "url": "https://docs.mistral.ai/studio/agents/getting-started.md",
-      "description": "Discover Managed Agents, build and chat with a first agent, deploy it with Studio, and move code from the Agents API."
+      "description": "Discover Managed Agents, build and chat with your first agent, deploy it with Studio, and move code from the Agents API."
     },
     "https://docs.mistral.ai/studio/agents/getting-started/deploy-it.md": {
       "title": "Deploy your agent",
@@ -3501,9 +3501,9 @@
       "description": "Generate speech from text with a saved voice or a reference audio clip, and follow best practices for prompts and audio formats."
     },
     "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md": {
-      "title": "Voices",
+      "title": "Voices (deprecated)",
       "url": "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md",
-      "description": "Save audio samples as reusable voices, then create, list, get, update, delete, and sample them by voice ID."
+      "description": "Deprecated voice management guide. Use the current Voices guide and GET /v2/audio/voices instead."
     },
     "https://docs.mistral.ai/studio/audio/migrate-from-voxtral-2.md": {
       "title": "Migrate from Voxtral 2",

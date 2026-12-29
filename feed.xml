@@ -4,8 +4,239 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 19:29:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:38:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI Deprecations changed: Gemini 3 models</title>
+      <link>https://aistudio.google.com/docs/deprecations.md#gemini-3-models</link>
+      <guid isPermaLink="false">3de89cbdadb3fa84</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>BREAKING_DEPRECATION</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 200 · Tags: BREAKING_DEPRECATION, NEW_MODEL</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Deprecations [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- Gemini 3 models ---
+@@ -201,5 +201,24 @@
+ &lt;td&gt;
+ 
+-`gemini-3.6-flash` (`gemini-3.5-flash` is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to `gemini-3.6-flash`)
++`gemini-3.6-flash`
++
++`gemini-3.5-flash` is deprecated and no longer available in Google AI
++Studio. The endpoint stays active and automatically routes API requests to
++`gemini-3.6-flash`. Automatic routing introduces three breaking API changes:
++
++*   Requests ending with a `model` turn (including prefilled `model` turns
++    or a `model` turn followed by an empty `user` turn) fail with an HTTP
++    `400` error.
++*   Gemini 3.6 Flash silently ignores in-range `temperature` and `top_p`
++    values, plus `top_k` in the GenerateContent API. Out-of-range values and
++    Interactions API `top_k` requests return HTTP `400`.
++*   Prompts that require raw structured text, such as XML or YAML, before
++    tool calls can trigger a `MALFORMED_FUNCTION_CALL` finish reason (or a
++    `malformed_tool_call` error in the Interactions API).
++
++Review
++[API changes and parameter updates](/docs/whats-new-gemini-3.6#api-changes-and-parameter-updates)
++and
++[Workarounds for pre-tool text requirem</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI new doc published: Rate limits</title>
+      <link>https://docs.mistral.ai/inference/rate-limits.md</link>
+      <guid isPermaLink="false">1f281171f6b18e62</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Mistral AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Mistral AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days.</p>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
++ cache_read_mtok: $0.04/M
+- input_mtok: $0.2/M
++ input_mtok: $0.08/M
+- output_mtok: $0.4/M
++ output_mtok: $0.133/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 235B A22B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-235b-a22b-2507</link>
+      <guid isPermaLink="false">25679e355315d1b7</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-235b-a22b-2507: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-235b-a22b-2507 ---
+- cache_read_mtok: $0.05/M
+- input_mtok: $0.14/M
++ input_mtok: $0.09/M
+- output_mtok: $0.8/M
++ output_mtok: $0.55/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI new doc published: Beta Observability Destinations</title>
+      <link>https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md</link>
+      <guid isPermaLink="false">b3a33b58446697c4</guid>
+      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
+      <category>models_labs</category>
+      <category>Mistral AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] Mistral AI · Score 70 · Tags: API_SDK</strong></p>
+<p>(beta) Observability - Destinations API.</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/vue@3.0.355</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.355</link>
+      <guid isPermaLink="false">32524e7284000a44</guid>
+      <pubDate>Tue, 29 Dec 2026 02:24:06 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@6.0.355</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%406.0.355</link>
+      <guid isPermaLink="false">f941ffa63487fe5c</guid>
+      <pubDate>Tue, 29 Dec 2026 02:23:42 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - @ai-sdk/gateway@3.0.260</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/workflow-harness@1.0.228</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.228</link>
+      <guid isPermaLink="false">97220bf6ad785c79</guid>
+      <pubDate>Tue, 29 Dec 2026 02:13:58 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/workflow@2.0.144</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.144</link>
+      <guid isPermaLink="false">f393fe91bab1e893</guid>
+      <pubDate>Tue, 29 Dec 2026 02:13:55 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: @ai-sdk/vue@4.0.212</title>
+      <link>https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.212</link>
+      <guid isPermaLink="false">46e3356dc389231f</guid>
+      <pubDate>Tue, 29 Dec 2026 02:13:52 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel AI SDK: ai@7.1.22</title>
+      <link>https://github.com/vercel/ai/releases/tag/ai%407.1.22</link>
+      <guid isPermaLink="false">4b0939b6e69bba00</guid>
+      <pubDate>Tue, 29 Dec 2026 02:12:22 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Vercel AI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Vercel AI · Score 50 · Tags: API_SDK</strong></p>
+<p>### Patch Changes - fec9dbf: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [9a541c6] - @ai-sdk/gateway@4.0.182</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: SDK TypeScript Release v0.1.64 (sdk-typescript-v0.1.64)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64</link>
+      <guid isPermaLink="false">6b4bb0caf65b834a</guid>
+      <pubDate>Tue, 29 Dec 2026 01:35:33 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Release v0.34.0</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0</link>
+      <guid isPermaLink="false">5f143193db516e2b</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:39 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - feat(serve): let create_sub_session specify reasoning effort ([#22558](https://github.com/QwenLM/qwen-code/pull/22558)) by @callmeYe - feat(managed): Cache verified workspace pull request lists and revalidate stale…</p>]]></description>
+    </item>
+    <item>
+      <title>Fraude – Anthropic Wall of Shame</title>
+      <link>https://edison-land.github.io/fraude/?lang=en</link>
+      <guid isPermaLink="false">546fedce1575771e</guid>
+      <pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (419 pts, 86 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
+    </item>
+    <item>
+      <title>Check if Claude Desktop's hidden device check ran on your computer</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="false">6b653f0c2ded47fd</guid>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (720 pts, 252 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
+    </item>
+    <item>
+      <title>The Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">7a4c3f61dba863e5</guid>
+      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (308 pts, 171 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
+    </item>
     <item>
       <title>OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -&gt; gpt-realtime-2.1-mini</title>
       <link>https://developers.openai.com/api/docs/deprecations</link>
@@ -30,9 +261,9 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>BREAKING_DEPRECATION</category>
       <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: BREAKING_DEPRECATION, API_SDK</strong></p>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: API_SDK, BREAKING_DEPRECATION</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Changelog [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- [Added] December 22, 2026 ---
 +## December 22, 2026 {#12-22-2026}
@@ -62,9 +293,9 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Moonshot / Kimi</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 185 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 185 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
 <pre>--- FAQ ---
 @@ -3,5 +3,5 @@
@@ -151,10 +382,10 @@
       <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
       <category>critical</category>
       <category>Moonshot / Kimi</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
+      <category>COST_CACHE_BILLING</category>
       <category>NEW_MODEL</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 155 · Tags: COST_CACHE_BILLING, CHINA_AI, NEW_MODEL</strong></p>
+      <description><![CDATA[<p><strong>[CRITICAL] Moonshot / Kimi · Score 155 · Tags: CHINA_AI, COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Semantic doc diff detected in 1 section(s) of Chat Pricing [API_SURFACE]. Inspect before/after diff hunk below.</p>
 <pre>--- K3 Series Models ---
 @@ -1,5 +1,5 @@
@@ -201,24 +432,6 @@
 + input_mtok: $0.06375/M
 - output_mtok: $0.225/M
 + output_mtok: $0.1913/M</pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
     </item>
     <item>
       <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -281,6 +494,18 @@
 + output_mtok: $0.28/M</pre>]]></description>
     </item>
     <item>
+      <title>NVIDIA open-weight release: NVIDIA-Nemotron-Labs-Dory2.0-4B (+BF16, GGUF, NVFP4, NVFP4-GGUF)</title>
+      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF</link>
+      <guid isPermaLink="false">1c8580f6522b6df1</guid>
+      <pubDate>Mon, 28 Dec 2026 18:57:24 +0000</pubDate>
+      <category>models_labs</category>
+      <category>NVIDIA</category>
+      <category>OPEN_WEIGHTS</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
+<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (538 likes)</p>]]></description>
+    </item>
+    <item>
       <title>6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">3b4b10a10b3e2a59</guid>
@@ -302,6 +527,16 @@
 <p>Of the 110 open-weight LLMs I looked at in 2026, 88% of those below 100B parameters use GQA, and 68% of those at 500B or above use MLA.</p>]]></description>
     </item>
     <item>
+      <title>FastAPI now supports MCP (powered by FastMCP)</title>
+      <link>https://fastapi.tiangolo.com/tutorial/mcp/</link>
+      <guid isPermaLink="false">d1cd9a46f7ee53be</guid>
+      <pubDate>Mon, 28 Dec 2026 12:43:26 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
+<p>Hacker News (200 pts, 45 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
+    </item>
+    <item>
       <title>Anthropic is stealing researchers' work and banning their accounts?</title>
       <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
       <guid isPermaLink="false">d63acf7be6109a88</guid>
@@ -309,7 +544,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1320 pts, 431 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+<p>Hacker News (1858 pts, 542 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
     </item>
     <item>
       <title>Joining Thinking Machines</title>
@@ -319,7 +554,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (170 pts, 60 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
+<p>Hacker News (192 pts, 74 comments) — https://news.ycombinator.com/item?id=51084032</p>]]></description>
     </item>
     <item>
       <title>DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)</title>
@@ -363,8 +598,8 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- input_mtok: $0.89/M
-+ input_mtok: $0.8688/M</pre>
+- input_mtok: $0.8688/M
++ input_mtok: $0.89/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
@@ -456,23 +691,6 @@
 + output_mtok: 6.2</pre>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.025/M
-- input_mtok: $0.049/M
-+ input_mtok: $0.2/M
-- output_mtok: $0.082/M
-+ output_mtok: $0.4/M</pre>]]></description>
-    </item>
-    <item>
       <title>Qwen Code CLI: SDK TypeScript Release v0.1.63 (sdk-typescript-v0.1.63)</title>
       <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63</link>
       <guid isPermaLink="false">f00af4d027acd0d4</guid>
@@ -516,7 +734,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (326 pts, 104 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
+<p>Hacker News (335 pts, 107 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
@@ -526,7 +744,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (2443 pts, 682 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
+<p>Hacker News (2949 pts, 772 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -554,7 +772,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (154 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
+<p>Hacker News (155 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
     </item>
     <item>
       <title>Anthropic engineer: "Claude should be allowed to kill in some circumstances"</title>
@@ -564,7 +782,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (559 pts, 407 comments) — https://news.ycombinator.com/item?id=51079241</p>
+<p>Hacker News (596 pts, 425 comments) — https://news.ycombinator.com/item?id=51079241</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51080089">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -785,7 +1003,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (251 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
+<p>Hacker News (252 pts, 160 comments) — https://news.ycombinator.com/item?id=51062125</p>]]></description>
     </item>
     <item>
       <title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
@@ -795,7 +1013,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (277 pts, 145 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
+<p>Hacker News (278 pts, 143 comments) — https://news.ycombinator.com/item?id=51062008</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Qwen Code Desktop v0.32.0 (desktop-v0.32.0)</title>
@@ -841,7 +1059,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (218 pts, 232 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
+<p>Hacker News (219 pts, 234 comments) — https://news.ycombinator.com/item?id=51058031</p>]]></description>
     </item>
     <item>
       <title>OpenAI Changelog changed: Jun 13, Nov 6</title>
@@ -928,7 +1146,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (479 pts, 301 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
+<p>Hacker News (480 pts, 302 comments) — https://news.ycombinator.com/item?id=51053188</p>]]></description>
     </item>
     <item>
       <title>Using the Anthropic API | DeepSeek API Docs</title>
@@ -979,188 +1197,6 @@
       <category>DeepSeek</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
 <p>Computer Use lets the model follow your instructions to complete tasks in desktop apps.</p>]]></description>
-    </item>
-    <item>
-      <title>Conversation Title | DeepSeek API Docs</title>
-      <link>https://api-docs.deepseek.com/guides/conversation_title/</link>
-      <guid isPermaLink="false">1388dba3342e1413</guid>
-      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
-      <category>models_labs</category>
-      <category>DeepSeek</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
-<p>Set &quot;title&quot; true} to have the response carry a short title for the conversation, for example to show in a conversation list. The model writes the title together with the answer, so no extra request is needed.</p>]]></description>
-    </item>
-    <item>
-      <title>File Parsing | DeepSeek API Docs</title>
-      <link>https://api-docs.deepseek.com/guides/document_parsing/</link>
-      <guid isPermaLink="false">48356cd32134001a</guid>
-      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
-      <category>models_labs</category>
-      <category>DeepSeek</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
-<p>Have the model answer questions based on your files, like uploading files in DeepSeek Chat. There are two steps:</p>]]></description>
-    </item>
-    <item>
-      <title>Web Fetch | DeepSeek API Docs</title>
-      <link>https://api-docs.deepseek.com/guides/fetch/</link>
-      <guid isPermaLink="false">9745ea68cf3bbae5</guid>
-      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
-      <category>models_labs</category>
-      <category>DeepSeek</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70</strong></p>
-<p>The Fetch API retrieves a single web page and returns its title and content as Markdown.</p>]]></description>
-    </item>
-    <item>
-      <title>Mistral AI: Vibe and Vibe Studio: one unified platform</title>
-      <link>https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md</link>
-      <guid isPermaLink="false">0edcf458bdac9819</guid>
-      <pubDate>Fri, 25 Dec 2026 17:46:05 +0000</pubDate>
-      <category>models_labs</category>
-      <category>Mistral AI</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] Mistral AI · Score 70 · Tags: API_SDK</strong></p>
-<p>2027-02-02 · What&#x27;s new · Major release, Studio, Vibe Work, Vibe Code</p>]]></description>
-    </item>
-    <item>
-      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-      <link>https://news.ycombinator.com/item?id=51050528</link>
-      <guid isPermaLink="false">114a86c38297dc6d</guid>
-      <pubDate>Fri, 25 Dec 2026 15:34:21 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (349 pts, 247 comments) — https://news.ycombinator.com/item?id=51050528</p>]]></description>
-    </item>
-    <item>
-      <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
-      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-      <guid isPermaLink="false">71beacbcc71d3cac</guid>
-      <pubDate>Fri, 25 Dec 2026 15:10:08 +0000</pubDate>
-      <category>community</category>
-      <category>Lobste.rs</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Lobste.rs · Score 38</strong></p>
-<p>Comments</p>]]></description>
-    </item>
-    <item>
-      <title>vLLM Inference Engine: v0.36.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
-      <guid isPermaLink="false">d6732dde95c0d923</guid>
-      <pubDate>Fri, 25 Dec 2026 10:21:27 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>vLLM</category>
-      <category>API_SDK</category>
-      <category>OPEN_WEIGHTS</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] vLLM · Score 70 · Tags: API_SDK, OPEN_WEIGHTS</strong></p>
-<p># v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models &amp; multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused…</p>]]></description>
-    </item>
-    <item>
-      <title>DeepSeek: Search API now supports image search</title>
-      <link>https://api-docs.deepseek.com/updates.md#search-api-now-supports-image-search</link>
-      <guid isPermaLink="false">f40001fc269c7d42</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>models_labs</category>
-      <category>DeepSeek</category>
-      <category>API_SDK</category>
-      <description><![CDATA[<p><strong>[MODELS_LABS] DeepSeek · Score 70 · Tags: API_SDK</strong></p>
-<p>The Search API now supports image search, powered by DeepSeek&#x27;s in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the [Web Search…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
-      <link>https://github.com/openai/codex/issues/70477</link>
-      <guid isPermaLink="false">39864d5a51a4be1e</guid>
-      <pubDate>Thu, 24 Dec 2026 20:02:13 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (529 pts, 234 comments) — https://news.ycombinator.com/item?id=51042083</p>]]></description>
-    </item>
-    <item>
-      <title>Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5</title>
-      <link>https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html</link>
-      <guid isPermaLink="false">15ac7568d22a5aaf</guid>
-      <pubDate>Thu, 24 Dec 2026 14:15:00 +0000</pubDate>
-      <category>voices</category>
-      <category>Sebastian Raschka</category>
-      <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[VOICES] Sebastian Raschka · Score 64 · Tags: RESEARCH</strong></p>
-<p>I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory use and speculative decoding speed for up to 1M tokens.</p>]]></description>
-    </item>
-    <item>
-      <title>AI #200: Inside the OODA Loop</title>
-      <link>https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop</link>
-      <guid isPermaLink="false">21e60a3486e263fb</guid>
-      <pubDate>Thu, 24 Dec 2026 13:58:27 +0000</pubDate>
-      <category>voices</category>
-      <category>Zvi Mowshowitz</category>
-      <description><![CDATA[<p><strong>[VOICES] Zvi Mowshowitz · Score 52</strong></p>
-<p>Things are even faster and more out of control.</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: SDK TypeScript Release v0.1.61 (sdk-typescript-v0.1.61)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61</link>
-      <guid isPermaLink="false">e0ceed4efe37f0c9</guid>
-      <pubDate>Thu, 24 Dec 2026 12:50:27 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK)…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Qwen Code Desktop v0.31.1 (desktop-v0.31.1)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1</link>
-      <guid isPermaLink="false">dd8fc3ba095c3345</guid>
-      <pubDate>Thu, 24 Dec 2026 12:50:08 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## What&#x27;s Changed * fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/21645 * feat(managed-local): add MySQL database support for qwen serve --managed by @wenshao in https://github.com/QwenLM/qwen-code/pull/21277 * feat(channels): support extension…</p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI has banned composing music in Codex</title>
-      <link>https://www.reddit.com/r/codex/s/Tgrc4tzo4a</link>
-      <guid isPermaLink="false">72a16ba7f1f0c26b</guid>
-      <pubDate>Thu, 24 Dec 2026 12:47:51 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 59</strong></p>
-<p>Hacker News (360 pts, 224 comments) — https://news.ycombinator.com/item?id=51036911</p>
-<p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51033607">Hacker News (150+ pts AI)</a></p>]]></description>
-    </item>
-    <item>
-      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-      <guid isPermaLink="false">4d06ddeb1d962249</guid>
-      <pubDate>Thu, 24 Dec 2026 11:33:09 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1285 pts, 758 comments) — https://news.ycombinator.com/item?id=51036170</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Release v0.31.1</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1</link>
-      <guid isPermaLink="false">fa903435cf581ead</guid>
-      <pubDate>Thu, 24 Dec 2026 08:30:07 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - feat(serve): support --channel in local managed mode via shared managed channel runtime ([#21668](https://github.com/QwenLM/qwen-code/pull/21668)) by @wenshao - feat(acp): Deliver MCP Events in ACP sessions…</p>]]></description>
-    </item>
-    <item>
-      <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
-      <link>https://latent.space/p/ainews-agent-oversight/</link>
-      <guid isPermaLink="false">4640062fd0454576</guid>
-      <pubDate>Thu, 24 Dec 2026 08:09:05 +0000</pubDate>
-      <category>community</category>
-      <category>Latent Space</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
-<p>December 23, 2026 — How three labs supervise the agents helping build their next models.</p>]]></description>
     </item>
   </channel>
 </rss>
