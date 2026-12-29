@@ -4,8 +4,93 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 02:38:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:06:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.04/M
++ cache_read_mtok: $0.042/M
+- input_mtok: $0.08/M
++ input_mtok: $0.083/M
+- output_mtok: $0.133/M
++ output_mtok: $0.139/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
+      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
+- cache_read_mtok: $0.03188/M
++ cache_read_mtok: $0.0375/M
+- input_mtok: $0.06375/M
++ input_mtok: $0.075/M
+- output_mtok: $0.1913/M
++ output_mtok: $0.225/M</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+      <guid isPermaLink="false">5e696b10e1635e52</guid>
+      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+- cache_read_mtok: $0.018/M
++ cache_read_mtok: $0.0003/M
+- input_mtok: $0.02/M
++ input_mtok: $0.015/M
+- output_mtok: $0.1/M
++ output_mtok: $0.06/M
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0029/M
++ cache_read_mtok: $0.0111/M
+- input_mtok: $0.098/M
++ input_mtok: $0.04/M
+- output_mtok: $0.294/M
++ output_mtok: $0.3/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Clarify description of audio file parameter for translation</title>
+      <link>https://github.com/openai/openai-openapi/commit/832ebbf92bf305bd6f508eb6d6a0ef6cb7165233</link>
+      <guid isPermaLink="false">53989fdeae96df83</guid>
+      <pubDate>Tue, 29 Dec 2026 07:15:55 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Clarify description of audio file parameter for translation The description for the audio file parameter in translation requests has been updated to remove ambiguity, emphasizing that the parameter is the audio file itself (not an object) and specifying accepted file formats. OpenAI-API-Ref-Source-Revision: 1835694</p>]]></description>
+    </item>
+    <item>
+      <title>Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)</title>
+      <link>https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</link>
+      <guid isPermaLink="false">039cc62c4d301a46</guid>
+      <pubDate>Tue, 29 Dec 2026 06:17:26 +0000</pubDate>
+      <category>critical</category>
+      <category>Johann Rehberger</category>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 185 · Tags: SECURITY</strong></p>
+<p>Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I…</p>]]></description>
+    </item>
     <item>
       <title>Google AI Deprecations changed: Gemini 3 models</title>
       <link>https://aistudio.google.com/docs/deprecations.md#gemini-3-models</link>
@@ -71,23 +156,6 @@
 + input_mtok: $0.15/M
 - output_mtok: $0.3/M
 + output_mtok: $0.6/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Tue, 29 Dec 2026 02:38:20 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-+ cache_read_mtok: $0.04/M
-- input_mtok: $0.2/M
-+ input_mtok: $0.08/M
-- output_mtok: $0.4/M
-+ output_mtok: $0.133/M</pre>]]></description>
     </item>
     <item>
       <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 235B A22B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -283,52 +351,6 @@
 +| `kimi-k3.2-flash` | Kimi&#x27;s first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use. |
  | `kimi-k3.1-pro` | The first model of the new K3.1 series and Kimi&#x27;s most capable flagship to date: a 3T-class model with native visual understanding and a 1M-token context window, delivering substantial improvements in coding, 3D creation, and financial research and modeling. |
  | `kimi-k3.1-pro-highspeed` | The high-speed variant of Kimi K3.1 Pro — same intelligence, about 2-3× the speed. |</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.0375/M
-+ cache_read_mtok: $0.03188/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.06375/M
-- output_mtok: $0.225/M
-+ output_mtok: $0.1913/M</pre>]]></description>
-    </item>
-    <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
-      <guid isPermaLink="false">cf1d42d2b53975b6</guid>
-      <pubDate>Mon, 28 Dec 2026 19:28:43 +0000</pubDate>
-      <category>critical</category>
-      <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0029/M
-+ cache_read_mtok: $0.0111/M
-- input_mtok: $0.098/M
-+ input_mtok: $0.04/M
-- output_mtok: $0.294/M
-+ output_mtok: $0.3/M
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
-- cache_read_mtok: $0.003/M
-+ cache_read_mtok: $0.018/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.02/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.1/M
-- overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
       <title>Meta OpenRouter pricing/limits changed for Meta: Muse Glimmer 1.5 (cache_read_mtok, input_mtok)</title>
@@ -864,9 +886,9 @@
       <pubDate>Thu, 05 Feb 2026 06:59:30 +0000</pubDate>
       <category>critical</category>
       <category>Johann Rehberger</category>
-      <category>RESEARCH</category>
       <category>SECURITY</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 197 · Tags: RESEARCH, SECURITY</strong></p>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 197 · Tags: SECURITY, RESEARCH</strong></p>
 <p>Last week I saw this paper from OpenAI called “Preventing URL-Based Data Exfiltration in Language-Model Agents”, which goes into detail on new mitigations they’ve added. This is a great read. I like this transparency. Initial Disclosure in 2023 Nearly three years ago I reported the zero-click data exfiltration exploit to OpenAI. Back in early 2023 OpenAI…</p>]]></description>
     </item>
   </channel>

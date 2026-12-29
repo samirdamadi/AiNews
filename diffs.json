@@ -1,8 +1,233 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T02:38:20Z",
+  "generated_at": "2026-12-29T10:05:59Z",
   "total_diffs": 28,
   "items": [
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T10:05:59Z",
+      "discovered_at": "2026-12-29T10:05:59Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.04/M\n+ cache_read_mtok: $0.042/M\n- input_mtok: $0.08/M\n+ input_mtok: $0.083/M\n- output_mtok: $0.133/M\n+ output_mtok: $0.139/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.042/M",
+            "+ input_mtok: $0.083/M",
+            "+ output_mtok: $0.139/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.04/M",
+            "- input_mtok: $0.08/M",
+            "- output_mtok: $0.133/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c2a157bb76cef9e4",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T10:05:59Z",
+      "discovered_at": "2026-12-29T10:05:59Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-26b-a4b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.03188/M\n+ cache_read_mtok: $0.0375/M\n- input_mtok: $0.06375/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.1913/M\n+ output_mtok: $0.225/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0375/M",
+            "+ input_mtok: $0.075/M",
+            "+ output_mtok: $0.225/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.03188/M",
+            "- input_mtok: $0.06375/M",
+            "- output_mtok: $0.1913/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "5e696b10e1635e52",
+      "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "canonical_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214#oracle-5e696b10e1635e52",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "DeepSeek",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-29T10:05:59Z",
+      "discovered_at": "2026-12-29T10:05:59Z",
+      "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "deepseek-v4.1",
+        "deepseek-v4.1-flash-1017",
+        "deepseek-v4.1-flash-1214"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1214",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.018/M\n+ cache_read_mtok: $0.0003/M\n- input_mtok: $0.02/M\n+ input_mtok: $0.015/M\n- output_mtok: $0.1/M\n+ output_mtok: $0.06/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0003/M",
+            "+ input_mtok: $0.015/M",
+            "+ output_mtok: $0.06/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.018/M",
+            "- input_mtok: $0.02/M",
+            "- output_mtok: $0.1/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0029/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.098/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.294/M\n+ output_mtok: $0.3/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0111/M",
+            "+ input_mtok: $0.04/M",
+            "+ output_mtok: $0.3/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0029/M",
+            "- input_mtok: $0.098/M",
+            "- output_mtok: $0.294/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "3de89cbdadb3fa84",
       "title": "Google AI Deprecations changed: Gemini 3 models",
@@ -148,70 +373,6 @@
             "- cache_read_mtok: $0.0075/M",
             "- input_mtok: $0.075/M",
             "- output_mtok: $0.3/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-29T02:38:20Z",
-      "discovered_at": "2026-12-29T02:38:20Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "+ cache_read_mtok: $0.04/M\n- input_mtok: $0.2/M\n+ input_mtok: $0.08/M\n- output_mtok: $0.4/M\n+ output_mtok: $0.133/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.04/M",
-            "+ input_mtok: $0.08/M",
-            "+ output_mtok: $0.133/M"
-          ],
-          "removed_lines": [
-            "- input_mtok: $0.2/M",
-            "- output_mtok: $0.4/M"
           ]
         }
       ],
@@ -879,167 +1040,6 @@
           "NUMERIC_RATE_TABLE"
         ],
         "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "c2a157bb76cef9e4",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-26b-a4b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0375/M\n+ cache_read_mtok: $0.03188/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.06375/M\n- output_mtok: $0.225/M\n+ output_mtok: $0.1913/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.03188/M",
-            "+ input_mtok: $0.06375/M",
-            "+ output_mtok: $0.1913/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0375/M",
-            "- input_mtok: $0.075/M",
-            "- output_mtok: $0.225/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "cf1d42d2b53975b6",
-      "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-      "canonical_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017#oracle-cf1d42d2b53975b6",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "DeepSeek",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1017: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "deepseek-v4.1",
-        "deepseek-v4.1-flash-1017",
-        "deepseek-v4.1-flash-1214"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0029/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.098/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.294/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0111/M",
-            "+ input_mtok: $0.04/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0029/M",
-            "- input_mtok: $0.098/M",
-            "- output_mtok: $0.294/M"
-          ]
-        },
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1214",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.003/M\n+ cache_read_mtok: $0.018/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.02/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.1/M\n- overrides: [{\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"saturday\", \"sunday\"]}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 100, \"utc_start\": 0}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 400, \"utc_start\": 100}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 600, \"utc_start\": 400}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 1000, \"utc_start\": 600}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 0, \"utc_start\": 1000}]",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.018/M",
-            "+ input_mtok: $0.02/M",
-            "+ output_mtok: $0.1/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.003/M",
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M",
-            "- overrides: [{\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"saturday\", \"sunday\"]}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 100, \"utc_start\": 0}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 400, \"utc_start\": 100}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 600, \"utc_start\": 400}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 1000, \"utc_start\": 600}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 0, \"utc_start\": 1000}]"
-          ]
-        }
-      ],
-      "corroborations": [
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "lane": "critical",
-          "kind": "corroboration"
-        }
-      ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
       }
     },
     {

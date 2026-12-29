@@ -885,11 +885,6 @@
       "url": "https://developers.openai.com/api/docs/guides/realtime-mcp.md",
       "description": "Learn how to configure function tools and MCP tools in a Realtime session."
     },
-    "https://developers.openai.com/api/docs/guides/reasoning-best-practices.md": {
-      "title": "Reasoning best practices",
-      "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices.md",
-      "description": "Explore best practices for using o-series reasoning models, like o1 and o3-mini, vs. GPT models—including use cases, how to choose a model, and prompting guidance."
-    },
     "https://developers.openai.com/api/docs/guides/reasoning.md": {
       "title": "Reasoning models",
       "url": "https://developers.openai.com/api/docs/guides/reasoning.md",
