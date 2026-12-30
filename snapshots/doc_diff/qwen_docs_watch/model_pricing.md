@@ -1191,6 +1191,10 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- | --- |
+| qwen-image-3.5 | International | 1K | $0.008/image | $0.012/image | 10 images total across input and output |
+| 2K | $0.024/image |
+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | International | 1k | $0.003/image | $0.04/image | 10 images in total (input and output) |
 | 2k | $0.075/image |
 | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image | - |
@@ -1204,6 +1208,8 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Output image resolution** | **Input unit price** | **Output unit price** |
 | --- | --- | --- | --- |
+| qwen-image-3.5 | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | 1k | $0.002750/image | $0.034380/image |
 | 2k | $0.068761/image |
 | qwen-image-3.0 | 1k | $0.002750/image | $0.024754/image |
@@ -1213,6 +1219,8 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
 | --- | --- | --- | --- | --- |
+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
 | 2k | $0.068761/image |
 | qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |
@@ -1222,6 +1230,8 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
 | --- | --- | --- | --- | --- |
+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
 | 2k | $0.068761/image |
 | qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |
@@ -1231,6 +1241,8 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
 | --- | --- | --- | --- | --- |
+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
 | 2k | $0.068761/image |
 | qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |
@@ -1240,6 +1252,8 @@ Assume that the input image unit price is 0 and the output image unit price is $
 
 | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
 | --- | --- | --- | --- | --- |
+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
+| 2K | $0.022613/image |
 | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
 | 2k | $0.068761/image |
 | qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |

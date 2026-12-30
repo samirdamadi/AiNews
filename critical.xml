@@ -4,25 +4,223 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 03:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:57:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI Pricing changed: Gemini Carbon, Gemini Neon, Gemini Helium</title>
+      <link>https://aistudio.google.com/docs/pricing.md#gemini-4-carbon</link>
+      <guid isPermaLink="false">df8859af730ab05c</guid>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Semantic doc diff detected in 22 section(s) of Pricing [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Gemini Carbon ---
+@@ -101,6 +101,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ &lt;/td&gt;
+@@ -146,5 +146,6 @@
+ * A customer-submitted request to Gemini may result in one or
+ more queries to Google Search. You will be charged for each individual search
+-query performed.
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
+ 
+ Batch
+@@ -426,6 +427,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API 
+
+--- Gemini Neon ---
+@@ -101,6 +101,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ &lt;/td&gt;
+@@ -146,5 +146,6 @@
+ * A customer-submitted request to Gemini may result in one or
+ more queries to Google Search. You will be charged for each individual search
+-query performed.
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
+ 
+ Batch
+@@ -426,6 +427,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API 
+
+--- Gemini Helium ---
+@@ -102,6 +102,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ &lt;/td&gt;
+@@ -147,5 +147,6 @@
+ * A customer-submitted request to Gemini may result in one or
+ more queries to Google Search. You will be charged for each individual search
+-query performed.
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
+ 
+ Batch
+@@ -427,6 +428,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API </pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Newly Released Models changed: [Added] 2026-12-30, [Added] qwen-image-3.5, [Added] 2026-12-30</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/newly-released-models#2026-12-30</link>
+      <guid isPermaLink="false">f6f94b7e3f309060</guid>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 12 section(s) of Newly Released Models [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- [Added] 2026-12-30 ---
++### 2026-12-30
++
+
+--- [Added] qwen-image-3.5 ---
++#### qwen-image-3.5
++Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
++
+
+--- [Added] 2026-12-30 ---
++### 2026-12-30
++</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Hong Kong (China)</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-18</link>
+      <guid isPermaLink="false">091042497dbc1ee6</guid>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 6 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Singapore ---
+@@ -3,4 +3,8 @@
+ | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- | --- |
++| qwen-image-3.5 | International | 1K | $0.008/image | $0.012/image | 10 images total across input and output |
++| 2K | $0.024/image |
++| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
++| 2K | $0.022613/image |
+ | qwen-image-3.0-pro | International | 1k | $0.003/image | $0.04/image | 10 images in total (input and output) |
+ | 2k | $0.075/image |
+
+--- China (Beijing) ---
+@@ -3,4 +3,6 @@
+ | **Model ID** | **Output image resolution** | **Input unit price** | **Output unit price** |
+ | --- | --- | --- | --- |
++| qwen-image-3.5 | 1K | $0.007067/image | $0.011307/image |
++| 2K | $0.022613/image |
+ | qwen-image-3.0-pro | 1k | $0.002750/image | $0.034380/image |
+ | 2k | $0.068761/image |
+
+--- Hong Kong (China) ---
+@@ -3,4 +3,6 @@
+ | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
+ | --- | --- | --- | --- | --- |
++| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
++| 2K | $0.022613/image |
+ | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
+ | 2k | $0.068761/image |</pre>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-31b-it</link>
       <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Wed, 30 Dec 2026 03:48:16 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
 <p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
 <pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.052/M
-+ cache_read_mtok: $0.029/M
-- input_mtok: $0.103/M
-+ input_mtok: $0.059/M
-- output_mtok: $0.173/M
-+ output_mtok: $0.098/M</pre>]]></description>
+- cache_read_mtok: $0.029/M
++ cache_read_mtok: $0.031/M
+- input_mtok: $0.059/M
++ input_mtok: $0.061/M
+- output_mtok: $0.098/M
++ output_mtok: $0.103/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
+- cache_read_mtok: $0.03188/M
++ cache_read_mtok: $0.02275/M
+- input_mtok: $0.06375/M
++ input_mtok: $0.0455/M
+- output_mtok: $0.1913/M
++ output_mtok: $0.221/M</pre>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+      <guid isPermaLink="false">f8e528927608eaaf</guid>
+      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok, overrides.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+- cache_read_mtok: $0.0003/M
++ cache_read_mtok: $0.003/M
+- input_mtok: $0.015/M
++ input_mtok: $0.15/M
+- output_mtok: $0.06/M
++ output_mtok: $0.6/M
++ overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;fri
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0029/M
++ cache_read_mtok: $0.0111/M
+- input_mtok: $0.098/M
++ input_mtok: $0.04/M
+- output_mtok: $0.294/M
++ output_mtok: $0.3/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
       <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -61,24 +259,6 @@
 + output_mtok: $1.554/M</pre>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-      <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Tue, 29 Dec 2026 23:44:25 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.0375/M
-+ cache_read_mtok: $0.03188/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.06375/M
-- output_mtok: $0.225/M
-+ output_mtok: $0.1913/M</pre>]]></description>
-    </item>
-    <item>
       <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.2 (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/z-ai/glm-5.2</link>
       <guid isPermaLink="false">2a83301a2543a136</guid>
@@ -109,33 +289,6 @@
 <pre>--- genai-prices v3: google/gemini-2.5-flash-lite ---
 - comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.
 + comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.</pre>]]></description>
-    </item>
-    <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="false">5e696b10e1635e52</guid>
-      <pubDate>Tue, 29 Dec 2026 10:05:59 +0000</pubDate>
-      <category>critical</category>
-      <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
-- cache_read_mtok: $0.018/M
-+ cache_read_mtok: $0.0003/M
-- input_mtok: $0.02/M
-+ input_mtok: $0.015/M
-- output_mtok: $0.1/M
-+ output_mtok: $0.06/M
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0029/M
-+ cache_read_mtok: $0.0111/M
-- input_mtok: $0.098/M
-+ input_mtok: $0.04/M
-- output_mtok: $0.294/M
-+ output_mtok: $0.3/M</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Clarify description of audio file parameter for translation</title>
@@ -476,8 +629,12 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- input_mtok: $0.8789/M
-+ input_mtok: $0.89/M</pre>
+- cache_read_mtok: $0.2/M
++ cache_read_mtok: $0.08/M
+- input_mtok: $0.89/M
++ input_mtok: $0.9/M
+- output_mtok: $1.507/M
++ output_mtok: $1.7/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>

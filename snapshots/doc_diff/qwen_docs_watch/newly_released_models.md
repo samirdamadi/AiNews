@@ -4,6 +4,11 @@ View model releases and updates by region and service deployment scope. See Mode
 
 ## 2026
 
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
+
 ### 2026-12-25
 
 #### mindlab/macaron-v1.1-venti-ultra
@@ -1212,6 +1217,11 @@ The general text vectorization model is a multilingual unified text vectorizatio
 
 ## 2026
 
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
+
 ### 2026-12-22
 
 #### happyoyster-1.5-adventure
@@ -1761,6 +1771,11 @@ Achieves effective integration of thinking and non-thinking modes, allowing mode
 #### China (Beijing)
 
 ## 2026
+
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
 
 ### 2026-12-22
 
@@ -3119,6 +3134,11 @@ Image erasure and completion tool removing specified elements (people, objects, 
 
 ## 2026
 
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
+
 ### 2026-12-15
 
 #### deepseek-v4.1-flash-1214
@@ -3332,6 +3352,11 @@ The General Text Vector V4 version is a multi-language text vector model develop
 #### Germany (Frankfurt)
 
 ## 2026
+
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
 
 ### 2026-12-15
 
@@ -3821,6 +3846,11 @@ Achieves effective integration of thinking and non-thinking modes, allowing mode
 #### Japan (Tokyo)
 
 ## 2026
+
+### 2026-12-30
+
+#### qwen-image-3.5
+Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.
 
 ### 2026-12-15
 
