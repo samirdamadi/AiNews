@@ -1,8 +1,822 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:57:10Z",
-  "total_diffs": 34,
+  "generated_at": "2026-12-30T19:39:24Z",
+  "total_diffs": 37,
   "items": [
+    {
+      "id": "f59566b74bb182e0",
+      "title": "Qwen Newly Released Models changed: [Added] qwen-audio-4-asr-streaming, [Added] qwen-audio-4-asr, [Added] qwen-audio-4-tts",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models#qwen-audio-4-asr-streaming",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/newly-released-models#diff-6b164e261846",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Newly Released Models)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T19:39:24Z",
+      "discovered_at": "2026-12-30T19:39:24Z",
+      "summary": "Semantic doc diff detected in 18 section(s) of Newly Released Models [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
+      "tags": [
+        "API_SDK",
+        "CHINA_AI"
+      ],
+      "model_ids": [],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "[Added] qwen-audio-4-asr-streaming",
+          "anchor": "qwen-audio-4-asr-streaming",
+          "unified_diff": "+#### qwen-audio-4-asr-streaming\n+Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialogue. 4. Multilingual and Dialect Support: Supports various languages and Chinese dialects; it can transcribe dialects in their original form or convert them into Standard Mandarin. 5. Custom Hotwords: Allows for the inclusion of specific business terminology—such as personal names, product names, or technical jargon—to improve the recognition of terms that might otherwise be misidentified. 6. Context-Aware Recognition: Leverages business context to help disambiguate homophones, technical terms, and entity names, ensuring the transcription is better tailored to the specific scenario. This update introduces the optional real-time speaker diarization feature: users can obtain speaker-attributed transcriptions during the streaming process whenever distinguishing between speakers is necessary, while standard streaming transcription remains available for use cases like voice input or live subtitling.\n+[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-asr-streaming?serviceSite=international)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-asr-streaming",
+            "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialogue. 4. Multilingual and Dialect Support: Supports various languages and Chinese dialects; it can transcribe dialects in their original form or convert them into Standard Mandarin. 5. Custom Hotwords: Allows for the inclusion of specific business terminology—such as personal names, product names, or technical jargon—to improve the recognition of terms that might otherwise be misidentified. 6. Context-Aware Recognition: Leverages business context to help disambiguate homophones, technical terms, and entity names, ensuring the transcription is better tailored to the specific scenario. This update introduces the optional real-time speaker diarization feature: users can obtain speaker-attributed transcriptions during the streaming process whenever distinguishing between speakers is necessary, while standard streaming transcription remains available for use cases like voice input or live subtitling.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-asr-streaming?serviceSite=international)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-asr",
+          "anchor": "qwen-audio-4-asr",
+          "unified_diff": "+#### qwen-audio-4-asr\n+Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.\n+[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-asr?serviceSite=international)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-asr",
+            "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-asr?serviceSite=international)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-tts",
+          "anchor": "qwen-audio-4-tts",
+          "unified_diff": "+#### qwen-audio-4-tts\n+Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.\n+[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-tts?serviceSite=international)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-tts",
+            "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-tts?serviceSite=international)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-live",
+          "anchor": "qwen-audio-4-live",
+          "unified_diff": "+#### qwen-audio-4-live\n+Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query understanding, logical reasoning, multi-turn context comprehension, and instruction following, enabling it to better understand user intent and handle complex tasks involving multiple constraints. With significantly reduced response latency and semantic turn-taking control, the model leverages conversational context, intonation, and pauses to distinguish between hesitation, acknowledgment, additional input, and intentional interruptions. It also supports proactive interjections and bidirectional interruptions, enabling more fluid, responsive, and human-like conversations. The service adopts a collaborative architecture combining a foreground speech model with a background reasoning model. Enhanced intent recognition, execution planning, and tool-calling capabilities enable intelligent task routing and coordinated execution, with independent tool registration for foreground and background models. Simple tasks can be handled directly by the foreground model, while complex tasks are delegated to the background model. Users can continue the conversation and provide additional instructions, modify requests, or cancel tasks during execution. Task progress and results are seamlessly integrated into the ongoing conversation. Qwen-Audio-4-Live also improves speech naturalness, generation stability, and emotional expressiveness, with enhanced capabilities in dialects, singing, empathetic interaction, and role-playing. It supports multi-party voice interactions and introduces a Standby mode to reduce inference overhead during idle periods in persistent connections. The service is suitable for personal AI assistants, workplace agents, intelligent cockpits, embodied AI, AI-powered hardware, customer service, educational coaching, and emotional companionship.\n+[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-live)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-live",
+            "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query understanding, logical reasoning, multi-turn context comprehension, and instruction following, enabling it to better understand user intent and handle complex tasks involving multiple constraints. With significantly reduced response latency and semantic turn-taking control, the model leverages conversational context, intonation, and pauses to distinguish between hesitation, acknowledgment, additional input, and intentional interruptions. It also supports proactive interjections and bidirectional interruptions, enabling more fluid, responsive, and human-like conversations. The service adopts a collaborative architecture combining a foreground speech model with a background reasoning model. Enhanced intent recognition, execution planning, and tool-calling capabilities enable intelligent task routing and coordinated execution, with independent tool registration for foreground and background models. Simple tasks can be handled directly by the foreground model, while complex tasks are delegated to the background model. Users can continue the conversation and provide additional instructions, modify requests, or cancel tasks during execution. Task progress and results are seamlessly integrated into the ongoing conversation. Qwen-Audio-4-Live also improves speech naturalness, generation stability, and emotional expressiveness, with enhanced capabilities in dialects, singing, empathetic interaction, and role-playing. It supports multi-party voice interactions and introduces a Standby mode to reduce inference overhead during idle periods in persistent connections. The service is suitable for personal AI assistants, workplace agents, intelligent cockpits, embodied AI, AI-powered hardware, customer service, educational coaching, and emotional companionship.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-live)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-6",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-asr-streaming",
+          "anchor": "qwen-audio-4-asr-streaming-1",
+          "unified_diff": "+#### qwen-audio-4-asr-streaming\n+Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialogue. 4. Multilingual and Dialect Support: Supports various languages and Chinese dialects; it can transcribe dialects in their original form or convert them into Standard Mandarin. 5. Custom Hotwords: Allows for the inclusion of specific business terminology—such as personal names, product names, or technical jargon—to improve the recognition of terms that might otherwise be misidentified. 6. Context-Aware Recognition: Leverages business context to help disambiguate homophones, technical terms, and entity names, ensuring the transcription is better tailored to the specific scenario. This update introduces the optional real-time speaker diarization feature: users can obtain speaker-attributed transcriptions during the streaming process whenever distinguishing between speakers is necessary, while standard streaming transcription remains available for use cases like voice input or live subtitling.\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-asr-streaming?serviceSite=asia-pacific-china)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-asr-streaming",
+            "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialogue. 4. Multilingual and Dialect Support: Supports various languages and Chinese dialects; it can transcribe dialects in their original form or convert them into Standard Mandarin. 5. Custom Hotwords: Allows for the inclusion of specific business terminology—such as personal names, product names, or technical jargon—to improve the recognition of terms that might otherwise be misidentified. 6. Context-Aware Recognition: Leverages business context to help disambiguate homophones, technical terms, and entity names, ensuring the transcription is better tailored to the specific scenario. This update introduces the optional real-time speaker diarization feature: users can obtain speaker-attributed transcriptions during the streaming process whenever distinguishing between speakers is necessary, while standard streaming transcription remains available for use cases like voice input or live subtitling.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-asr-streaming?serviceSite=asia-pacific-china)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-7",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-asr",
+          "anchor": "qwen-audio-4-asr-1",
+          "unified_diff": "+#### qwen-audio-4-asr\n+Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-asr?serviceSite=asia-pacific-china)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-asr",
+            "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-asr?serviceSite=asia-pacific-china)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-8",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-tts",
+          "anchor": "qwen-audio-4-tts-1",
+          "unified_diff": "+#### qwen-audio-4-tts\n+Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-tts?serviceSite=asia-pacific-china)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-tts",
+            "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-tts?serviceSite=asia-pacific-china)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-9",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-live",
+          "anchor": "qwen-audio-4-live-1",
+          "unified_diff": "+#### qwen-audio-4-live\n+Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query understanding, logical reasoning, multi-turn context comprehension, and instruction following, enabling it to better understand user intent and handle complex tasks involving multiple constraints. With significantly reduced response latency and semantic turn-taking control, the model leverages conversational context, intonation, and pauses to distinguish between hesitation, acknowledgment, additional input, and intentional interruptions. It also supports proactive interjections and bidirectional interruptions, enabling more fluid, responsive, and human-like conversations. The service adopts a collaborative architecture combining a foreground speech model with a background reasoning model. Enhanced intent recognition, execution planning, and tool-calling capabilities enable intelligent task routing and coordinated execution, with independent tool registration for foreground and background models. Simple tasks can be handled directly by the foreground model, while complex tasks are delegated to the background model. Users can continue the conversation and provide additional instructions, modify requests, or cancel tasks during execution. Task progress and results are seamlessly integrated into the ongoing conversation. Qwen-Audio-4-Live also improves speech naturalness, generation stability, and emotional expressiveness, with enhanced capabilities in dialects, singing, empathetic interaction, and role-playing. It supports multi-party voice interactions and introduces a Standby mode to reduce inference overhead during idle periods in persistent connections. The service is suitable for personal AI assistants, workplace agents, intelligent cockpits, embodied AI, AI-powered hardware, customer service, educational coaching, and emotional companionship.\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-live)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-live",
+            "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query understanding, logical reasoning, multi-turn context comprehension, and instruction following, enabling it to better understand user intent and handle complex tasks involving multiple constraints. With significantly reduced response latency and semantic turn-taking control, the model leverages conversational context, intonation, and pauses to distinguish between hesitation, acknowledgment, additional input, and intentional interruptions. It also supports proactive interjections and bidirectional interruptions, enabling more fluid, responsive, and human-like conversations. The service adopts a collaborative architecture combining a foreground speech model with a background reasoning model. Enhanced intent recognition, execution planning, and tool-calling capabilities enable intelligent task routing and coordinated execution, with independent tool registration for foreground and background models. Simple tasks can be handled directly by the foreground model, while complex tasks are delegated to the background model. Users can continue the conversation and provide additional instructions, modify requests, or cancel tasks during execution. Task progress and results are seamlessly integrated into the ongoing conversation. Qwen-Audio-4-Live also improves speech naturalness, generation stability, and emotional expressiveness, with enhanced capabilities in dialects, singing, empathetic interaction, and role-playing. It supports multi-party voice interactions and introduces a Standby mode to reduce inference overhead during idle periods in persistent connections. The service is suitable for personal AI assistants, workplace agents, intelligent cockpits, embodied AI, AI-powered hardware, customer service, educational coaching, and emotional companionship.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen-audio-4-live)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-10",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-11",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-12",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen-audio-4-asr",
+          "anchor": "qwen-audio-4-asr-2",
+          "unified_diff": "+#### qwen-audio-4-asr\n+Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.\n+[Model details](https://modelstudio.console.alibabacloud.com/eu-central-1/model/market/detail/qwen-audio-4-asr?serviceSite=european-union)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "#### qwen-audio-4-asr",
+            "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content.",
+            "[Model details](https://modelstudio.console.alibabacloud.com/eu-central-1/model/market/detail/qwen-audio-4-asr?serviceSite=european-union)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-13",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-30",
+          "anchor": "2026-12-30-14",
+          "unified_diff": "+### 2026-12-30\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-30",
+            ""
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "newly_released_models",
+        "doc_target_label": "Newly Released Models",
+        "triggers": [
+          "API_SURFACE",
+          "API_SURFACE:heading_change",
+          "BEHAVIORAL_BILLING"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "74a5410a720d219d",
+      "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Germany (Frankfurt)",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/model-pricing#diff-360d237591a5",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Model Pricing)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T19:39:24Z",
+      "discovered_at": "2026-12-30T19:39:24Z",
+      "summary": "Semantic doc diff detected in 15 section(s) of Model Pricing [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Singapore",
+          "anchor": "singapore-49",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n+| qwen-audio-4-asr | International | $0.00003/second | Not billed | 36,000 seconds |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |\n | qwen-audio-3.0-asr-flash | International | $0.000035/second | Not billed | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-asr | International | $0.00003/second | Not billed | 36,000 seconds |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-46",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n+| qwen-audio-4-asr | $0.000028/second | Not billed |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |\n | qwen-audio-3.0-asr-flash | $0.00003/second | Not billed |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-asr | $0.000028/second | Not billed |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-26",
+          "unified_diff": "@@ -4,4 +4,4 @@\n | Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n-| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |\n+| qwen-audio-4-asr | $0.00003/second | Not billed |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-asr | $0.00003/second | Not billed |"
+          ],
+          "removed_lines": [
+            "| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |"
+          ]
+        },
+        {
+          "section": "Qwen-Audio-ASR-Streaming",
+          "anchor": "qwen-audio-asr-streaming",
+          "unified_diff": "@@ -1,4 +1,5 @@\n ### Qwen-Audio-ASR-Streaming\n Billing rule:\n+- qwen-audio-4-asr-streaming: Only input audio duration is billed. Billable audio runs from the start of the audio to the end of the last detected sentence, rounded to the nearest second. It includes leading silence and pauses between sentences and excludes trailing silence.\n - `qwen-audio-3.1-asr-flash-streaming`: Billed separately based on the number of input and output tokens.\n - `qwen-audio-3.0-asr-flash-streaming`: Billed based on the duration of input audio in seconds; output is not billed.",
+          "triggers": [
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "- qwen-audio-4-asr-streaming: Only input audio duration is billed. Billable audio runs from the start of the audio to the end of the last detected sentence, rounded to the nearest second. It includes leading silence and pauses between sentences and excludes trailing silence."
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-50",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n+| qwen-audio-4-asr-streaming | International | $0.00005/second | Not billed | 36,000 seconds |\n | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |\n | qwen-audio-3.0-asr-flash-streaming | International | $0.00009/second | Not billed | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-asr-streaming | International | $0.00005/second | Not billed | 36,000 seconds |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-47",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n+| qwen-audio-4-asr-streaming | $0.000035/second | Not billed |\n | qwen-audio-3.1-asr-flash-streaming | 0.848 USD/million tokens | 0.636 USD/million tokens |\n | qwen-audio-3.0-asr-flash-streaming | $0.000047/second | Not billed |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-asr-streaming | $0.000035/second | Not billed |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-27",
+          "unified_diff": "@@ -1,6 +1,7 @@\n #### Germany (Frankfurt)\n+Deployment scope: European Union\n \n-| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n-| --- | --- | --- | --- |\n-| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |\n+| Model ID | Input unit price | Output unit price |\n+| --- | --- | --- |\n+| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Deployment scope: European Union",
+            "| Model ID | Input unit price | Output unit price |",
+            "| --- | --- | --- |",
+            "| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |"
+          ],
+          "removed_lines": [
+            "| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-57",
+          "unified_diff": "@@ -7,4 +7,5 @@\n | Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n+| qwen-audio-4-tts | International | $0.2 | 10,000 characters |\n | qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |\n | qwen-audio-3.0-tts-plus | International | $0.2 | None |",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-tts | International | $0.2 | 10,000 characters |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-56",
+          "unified_diff": "@@ -7,4 +7,5 @@\n | Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- |\n+| qwen-audio-4-tts | $0.197866 |  |\n | qwen-audio-3.1-tts-plus | $0.2 |  |\n | qwen-audio-3.0-tts-plus | $0.19253 |  |",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-4-tts | $0.197866 |  |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-28",
+          "unified_diff": "@@ -1,6 +1,6 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n-| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n+| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |"
+          ]
+        },
+        {
+          "section": "Qwen-Audio-Live",
+          "anchor": "qwen-audio-live",
+          "unified_diff": "@@ -1,3 +1,5 @@\n ### Qwen-Audio-Live\n-Qwen-Audio-Live is billed based on the session duration (in seconds). After a successful connection, each session is billed for at least 3 seconds. Sending text messages, muting, or being idle during a session is still billed based on the session duration. When Model Studio calls the backend model, it is billed separately based on the actual token usage and unit price of that model.\n+Model Studio bills Qwen-Audio-Live by the second. In Responses mode, backend model tokens are counted separately from session duration.\n+- For qwen-audio-4-live, active time and standby time have different rates. Standby time runs from `session.paused` until `session.resumed` or the end of the session. Muting the microphone or sending no audio does not by itself put the session in standby. See [session.closed](/help/en/model-studio/qwen-audio-live-server-events#live-session-closed) for the final durations.\n+- For qwen-audio-3.1-live, the minimum charge per session is 3 seconds. After 3 seconds, billing is based on actual session duration. Text input, silence, and idle time all count toward the duration. When Model Studio calls a backend model, it bills the tokens separately at that model’s rates.\n ",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Model Studio bills Qwen-Audio-Live by the second. In Responses mode, backend model tokens are counted separately from session duration.",
+            "- For qwen-audio-4-live, active time and standby time have different rates. Standby time runs from `session.paused` until `session.resumed` or the end of the session. Muting the microphone or sending no audio does not by itself put the session in standby. See [session.closed](/help/en/model-studio/qwen-audio-live-server-events#live-session-closed) for the final durations.",
+            "- For qwen-audio-3.1-live, the minimum charge per session is 3 seconds. After 3 seconds, billing is based on actual session duration. Text input, silence, and idle time all count toward the duration. When Model Studio calls a backend model, it bills the tokens separately at that model’s rates."
+          ],
+          "removed_lines": [
+            "Qwen-Audio-Live is billed based on the session duration (in seconds). After a successful connection, each session is billed for at least 3 seconds. Sending text messages, muting, or being idle during a session is still billed based on the session duration. When Model Studio calls the backend model, it is billed separately based on the actual token usage and unit price of that model."
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-64",
+          "unified_diff": "@@ -1,7 +1,8 @@\n #### Singapore\n+Deployment scope: International\n \n-| Model ID | Unit price (USD/second) |\n-| --- | --- |\n-| `qwen-audio-3.1-live` | 0.000710 |\n-The free quota is 36,000 seconds (10 hours) and applies only to the Singapore region. It is valid for 90 days, calculated from the later of the date when you activate Alibaba Cloud Model Studio, the model release date, or the date when your model application is approved. You can view the quota and balance in the console. For more information, see [Free quota for new users](/help/en/model-studio/new-free-quota#977b13081ab56).\n+| Model ID | Active rate (USD/second) | Standby rate (USD/second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#977b13081ab56)Valid for 90 days from the latest of these dates: Model Studio activation, model release, or application approval. |\n+| --- | --- | --- | --- |\n+| qwen-audio-4-live | 0.000650 | 0.000325 | 36,000 seconds |\n+| qwen-audio-3.1-live | 0.000710 | Not applicable | 36,000 seconds |\n ",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Deployment scope: International",
+            "| Model ID | Active rate (USD/second) | Standby rate (USD/second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#977b13081ab56)Valid for 90 days from the latest of these dates: Model Studio activation, model release, or application approval. |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-4-live | 0.000650 | 0.000325 | 36,000 seconds |",
+            "| qwen-audio-3.1-live | 0.000710 | Not applicable | 36,000 seconds |"
+          ],
+          "removed_lines": [
+            "| Model ID | Unit price (USD/second) |",
+            "| --- | --- |",
+            "| `qwen-audio-3.1-live` | 0.000710 |",
+            "The free quota is 36,000 seconds (10 hours) and applies only to the Singapore region. It is valid for 90 days, calculated from the later of the date when you activate Alibaba Cloud Model Studio, the model release date, or the date when your model application is approved. You can view the quota and balance in the console. For more information, see [Free quota for new users](/help/en/model-studio/new-free-quota#977b13081ab56)."
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-63",
+          "unified_diff": "@@ -1,6 +1,7 @@\n #### China (Beijing)\n \n-| Model ID | Unit price (USD/second) |\n-| --- | --- |\n-| `qwen-audio-3.1-live` | 0.000471 |\n+| Model ID | Active rate (USD/second) | Standby rate (USD/second) |\n+| --- | --- | --- |\n+| qwen-audio-4-live | 0.000424 | 0.000212 |\n+| qwen-audio-3.1-live | 0.000471 | Not applicable |\n ",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Active rate (USD/second) | Standby rate (USD/second) |",
+            "| --- | --- | --- |",
+            "| qwen-audio-4-live | 0.000424 | 0.000212 |",
+            "| qwen-audio-3.1-live | 0.000471 | Not applicable |"
+          ],
+          "removed_lines": [
+            "| Model ID | Unit price (USD/second) |",
+            "| --- | --- |",
+            "| `qwen-audio-3.1-live` | 0.000471 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-29",
+          "unified_diff": "@@ -1,6 +1,6 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n-| --- | --- | --- |\n-| decision-model | $0.042 | No free quota |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |"
+          ]
+        },
+        {
+          "section": "[Added] Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-30",
+          "unified_diff": "+#### Germany (Frankfurt)\n+\n+| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n+| --- | --- | --- |\n+| decision-model | $0.042 | No free quota |\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### Germany (Frankfurt)",
+            "",
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |",
+            ""
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "model_pricing",
+        "doc_target_label": "Model Pricing",
+        "triggers": [
+          "API_SURFACE",
+          "API_SURFACE:heading_change",
+          "BEHAVIORAL_BILLING",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T19:39:24Z",
+      "discovered_at": "2026-12-30T19:39:24Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.031/M\n+ cache_read_mtok: $0.044/M\n- input_mtok: $0.061/M\n+ input_mtok: $0.087/M\n- output_mtok: $0.103/M\n+ output_mtok: $0.146/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.044/M",
+            "+ input_mtok: $0.087/M",
+            "+ output_mtok: $0.146/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.031/M",
+            "- input_mtok: $0.061/M",
+            "- output_mtok: $0.103/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T19:39:24Z",
+      "discovered_at": "2026-12-30T19:39:24Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0075/M",
+            "+ input_mtok: $0.075/M",
+            "+ output_mtok: $0.3/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.015/M",
+            "- input_mtok: $0.15/M",
+            "- output_mtok: $0.6/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "9c93b62aba476061",
+      "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
+      "canonical_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507#oracle-9c93b62aba476061",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T19:39:24Z",
+      "discovered_at": "2026-12-30T19:39:24Z",
+      "summary": "Changed on OpenRouter for qwen/qwen3-30b-a3b-instruct-2507: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "qwen3-30b",
+        "qwen3-30b-a3b-instruct-2507"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: qwen/qwen3-30b-a3b-instruct-2507",
+          "anchor": "",
+          "unified_diff": "+ cache_read_mtok: $0.05/M\n- input_mtok: $0.09/M\n+ input_mtok: $0.1/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.32/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.05/M",
+            "+ input_mtok: $0.1/M",
+            "+ output_mtok: $0.32/M"
+          ],
+          "removed_lines": [
+            "- input_mtok: $0.09/M",
+            "- output_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "df8859af730ab05c",
       "title": "Google AI Pricing changed: Gemini Carbon, Gemini Neon, Gemini Helium",
@@ -1017,71 +1831,6 @@
       }
     },
     {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-30T11:57:10Z",
-      "discovered_at": "2026-12-30T11:57:10Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.029/M\n+ cache_read_mtok: $0.031/M\n- input_mtok: $0.059/M\n+ input_mtok: $0.061/M\n- output_mtok: $0.098/M\n+ output_mtok: $0.103/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.031/M",
-            "+ input_mtok: $0.061/M",
-            "+ output_mtok: $0.103/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.029/M",
-            "- input_mtok: $0.059/M",
-            "- output_mtok: $0.098/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "c2a157bb76cef9e4",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
       "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
@@ -1233,72 +1982,6 @@
           "kind": "corroboration"
         }
       ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-30T03:48:16Z",
-      "discovered_at": "2026-12-30T03:48:16Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.015/M",
-            "+ input_mtok: $0.15/M",
-            "+ output_mtok: $0.6/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0075/M",
-            "- input_mtok: $0.075/M",
-            "- output_mtok: $0.3/M"
-          ]
-        }
-      ],
-      "corroborations": [],
       "analysis_links": [],
       "is_paywalled": false,
       "quarantined": false,
@@ -2509,19 +3192,17 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4-pro",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.2/M\n+ cache_read_mtok: $0.08/M\n- input_mtok: $0.89/M\n+ input_mtok: $0.9/M\n- output_mtok: $1.507/M\n+ output_mtok: $1.7/M",
+          "unified_diff": "- cache_read_mtok: $0.08/M\n+ cache_read_mtok: $0.07448/M\n- output_mtok: $1.7/M\n+ output_mtok: $1.798/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.08/M",
-            "+ input_mtok: $0.9/M",
-            "+ output_mtok: $1.7/M"
+            "+ cache_read_mtok: $0.07448/M",
+            "+ output_mtok: $1.798/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.2/M",
-            "- input_mtok: $0.89/M",
-            "- output_mtok: $1.507/M"
+            "- cache_read_mtok: $0.08/M",
+            "- output_mtok: $1.7/M"
           ]
         }
       ],
@@ -2530,7 +3211,7 @@
           "source_id": "oracle_openrouter_models",
           "source_name": "OpenRouter Models & Cache API",
           "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4 Pro 0423 (cache_read_mtok, input_mtok, output_mtok)",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4 Pro 0423 (cache_read_mtok, output_mtok)",
           "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
           "lane": "critical",
           "kind": "corroboration"

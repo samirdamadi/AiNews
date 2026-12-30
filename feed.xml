@@ -4,8 +4,131 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 11:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:39:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen Newly Released Models changed: [Added] qwen-audio-4-asr-streaming, [Added] qwen-audio-4-asr, [Added] qwen-audio-4-tts</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/newly-released-models#qwen-audio-4-asr-streaming</link>
+      <guid isPermaLink="false">f59566b74bb182e0</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 18 section(s) of Newly Released Models [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- [Added] qwen-audio-4-asr-streaming ---
++#### qwen-audio-4-asr-streaming
++Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialo
+
+--- [Added] qwen-audio-4-asr ---
++#### qwen-audio-4-asr
++Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts an
+
+--- [Added] qwen-audio-4-tts ---
++#### qwen-audio-4-tts
++Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.
++[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-tts?serviceSite=international)
++</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Germany (Frankfurt)</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49</link>
+      <guid isPermaLink="false">74a5410a720d219d</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 15 section(s) of Model Pricing [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Singapore ---
+@@ -3,4 +3,5 @@
+ | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- |
++| qwen-audio-4-asr | International | $0.00003/second | Not billed | 36,000 seconds |
+ | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
+ | qwen-audio-3.0-asr-flash | International | $0.000035/second | Not billed | None |
+
+--- China (Beijing) ---
+@@ -3,4 +3,5 @@
+ | Model ID | Input unit price | Output unit price |
+ | --- | --- | --- |
++| qwen-audio-4-asr | $0.000028/second | Not billed |
+ | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
+ | qwen-audio-3.0-asr-flash | $0.00003/second | Not billed |
+
+--- Germany (Frankfurt) ---
+@@ -4,4 +4,4 @@
+ | Model ID | Input unit price | Output unit price |
+ | --- | --- | --- |
+-| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |
++| qwen-audio-4-asr | $0.00003/second | Not billed |
+ </pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.031/M
++ cache_read_mtok: $0.044/M
+- input_mtok: $0.061/M
++ input_mtok: $0.087/M
+- output_mtok: $0.103/M
++ output_mtok: $0.146/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
+      <guid isPermaLink="false">9c93b62aba476061</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-30b-a3b-instruct-2507: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-30b-a3b-instruct-2507 ---
++ cache_read_mtok: $0.05/M
+- input_mtok: $0.09/M
++ input_mtok: $0.1/M
+- output_mtok: $0.3/M
++ output_mtok: $0.32/M</pre>]]></description>
+    </item>
+    <item>
+      <title>How LLMs work, an intuitive and visual guide</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <guid isPermaLink="false">4eac00930aa1ce82</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (329 pts, 53 comments) — https://news.ycombinator.com/item?id=51120884</p>]]></description>
+    </item>
     <item>
       <title>Google AI Pricing changed: Gemini Carbon, Gemini Neon, Gemini Helium</title>
       <link>https://aistudio.google.com/docs/pricing.md#gemini-4-carbon</link>
@@ -125,9 +248,9 @@
       <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 6 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- Singapore ---
 @@ -3,4 +3,8 @@
@@ -157,24 +280,6 @@
 +| 2K | $0.022613/image |
  | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
  | 2k | $0.068761/image |</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.029/M
-+ cache_read_mtok: $0.031/M
-- input_mtok: $0.059/M
-+ input_mtok: $0.061/M
-- output_mtok: $0.098/M
-+ output_mtok: $0.103/M</pre>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -286,25 +391,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (620 pts, 252 comments) — https://news.ycombinator.com/item?id=51114459</p>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Wed, 30 Dec 2026 03:48:16 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
+<p>Hacker News (1269 pts, 540 comments) — https://news.ycombinator.com/item?id=51114459</p>]]></description>
     </item>
     <item>
       <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -344,7 +431,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (224 pts, 249 comments) — https://news.ycombinator.com/item?id=51112813</p>]]></description>
+<p>Hacker News (249 pts, 285 comments) — https://news.ycombinator.com/item?id=51112813</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: ai@6.0.356</title>
@@ -435,7 +522,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (728 pts, 340 comments) — https://news.ycombinator.com/item?id=51107845</p>]]></description>
+<p>Hacker News (764 pts, 357 comments) — https://news.ycombinator.com/item?id=51107845</p>]]></description>
     </item>
     <item>
       <title>Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)</title>
@@ -480,7 +567,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (545 pts, 135 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
+<p>Hacker News (589 pts, 152 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
     </item>
     <item>
       <title>What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?</title>
@@ -490,7 +577,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (213 pts, 27 comments) — https://news.ycombinator.com/item?id=51104907</p>]]></description>
+<p>Hacker News (221 pts, 27 comments) — https://news.ycombinator.com/item?id=51104907</p>]]></description>
     </item>
     <item>
       <title>60 of our biggest announcements in 2026</title>
@@ -520,7 +607,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (964 pts, 426 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
+<p>Hacker News (1006 pts, 440 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
     </item>
     <item>
       <title>Anthropic removes Claude feature that silently scanned your devices</title>
@@ -530,7 +617,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (651 pts, 257 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
+<p>Hacker News (659 pts, 265 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
     </item>
     <item>
       <title>Anthropic has lost the plot</title>
@@ -540,7 +627,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (194 pts, 51 comments) — https://news.ycombinator.com/item?id=51101800</p>]]></description>
+<p>Hacker News (197 pts, 52 comments) — https://news.ycombinator.com/item?id=51101800</p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Clarify description of audio file parameter for translation</title>
@@ -736,7 +823,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1098 pts, 769 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
+<p>Hacker News (1113 pts, 777 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.34.0</title>
@@ -758,7 +845,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (531 pts, 117 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
+<p>Hacker News (534 pts, 117 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
     </item>
     <item>
       <title>Check if Claude Desktop's hidden device check ran on your computer</title>
@@ -768,7 +855,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1138 pts, 387 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
+<p>Hacker News (1147 pts, 394 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
     </item>
     <item>
       <title>The Mind of a DeepSeek Engineer</title>
@@ -778,7 +865,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (885 pts, 423 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
+<p>Hacker News (896 pts, 427 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
     </item>
     <item>
       <title>Moonshot / Kimi Context Caching changed: FAQ</title>
@@ -1000,7 +1087,7 @@
       <category>OPEN_WEIGHTS</category>
       <category>NEW_MODEL</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
-<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (652 likes)</p>]]></description>
+<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (674 likes)</p>]]></description>
     </item>
     <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
@@ -1041,7 +1128,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (228 pts, 50 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
+<p>Hacker News (232 pts, 50 comments) — https://news.ycombinator.com/item?id=51086720</p>]]></description>
     </item>
     <item>
       <title>Anthropic is stealing researchers' work and banning their accounts?</title>
@@ -1051,7 +1138,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (2056 pts, 593 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+<p>Hacker News (2065 pts, 594 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
     </item>
     <item>
       <title>Joining Thinking Machines</title>
@@ -1105,12 +1192,10 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- cache_read_mtok: $0.2/M
-+ cache_read_mtok: $0.08/M
-- input_mtok: $0.89/M
-+ input_mtok: $0.9/M
-- output_mtok: $1.507/M
-+ output_mtok: $1.7/M</pre>
+- cache_read_mtok: $0.08/M
++ cache_read_mtok: $0.07448/M
+- output_mtok: $1.7/M
++ output_mtok: $1.798/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
@@ -1236,54 +1321,6 @@
       <category>CHINA_AI</category>
       <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
 <p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models.…</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic trying to hide submissions on HN wrt kill authority for Claude</title>
-      <link>https://news.ycombinator.com/item?id=51080871</link>
-      <guid isPermaLink="false">cd8b09c23c2d6b76</guid>
-      <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (345 pts, 123 comments) — https://news.ycombinator.com/item?id=51080871</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid isPermaLink="false">38c20b5c0202dcdd</guid>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (3077 pts, 810 comments) — https://news.ycombinator.com/item?id=51080837</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.8 27B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/qwen/qwen3.8-27b</link>
-      <guid isPermaLink="false">6ba170794db63c39</guid>
-      <pubDate>Mon, 28 Dec 2026 01:16:21 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for qwen/qwen3.8-27b: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: qwen/qwen3.8-27b ---
-- cache_read_mtok: $0.02/M
-+ cache_read_mtok: $0.059/M
-- input_mtok: $0.04/M
-+ input_mtok: $0.06/M
-- output_mtok: $2.3/M
-+ output_mtok: $1.96/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Anthropic engineer argues Claude should have conditional lethal authority</title>
-      <link>https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes</link>
-      <guid isPermaLink="false">adc6487a138cf371</guid>
-      <pubDate>Mon, 28 Dec 2026 00:07:54 +0000</pubDate>
-      <category>community</category>
-      <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (156 pts, 4 comments) — https://news.ycombinator.com/item?id=51079731</p>]]></description>
     </item>
   </channel>
 </rss>

@@ -2332,6 +2332,7 @@ Billing rule:
 
 ### Qwen-Audio-ASR
 Billing rule:
+- qwen-audio-4-asr: You pay only for the full duration of the input audio, including silence.
 - `qwen-audio-3.1-asr-flash`: Billed separately based on the number of input and output tokens.
 - `qwen-audio-3.0-asr-flash`: Billed based on the duration of input audio in seconds; output is not billed.
 **Note**The following models have a free quota only in the Singapore region; no free quota is available in other regions.
@@ -2340,6 +2341,7 @@ Billing rule:
 
 | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
+| qwen-audio-4-asr | International | $0.00003/second | Not billed | 36,000 seconds |
 | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
 | qwen-audio-3.0-asr-flash | International | $0.000035/second | Not billed | None |
 
@@ -2347,11 +2349,20 @@ Billing rule:
 
 | Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
+| qwen-audio-4-asr | $0.000028/second | Not billed |
 | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
 | qwen-audio-3.0-asr-flash | $0.00003/second | Not billed |
 
+#### Germany (Frankfurt)
+Deployment scope: European Union
+
+| Model ID | Input unit price | Output unit price |
+| --- | --- | --- |
+| qwen-audio-4-asr | $0.00003/second | Not billed |
+
 ### Qwen-Audio-ASR-Streaming
 Billing rule:
+- qwen-audio-4-asr-streaming: Only input audio duration is billed. Billable audio runs from the start of the audio to the end of the last detected sentence, rounded to the nearest second. It includes leading silence and pauses between sentences and excludes trailing silence.
 - `qwen-audio-3.1-asr-flash-streaming`: Billed separately based on the number of input and output tokens.
 - `qwen-audio-3.0-asr-flash-streaming`: Billed based on the duration of input audio in seconds; output is not billed.
 **Note**The following models have a free quota only in the Singapore region; no free quota is available in other regions.
@@ -2360,6 +2371,7 @@ Billing rule:
 
 | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- | --- |
+| qwen-audio-4-asr-streaming | International | $0.00005/second | Not billed | 36,000 seconds |
 | qwen-audio-3.1-asr-flash-streaming | International | 0.93 USD/million tokens | 0.70 USD/million tokens | 1 million tokens |
 | qwen-audio-3.0-asr-flash-streaming | International | $0.00009/second | Not billed | None |
 
@@ -2367,6 +2379,7 @@ Billing rule:
 
 | Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
+| qwen-audio-4-asr-streaming | $0.000035/second | Not billed |
 | qwen-audio-3.1-asr-flash-streaming | 0.848 USD/million tokens | 0.636 USD/million tokens |
 | qwen-audio-3.0-asr-flash-streaming | $0.000047/second | Not billed |
 
@@ -2539,6 +2552,7 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 
 | Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
+| qwen-audio-4-tts | International | $0.2 | 10,000 characters |
 | qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |
 | qwen-audio-3.0-tts-plus | International | $0.2 | None |
 | qwen-audio-3.0-tts-flash | International | $0.15 | None |
@@ -2551,6 +2565,7 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 
 | Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
 | --- | --- | --- |
+| qwen-audio-4-tts | $0.197866 |  |
 | qwen-audio-3.1-tts-plus | $0.2 |  |
 | qwen-audio-3.0-tts-plus | $0.19253 |  |
 | qwen-audio-3.0-tts-flash | $0.137521 |  |
@@ -2700,20 +2715,24 @@ In multi-turn conversations, consistent with text LLMs, the model maintains the 
 | qwen-audio-3.0-realtime-flash | $0.212 | $0.848 | $0.636 | $1.696 |
 
 ### Qwen-Audio-Live
-Qwen-Audio-Live is billed based on the session duration (in seconds). After a successful connection, each session is billed for at least 3 seconds. Sending text messages, muting, or being idle during a session is still billed based on the session duration. When Model Studio calls the backend model, it is billed separately based on the actual token usage and unit price of that model.
+Model Studio bills Qwen-Audio-Live by the second. In Responses mode, backend model tokens are counted separately from session duration.
+- For qwen-audio-4-live, active time and standby time have different rates. Standby time runs from `session.paused` until `session.resumed` or the end of the session. Muting the microphone or sending no audio does not by itself put the session in standby. See [session.closed](/help/en/model-studio/qwen-audio-live-server-events#live-session-closed) for the final durations.
+- For qwen-audio-3.1-live, the minimum charge per session is 3 seconds. After 3 seconds, billing is based on actual session duration. Text input, silence, and idle time all count toward the duration. When Model Studio calls a backend model, it bills the tokens separately at that model’s rates.
 
 #### Singapore
+Deployment scope: International
 
-| Model ID | Unit price (USD/second) |
-| --- | --- |
-| `qwen-audio-3.1-live` | 0.000710 |
-The free quota is 36,000 seconds (10 hours) and applies only to the Singapore region. It is valid for 90 days, calculated from the later of the date when you activate Alibaba Cloud Model Studio, the model release date, or the date when your model application is approved. You can view the quota and balance in the console. For more information, see [Free quota for new users](/help/en/model-studio/new-free-quota#977b13081ab56).
+| Model ID | Active rate (USD/second) | Standby rate (USD/second) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#977b13081ab56)Valid for 90 days from the latest of these dates: Model Studio activation, model release, or application approval. |
+| --- | --- | --- | --- |
+| qwen-audio-4-live | 0.000650 | 0.000325 | 36,000 seconds |
+| qwen-audio-3.1-live | 0.000710 | Not applicable | 36,000 seconds |
 
 #### China (Beijing)
 
-| Model ID | Unit price (USD/second) |
-| --- | --- |
-| `qwen-audio-3.1-live` | 0.000471 |
+| Model ID | Active rate (USD/second) | Standby rate (USD/second) |
+| --- | --- | --- |
+| qwen-audio-4-live | 0.000424 | 0.000212 |
+| qwen-audio-3.1-live | 0.000471 | Not applicable |
 
 ## Audio and Video Translation
 

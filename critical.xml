@@ -4,8 +4,121 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 11:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:39:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen Newly Released Models changed: [Added] qwen-audio-4-asr-streaming, [Added] qwen-audio-4-asr, [Added] qwen-audio-4-tts</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/newly-released-models#qwen-audio-4-asr-streaming</link>
+      <guid isPermaLink="false">f59566b74bb182e0</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 18 section(s) of Newly Released Models [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- [Added] qwen-audio-4-asr-streaming ---
++#### qwen-audio-4-asr-streaming
++Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialo
+
+--- [Added] qwen-audio-4-asr ---
++#### qwen-audio-4-asr
++Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts an
+
+--- [Added] qwen-audio-4-tts ---
++#### qwen-audio-4-tts
++Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television.
++[Model details](https://modelstudio.console.alibabacloud.com/ap-southeast-1/model/market/detail/qwen-audio-4-tts?serviceSite=international)
++</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Germany (Frankfurt)</title>
+      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49</link>
+      <guid isPermaLink="false">74a5410a720d219d</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+<p>Semantic doc diff detected in 15 section(s) of Model Pricing [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
+<pre>--- Singapore ---
+@@ -3,4 +3,5 @@
+ | Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+ | --- | --- | --- | --- | --- |
++| qwen-audio-4-asr | International | $0.00003/second | Not billed | 36,000 seconds |
+ | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |
+ | qwen-audio-3.0-asr-flash | International | $0.000035/second | Not billed | None |
+
+--- China (Beijing) ---
+@@ -3,4 +3,5 @@
+ | Model ID | Input unit price | Output unit price |
+ | --- | --- | --- |
++| qwen-audio-4-asr | $0.000028/second | Not billed |
+ | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |
+ | qwen-audio-3.0-asr-flash | $0.00003/second | Not billed |
+
+--- Germany (Frankfurt) ---
+@@ -4,4 +4,4 @@
+ | Model ID | Input unit price | Output unit price |
+ | --- | --- | --- |
+-| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |
++| qwen-audio-4-asr | $0.00003/second | Not billed |
+ </pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.031/M
++ cache_read_mtok: $0.044/M
+- input_mtok: $0.061/M
++ input_mtok: $0.087/M
+- output_mtok: $0.103/M
++ output_mtok: $0.146/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
+      <guid isPermaLink="false">9c93b62aba476061</guid>
+      <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
+      <category>critical</category>
+      <category>Qwen</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for qwen/qwen3-30b-a3b-instruct-2507: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: qwen/qwen3-30b-a3b-instruct-2507 ---
++ cache_read_mtok: $0.05/M
+- input_mtok: $0.09/M
++ input_mtok: $0.1/M
+- output_mtok: $0.3/M
++ output_mtok: $0.32/M</pre>]]></description>
+    </item>
     <item>
       <title>Google AI Pricing changed: Gemini Carbon, Gemini Neon, Gemini Helium</title>
       <link>https://aistudio.google.com/docs/pricing.md#gemini-4-carbon</link>
@@ -125,9 +238,9 @@
       <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 6 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- Singapore ---
 @@ -3,4 +3,8 @@
@@ -157,24 +270,6 @@
 +| 2K | $0.022613/image |
  | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
  | 2k | $0.068761/image |</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.029/M
-+ cache_read_mtok: $0.031/M
-- input_mtok: $0.059/M
-+ input_mtok: $0.061/M
-- output_mtok: $0.098/M
-+ output_mtok: $0.103/M</pre>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -221,24 +316,6 @@
 - output_mtok: $0.294/M
 + output_mtok: $0.3/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Wed, 30 Dec 2026 03:48:16 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
     </item>
     <item>
       <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -629,12 +706,10 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- cache_read_mtok: $0.2/M
-+ cache_read_mtok: $0.08/M
-- input_mtok: $0.89/M
-+ input_mtok: $0.9/M
-- output_mtok: $1.507/M
-+ output_mtok: $1.7/M</pre>
+- cache_read_mtok: $0.08/M
++ cache_read_mtok: $0.07448/M
+- output_mtok: $1.7/M
++ output_mtok: $1.798/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
