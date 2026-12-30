@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:44:25Z",
-  "total_diffs": 30,
+  "generated_at": "2026-12-30T03:48:16Z",
+  "total_diffs": 31,
   "items": [
     {
       "id": "78fad7880a6b89b9",
@@ -15,8 +15,8 @@
       "tier": "oracle",
       "lane": "critical",
       "original_lane": "critical",
-      "published_at": "2026-12-29T23:44:25Z",
-      "discovered_at": "2026-12-29T23:44:25Z",
+      "published_at": "2026-12-30T03:48:16Z",
+      "discovered_at": "2026-12-30T03:48:16Z",
       "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
       "tags": [
         "COST_CACHE_BILLING"
@@ -42,19 +42,150 @@
         {
           "section": "OpenRouter: google/gemma-4-31b-it",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.042/M\n+ cache_read_mtok: $0.052/M\n- input_mtok: $0.083/M\n+ input_mtok: $0.103/M\n- output_mtok: $0.139/M\n+ output_mtok: $0.173/M",
+          "unified_diff": "- cache_read_mtok: $0.052/M\n+ cache_read_mtok: $0.029/M\n- input_mtok: $0.103/M\n+ input_mtok: $0.059/M\n- output_mtok: $0.173/M\n+ output_mtok: $0.098/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.052/M",
-            "+ input_mtok: $0.103/M",
-            "+ output_mtok: $0.173/M"
+            "+ cache_read_mtok: $0.029/M",
+            "+ input_mtok: $0.059/M",
+            "+ output_mtok: $0.098/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.042/M",
-            "- input_mtok: $0.083/M",
-            "- output_mtok: $0.139/M"
+            "- cache_read_mtok: $0.052/M",
+            "- input_mtok: $0.103/M",
+            "- output_mtok: $0.173/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T03:48:16Z",
+      "discovered_at": "2026-12-30T03:48:16Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.015/M",
+            "+ input_mtok: $0.15/M",
+            "+ output_mtok: $0.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0075/M",
+            "- input_mtok: $0.075/M",
+            "- output_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "7ef5192a9b78c1ed",
+      "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/z-ai/glm-5.3",
+      "canonical_url": "https://openrouter.ai/z-ai/glm-5.3#oracle-7ef5192a9b78c1ed",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "GLM / Z.ai",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-30T03:48:16Z",
+      "discovered_at": "2026-12-30T03:48:16Z",
+      "summary": "Changed on OpenRouter for z-ai/glm-5.3: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "glm-5.3"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: z-ai/glm-5.3",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0\n+ cache_read_mtok: $0.0765/M\n- input_mtok: $0.45/M\n+ input_mtok: $0.0774/M\n- output_mtok: $2/M\n+ output_mtok: $1.554/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0765/M",
+            "+ input_mtok: $0.0774/M",
+            "+ output_mtok: $1.554/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0",
+            "- input_mtok: $0.45/M",
+            "- output_mtok: $2/M"
           ]
         }
       ],
@@ -258,72 +389,6 @@
       "quarantine_reason": "",
       "metadata": {
         "oracle": "genai_prices",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-29T18:07:48Z",
-      "discovered_at": "2026-12-29T18:07:48Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0075/M",
-            "+ input_mtok: $0.075/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.015/M",
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
         "diff_kind": "pricing_oracle_diff"
       }
     },
@@ -580,6 +645,247 @@
       }
     },
     {
+      "id": "3a7c5e6f4c18ca0f",
+      "title": "Moonshot / Kimi Context Caching changed: FAQ",
+      "url": "https://platform.kimi.ai/docs/guide/context-caching.md#faq",
+      "canonical_url": "https://platform.kimi.ai/docs/guide/context-caching#diff-4e1365c0aa84",
+      "source_id": "kimi_docs_watch",
+      "source_name": "Moonshot / Kimi Docs (Context Caching)",
+      "entity": "Moonshot / Kimi",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-28T19:28:43Z",
+      "discovered_at": "2026-12-28T19:28:43Z",
+      "summary": "Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
+      "tags": [
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "kimi-k3",
+        "kimi-k3.1",
+        "qwen3",
+        "qwen3.5",
+        "qwen3.8",
+        "qwen3.8-max",
+        "qwen4-35b",
+        "qwen4-35b-a3b",
+        "qwen4-max"
+      ],
+      "categories": [],
+      "score": 200,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        },
+        {
+          "rule": "corroboration:qwen_docs_watch",
+          "delta": 15,
+          "reason": "Corroborated by Qwen Docs (Context Cache) (tier2_model_impact:kimi-k3)"
+        },
+        {
+          "rule": "corroboration:oracle_openrouter_models",
+          "delta": 15,
+          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:qwen4-35b)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "FAQ",
+          "anchor": "faq",
+          "unified_diff": "@@ -3,5 +3,5 @@\n > [accordion] Which models support Cache Write?\n >\n-> `kimi-k3.1-pro` and `kimi-k3` support Cache Write.\n+> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.\n \n > [accordion] How are cache hits billed? Does renewal cost extra?",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates."
+          ],
+          "removed_lines": [
+            "> `kimi-k3.1-pro` and `kimi-k3` support Cache Write."
+          ]
+        },
+        {
+          "section": "How billing works",
+          "anchor": "how-billing-works",
+          "unified_diff": "@@ -4,4 +4,4 @@\n - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.\n - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.\n-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console.\n+- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply.\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply."
+          ],
+          "removed_lines": [
+            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console."
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-49",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-46",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "United States (Virginia)",
+          "anchor": "united-states-virginia-30",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** |\n+| Model ID | Service Deployment Scope | Input unit price |\n | --- | --- | --- |\n | qwen3-asr-flash | United States | $0.000035/second |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash",
+          "anchor": "qwen3-tts-flash",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | International | $0.1 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "Qwen-TTS",
+          "anchor": "qwen-tts-1",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Billed by input tokens and output tokens.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash-Realtime",
+          "anchor": "qwen3-tts-flash-realtime",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | International | $0.13 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "OpenRouter: qwen/qwen4-35b-a3b",
+          "anchor": "",
+          "unified_diff": "+ cache_read_mtok: $0.003/M\n- input_mtok: $0.02/M\n+ input_mtok: $0.06/M\n- output_mtok: $0.15/M\n+ output_mtok: $0.36/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.003/M",
+            "+ input_mtok: $0.06/M",
+            "+ output_mtok: $0.36/M"
+          ],
+          "removed_lines": [
+            "- input_mtok: $0.02/M",
+            "- output_mtok: $0.15/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "qwen_docs_watch",
+          "source_name": "Qwen Docs (Context Cache)",
+          "entity": "Qwen",
+          "title": "Qwen Context Cache changed: How billing works",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "qwen_docs_watch",
+          "source_name": "Qwen Docs (Model Pricing)",
+          "entity": "Qwen",
+          "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Singapore",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "Qwen",
+          "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen4 35B A3B (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "context_caching",
+        "doc_target_label": "Context Caching",
+        "triggers": [
+          "API_SURFACE",
+          "BEHAVIORAL_BILLING"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
       "id": "8e09426e50408945",
       "title": "OpenAI deprecation scheduled: gpt-4o-mini-realtime-preview-2024-12-17 (2026-05-07) -> gpt-realtime-2.1-mini",
       "url": "https://developers.openai.com/api/docs/deprecations",
@@ -736,215 +1042,6 @@
         "triggers": [
           "API_SURFACE",
           "API_SURFACE:heading_change",
-          "BEHAVIORAL_BILLING"
-        ],
-        "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "3a7c5e6f4c18ca0f",
-      "title": "Moonshot / Kimi Context Caching changed: FAQ",
-      "url": "https://platform.kimi.ai/docs/guide/context-caching.md#faq",
-      "canonical_url": "https://platform.kimi.ai/docs/guide/context-caching#diff-4e1365c0aa84",
-      "source_id": "kimi_docs_watch",
-      "source_name": "Moonshot / Kimi Docs (Context Caching)",
-      "entity": "Moonshot / Kimi",
-      "entity_type": "organization",
-      "tier": "first_party_doc",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
-      "tags": [
-        "CHINA_AI",
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "kimi-k3",
-        "kimi-k3.1",
-        "qwen3",
-        "qwen3.5",
-        "qwen3.8",
-        "qwen3.8-max",
-        "qwen4-35b",
-        "qwen4-max"
-      ],
-      "categories": [],
-      "score": 185,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:first_party_doc",
-          "delta": 25,
-          "reason": "Source tier boost (first_party_doc)"
-        },
-        {
-          "rule": "impact:COST_CACHE_BILLING",
-          "delta": 45,
-          "reason": "Matched COST_CACHE_BILLING rule"
-        },
-        {
-          "rule": "corroboration:qwen_docs_watch",
-          "delta": 15,
-          "reason": "Corroborated by Qwen Docs (Context Cache) (tier2_model_impact:kimi-k3)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "FAQ",
-          "anchor": "faq",
-          "unified_diff": "@@ -3,5 +3,5 @@\n > [accordion] Which models support Cache Write?\n >\n-> `kimi-k3.1-pro` and `kimi-k3` support Cache Write.\n+> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.\n \n > [accordion] How are cache hits billed? Does renewal cost extra?",
-          "triggers": [
-            "API_SURFACE",
-            "BEHAVIORAL_BILLING"
-          ],
-          "added_lines": [
-            "> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates."
-          ],
-          "removed_lines": [
-            "> `kimi-k3.1-pro` and `kimi-k3` support Cache Write."
-          ]
-        },
-        {
-          "section": "How billing works",
-          "anchor": "how-billing-works",
-          "unified_diff": "@@ -4,4 +4,4 @@\n - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.\n - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.\n-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console.\n+- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply.\n ",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply."
-          ],
-          "removed_lines": [
-            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console."
-          ]
-        },
-        {
-          "section": "Singapore",
-          "anchor": "singapore-49",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
-          ]
-        },
-        {
-          "section": "China (Beijing)",
-          "anchor": "china-beijing-46",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Input unit price | Output unit price |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Input unit price** | **Output unit price** |"
-          ]
-        },
-        {
-          "section": "United States (Virginia)",
-          "anchor": "united-states-virginia-30",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** |\n+| Model ID | Service Deployment Scope | Input unit price |\n | --- | --- | --- |\n | qwen3-asr-flash | United States | $0.000035/second |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price** |"
-          ]
-        },
-        {
-          "section": "Qwen3-TTS-Flash",
-          "anchor": "qwen3-tts-flash",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | International | $0.1 | No free quota |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ]
-        },
-        {
-          "section": "Qwen-TTS",
-          "anchor": "qwen-tts-1",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Billed by input tokens and output tokens.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |"
-          ]
-        },
-        {
-          "section": "Qwen3-TTS-Flash-Realtime",
-          "anchor": "qwen3-tts-flash-realtime",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | International | $0.13 | No free quota |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ]
-        }
-      ],
-      "corroborations": [
-        {
-          "source_id": "qwen_docs_watch",
-          "source_name": "Qwen Docs (Context Cache)",
-          "entity": "Qwen",
-          "title": "Qwen Context Cache changed: How billing works",
-          "url": "https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works",
-          "lane": "critical",
-          "kind": "corroboration"
-        },
-        {
-          "source_id": "qwen_docs_watch",
-          "source_name": "Qwen Docs (Model Pricing)",
-          "entity": "Qwen",
-          "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Singapore",
-          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
-          "lane": "critical",
-          "kind": "corroboration"
-        }
-      ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "doc_target_key": "context_caching",
-        "doc_target_label": "Context Caching",
-        "triggers": [
-          "API_SURFACE",
           "BEHAVIORAL_BILLING"
         ],
         "diff_kind": "semantic_doc_diff"
@@ -1398,15 +1495,15 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4-pro",
           "anchor": "",
-          "unified_diff": "- input_mtok: $0.89/M\n+ input_mtok: $0.8789/M",
+          "unified_diff": "- input_mtok: $0.8789/M\n+ input_mtok: $0.89/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ input_mtok: $0.8789/M"
+            "+ input_mtok: $0.89/M"
           ],
           "removed_lines": [
-            "- input_mtok: $0.89/M"
+            "- input_mtok: $0.8789/M"
           ]
         }
       ],
