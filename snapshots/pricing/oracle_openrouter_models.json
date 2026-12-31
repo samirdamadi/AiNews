@@ -1765,9 +1765,9 @@
     "context_length": 262144,
     "created": 1775148486,
     "prices": {
-      "input_mtok": 0.059,
-      "output_mtok": 0.098,
-      "cache_read_mtok": 0.029
+      "input_mtok": 0.079,
+      "output_mtok": 0.132,
+      "cache_read_mtok": 0.039
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
   },

@@ -20,9 +20,14 @@
       "url": "https://docs.grok.com/developers/models.md",
       "description": ""
     },
-    "https://docs.grok.com/developers/grok-4-7.md": {
-      "title": "Get started — Grok 4.7",
-      "url": "https://docs.grok.com/developers/grok-4-7.md",
+    "https://docs.grok.com/developers/grok-5-beta.md": {
+      "title": "Get started — Grok 5 (Beta)",
+      "url": "https://docs.grok.com/developers/grok-5-beta.md",
+      "description": ""
+    },
+    "https://docs.grok.com/developers/models/grok-5-beta.md": {
+      "title": "Get started — Models — Grok 5 Beta",
+      "url": "https://docs.grok.com/developers/models/grok-5-beta.md",
       "description": ""
     },
     "https://docs.grok.com/developers/pricing.md": {
@@ -2125,6 +2130,11 @@
       "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/cursor-router.md",
       "description": ""
     },
+    "https://docs.grok.com/build/agents-window/models/grok-5-beta.md": {
+      "title": "Models and pricing — Grok 5 Beta",
+      "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta.md",
+      "description": ""
+    },
     "https://docs.grok.com/build/agents-window/models/grok-4-7.md": {
       "title": "Models and pricing — Grok 4.7",
       "url": "https://docs.grok.com/build/agents-window/models/grok-4-7.md",
@@ -2221,7 +2231,7 @@
       "description": ""
     },
     "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md": {
-      "title": "Models and pricing — Bugbot legacy pricing",
+      "title": "Models and pricing — Legacy Grok Build plans — Bugbot legacy pricing",
       "url": "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md",
       "description": ""
     },
@@ -2963,7 +2973,7 @@
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md": {
       "title": "Limits",
       "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
-      "description": "How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap."
+      "description": "How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap."
     },
     "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md": {
       "title": "Egress IPs",

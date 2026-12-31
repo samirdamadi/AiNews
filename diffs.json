@@ -1,8 +1,225 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:48:03Z",
-  "total_diffs": 34,
+  "generated_at": "2026-12-31T21:54:24Z",
+  "total_diffs": 35,
   "items": [
+    {
+      "id": "7d7b06c369cf571e",
+      "title": "xAI Release Notes changed: Grok 4.7",
+      "url": "https://docs.grok.com/developers/release-notes.md#grok-47",
+      "canonical_url": "https://docs.grok.com/developers/release-notes#diff-7639ff08827a",
+      "source_id": "xai_docs_watch",
+      "source_name": "xAI Docs (Release Notes)",
+      "entity": "xAI",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T21:54:24Z",
+      "discovered_at": "2026-12-31T21:54:24Z",
+      "summary": "Semantic doc diff detected in 1 section(s) of Release Notes [API_SURFACE, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "API_SDK",
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "grok-4",
+        "grok-4.7",
+        "grok-4.7-fast",
+        "grok-5"
+      ],
+      "categories": [],
+      "score": 190,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:NEW_MODEL",
+          "delta": 30,
+          "reason": "Matched NEW_MODEL rule"
+        },
+        {
+          "rule": "impact:API_SDK",
+          "delta": 20,
+          "reason": "Matched API_SDK rule"
+        },
+        {
+          "rule": "corroboration:xai_llms_index",
+          "delta": 15,
+          "reason": "Corroborated by xAI / Grok Docs llms.txt (tier2_model_impact:grok-5)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Grok 4.7",
+          "anchor": "grok-47",
+          "unified_diff": "@@ -1,4 +1,4 @@\n ### Grok 4.7\n \n-Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 overview](/developers/grok-4-7) and the [announcement](https://spacexsi.com/news/grok-4-7).\n+Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 model page](/developers/models/grok-4.7) and the [announcement](https://spacexsi.com/news/grok-4-7).\n ",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 model page](/developers/models/grok-4.7) and the [announcement](https://spacexsi.com/news/grok-4-7)."
+          ],
+          "removed_lines": [
+            "Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 overview](/developers/grok-4-7) and the [announcement](https://spacexsi.com/news/grok-4-7)."
+          ]
+        },
+        {
+          "section": "Text API Pricing",
+          "anchor": "text-api-pricing",
+          "unified_diff": "@@ -3,4 +3,6 @@\n | Model | Context | Input / 1M tokens | Cached input / 1M tokens | Output / 1M tokens |\n | --- | --- | --- | --- | --- |\n+| grok-5-beta (Beta) (< 256k prompt tokens) | 576k | $1.00 (list price $2.00) | $0.10 (list price $0.20) | $3.00 (list price $6.00) |\n+| grok-5-beta (Beta) (≥ 256k prompt tokens) | 576k | $2.00 (list price $4.00) | $0.20 (list price $0.40) | $6.00 (list price $12.00) |\n | grok-4.7 (< 200k prompt tokens) | 500k | $2.00 | $0.50 | $6.00 |\n | grok-4.7 (≥ 200k prompt tokens) | 500k | $4.00 | $1.00 | $12.00 |\n@@ -20,2 +22,4 @@\n *Prices shown per million tokens. Models listed with two rows use long context pricing: requests whose prompt reaches the listed token threshold are billed at the higher rate for all tokens in the request.*\n \n+*Grok 5 Beta (`grok-5-beta`): Promotional pricing: 50% off list price during the beta; discounted rates shown. API access is limited to selected enterprise teams during the beta. Teams without access won't see the model.*\n+",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| grok-5-beta (Beta) (< 256k prompt tokens) | 576k | $1.00 (list price $2.00) | $0.10 (list price $0.20) | $3.00 (list price $6.00) |",
+            "| grok-5-beta (Beta) (≥ 256k prompt tokens) | 576k | $2.00 (list price $4.00) | $0.20 (list price $0.40) | $6.00 (list price $12.00) |",
+            "*Grok 5 Beta (`grok-5-beta`): Promotional pricing: 50% off list price during the beta; discounted rates shown. API access is limited to selected enterprise teams during the beta. Teams without access won't see the model.*",
+            ""
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "xai_docs_watch",
+          "source_name": "xAI Docs (Pricing)",
+          "entity": "xAI",
+          "title": "xAI Pricing changed: Text API Pricing",
+          "url": "https://docs.grok.com/developers/pricing.md#text-api-pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "xai_docs_watch",
+          "source_name": "xAI Docs (Models)",
+          "entity": "xAI",
+          "title": "xAI Models changed: Text API Pricing",
+          "url": "https://docs.grok.com/developers/models.md#text-api-pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "xai_llms_index",
+          "source_name": "xAI / Grok Docs llms.txt",
+          "entity": "xAI",
+          "title": "xAI new doc published: Models and pricing — Grok 5 Beta",
+          "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta.md",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "xai_llms_index",
+          "source_name": "xAI / Grok Docs llms.txt",
+          "entity": "xAI",
+          "title": "xAI new doc published: Get started — Grok 5 (Beta)",
+          "url": "https://docs.grok.com/developers/grok-5-beta.md",
+          "lane": "models_labs",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "xai_llms_index",
+          "source_name": "xAI / Grok Docs llms.txt",
+          "entity": "xAI",
+          "title": "xAI new doc published: Get started — Models — Grok 5 Beta",
+          "url": "https://docs.grok.com/developers/models/grok-5-beta.md",
+          "lane": "models_labs",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "release_notes",
+        "doc_target_label": "Release Notes",
+        "triggers": [
+          "API_SURFACE",
+          "BEHAVIORAL_BILLING",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T21:54:24Z",
+      "discovered_at": "2026-12-31T21:54:24Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.029/M\n+ cache_read_mtok: $0.039/M\n- input_mtok: $0.059/M\n+ input_mtok: $0.079/M\n- output_mtok: $0.098/M\n+ output_mtok: $0.132/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.039/M",
+            "+ input_mtok: $0.079/M",
+            "+ output_mtok: $0.132/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.029/M",
+            "- input_mtok: $0.059/M",
+            "- output_mtok: $0.098/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "2170411ee5dfc49c",
       "title": "Qwen Context Cache changed: Overview, Explicit cache, [Added] Explicit caching examples",
@@ -23,6 +240,7 @@
         "BREAKING_DEPRECATION",
         "CHINA_AI",
         "COST_CACHE_BILLING",
+        "EVAL_BENCHMARK",
         "NEW_MODEL"
       ],
       "model_ids": [
@@ -70,7 +288,7 @@
         "qwen4-max"
       ],
       "categories": [],
-      "score": 250,
+      "score": 265,
       "score_breakdown": [
         {
           "rule": "base:critical",
@@ -106,6 +324,11 @@
           "rule": "corroboration:oracle_openrouter_models",
           "delta": 15,
           "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:deepseek-v4.1)"
+        },
+        {
+          "rule": "corroboration:aws_bedrock_changelog",
+          "delta": 15,
+          "reason": "Corroborated by AWS Bedrock Changelog (tier2_model_impact:kimi-k3.2)"
         }
       ],
       "diff_hunks": [
@@ -2330,6 +2553,15 @@
           "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
           "lane": "critical",
           "kind": "corroboration"
+        },
+        {
+          "source_id": "aws_bedrock_changelog",
+          "source_name": "AWS Bedrock Changelog",
+          "entity": "AWS Bedrock",
+          "title": "AWS Bedrock: Added Kimi K3.2 Flash",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash.html",
+          "lane": "models_labs",
+          "kind": "corroboration"
         }
       ],
       "analysis_links": [],
@@ -2346,71 +2578,6 @@
           "NUMERIC_RATE_TABLE"
         ],
         "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-31T15:48:03Z",
-      "discovered_at": "2026-12-31T15:48:03Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.038/M\n+ cache_read_mtok: $0.029/M\n- input_mtok: $0.076/M\n+ input_mtok: $0.059/M\n- output_mtok: $0.127/M\n+ output_mtok: $0.098/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.029/M",
-            "+ input_mtok: $0.059/M",
-            "+ output_mtok: $0.098/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.038/M",
-            "- input_mtok: $0.076/M",
-            "- output_mtok: $0.127/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
       }
     },
     {

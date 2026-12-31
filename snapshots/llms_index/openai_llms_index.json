@@ -755,6 +755,11 @@
       "url": "https://developers.openai.com/api/docs/guides/google-cloud.md",
       "description": "Use OpenAI models through Google Cloud and compare feature support with the first-party OpenAI API."
     },
+    "https://developers.openai.com/api/docs/guides/researcher-api.md": {
+      "title": "OpenAI Researcher API",
+      "url": "https://developers.openai.com/api/docs/guides/researcher-api.md",
+      "description": "Apply for data access through the OpenAI Researcher API and learn how to send your first search."
+    },
     "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted.md": {
       "title": "OpenAI-hosted sandboxes",
       "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted.md",
