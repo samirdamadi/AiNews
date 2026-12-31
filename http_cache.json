@@ -16,7 +16,7 @@
     "last_modified": "Fri, 25 Dec 2026 02:35:06 GMT"
   },
   "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json": {
-    "etag": "W/\"a0483679b0b48be4f58192cf2184b15554709087fb26065f2f016ac72e1e1dc3\"",
+    "etag": "W/\"1ea7c786fe43b944e4129470a4e23382126cd7ee21d5160ad06b7c41210136b8\"",
     "last_modified": ""
   },
   "https://developers.openai.com/api/docs/pricing.md": {
@@ -33,7 +33,7 @@
   },
   "https://docs.z.ai/guides/overview/pricing.md": {
     "etag": "",
-    "last_modified": "Tue, 29 Dec 2026 23:50:16 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:48:51 GMT"
   },
   "https://docs.z.ai/llms.txt": {
     "etag": "W/\"8BMFQPzRtE5zwJL5iZHUyVROw9737aAFoukjix1cJ4c\"",
@@ -41,7 +41,7 @@
   },
   "https://docs.z.ai/guides/capabilities/cache.md": {
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 01:49:24 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:59:13 GMT"
   },
   "https://dev.meta.ai/docs/models.md": {
     "etag": "W/\"105f3c86929398de5992dd7a06135f74\"",
@@ -49,7 +49,7 @@
   },
   "https://docs.z.ai/guides/overview/migrate-to-glm-new.md": {
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 02:55:24 GMT"
+    "last_modified": "Wed, 30 Dec 2026 00:02:11 GMT"
   },
   "https://api-docs.deepseek.com/sitemap.xml": {
     "etag": "\"8271aa2ee4d2ceec582179f1dead4538\"",
@@ -57,7 +57,7 @@
   },
   "https://docs.z.ai/devpack/notice/usage-revision.md": {
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 01:37:04 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:54:44 GMT"
   },
   "https://dev.meta.ai/docs/pricing-rate-limits.md": {
     "etag": "W/\"a6f61b9d835bf07159e829a5f5a57a4c\"",
@@ -117,26 +117,26 @@
   },
   "https://platform.minimax.io/docs/release-notes/models.md": {
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 09:39:26 GMT"
+    "last_modified": "Thu, 31 Dec 2026 09:44:12 GMT"
   },
   "https://platform.minimax.io/docs/llms.txt": {
-    "etag": "W/\"N_yKBjkEbeGf0sZOTSajv1eBLdK8UrFxU2Dy84JGVho\"",
+    "etag": "W/\"0vxnlfr3lq5LISvLF86xGdfiFFzCAm1UF5_jaM8SCcw\"",
     "last_modified": ""
   },
   "https://platform.minimax.io/docs/release-notes/apis.md": {
     "etag": "",
-    "last_modified": "Thu, 31 Dec 2026 06:44:06 GMT"
+    "last_modified": "Thu, 31 Dec 2026 09:47:11 GMT"
   },
   "https://platform.minimax.io/docs/pricing/overview.md": {
     "etag": "",
-    "last_modified": "Tue, 29 Dec 2026 23:34:55 GMT"
+    "last_modified": "Thu, 31 Dec 2026 09:44:23 GMT"
   },
   "https://platform.minimax.io/docs/api-reference/text-prompt-caching.md": {
     "etag": "",
-    "last_modified": "Tue, 29 Dec 2026 23:35:37 GMT"
+    "last_modified": "Thu, 31 Dec 2026 09:50:00 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"oQZ99A\"",
+    "etag": "\"7uMeNw\"",
     "last_modified": ""
   },
   "https://engineering.fb.com/category/ml-applications/feed/": {
@@ -160,7 +160,7 @@
     "last_modified": "Mon, 28 Dec 2026 18:45:25 GMT"
   },
   "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"2bc7-IWxAk0M6YeUXvf6nlJtErShgf9k\"",
+    "etag": "W/\"2bc7-T7k2XjiKchdLBvhSqprcCcOQ4o8\"",
     "last_modified": ""
   },
   "https://developer.nvidia.com/blog/feed/": {
@@ -168,11 +168,11 @@
     "last_modified": "Mon, 21 Dec 2026 21:03:59 GMT"
   },
   "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"31b3-co3P+sICp69CnqSCuyRMzK7e/PA\"",
+    "etag": "W/\"31b3-TYlmKRZUZ13KmQ5vMQUmJrn9uYM\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=moonshotai&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"2501-UuuA+MowvWWcNLXuN2UEEXXSLmU\"",
+    "etag": "W/\"2500-0SQaPEppi3Gpk6mivIarvo3Em24\"",
     "last_modified": ""
   },
   "https://docs.cloud.google.com/feeds/gemini-release-notes.xml": {
@@ -180,63 +180,63 @@
     "last_modified": "Wed, 02 Dec 2026 23:28:53 GMT"
   },
   "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"3681-9jn0c3FuzWBM18JnAvr2CqJ+qjA\"",
+    "etag": "W/\"3681-v/YMCt7yhLLtMo16+s5flCRLHsI\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"39f8-rp0VBQiCAiJcHoEJTNgdW6GJelQ\"",
+    "etag": "W/\"39f8-K3cFX+tv0oG6epGSpQvz45lOMiQ\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"3230-HMh4OY4Z8HyPJM4HmBaOGhJDAtA\"",
+    "etag": "W/\"3230-2Bm4TetfG5zX4Y5H2ZbbHkhfcE4\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=meta-models&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"1c49-zBxjhTEAyRPDpyXDoHM7bd/kdO4\"",
+    "etag": "W/\"1c49-JEQLUbcXVJARDrE0kUIp0Gde2hU\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=google&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"3973-nYNGt5QhdlIODCRzkCitKxYe+aw\"",
+    "etag": "W/\"3973-wN4wmSXhW6cymtOnbq1hZ8endrI\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"2b6a-TqJnRL9FFBjR7EPtNAzW67fTLvM\"",
+    "etag": "W/\"2b6a-cNbYfn9vFO0CbSRfilutTA2xgaw\"",
     "last_modified": ""
   },
   "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30": {
-    "etag": "W/\"3e27-FDH1f6npFh6fAsGEfwj1CY4RU00\"",
+    "etag": "W/\"3e28-Xm7vltTLmq3yJ1zBnU6D8BszIqo\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/openai/openai-openapi/commits?per_page=20": {
-    "etag": "W/\"52cce8d9f6e13f82f66897138c08c9ba46bd325572aba03ca02bc8b3fcee0bc8\"",
+    "etag": "W/\"ad0eb42f69066186b4310cfeee646d98dae54015b6fa149a0f5f8182f2b120bb\"",
     "last_modified": "Wed, 30 Dec 2026 21:42:00 GMT"
   },
   "https://api.github.com/repos/openai/openai-python/releases?per_page=30": {
-    "etag": "W/\"ef6b4ed30b948c59ba89cc6a0550be3ac280ca2196b89e38fd88e0469707220d\"",
+    "etag": "W/\"925c48c10caa4a7fce68c15438566b2ec2bcd0963c3d0d82ce3b920047a3a6ad\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=30": {
-    "etag": "W/\"265f505cf008cb8ae40e25ed693e0cc28b471bb2945170d95bff0569d0c723fc\"",
+    "etag": "W/\"94f9edd8a334677e0818e07a8d8caf8d3a6fc5749e7167c5d2923309a945b193\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/googleapis/python-genai/releases?per_page=30": {
-    "etag": "W/\"9fd00768e7f9799ba9328c037bf89dc961fddc549295f896d933caf91ae4aee3\"",
+    "etag": "W/\"e8f826c26edfa9520387da4b1eee841af1366bdbbab2a873061202a558439362\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=30": {
-    "etag": "W/\"89cf4ea894541ee2c1a586ec1b36515f3bd6611d7a1c65732ebf88842750ab0a\"",
+    "etag": "W/\"e4fb36741e698c14f2bfcc8bdb751358e57e988f23156798e418912e1ee5fe3e\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/vercel/ai/releases?per_page=30": {
-    "etag": "W/\"1e5b5f39209e63448e8ef1aaec0d7f1adb00d01beb2955dbee5dfbcafec7be10\"",
+    "etag": "W/\"ea00aeb398d7e952bbf8a6dd41c6419fe1bd82fd0b46c309a543fce873e23518\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=30": {
-    "etag": "W/\"ed05a20ea6c67e885a14eb82e7c2a9205ffcb2bcf6ff635e98fd80969ecf08b5\"",
+    "etag": "W/\"b804efe7e48c523573266bacbd4cc5d2992586c0ac289a5c1d6c1d0fbc51e899\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/QwenLM/qwen-code/releases?per_page=30": {
-    "etag": "W/\"758871294663adfab798c9b8a844cb341d537e0ee2df9cae8bc0ef11233bde96\"",
+    "etag": "W/\"0a109a3527de4a9a0559e6ecebcd87900535f3a92259de27ff55b40e78ac77d4\"",
     "last_modified": ""
   },
   "https://transformer-circuits.pub/feed.xml": {
@@ -244,11 +244,11 @@
     "last_modified": "Fri, 18 Dec 2026 18:13:53 GMT"
   },
   "https://api.github.com/repos/vllm-project/vllm/releases?per_page=30": {
-    "etag": "W/\"f8437484c7fcc381e5b1849e8be3c6095129ac27bf3e5b742e1372688274a604\"",
+    "etag": "W/\"c74cbc53083faf1f7dae11d95438248da4e381afaef7ecaacf45598c050d2660\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/ollama/ollama/releases?per_page=30": {
-    "etag": "W/\"e6fe0bfd8b4f8d0df8b4f86e448a534252d68aa42527bba252cddf9e3620b0e9\"",
+    "etag": "W/\"f633908688b4d7c7f797ec6b039a070d2122b509ec6fb07c77573c07f8ae9e55\"",
     "last_modified": ""
   },
   "https://epoch.ai/atom.xml": {
@@ -260,23 +260,23 @@
     "last_modified": ""
   },
   "https://status.claude.com/history.rss": {
-    "etag": "W/\"bb80f5492bddfee61870046fa065eb05\"",
+    "etag": "W/\"03ffa964e2e892ddf8c4cd169bd7c533\"",
     "last_modified": ""
   },
   "https://blog.redwoodresearch.org/feed": {
-    "etag": "W/\"1105f7-PDvCWNsn+/6sDUy5vUpVLJaBYcs\"",
+    "etag": "W/\"1105f7-5obIqCjSAIS0sfVcawBSYzPOBXk\"",
     "last_modified": ""
   },
   "https://blog.aifutures.org/feed": {
-    "etag": "W/\"15de02-cJ9U63R9IcABzs/C1ynD8hjLLoo\"",
+    "etag": "W/\"15de02-uUS2+EvfI8hSIDo1/nHkf9z+I24\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/anthropics/claude-code/releases?per_page=30": {
-    "etag": "W/\"72138692637dec543fa8cf392d968de740b1bc69a358244e5bad64f98085cf37\"",
+    "etag": "W/\"8b2f872ea46ff1d8f75294baed0582b9efaeeec7a34e9218933c98c7796345c6\"",
     "last_modified": ""
   },
   "https://api.github.com/repos/sgl-project/sglang/releases?per_page=30": {
-    "etag": "W/\"a9656d5d599a046db9d285ff4a6cee7fa3b46e4951cd090052ea3d97e8ec60f7\"",
+    "etag": "W/\"fe739241db9e1c7bf730053e947b61ebcd41e14d15d0d8da4885b3f9a38e30ee\"",
     "last_modified": ""
   },
   "https://blog.samaltman.com/posts.atom": {
@@ -312,7 +312,7 @@
     "last_modified": "Fri, 27 Nov 2026 14:13:45 GMT"
   },
   "https://api.github.com/repos/openai/codex/releases?per_page=30": {
-    "etag": "W/\"76bc8bb667e1f08cbae7bdde74900dce81f3cccae00da2588044206f51136a24\"",
+    "etag": "W/\"881b66a5746a4682e1c12f0db4dd7bf8830a196027feb4c8289e6eeab42eceb3\"",
     "last_modified": ""
   },
   "https://eugeneyan.com/rss/": {
@@ -320,7 +320,7 @@
     "last_modified": ""
   },
   "https://yitay.net/blog?format=rss": {
-    "etag": "W/\"74d19561a63abea110ba23b4b24172a3\"",
+    "etag": "W/\"6faa4406957f2c93b44841e92e3697ca\"",
     "last_modified": ""
   },
   "https://yoshuabengio.org/feed/": {
@@ -333,7 +333,7 @@
   },
   "https://sebastianraschka.com/rss_feed.xml": {
     "etag": "",
-    "last_modified": "Wed, 30 Dec 2026 03:27:07 GMT"
+    "last_modified": "Thu, 31 Dec 2026 15:39:30 GMT"
   },
   "https://nicholas.carlini.com/writing/feed.xml": {
     "etag": "W/\"6ae8d433-5c99\"",
@@ -344,8 +344,8 @@
     "last_modified": ""
   },
   "https://embracethered.com/blog/index.xml": {
-    "etag": "W/\"6b33ba49-4c769\"",
-    "last_modified": "Tue, 29 Dec 2026 13:48:57 GMT"
+    "etag": "W/\"6b33ba48-4c769\"",
+    "last_modified": "Tue, 29 Dec 2026 13:48:56 GMT"
   },
   "https://www.sh-reya.com/rss.xml": {
     "etag": "W/\"219661ef99c11fa31713884414eaca00\"",
@@ -368,15 +368,15 @@
     "last_modified": "Sun, 20 Dec 2026 21:24:15 GMT"
   },
   "https://www.fast.ai/index.xml": {
-    "etag": "W/\"6b3556d0-2e63\"",
-    "last_modified": "Wed, 30 Dec 2026 19:09:04 GMT"
+    "etag": "W/\"6b3556d6-2e63\"",
+    "last_modified": "Wed, 30 Dec 2026 19:09:10 GMT"
   },
   "https://rez0.blog/feed.xml": {
     "etag": "W/\"6b1cb834-1be1c\"",
     "last_modified": "Sat, 12 Dec 2026 02:57:56 GMT"
   },
   "https://ghuntley.com/rss/": {
-    "etag": "W/\"3d57c-pPCVlfSdUgoXRjYwmxhTnh02G0c\"",
+    "etag": "W/\"3ab3d-sNcWMPKeHqDkrALLuZcprKX2zmg\"",
     "last_modified": ""
   },
   "https://www.dbreunig.com/feed.xml": {
@@ -396,12 +396,12 @@
     "last_modified": ""
   },
   "https://huggingface.co/api/daily_papers": {
-    "etag": "W/\"439af-GLUt2RzptcIYnUMQMsO5mbSBvMM\"",
+    "etag": "W/\"473ea-ZL6hWfPSG3vyWQ+nJzPGIelihOE\"",
     "last_modified": ""
   },
   "https://lobste.rs/t/ai.rss": {
-    "etag": "\"dnyqnuvtase7-dpr-gzip\"",
-    "last_modified": "Thu, 31 Dec 2026 07:27:31 GMT"
+    "etag": "\"dnz1aqyti7kq-dpr-gzip\"",
+    "last_modified": "Thu, 31 Dec 2026 15:47:36 GMT"
   },
   "https://blog.fsck.com/feed/feed.xml": {
     "etag": "W/\"6b233924-19501b\"",
@@ -412,7 +412,7 @@
     "last_modified": ""
   },
   "https://www.interconnects.ai/feed": {
-    "etag": "W/\"8b50c-/ZbaOXY0mw7GrqOVgTt7iHR99ZQ\"",
+    "etag": "W/\"8b50c-YuM7fVAnCr5Lf8rRJoMC6a7NpYI\"",
     "last_modified": ""
   },
   "https://importai.substack.com/feed": {
@@ -420,7 +420,7 @@
     "last_modified": ""
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e0871-G5ZyQWjbPirXzl3L/lSHx1bF354\"",
+    "etag": "W/\"e0871-URJI9IxUQ4bKNrndWvDkglFRmzY\"",
     "last_modified": ""
   },
   "https://maximelabonne.substack.com/feed": {
@@ -432,7 +432,7 @@
     "last_modified": ""
   },
   "https://newsletter.languagemodels.co/feed": {
-    "etag": "W/\"789b7-xleE9upyvIVYz63lRnoO8le87jM\"",
+    "etag": "W/\"789b7-MK6DuvCBpNBdFvg3VQ6V3t4Lnc8\"",
     "last_modified": ""
   },
   "https://aiguide.substack.com/feed": {
@@ -440,7 +440,7 @@
     "last_modified": ""
   },
   "https://www.dwarkesh.com/feed": {
-    "etag": "W/\"18afbe-8k7Ae4R1BQASXOS0WI7qPqmyVRY\"",
+    "etag": "W/\"18afbe-xfF8EFH18EsItCyr9EMB8l/L6no\"",
     "last_modified": ""
   },
   "https://chinai.substack.com/feed": {
@@ -456,7 +456,7 @@
     "last_modified": ""
   },
   "https://www.hyperdimensional.co/feed": {
-    "etag": "W/\"66ccf-byk2kWgIuv7ku6vxz+DKukjgr+8\"",
+    "etag": "W/\"6848c-eFkG2AAfUHjIo75mnvm2hcV7qqA\"",
     "last_modified": ""
   },
   "https://milesbrundage.substack.com/feed": {
@@ -469,6 +469,6 @@
   },
   "https://www.latent.space/feed": {
     "etag": "",
-    "last_modified": "Thu, 31 Dec 2026 06:42:04 GMT"
+    "last_modified": "Thu, 31 Dec 2026 06:39:59 GMT"
   }
 }

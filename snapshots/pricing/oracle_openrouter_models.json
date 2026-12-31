@@ -136,9 +136,9 @@
     "context_length": 1048576,
     "created": 1797250980,
     "prices": {
-      "input_mtok": 0.3,
-      "output_mtok": 1.2,
-      "cache_read_mtok": 0.006,
+      "input_mtok": 0.15,
+      "output_mtok": 0.6,
+      "cache_read_mtok": 0.003,
       "overrides": "[{\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"saturday\", \"sunday\"]}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 100, \"utc_start\": 0}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 400, \"utc_start\": 100}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 600, \"utc_start\": 400}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 1000, \"utc_start\": 600}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 0, \"utc_start\": 1000}]"
     },
     "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
@@ -194,9 +194,8 @@
     "context_length": 1048576,
     "created": 1796350868,
     "prices": {
-      "input_mtok": 0.06,
-      "output_mtok": 0.36,
-      "cache_read_mtok": 0.003
+      "input_mtok": 0.02,
+      "output_mtok": 0.15
     },
     "doc_url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   },
@@ -546,9 +545,9 @@
     "context_length": 1048576,
     "created": 1792379569,
     "prices": {
-      "input_mtok": 0.15,
-      "output_mtok": 0.6,
-      "cache_read_mtok": 0.015,
+      "input_mtok": 0.075,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.0075,
       "overrides": "[{\"completion\": \"0.0000003\", \"input_cache_read\": \"0.0000000075\", \"prompt\": \"0.000000075\", \"utc_end\": 100, \"utc_start\": 1500}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000015\", \"prompt\": \"0.00000015\", \"utc_end\": 1500, \"utc_start\": 100}]"
     },
     "doc_url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
@@ -1766,9 +1765,9 @@
     "context_length": 262144,
     "created": 1775148486,
     "prices": {
-      "input_mtok": 0.076,
-      "output_mtok": 0.127,
-      "cache_read_mtok": 0.038
+      "input_mtok": 0.059,
+      "output_mtok": 0.098,
+      "cache_read_mtok": 0.029
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
   },
@@ -2727,20 +2726,6 @@
     },
     "doc_url": "https://openrouter.ai/anthropic/claude-opus-4.1"
   },
-  "mistralai/codestral-2508": {
-    "id": "mistralai/codestral-2508",
-    "model_id": "codestral-2508",
-    "entity": "Mistral AI",
-    "name": "Mistral: Codestral 2508",
-    "context_length": 256000,
-    "created": 1754079630,
-    "prices": {
-      "input_mtok": 0.3,
-      "output_mtok": 0.9,
-      "cache_read_mtok": 0.03
-    },
-    "doc_url": "https://openrouter.ai/mistralai/codestral-2508"
-  },
   "qwen/qwen3-coder-30b-a3b-instruct": {
     "id": "qwen/qwen3-coder-30b-a3b-instruct",
     "model_id": "qwen3-coder-30b-a3b-instruct",
@@ -3006,9 +2991,8 @@
     "context_length": 131072,
     "created": 1741905510,
     "prices": {
-      "input_mtok": 0.04,
-      "output_mtok": 0.05,
-      "cache_read_mtok": 0.02
+      "input_mtok": 0.05,
+      "output_mtok": 0.1
     },
     "doc_url": "https://openrouter.ai/google/gemma-3-4b-it"
   },

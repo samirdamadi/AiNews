@@ -330,6 +330,11 @@
       "url": "https://platform.minimax.io/docs/api-reference/voice-management-delete.md",
       "description": "Use this API to delete generated voices."
     },
+    "https://platform.minimax.io/docs/api-reference/temp-api-key.md": {
+      "title": "Issue Temporary API Key",
+      "url": "https://platform.minimax.io/docs/api-reference/temp-api-key.md",
+      "description": "Issue short-lived, speech-scoped Temporary API Keys (sk-st-) from your backend so browsers and client devices can safely call MiniMax Speech APIs directly."
+    },
     "https://platform.minimax.io/docs/api-reference/file-management-upload.md": {
       "title": "Upload File",
       "url": "https://platform.minimax.io/docs/api-reference/file-management-upload.md",
