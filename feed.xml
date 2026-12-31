@@ -4,8 +4,154 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 19:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:42:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI Context Caching Guide changed: Opt out of cache writes</title>
+      <link>https://aistudio.google.com/docs/caching.md#opt-out-cache-writes</link>
+      <guid isPermaLink="false">6dcf378d7e701407</guid>
+      <pubDate>Thu, 31 Dec 2026 00:41:38 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 190 · Tags: COST_CACHE_BILLING, API_SDK</strong></p>
+<p>Semantic doc diff detected in 1 section(s) of Context Caching Guide [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.</p>
+<pre>--- Opt out of cache writes ---
+@@ -4,4 +4,8 @@
+ 
+ You can add `cache_control` to your requests ahead of time. It takes effect when paid cache writes begin on January 12, 2027.
++
++&gt; **Note:**
++&gt;
++&gt; Do not pass `cache_control` in [Batch API](/docs/batch-api) requests. Batch API rejects `cache_control` with HTTP `400` (`INVALID_ARGUMENT`) because it only supports automatic implicit caching (and explicit `cached_content` on supported Gemini 3 and Gemini 2.5 models via `generateContent`).
+ 
+ On the Interactions API, `cache_control` is input-only and is not stored or inherited across `previous_interaction_id` turns. Pass it on every turn where you want to disable cache writes.
+
+--- Gemini Carbon ---
+@@ -101,6 +101,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ &lt;/td&gt;
+@@ -146,5 +146,6 @@
+ * A customer-submitted request to Gemini may result in one or
+ more queries to Google Search. You will be charged for each individual search
+-query performed.
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
+ 
+ Batch
+@@ -426,6 +427,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API 
+
+--- Gemini Neon ---
+@@ -101,6 +101,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ &lt;/td&gt;
+@@ -146,5 +146,6 @@
+ * A customer-submitted request to Gemini may result in one or
+ more queries to Google Search. You will be charged for each individual search
+-query performed.
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
+ 
+ Batch
+@@ -426,6 +427,6 @@
+ &lt;td&gt;
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models),
+-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models),
++then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API </pre>
+<p>Corroborated by: <a href="https://aistudio.google.com/docs/pricing.md#gemini-4-carbon">Google AI Docs (Pricing)</a></p>]]></description>
+    </item>
+    <item>
+      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash (cache_read_mtok)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+      <guid isPermaLink="false">b9bdd2871959f502</guid>
+      <pubDate>Thu, 31 Dec 2026 00:41:38 +0000</pubDate>
+      <category>critical</category>
+      <category>DeepSeek</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash: cache_read_mtok.</p>
+<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash ---
+- cache_read_mtok: $0.018/M
++ cache_read_mtok: $0.024/M
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
+- cache_read_mtok: $0.0003/M
++ cache_read_mtok: $0.003/M
+- input_mtok: $0.015/M
++ input_mtok: $0.15/M
+- output_mtok: $0.06/M
++ output_mtok: $0.6/M
++ overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;fri
+
+--- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
+- cache_read_mtok: $0.0029/M
++ cache_read_mtok: $0.0111/M
+- input_mtok: $0.098/M
++ input_mtok: $0.04/M
+- output_mtok: $0.294/M
++ output_mtok: $0.3/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">OpenRouter Models &amp; Cache API</a>, <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 3 4B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-3-4b-it</link>
+      <guid isPermaLink="false">97e98dc509996907</guid>
+      <pubDate>Thu, 31 Dec 2026 00:41:38 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-3-4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-3-4b-it ---
++ cache_read_mtok: $0.02/M
+- input_mtok: $0.05/M
++ input_mtok: $0.04/M
+- output_mtok: $0.1/M
++ output_mtok: $0.05/M</pre>]]></description>
+    </item>
+    <item>
+      <title>OpenAI OpenAPI Spec Commits: Add user_data file purpose and update file upload details</title>
+      <link>https://github.com/openai/openai-openapi/commit/8485dc76e807cb2a35b6aa1dee6843ae8f73286e</link>
+      <guid isPermaLink="false">91537a59cf822f7d</guid>
+      <pubDate>Wed, 30 Dec 2026 21:42:00 +0000</pubDate>
+      <category>critical</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[CRITICAL] OpenAI · Score 145 · Tags: API_SDK</strong></p>
+<p>Add user_data file purpose and update file upload details Introduce a new file upload purpose &#x27;user_data&#x27; for PDF inputs used in the Responses API. Updated file upload endpoint descriptions, examples, and response schemas to reflect this new purpose and clarify usage, including automatic file expiration with expires_after setting.…</p>]]></description>
+    </item>
+    <item>
+      <title>openai-python SDK: v3.77.0</title>
+      <link>https://github.com/openai/openai-python/releases/tag/v3.77.0</link>
+      <guid isPermaLink="false">336ca0469b9491b1</guid>
+      <pubDate>Wed, 30 Dec 2026 20:52:45 +0000</pubDate>
+      <category>models_labs</category>
+      <category>OpenAI</category>
+      <category>API_SDK</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] OpenAI · Score 57 · Tags: API_SDK</strong></p>
+<p>## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29) ### Compatibility notes * **Video inputs.** In stable and beta Responses requests, omit `prompt_cache_breakpoint` when you do not need it. The field remains optional, but type checkers now reject an explicit `None`. * **Model pagination.** On a Models page,…</p>]]></description>
+    </item>
     <item>
       <title>Qwen Newly Released Models changed: [Added] qwen-audio-4-asr-streaming, [Added] qwen-audio-4-asr, [Added] qwen-audio-4-tts</title>
       <link>https://www.alibabacloud.com/help/en/model-studio/newly-released-models#qwen-audio-4-asr-streaming</link>
@@ -38,9 +184,9 @@
       <pubDate>Wed, 30 Dec 2026 19:39:24 +0000</pubDate>
       <category>critical</category>
       <category>Qwen</category>
-      <category>COST_CACHE_BILLING</category>
       <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: COST_CACHE_BILLING, CHINA_AI</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
 <p>Semantic doc diff detected in 15 section(s) of Model Pricing [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
 <pre>--- Singapore ---
 @@ -3,4 +3,5 @@
@@ -120,102 +266,24 @@
 + output_mtok: $0.32/M</pre>]]></description>
     </item>
     <item>
+      <title>SpaceX used Anthropic AI to train Grok</title>
+      <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+      <guid isPermaLink="false">8e5346d1d3ac5649</guid>
+      <pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+      <category>community</category>
+      <category>Hacker News</category>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (435 pts, 372 comments) — https://news.ycombinator.com/item?id=51121955</p>]]></description>
+    </item>
+    <item>
       <title>How LLMs work, an intuitive and visual guide</title>
       <link>https://www.jonathanlhuang.com/llms/</link>
       <guid isPermaLink="false">4eac00930aa1ce82</guid>
       <pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (329 pts, 53 comments) — https://news.ycombinator.com/item?id=51120884</p>]]></description>
-    </item>
-    <item>
-      <title>Google AI Pricing changed: Gemini Carbon, Gemini Neon, Gemini Helium</title>
-      <link>https://aistudio.google.com/docs/pricing.md#gemini-4-carbon</link>
-      <guid isPermaLink="false">df8859af730ab05c</guid>
-      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Semantic doc diff detected in 22 section(s) of Pricing [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
-<pre>--- Gemini Carbon ---
-@@ -101,6 +101,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
- 
- &lt;/td&gt;
-@@ -146,5 +146,6 @@
- * A customer-submitted request to Gemini may result in one or
- more queries to Google Search. You will be charged for each individual search
--query performed.
-+query performed. See [Counting billed search
-+queries](/docs/google-search#counting-billed-search-queries).
- 
- Batch
-@@ -426,6 +427,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API 
-
---- Gemini Neon ---
-@@ -101,6 +101,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
- 
- &lt;/td&gt;
-@@ -146,5 +146,6 @@
- * A customer-submitted request to Gemini may result in one or
- more queries to Google Search. You will be charged for each individual search
--query performed.
-+query performed. See [Counting billed search
-+queries](/docs/google-search#counting-billed-search-queries).
- 
- Batch
-@@ -426,6 +427,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API 
-
---- Gemini Helium ---
-@@ -102,6 +102,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
- 
- &lt;/td&gt;
-@@ -147,5 +147,6 @@
- * A customer-submitted request to Gemini may result in one or
- more queries to Google Search. You will be charged for each individual search
--query performed.
-+query performed. See [Counting billed search
-+queries](/docs/google-search#counting-billed-search-queries).
- 
- Batch
-@@ -427,6 +428,6 @@
- &lt;td&gt;
- 
--5,000 free search requests per month (shared across all Gemini 3 and newer models),
--then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
-+5,000 free search queries per month (shared across all Gemini 3 and newer models),
-+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API </pre>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
+<p>Hacker News (694 pts, 150 comments) — https://news.ycombinator.com/item?id=51120884</p>]]></description>
     </item>
     <item>
       <title>Qwen Newly Released Models changed: [Added] 2026-12-30, [Added] qwen-image-3.5, [Added] 2026-12-30</title>
@@ -300,34 +368,6 @@
 + output_mtok: $0.221/M</pre>]]></description>
     </item>
     <item>
-      <title>DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="false">f8e528927608eaaf</guid>
-      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
-      <category>critical</category>
-      <category>DeepSeek</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] DeepSeek · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for deepseek/deepseek-v4.1-flash-1214: cache_read_mtok, input_mtok, output_mtok, overrides.</p>
-<pre>--- OpenRouter: deepseek/deepseek-v4.1-flash-1214 ---
-- cache_read_mtok: $0.0003/M
-+ cache_read_mtok: $0.003/M
-- input_mtok: $0.015/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.06/M
-+ output_mtok: $0.6/M
-+ overrides: [{&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;saturday&quot;, &quot;sunday&quot;]}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 100, &quot;utc_start&quot;: 0}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 400, &quot;utc_start&quot;: 100}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 600, &quot;utc_start&quot;: 400}, {&quot;completion&quot;: &quot;0.0000012&quot;, &quot;input_cache_read&quot;: &quot;0.000000006&quot;, &quot;prompt&quot;: &quot;0.0000003&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;friday&quot;], &quot;utc_end&quot;: 1000, &quot;utc_start&quot;: 600}, {&quot;completion&quot;: &quot;0.0000006&quot;, &quot;input_cache_read&quot;: &quot;0.000000003&quot;, &quot;prompt&quot;: &quot;0.00000015&quot;, &quot;utc_days&quot;: [&quot;monday&quot;, &quot;tuesday&quot;, &quot;wednesday&quot;, &quot;thursday&quot;, &quot;fri
-
---- OpenRouter: deepseek/deepseek-v4.1-flash-1017 ---
-- cache_read_mtok: $0.0029/M
-+ cache_read_mtok: $0.0111/M
-- input_mtok: $0.098/M
-+ input_mtok: $0.04/M
-- output_mtok: $0.294/M
-+ output_mtok: $0.3/M</pre>
-<p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017">OpenRouter Models &amp; Cache API</a></p>]]></description>
-    </item>
-    <item>
       <title>[AINews] AI Engineer Europe: the Major Themes of 2027</title>
       <link>https://latent.space/p/ainews-gemini-4-breach/</link>
       <guid isPermaLink="false">4bdbbe30f16982a5</guid>
@@ -391,7 +431,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1269 pts, 540 comments) — https://news.ycombinator.com/item?id=51114459</p>]]></description>
+<p>Hacker News (1361 pts, 576 comments) — https://news.ycombinator.com/item?id=51114459</p>]]></description>
     </item>
     <item>
       <title>GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -430,8 +470,8 @@
       <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (249 pts, 285 comments) — https://news.ycombinator.com/item?id=51112813</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
+<p>Hacker News (256 pts, 298 comments) — https://news.ycombinator.com/item?id=51112813</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: ai@6.0.356</title>
@@ -522,7 +562,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (764 pts, 357 comments) — https://news.ycombinator.com/item?id=51107845</p>]]></description>
+<p>Hacker News (776 pts, 362 comments) — https://news.ycombinator.com/item?id=51107845</p>]]></description>
     </item>
     <item>
       <title>Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)</title>
@@ -567,7 +607,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (589 pts, 152 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
+<p>Hacker News (595 pts, 158 comments) — https://news.ycombinator.com/item?id=51105330</p>]]></description>
     </item>
     <item>
       <title>What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?</title>
@@ -577,7 +617,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 50</strong></p>
-<p>Hacker News (221 pts, 27 comments) — https://news.ycombinator.com/item?id=51104907</p>]]></description>
+<p>Hacker News (223 pts, 27 comments) — https://news.ycombinator.com/item?id=51104907</p>]]></description>
     </item>
     <item>
       <title>60 of our biggest announcements in 2026</title>
@@ -607,7 +647,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1006 pts, 440 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
+<p>Hacker News (1021 pts, 443 comments) — https://news.ycombinator.com/item?id=51104148</p>]]></description>
     </item>
     <item>
       <title>Anthropic removes Claude feature that silently scanned your devices</title>
@@ -617,7 +657,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (659 pts, 265 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
+<p>Hacker News (661 pts, 265 comments) — https://news.ycombinator.com/item?id=51101985</p>]]></description>
     </item>
     <item>
       <title>Anthropic has lost the plot</title>
@@ -627,7 +667,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (197 pts, 52 comments) — https://news.ycombinator.com/item?id=51101800</p>]]></description>
+<p>Hacker News (198 pts, 52 comments) — https://news.ycombinator.com/item?id=51101800</p>]]></description>
     </item>
     <item>
       <title>OpenAI OpenAPI Spec Commits: Clarify description of audio file parameter for translation</title>
@@ -823,7 +863,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1113 pts, 777 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
+<p>Hacker News (1125 pts, 782 comments) — https://news.ycombinator.com/item?id=51097445</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.34.0</title>
@@ -845,7 +885,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (534 pts, 117 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
+<p>Hacker News (535 pts, 118 comments) — https://news.ycombinator.com/item?id=51093899</p>]]></description>
     </item>
     <item>
       <title>Check if Claude Desktop's hidden device check ran on your computer</title>
@@ -855,7 +895,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1147 pts, 394 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
+<p>Hacker News (1150 pts, 394 comments) — https://news.ycombinator.com/item?id=51093851</p>]]></description>
     </item>
     <item>
       <title>The Mind of a DeepSeek Engineer</title>
@@ -865,7 +905,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (896 pts, 427 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
+<p>Hacker News (900 pts, 429 comments) — https://news.ycombinator.com/item?id=51093131</p>]]></description>
     </item>
     <item>
       <title>Moonshot / Kimi Context Caching changed: FAQ</title>
@@ -1087,7 +1127,7 @@
       <category>OPEN_WEIGHTS</category>
       <category>NEW_MODEL</category>
       <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
-<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (674 likes)</p>]]></description>
+<p>New Hugging Face model repo `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` [text-generation] with quant variants: BF16, GGUF, NVFP4, NVFP4-GGUF. (693 likes)</p>]]></description>
     </item>
     <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
@@ -1138,7 +1178,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (2065 pts, 594 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
+<p>Hacker News (2068 pts, 594 comments) — https://news.ycombinator.com/item?id=51086611</p>]]></description>
     </item>
     <item>
       <title>Joining Thinking Machines</title>
@@ -1192,10 +1232,10 @@
 + comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).
 
 --- OpenRouter: deepseek/deepseek-v4-pro ---
-- cache_read_mtok: $0.08/M
-+ cache_read_mtok: $0.07448/M
-- output_mtok: $1.7/M
-+ output_mtok: $1.798/M</pre>
+- cache_read_mtok: $0.07448/M
++ cache_read_mtok: $0.08/M
+- output_mtok: $1.798/M
++ output_mtok: $1.7/M</pre>
 <p>Corroborated by: <a href="https://openrouter.ai/deepseek/deepseek-v4-pro">OpenRouter Models &amp; Cache API</a></p>]]></description>
     </item>
     <item>
@@ -1267,60 +1307,6 @@
 + input_mtok: 0.135
 + output_mtok: 0.55
 + comment: The R1 rates, without the later `deepseek-reasoner` prices, which are for V3.1 and newer models.</pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax pricing added for MiniMax-M4-Highspeed</title>
-      <link>https://platform.minimax.io/docs/pricing/overview</link>
-      <guid isPermaLink="false">55e1b4ae532fb3c7</guid>
-      <pubDate>Mon, 28 Dec 2026 08:21:13 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <category>NEW_MODEL</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
-<p>Added to genai-prices v3: input=1.6/M, output=6.2/M</p>
-<pre>--- genai-prices v3: minimax/MiniMax-M4-Highspeed ---
-+ Model added: MiniMax-M4-Highspeed (`MiniMax-M4-Highspeed`)
-+ context_window: 1,000,000
-+ cache_read_mtok: 0.1
-+ input_mtok: 1.6
-+ output_mtok: 6.2</pre>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: SDK TypeScript Release v0.1.63 (sdk-typescript-v0.1.63)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63</link>
-      <guid isPermaLink="false">f00af4d027acd0d4</guid>
-      <pubDate>Mon, 28 Dec 2026 04:10:08 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Qwen Code Desktop v0.33.1 (desktop-v0.33.1)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1</link>
-      <guid isPermaLink="false">fe1847d603cf2771</guid>
-      <pubDate>Mon, 28 Dec 2026 04:07:45 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## What&#x27;s Changed * test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549 * test(managed-agent): gate FG12d inherited-stdout drain past 5 s timeout by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22536 * feat(qwen): Write providers and model routing back…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Release v0.33.1</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1</link>
-      <guid isPermaLink="false">a479c93835d02b89</guid>
-      <pubDate>Mon, 28 Dec 2026 03:28:24 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Highlights _See the complete change list below._ ## Breaking Changes No known breaking changes. ## Complete Change List ### Features - Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models.…</p>]]></description>
     </item>
   </channel>
 </rss>
