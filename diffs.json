@@ -1,8 +1,1527 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:41:38Z",
-  "total_diffs": 38,
+  "generated_at": "2026-12-31T07:28:15Z",
+  "total_diffs": 35,
   "items": [
+    {
+      "id": "cf62cba0e7c11b74",
+      "title": "Qwen Model Pricing changed: Germany (Frankfurt), Germany (Frankfurt), Germany (Frankfurt)",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#germany-frankfurt-4",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/model-pricing#diff-36f1d7e46136",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Model Pricing)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T07:28:15Z",
+      "discovered_at": "2026-12-31T07:28:15Z",
+      "summary": "Semantic doc diff detected in 37 section(s) of Model Pricing [API_SURFACE, API_SURFACE:heading_change, BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "deepseek-v4",
+        "deepseek-v4-pro",
+        "deepseek-v4.1",
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-1017",
+        "deepseek-v4.1-flash-1214",
+        "glm-5.1",
+        "glm-5.2",
+        "glm-5.3",
+        "glm-5.4",
+        "kimi-k2.5",
+        "kimi-k2.7",
+        "kimi-k3",
+        "kimi-k3.1",
+        "qwen3-coder",
+        "qwen3-coder-30b-a3b-instruct",
+        "qwen3-vl",
+        "qwen3.5-122b",
+        "qwen3.5-27b",
+        "qwen3.5-35b",
+        "qwen3.5-397b",
+        "qwen3.6-35b",
+        "qwen3.7",
+        "qwen4-35b",
+        "qwen4-35b-a3b"
+      ],
+      "categories": [],
+      "score": 215,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        },
+        {
+          "rule": "corroboration:kimi_docs_watch",
+          "delta": 15,
+          "reason": "Corroborated by Moonshot / Kimi Docs (Context Caching) (tier2_model_impact:kimi-k3)"
+        },
+        {
+          "rule": "corroboration:oracle_genai_prices",
+          "delta": 15,
+          "reason": "Corroborated by pydantic/genai-prices v3 (tier2_model_impact:deepseek-v4)"
+        },
+        {
+          "rule": "corroboration:oracle_openrouter_models",
+          "delta": 15,
+          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:deepseek-v4)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-4",
+          "unified_diff": "@@ -1,11 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |\n-| --- | --- | --- | --- | --- | --- |\n-| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.143 | $1.434 |\n-| 32K<Token≤128K | $0.215 | $2.15 |\n-| 128K<Token≤256K | $0.43 | $4.301 |\n-| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | European Union | Non-thinking and thinking modes | 0<Token≤32K | $0.2 | $1.6 |\n-| 32K<Token≤128K | $0.3 | $2.4 |\n-| 128K<Token≤256K | $0.6 | $4.8 |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| qwen-vl-ocr Current capabilities are equivalent to qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |\n+| qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-vl-ocr Current capabilities are equivalent to qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |",
+            "| qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.143 | $1.434 |",
+            "| 32K<Token≤128K | $0.215 | $2.15 |",
+            "| 128K<Token≤256K | $0.43 | $4.301 |",
+            "| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | European Union | Non-thinking and thinking modes | 0<Token≤32K | $0.2 | $1.6 |",
+            "| 32K<Token≤128K | $0.3 | $2.4 |",
+            "| 128K<Token≤256K | $0.6 | $4.8 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-5",
+          "unified_diff": "@@ -1,7 +1,13 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- |\n-| qwen-vl-ocr Current capabilities are equivalent to qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |\n-| qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |\n+| **Model ID** | **Service Deployment Scope** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- | --- |\n+| qwen3-coder-flash The current capabilities are equivalent to those of qwen3-coder-flash-2025-07-28 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | 0<Token≤32K | $0.144 | $0.574 |\n+| 32K<Token≤128K | $0.216 | $0.861 |\n+| 128K<Token≤256K | $0.359 | $1.434 |\n+| 256K<Token≤1M | $0.717 | $3.584 |\n+| qwen3-coder-flash-2025-07-28 | Global | 0<Token≤32K | $0.144 | $0.574 |\n+| 32K<Token≤128K | $0.216 | $0.861 |\n+| 128K<Token≤256K | $0.359 | $1.434 |\n+| 256K<Token≤1M | $0.717 | $3.584 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- | --- |",
+            "| qwen3-coder-flash The current capabilities are equivalent to those of qwen3-coder-flash-2025-07-28 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | 0<Token≤32K | $0.144 | $0.574 |",
+            "| 32K<Token≤128K | $0.216 | $0.861 |",
+            "| 128K<Token≤256K | $0.359 | $1.434 |",
+            "| 256K<Token≤1M | $0.717 | $3.584 |",
+            "| qwen3-coder-flash-2025-07-28 | Global | 0<Token≤32K | $0.144 | $0.574 |",
+            "| 32K<Token≤128K | $0.216 | $0.861 |",
+            "| 128K<Token≤256K | $0.359 | $1.434 |",
+            "| 256K<Token≤1M | $0.717 | $3.584 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-vl-ocr Current capabilities are equivalent to qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |",
+            "| qwen-vl-ocr-2025-11-20 | Global | $0.043 | $0.072 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-6",
+          "unified_diff": "@@ -1,13 +1,8 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- | --- |\n-| qwen3-coder-flash The current capabilities are equivalent to those of qwen3-coder-flash-2025-07-28 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | 0<Token≤32K | $0.144 | $0.574 |\n-| 32K<Token≤128K | $0.216 | $0.861 |\n-| 128K<Token≤256K | $0.359 | $1.434 |\n-| 256K<Token≤1M | $0.717 | $3.584 |\n-| qwen3-coder-flash-2025-07-28 | Global | 0<Token≤32K | $0.144 | $0.574 |\n-| 32K<Token≤128K | $0.216 | $0.861 |\n-| 128K<Token≤256K | $0.359 | $1.434 |\n-| 256K<Token≤1M | $0.717 | $3.584 |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| qwen-mt-plus | Global | $0.259 | $0.775 |\n+| qwen-mt-flash | Global | $0.101 | $0.280 |\n+| qwen-mt-lite | Global | $0.086 | $0.229 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-mt-plus | Global | $0.259 | $0.775 |",
+            "| qwen-mt-flash | Global | $0.101 | $0.280 |",
+            "| qwen-mt-lite | Global | $0.086 | $0.229 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- | --- |",
+            "| qwen3-coder-flash The current capabilities are equivalent to those of qwen3-coder-flash-2025-07-28 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | 0<Token≤32K | $0.144 | $0.574 |",
+            "| 32K<Token≤128K | $0.216 | $0.861 |",
+            "| 128K<Token≤256K | $0.359 | $1.434 |",
+            "| 256K<Token≤1M | $0.717 | $3.584 |",
+            "| qwen3-coder-flash-2025-07-28 | Global | 0<Token≤32K | $0.144 | $0.574 |",
+            "| 32K<Token≤128K | $0.216 | $0.861 |",
+            "| 128K<Token≤256K | $0.359 | $1.434 |",
+            "| 256K<Token≤1M | $0.717 | $3.584 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-7",
+          "unified_diff": "@@ -1,8 +1,6 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- |\n-| qwen-mt-plus | Global | $0.259 | $0.775 |\n-| qwen-mt-flash | Global | $0.101 | $0.280 |\n-| qwen-mt-lite | Global | $0.086 | $0.229 |\n+| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |\n+| --- | --- | --- | --- | --- | --- |\n+| qwen4-35b-a3b [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤1M | $0.057 | $0.339 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| qwen4-35b-a3b [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤1M | $0.057 | $0.339 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-mt-plus | Global | $0.259 | $0.775 |",
+            "| qwen-mt-flash | Global | $0.101 | $0.280 |",
+            "| qwen-mt-lite | Global | $0.086 | $0.229 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-8",
+          "unified_diff": "@@ -1,6 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |\n-| --- | --- | --- | --- | --- | --- |\n-| qwen4-35b-a3b [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤1M | $0.057 | $0.339 |\n+| **Model ID** | **Service Deployment Scope** | **Input token range per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- | --- |\n+| **Non-thinking mode** | **Thinking mode (chain-of-thought + response)** |\n+| qwen3.6-35b-a3b | Global | 0<Token≤256K | $0.248 | $1.485 | $1.485 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input token range per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- | --- |",
+            "| **Non-thinking mode** | **Thinking mode (chain-of-thought + response)** |",
+            "| qwen3.6-35b-a3b | Global | 0<Token≤256K | $0.248 | $1.485 | $1.485 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| qwen4-35b-a3b [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤1M | $0.057 | $0.339 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-9",
+          "unified_diff": "@@ -4,4 +4,11 @@\n | --- | --- | --- | --- | --- |\n | **Non-thinking mode** | **Thinking mode (chain-of-thought + response)** |\n-| qwen3.6-35b-a3b | Global | 0<Token≤256K | $0.248 | $1.485 | $1.485 |\n+| qwen3.5-397b-a17b | Global | 0<Token≤128K | $0.172 | $1.032 | $1.032 |\n+| 128K<Token≤256K | $0.43 | $2.58 | $2.58 |\n+| qwen3.5-122b-a10b | Global | 0<Token≤128K | $0.115 | $0.917 | $0.917 |\n+| 128K<Token≤256K | $0.287 | $2.294 | $2.294 |\n+| qwen3.5-27b | Global | 0<Token≤128K | $0.086 | $0.688 | $0.688 |\n+| 128K<Token≤256K | $0.258 | $2.064 | $2.064 |\n+| qwen3.5-35b-a3b | Global | 0<Token≤128K | $0.057 | $0.459 | $0.459 |\n+| 128K<Token≤256K | $0.229 | $1.835 | $1.835 |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen3.5-397b-a17b | Global | 0<Token≤128K | $0.172 | $1.032 | $1.032 |",
+            "| 128K<Token≤256K | $0.43 | $2.58 | $2.58 |",
+            "| qwen3.5-122b-a10b | Global | 0<Token≤128K | $0.115 | $0.917 | $0.917 |",
+            "| 128K<Token≤256K | $0.287 | $2.294 | $2.294 |",
+            "| qwen3.5-27b | Global | 0<Token≤128K | $0.086 | $0.688 | $0.688 |",
+            "| 128K<Token≤256K | $0.258 | $2.064 | $2.064 |",
+            "| qwen3.5-35b-a3b | Global | 0<Token≤128K | $0.057 | $0.459 | $0.459 |",
+            "| 128K<Token≤256K | $0.229 | $1.835 | $1.835 |"
+          ],
+          "removed_lines": [
+            "| qwen3.6-35b-a3b | Global | 0<Token≤256K | $0.248 | $1.485 | $1.485 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-10",
+          "unified_diff": "@@ -1,14 +1,11 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Input token range per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- | --- |\n-| **Non-thinking mode** | **Thinking mode (chain-of-thought + response)** |\n-| qwen3.5-397b-a17b | Global | 0<Token≤128K | $0.172 | $1.032 | $1.032 |\n-| 128K<Token≤256K | $0.43 | $2.58 | $2.58 |\n-| qwen3.5-122b-a10b | Global | 0<Token≤128K | $0.115 | $0.917 | $0.917 |\n-| 128K<Token≤256K | $0.287 | $2.294 | $2.294 |\n-| qwen3.5-27b | Global | 0<Token≤128K | $0.086 | $0.688 | $0.688 |\n-| 128K<Token≤256K | $0.258 | $2.064 | $2.064 |\n-| qwen3.5-35b-a3b | Global | 0<Token≤128K | $0.057 | $0.459 | $0.459 |\n-| 128K<Token≤256K | $0.229 | $1.835 | $1.835 |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| deepseek-v4.1-flash-1017 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n+| deepseek-v4.1-flash-1214 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n+| deepseek-v4.1-flash [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n+| deepseek-v4-pro [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | $1.65 | $3.301 |\n+| deepseek-v4-pro-0813 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $1.272Off-peak $0.636 | Peak $3.816Off-peak $1.908 |\n+| deepseek-v4-flash-0731 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.424Off-peak $0.212 | Peak $1.272Off-peak $0.636 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| deepseek-v4.1-flash-1017 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4.1-flash-1214 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4.1-flash [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4-pro [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | $1.65 | $3.301 |",
+            "| deepseek-v4-pro-0813 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $1.272Off-peak $0.636 | Peak $3.816Off-peak $1.908 |",
+            "| deepseek-v4-flash-0731 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.424Off-peak $0.212 | Peak $1.272Off-peak $0.636 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input token range per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- | --- |",
+            "| **Non-thinking mode** | **Thinking mode (chain-of-thought + response)** |",
+            "| qwen3.5-397b-a17b | Global | 0<Token≤128K | $0.172 | $1.032 | $1.032 |",
+            "| 128K<Token≤256K | $0.43 | $2.58 | $2.58 |",
+            "| qwen3.5-122b-a10b | Global | 0<Token≤128K | $0.115 | $0.917 | $0.917 |",
+            "| 128K<Token≤256K | $0.287 | $2.294 | $2.294 |",
+            "| qwen3.5-27b | Global | 0<Token≤128K | $0.086 | $0.688 | $0.688 |",
+            "| 128K<Token≤256K | $0.258 | $2.064 | $2.064 |",
+            "| qwen3.5-35b-a3b | Global | 0<Token≤128K | $0.057 | $0.459 | $0.459 |",
+            "| 128K<Token≤256K | $0.229 | $1.835 | $1.835 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-11",
+          "unified_diff": "@@ -3,9 +3,7 @@\n | **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n | --- | --- | --- | --- |\n-| deepseek-v4.1-flash-1017 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n-| deepseek-v4.1-flash-1214 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n-| deepseek-v4.1-flash [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |\n-| deepseek-v4-pro [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | $1.65 | $3.301 |\n-| deepseek-v4-pro-0813 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $1.272Off-peak $0.636 | Peak $3.816Off-peak $1.908 |\n-| deepseek-v4-flash-0731 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.424Off-peak $0.212 | Peak $1.272Off-peak $0.636 |\n+| kimi-k3.1-pro | Global | $1.837Cache hit input: $0.184 | $9.611 |\n+| kimi-k3 | Global | $2.827 | $14.133 |\n+| kimi-k2.7-code | Global | $0.894 | $3.713 |\n+| kimi-k2.5 | Global | $0.574 | $3.011 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| kimi-k3.1-pro | Global | $1.837Cache hit input: $0.184 | $9.611 |",
+            "| kimi-k3 | Global | $2.827 | $14.133 |",
+            "| kimi-k2.7-code | Global | $0.894 | $3.713 |",
+            "| kimi-k2.5 | Global | $0.574 | $3.011 |"
+          ],
+          "removed_lines": [
+            "| deepseek-v4.1-flash-1017 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4.1-flash-1214 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4.1-flash [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.283Off-peak $0.141 | Peak $1.131Off-peak $0.565 |",
+            "| deepseek-v4-pro [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | $1.65 | $3.301 |",
+            "| deepseek-v4-pro-0813 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $1.272Off-peak $0.636 | Peak $3.816Off-peak $1.908 |",
+            "| deepseek-v4-flash-0731 [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Peak $0.424Off-peak $0.212 | Peak $1.272Off-peak $0.636 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-12",
+          "unified_diff": "@@ -1,9 +1,10 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- |\n-| kimi-k3.1-pro | Global | $1.837Cache hit input: $0.184 | $9.611 |\n-| kimi-k3 | Global | $2.827 | $14.133 |\n-| kimi-k2.7-code | Global | $0.894 | $3.713 |\n-| kimi-k2.5 | Global | $0.574 | $3.011 |\n+| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought and response** |\n+| --- | --- | --- | --- | --- | --- |\n+| glm-5.4 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |\n+| glm-5.3 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |\n+| glm-5.2 | Global | Non-thinking and thinking modes | No tiered pricing | $1.1 | $3.851 |\n+| glm-5.1 | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.825 | $3.301 |\n+| 32K<Token≤200K | $1.100 | $3.851 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought and response** |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| glm-5.4 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |",
+            "| glm-5.3 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |",
+            "| glm-5.2 | Global | Non-thinking and thinking modes | No tiered pricing | $1.1 | $3.851 |",
+            "| glm-5.1 | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.825 | $3.301 |",
+            "| 32K<Token≤200K | $1.100 | $3.851 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| kimi-k3.1-pro | Global | $1.837Cache hit input: $0.184 | $9.611 |",
+            "| kimi-k3 | Global | $2.827 | $14.133 |",
+            "| kimi-k2.7-code | Global | $0.894 | $3.713 |",
+            "| kimi-k2.5 | Global | $0.574 | $3.011 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-13",
+          "unified_diff": "@@ -1,10 +1,11 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought and response** |\n-| --- | --- | --- | --- | --- | --- |\n-| glm-5.4 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |\n-| glm-5.3 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |\n-| glm-5.2 | Global | Non-thinking and thinking modes | No tiered pricing | $1.1 | $3.851 |\n-| glm-5.1 | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.825 | $3.301 |\n-| 32K<Token≤200K | $1.100 | $3.851 |\n+| **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |\n+| --- | --- | --- | --- | --- |\n+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |\n+| 2K | $0.022613/image |\n+| qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |\n+| 2k | $0.068761/image |\n+| qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |\n+| 2k | $0.024754/image |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |",
+            "| --- | --- | --- | --- | --- |",
+            "| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |",
+            "| 2K | $0.022613/image |",
+            "| qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |",
+            "| 2k | $0.068761/image |",
+            "| qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |",
+            "| 2k | $0.024754/image |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought and response** |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "| glm-5.4 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |",
+            "| glm-5.3 | Global | Non-thinking and thinking modes | No tiered pricing | $1.131 | $3.957 |",
+            "| glm-5.2 | Global | Non-thinking and thinking modes | No tiered pricing | $1.1 | $3.851 |",
+            "| glm-5.1 | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.825 | $3.301 |",
+            "| 32K<Token≤200K | $1.100 | $3.851 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-14",
+          "unified_diff": "@@ -1,11 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |\n-| --- | --- | --- | --- | --- |\n-| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |\n-| 2K | $0.022613/image |\n-| qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |\n-| 2k | $0.068761/image |\n-| qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |\n-| 2k | $0.024754/image |\n+| **Model ID** | **Service Deployment Scope** | **Output unit price** |\n+| --- | --- | --- |\n+| qwen-image-2.1-pro | Global | $0.035333/image |\n+| qwen-image-2.1-turbo | Global | $0.014133/image |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output unit price** |",
+            "| --- | --- | --- |",
+            "| qwen-image-2.1-pro | Global | $0.035333/image |",
+            "| qwen-image-2.1-turbo | Global | $0.014133/image |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |",
+            "| --- | --- | --- | --- | --- |",
+            "| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |",
+            "| 2K | $0.022613/image |",
+            "| qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |",
+            "| 2k | $0.068761/image |",
+            "| qwen-image-3.0 | Global | 1k | $0.002750/image | $0.024754/image |",
+            "| 2k | $0.024754/image |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-15",
+          "unified_diff": "@@ -3,5 +3,4 @@\n | **Model ID** | **Service Deployment Scope** | **Output unit price** |\n | --- | --- | --- |\n-| qwen-image-2.1-pro | Global | $0.035333/image |\n-| qwen-image-2.1-turbo | Global | $0.014133/image |\n+| wan2.6-t2i | Global | $0.028671/image |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| wan2.6-t2i | Global | $0.028671/image |"
+          ],
+          "removed_lines": [
+            "| qwen-image-2.1-pro | Global | $0.035333/image |",
+            "| qwen-image-2.1-turbo | Global | $0.014133/image |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-16",
+          "unified_diff": "@@ -1,6 +1,13 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output unit price** |\n-| --- | --- | --- |\n-| wan2.6-t2i | Global | $0.028671/image |\n+| **Model ID** | **Service Deployment Scope** | **Output video specifications** | **Input unit price** | **Output unit price** |\n+| --- | --- | --- | --- | --- |\n+| happywan-prime | Global | 480P | $0.03816/s | $0.0636/s |\n+| 720P | $0.076319/s | $0.127199/s |\n+| 1080P | $0.152639/s | $0.254399/s |\n+| 4K | $0.279839/s | $0.466398/s |\n+| 4K HDR | $0.279839/s | $0.537065/s |\n+| happywan | Global | 480P | $0.041256/s | $0.041256/s |\n+| 720P | $0.082513/s | $0.082513/s |\n+| 1080P | $0.165025/s | $0.165025/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video specifications** | **Input unit price** | **Output unit price** |",
+            "| --- | --- | --- | --- | --- |",
+            "| happywan-prime | Global | 480P | $0.03816/s | $0.0636/s |",
+            "| 720P | $0.076319/s | $0.127199/s |",
+            "| 1080P | $0.152639/s | $0.254399/s |",
+            "| 4K | $0.279839/s | $0.466398/s |",
+            "| 4K HDR | $0.279839/s | $0.537065/s |",
+            "| happywan | Global | 480P | $0.041256/s | $0.041256/s |",
+            "| 720P | $0.082513/s | $0.082513/s |",
+            "| 1080P | $0.165025/s | $0.165025/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output unit price** |",
+            "| --- | --- | --- |",
+            "| wan2.6-t2i | Global | $0.028671/image |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-17",
+          "unified_diff": "@@ -1,13 +1,10 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output video specifications** | **Input unit price** | **Output unit price** |\n-| --- | --- | --- | --- | --- |\n-| happywan-prime | Global | 480P | $0.03816/s | $0.0636/s |\n-| 720P | $0.076319/s | $0.127199/s |\n-| 1080P | $0.152639/s | $0.254399/s |\n-| 4K | $0.279839/s | $0.466398/s |\n-| 4K HDR | $0.279839/s | $0.537065/s |\n-| happywan | Global | 480P | $0.041256/s | $0.041256/s |\n-| 720P | $0.082513/s | $0.082513/s |\n-| 1080P | $0.165025/s | $0.165025/s |\n+| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n+| --- | --- | --- | --- |\n+| happyhorse-1.1-t2v | Global | 480P | $0.0618845/s |\n+| 720P | $0.123769/s |\n+| 1080P | $0.165026/s |\n+| happyhorse-1.0-t2v | Global | 720P | $0.123769/s |\n+| 1080P | $0.220034/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |",
+            "| --- | --- | --- | --- |",
+            "| happyhorse-1.1-t2v | Global | 480P | $0.0618845/s |",
+            "| 720P | $0.123769/s |",
+            "| 1080P | $0.165026/s |",
+            "| happyhorse-1.0-t2v | Global | 720P | $0.123769/s |",
+            "| 1080P | $0.220034/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video specifications** | **Input unit price** | **Output unit price** |",
+            "| --- | --- | --- | --- | --- |",
+            "| happywan-prime | Global | 480P | $0.03816/s | $0.0636/s |",
+            "| 720P | $0.076319/s | $0.127199/s |",
+            "| 1080P | $0.152639/s | $0.254399/s |",
+            "| 4K | $0.279839/s | $0.466398/s |",
+            "| 4K HDR | $0.279839/s | $0.537065/s |",
+            "| happywan | Global | 480P | $0.041256/s | $0.041256/s |",
+            "| 720P | $0.082513/s | $0.082513/s |",
+            "| 1080P | $0.165025/s | $0.165025/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-18",
+          "unified_diff": "@@ -3,8 +3,8 @@\n | **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n | --- | --- | --- | --- |\n-| happyhorse-1.1-t2v | Global | 480P | $0.0618845/s |\n+| happyhorse-1.1-i2v | Global | 480P | $0.0618845/s |\n | 720P | $0.123769/s |\n | 1080P | $0.165026/s |\n-| happyhorse-1.0-t2v | Global | 720P | $0.123769/s |\n+| happyhorse-1.0-i2v | Global | 720P | $0.123769/s |\n | 1080P | $0.220034/s |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| happyhorse-1.1-i2v | Global | 480P | $0.0618845/s |",
+            "| happyhorse-1.0-i2v | Global | 720P | $0.123769/s |"
+          ],
+          "removed_lines": [
+            "| happyhorse-1.1-t2v | Global | 480P | $0.0618845/s |",
+            "| happyhorse-1.0-t2v | Global | 720P | $0.123769/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-19",
+          "unified_diff": "@@ -3,8 +3,8 @@\n | **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n | --- | --- | --- | --- |\n-| happyhorse-1.1-i2v | Global | 480P | $0.0618845/s |\n+| happyhorse-1.1-r2v | Global | 480P | $0.0618845/s |\n | 720P | $0.123769/s |\n | 1080P | $0.165026/s |\n-| happyhorse-1.0-i2v | Global | 720P | $0.123769/s |\n+| happyhorse-1.0-r2v | Global | 720P | $0.123769/s |\n | 1080P | $0.220034/s |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| happyhorse-1.1-r2v | Global | 480P | $0.0618845/s |",
+            "| happyhorse-1.0-r2v | Global | 720P | $0.123769/s |"
+          ],
+          "removed_lines": [
+            "| happyhorse-1.1-i2v | Global | 480P | $0.0618845/s |",
+            "| happyhorse-1.0-i2v | Global | 720P | $0.123769/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-20",
+          "unified_diff": "@@ -1,10 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n+| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Input and output unit prices** |\n | --- | --- | --- | --- |\n-| happyhorse-1.1-r2v | Global | 480P | $0.0618845/s |\n-| 720P | $0.123769/s |\n-| 1080P | $0.165026/s |\n-| happyhorse-1.0-r2v | Global | 720P | $0.123769/s |\n+| happyhorse-1.0-video-edit | Global | 720P | $0.123769/s |\n | 1080P | $0.220034/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Input and output unit prices** |",
+            "| happyhorse-1.0-video-edit | Global | 720P | $0.123769/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |",
+            "| happyhorse-1.1-r2v | Global | 480P | $0.0618845/s |",
+            "| 720P | $0.123769/s |",
+            "| 1080P | $0.165026/s |",
+            "| happyhorse-1.0-r2v | Global | 720P | $0.123769/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-21",
+          "unified_diff": "@@ -3,5 +3,9 @@\n | **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Input and output unit prices** |\n | --- | --- | --- | --- |\n-| happyhorse-1.0-video-edit | Global | 720P | $0.123769/s |\n-| 1080P | $0.220034/s |\n+| wan3.0-video-prime | Global | 480P | $0.0636/s |\n+| 720P | $0.127199/s |\n+| 1080P | $0.254399/s |\n+| wan3.0-video | Global | 480P | $0.041256/s |\n+| 720P | $0.082513/s |\n+| 1080P | $0.165025/s |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| wan3.0-video-prime | Global | 480P | $0.0636/s |",
+            "| 720P | $0.127199/s |",
+            "| 1080P | $0.254399/s |",
+            "| wan3.0-video | Global | 480P | $0.041256/s |",
+            "| 720P | $0.082513/s |",
+            "| 1080P | $0.165025/s |"
+          ],
+          "removed_lines": [
+            "| happyhorse-1.0-video-edit | Global | 720P | $0.123769/s |",
+            "| 1080P | $0.220034/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-22",
+          "unified_diff": "@@ -1,11 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Input and output unit prices** |\n+| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n | --- | --- | --- | --- |\n-| wan3.0-video-prime | Global | 480P | $0.0636/s |\n-| 720P | $0.127199/s |\n-| 1080P | $0.254399/s |\n-| wan3.0-video | Global | 480P | $0.041256/s |\n-| 720P | $0.082513/s |\n-| 1080P | $0.165025/s |\n+| wan2.6-t2v | Global | 720P | $0.086012/s |\n+| 1080P | $0.143353/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |",
+            "| wan2.6-t2v | Global | 720P | $0.086012/s |",
+            "| 1080P | $0.143353/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Input and output unit prices** |",
+            "| wan3.0-video-prime | Global | 480P | $0.0636/s |",
+            "| 720P | $0.127199/s |",
+            "| 1080P | $0.254399/s |",
+            "| wan3.0-video | Global | 480P | $0.041256/s |",
+            "| 720P | $0.082513/s |",
+            "| 1080P | $0.165025/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-23",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |\n-| --- | --- | --- | --- |\n-| wan2.6-t2v | Global | 720P | $0.086012/s |\n+| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Output unit price** |\n+| --- | --- | --- | --- | --- |\n+| wan2.6-i2v | Global | Video with audio | 720P | $0.086012/s |\n | 1080P | $0.143353/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Output unit price** |",
+            "| --- | --- | --- | --- | --- |",
+            "| wan2.6-i2v | Global | Video with audio | 720P | $0.086012/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video resolution** | **Output unit price** |",
+            "| --- | --- | --- | --- |",
+            "| wan2.6-t2v | Global | 720P | $0.086012/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-24",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Germany (Frankfurt)\n \n-| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Output unit price** |\n+| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Input and output unit prices** |\n | --- | --- | --- | --- | --- |\n-| wan2.6-i2v | Global | Video with audio | 720P | $0.086012/s |\n+| wan2.6-r2v | Global | Video with audio | 720P | $0.086012/s |\n | 1080P | $0.143353/s |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Input and output unit prices** |",
+            "| wan2.6-r2v | Global | Video with audio | 720P | $0.086012/s |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Output unit price** |",
+            "| wan2.6-i2v | Global | Video with audio | 720P | $0.086012/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-25",
+          "unified_diff": "@@ -1,7 +1,7 @@\n #### Germany (Frankfurt)\n+Deployment scope: European Union\n \n-| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Input and output unit prices** |\n-| --- | --- | --- | --- | --- |\n-| wan2.6-r2v | Global | Video with audio | 720P | $0.086012/s |\n-| 1080P | $0.143353/s |\n+| Model ID | Input unit price | Output unit price |\n+| --- | --- | --- |\n+| qwen-audio-4-asr | $0.00003/second | Not billed |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Deployment scope: European Union",
+            "| Model ID | Input unit price | Output unit price |",
+            "| --- | --- | --- |",
+            "| qwen-audio-4-asr | $0.00003/second | Not billed |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Output video type** | **Output video resolution** | **Input and output unit prices** |",
+            "| --- | --- | --- | --- | --- |",
+            "| wan2.6-r2v | Global | Video with audio | 720P | $0.086012/s |",
+            "| 1080P | $0.143353/s |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-26",
+          "unified_diff": "@@ -4,4 +4,4 @@\n | Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n-| qwen-audio-4-asr | $0.00003/second | Not billed |\n+| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |"
+          ],
+          "removed_lines": [
+            "| qwen-audio-4-asr | $0.00003/second | Not billed |"
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-57",
+          "unified_diff": "@@ -1,13 +1,10 @@\n #### Singapore\n \n-| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n-| --- | --- | --- | --- |\n-| qwen-audio-3.1-tts-flash | 0.23 USD | 1.87 USD | 1 million tokens |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| --- | --- | --- | --- | --- |\n+| qwen-audio-4-tts | International | $0.2/10,000 characters | Not billed | 10,000 characters |\n+| qwen-audio-3.1-tts-plus | International | $0.3/10,000 characters | Not billed | 10,000 characters |\n+| qwen-audio-3.1-tts-flash | International | 0.23 USD/million tokens | 1.87 USD/million tokens | 1 million tokens |\n+| qwen-audio-3.0-tts-plus | International | $0.2/10,000 characters | Not billed | None |\n+| qwen-audio-3.0-tts-flash | International | $0.15/10,000 characters | Not billed | None |\n \n-| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |\n-| --- | --- | --- | --- |\n-| qwen-audio-4-tts | International | $0.2 | 10,000 characters |\n-| qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |\n-| qwen-audio-3.0-tts-plus | International | $0.2 | None |\n-| qwen-audio-3.0-tts-flash | International | $0.15 | None |\n-",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| --- | --- | --- | --- | --- |",
+            "| qwen-audio-4-tts | International | $0.2/10,000 characters | Not billed | 10,000 characters |",
+            "| qwen-audio-3.1-tts-plus | International | $0.3/10,000 characters | Not billed | 10,000 characters |",
+            "| qwen-audio-3.1-tts-flash | International | 0.23 USD/million tokens | 1.87 USD/million tokens | 1 million tokens |",
+            "| qwen-audio-3.0-tts-plus | International | $0.2/10,000 characters | Not billed | None |",
+            "| qwen-audio-3.0-tts-flash | International | $0.15/10,000 characters | Not billed | None |"
+          ],
+          "removed_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-3.1-tts-flash | 0.23 USD | 1.87 USD | 1 million tokens |",
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-4-tts | International | $0.2 | 10,000 characters |",
+            "| qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |",
+            "| qwen-audio-3.0-tts-plus | International | $0.2 | None |",
+            "| qwen-audio-3.0-tts-flash | International | $0.15 | None |",
+            ""
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-56",
+          "unified_diff": "@@ -1,13 +1,10 @@\n #### China (Beijing)\n \n-| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n-| qwen-audio-3.1-tts-flash | 0.212 USD | 1.696 USD |\n+| qwen-audio-4-tts | $0.197866/10,000 characters | Not billed |\n+| qwen-audio-3.1-tts-plus | $0.2/10,000 characters | Not billed |\n+| qwen-audio-3.1-tts-flash | 0.212 USD/million tokens | 1.696 USD/million tokens |\n+| qwen-audio-3.0-tts-plus | $0.19253/10,000 characters | Not billed |\n+| qwen-audio-3.0-tts-flash | $0.137521/10,000 characters | Not billed |\n \n-| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n-| --- | --- | --- |\n-| qwen-audio-4-tts | $0.197866 |  |\n-| qwen-audio-3.1-tts-plus | $0.2 |  |\n-| qwen-audio-3.0-tts-plus | $0.19253 |  |\n-| qwen-audio-3.0-tts-flash | $0.137521 |  |\n-",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |",
+            "| qwen-audio-4-tts | $0.197866/10,000 characters | Not billed |",
+            "| qwen-audio-3.1-tts-plus | $0.2/10,000 characters | Not billed |",
+            "| qwen-audio-3.1-tts-flash | 0.212 USD/million tokens | 1.696 USD/million tokens |",
+            "| qwen-audio-3.0-tts-plus | $0.19253/10,000 characters | Not billed |",
+            "| qwen-audio-3.0-tts-flash | $0.137521/10,000 characters | Not billed |"
+          ],
+          "removed_lines": [
+            "| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| qwen-audio-3.1-tts-flash | 0.212 USD | 1.696 USD |",
+            "| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |",
+            "| --- | --- | --- |",
+            "| qwen-audio-4-tts | $0.197866 |  |",
+            "| qwen-audio-3.1-tts-plus | $0.2 |  |",
+            "| qwen-audio-3.0-tts-plus | $0.19253 |  |",
+            "| qwen-audio-3.0-tts-flash | $0.137521 |  |",
+            ""
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-27",
+          "unified_diff": "@@ -1,7 +1,6 @@\n #### Germany (Frankfurt)\n-Deployment scope: European Union\n \n-| Model ID | Input unit price | Output unit price |\n-| --- | --- | --- |\n-| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |\n+| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n+| --- | --- | --- | --- |\n+| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |"
+          ],
+          "removed_lines": [
+            "Deployment scope: European Union",
+            "| Model ID | Input unit price | Output unit price |",
+            "| --- | --- | --- |",
+            "| qwen-audio-3.0-asr-flash-streaming | 0.00009 USD/second | Not billed |"
+          ]
+        },
+        {
+          "section": "Text Embedding",
+          "anchor": "text-embedding",
+          "unified_diff": "@@ -1,3 +1,4 @@\n ## Text Embedding\n Billing rule: billed by input tokens; output is not billed.\n+Factors that affect billing: When using [Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai) with a supported model, input tokens are billed at 50% of the real-time inference price.\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "Factors that affect billing: When using [Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai) with a supported model, input tokens are billed at 50% of the real-time inference price."
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-68",
+          "unified_diff": "@@ -1,8 +1,8 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- |\n-| qwen3.7-text-embedding | International | $0.07 | 1 million tokens |\n-| qwen3.7-text-embedding | Global | $0.069 | 1 million tokens |\n+| qwen3.7-text-embedding | International | $0.07 | None |\n+| qwen3.7-text-embedding | Global | $0.069 | None |\n | text-embedding-v4 | International | $0.07 | No free quota |\n | text-embedding-v3 | International | $0.07 | None |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |",
+            "| qwen3.7-text-embedding | International | $0.07 | None |",
+            "| qwen3.7-text-embedding | Global | $0.069 | None |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |",
+            "| qwen3.7-text-embedding | International | $0.07 | 1 million tokens |",
+            "| qwen3.7-text-embedding | Global | $0.069 | 1 million tokens |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-68",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | **Model ID** | **Input unit price (per million tokens)** |\n | --- | --- |\n+| qwen3.7-text-embedding[Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai): $0.035 per million tokens (50% off) | $0.069 |\n | text-embedding-v4 | $0.072 |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen3.7-text-embedding[Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai): $0.035 per million tokens (50% off) | $0.069 |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "Hong Kong (China)",
+          "anchor": "hong-kong-china-13",
+          "unified_diff": "@@ -3,4 +3,5 @@\n | **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |\n | --- | --- | --- |\n+| qwen3.7-text-embedding | Global | $0.069 |\n | text-embedding-v4 | Hong Kong (China) | $0.07 |\n ",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| qwen3.7-text-embedding | Global | $0.069 |"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "United States (Virginia)",
+          "anchor": "united-states-virginia-31",
+          "unified_diff": "@@ -1,7 +1,6 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- |\n-| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n-| qwen-flash-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.034 | $0.203 |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |\n+| --- | --- | --- |\n+| qwen3.7-text-embedding | Global | $0.069 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |",
+            "| --- | --- | --- |",
+            "| qwen3.7-text-embedding | Global | $0.069 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |",
+            "| qwen-flash-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.034 | $0.203 |"
+          ]
+        },
+        {
+          "section": "Germany (Frankfurt)",
+          "anchor": "germany-frankfurt-28",
+          "unified_diff": "@@ -1,6 +1,6 @@\n #### Germany (Frankfurt)\n \n-| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n-| --- | --- | --- | --- |\n-| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |\n+| --- | --- | --- |\n+| qwen3.7-text-embedding | Global | $0.069 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |",
+            "| --- | --- | --- |",
+            "| qwen3.7-text-embedding | Global | $0.069 |"
+          ],
+          "removed_lines": [
+            "| Model ID | Service deployment scope | Input unit price (per million tokens) | Output unit price (per million tokens) |",
+            "| --- | --- | --- | --- |",
+            "| qwen-audio-3.1-tts-flash | European Union | 0.23 USD | 1.87 USD |"
+          ]
+        },
+        {
+          "section": "Japan (Tokyo)",
+          "anchor": "japan-tokyo-18",
+          "unified_diff": "@@ -1,6 +1,6 @@\n #### Japan (Tokyo)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n-| --- | --- | --- | --- |\n-| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |\n+| --- | --- | --- |\n+| qwen3.7-text-embedding | Global | $0.069 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |",
+            "| --- | --- | --- |",
+            "| qwen3.7-text-embedding | Global | $0.069 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |"
+          ]
+        },
+        {
+          "section": "United States (Virginia)",
+          "anchor": "united-states-virginia-32",
+          "unified_diff": "@@ -1,6 +1,7 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n-| --- | --- | --- |\n-| decision-model | $0.042 | No free quota |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n+| qwen-flash-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.034 | $0.203 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |",
+            "| qwen-flash-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.034 | $0.203 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |"
+          ]
+        },
+        {
+          "section": "Japan (Tokyo)",
+          "anchor": "japan-tokyo-19",
+          "unified_diff": "@@ -1,6 +1,6 @@\n #### Japan (Tokyo)\n \n-| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n-| --- | --- | --- |\n-| decision-model | $0.042 | No free quota |\n+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| --- | --- | --- | --- |\n+| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |",
+            "| --- | --- | --- | --- |",
+            "| qwen-plus-character [Session Cache](/help/en/model-studio/role-play#6034f997cde74) is offered at a discount | Global | $0.115 | $0.287 |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |"
+          ]
+        },
+        {
+          "section": "[Added] United States (Virginia)",
+          "anchor": "united-states-virginia-33",
+          "unified_diff": "+#### United States (Virginia)\n+\n+| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n+| --- | --- | --- |\n+| decision-model | $0.042 | No free quota |\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### United States (Virginia)",
+            "",
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] Japan (Tokyo)",
+          "anchor": "japan-tokyo-20",
+          "unified_diff": "+#### Japan (Tokyo)\n+\n+| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |\n+| --- | --- | --- |\n+| decision-model | $0.042 | No free quota |\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### Japan (Tokyo)",
+            "",
+            "| **Model ID** | **Input unit price (per million tokens)** | **Free quota** |",
+            "| --- | --- | --- |",
+            "| decision-model | $0.042 | No free quota |",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "FAQ",
+          "anchor": "faq",
+          "unified_diff": "@@ -3,5 +3,5 @@\n > [accordion] Which models support Cache Write?\n >\n-> `kimi-k3.1-pro` and `kimi-k3` support Cache Write.\n+> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.\n \n > [accordion] How are cache hits billed? Does renewal cost extra?",
+          "triggers": [
+            "API_SURFACE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates."
+          ],
+          "removed_lines": [
+            "> `kimi-k3.1-pro` and `kimi-k3` support Cache Write."
+          ]
+        },
+        {
+          "section": "genai-prices v3: deepseek/deepseek-chat",
+          "anchor": "",
+          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929). `start_date` has day granularity, so the new prices apply from 00:00 UTC on those days: 2025-09-05 before 16:00 UTC is overpriced and 2025-09-29 before 10:00 UTC is underpriced. From 2026-04-24 until its retirement on 2026-07-24 DeepSeek routed this name to `deepseek-v4-flash` (https://api-docs.deepseek.com/updates), so it has that model's rates: https://web.archive.org/web/20260425165822/https://api-docs.deepseek.com/quick_start/pricing. Cache hits were cut to a tenth at 2026-04-26 12:15 UTC, so they are underpriced earlier that day.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
+            "+ [start_date=2025-09-05].input_mtok: 0.56",
+            "+ [start_date=2025-09-05].output_mtok: 1.68",
+            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
+            "+ [start_date=2025-09-29].input_mtok: 0.28",
+            "+ [start_date=2025-09-29].output_mtok: 0.42",
+            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
+            "+ [start_date=2026-04-24].input_mtok: 0.14",
+            "+ [start_date=2026-04-24].output_mtok: 0.28",
+            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
+            "+ [start_date=2026-04-26].input_mtok: 0.14",
+            "+ [start_date=2026-04-26].output_mtok: 0.28"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "genai-prices v3: deepseek/deepseek-reasoner",
+          "anchor": "",
+          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "BEHAVIORAL_BILLING"
+          ],
+          "added_lines": [
+            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
+            "+ [start_date=2025-09-05].input_mtok: 0.56",
+            "+ [start_date=2025-09-05].output_mtok: 1.68",
+            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
+            "+ [start_date=2025-09-29].input_mtok: 0.28",
+            "+ [start_date=2025-09-29].output_mtok: 0.42",
+            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
+            "+ [start_date=2026-04-24].input_mtok: 0.14",
+            "+ [start_date=2026-04-24].output_mtok: 0.28",
+            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
+            "+ [start_date=2026-04-26].input_mtok: 0.14",
+            "+ [start_date=2026-04-26].output_mtok: 0.28"
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4-pro",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.08/M\n+ cache_read_mtok: $0.1/M\n- input_mtok: $0.9/M\n+ input_mtok: $1.3/M\n- output_mtok: $1.7/M\n+ output_mtok: $2.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.1/M",
+            "+ input_mtok: $1.3/M",
+            "+ output_mtok: $2.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.08/M",
+            "- input_mtok: $0.9/M",
+            "- output_mtok: $1.7/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1214",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.003/M\n+ cache_read_mtok: $0.006/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.3/M\n- output_mtok: $0.6/M\n+ output_mtok: $1.2/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.006/M",
+            "+ input_mtok: $0.3/M",
+            "+ output_mtok: $1.2/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.003/M",
+            "- input_mtok: $0.15/M",
+            "- output_mtok: $0.6/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.018/M\n+ cache_read_mtok: $0.024/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.024/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.018/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: qwen/qwen4-35b-a3b",
+          "anchor": "",
+          "unified_diff": "+ cache_read_mtok: $0.003/M\n- input_mtok: $0.02/M\n+ input_mtok: $0.06/M\n- output_mtok: $0.15/M\n+ output_mtok: $0.36/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.003/M",
+            "+ input_mtok: $0.06/M",
+            "+ output_mtok: $0.36/M"
+          ],
+          "removed_lines": [
+            "- input_mtok: $0.02/M",
+            "- output_mtok: $0.15/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: z-ai/glm-5.3",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0\n+ cache_read_mtok: $0.0765/M\n- input_mtok: $0.45/M\n+ input_mtok: $0.0774/M\n- output_mtok: $2/M\n+ output_mtok: $1.554/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0765/M",
+            "+ input_mtok: $0.0774/M",
+            "+ output_mtok: $1.554/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0",
+            "- input_mtok: $0.45/M",
+            "- output_mtok: $2/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: z-ai/glm-5.2",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.14/M\n+ cache_read_mtok: $0.055/M\n- input_mtok: $0.62/M\n+ input_mtok: $0.065/M\n- output_mtok: $2.42/M\n+ output_mtok: $5.2/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.055/M",
+            "+ input_mtok: $0.065/M",
+            "+ output_mtok: $5.2/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.14/M",
+            "- input_mtok: $0.62/M",
+            "- output_mtok: $2.42/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0029/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.098/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.294/M\n+ output_mtok: $0.3/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.0111/M",
+            "+ input_mtok: $0.04/M",
+            "+ output_mtok: $0.3/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0029/M",
+            "- input_mtok: $0.098/M",
+            "- output_mtok: $0.294/M"
+          ]
+        },
+        {
+          "section": "OpenRouter: qwen/qwen3-coder-30b-a3b-instruct",
+          "anchor": "",
+          "unified_diff": "- input_mtok: $0.15/M\n+ input_mtok: $0.07/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.28/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_mtok: $0.07/M",
+            "+ output_mtok: $0.28/M"
+          ],
+          "removed_lines": [
+            "- input_mtok: $0.15/M",
+            "- output_mtok: $0.6/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "kimi_docs_watch",
+          "source_name": "Moonshot / Kimi Docs (Context Caching)",
+          "entity": "Moonshot / Kimi",
+          "title": "Moonshot / Kimi Context Caching changed: FAQ",
+          "url": "https://platform.kimi.ai/docs/guide/context-caching.md#faq",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_genai_prices",
+          "source_name": "pydantic/genai-prices v3",
+          "entity": "DeepSeek",
+          "title": "DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4 Pro 0423 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash (cache_read_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "Qwen",
+          "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen4 35B A3B (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "GLM / Z.ai",
+          "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/z-ai/glm-5.3",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "GLM / Z.ai",
+          "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.2 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/z-ai/glm-5.2",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "Qwen",
+          "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 Coder 30B A3B Instruct (input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "model_pricing",
+        "doc_target_label": "Model Pricing",
+        "triggers": [
+          "API_SURFACE",
+          "API_SURFACE:heading_change",
+          "BEHAVIORAL_BILLING",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "67a86026a9473687",
+      "title": "Qwen Newly Released Models changed: [Added] 2026-12-31, [Added] qwen3.7-text-embedding, [Added] 2026-12-31",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models#2026-12-31",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/newly-released-models#diff-d1c7230227c9",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Newly Released Models)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T07:28:15Z",
+      "discovered_at": "2026-12-31T07:28:15Z",
+      "summary": "Semantic doc diff detected in 10 section(s) of Newly Released Models [API_SURFACE, API_SURFACE:heading_change, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "API_SDK",
+        "CHINA_AI"
+      ],
+      "model_ids": [
+        "qwen3",
+        "qwen3.7"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "[Added] 2026-12-31",
+          "anchor": "2026-12-31",
+          "unified_diff": "+### 2026-12-31\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-31",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen3.7-text-embedding",
+          "anchor": "qwen37-text-embedding-2",
+          "unified_diff": "+#### qwen3.7-text-embedding\n+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).\n+[Model details](https://modelstudio.console.alibabacloud.com/us-east-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### qwen3.7-text-embedding",
+            "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+            "[Model details](https://modelstudio.console.alibabacloud.com/us-east-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-31",
+          "anchor": "2026-12-31-1",
+          "unified_diff": "+### 2026-12-31\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-31",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen3.7-text-embedding",
+          "anchor": "qwen37-text-embedding-3",
+          "unified_diff": "+#### qwen3.7-text-embedding\n+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen3.7-text-embedding)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### qwen3.7-text-embedding",
+            "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen3.7-text-embedding)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-31",
+          "anchor": "2026-12-31-2",
+          "unified_diff": "+### 2026-12-31\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-31",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen3.7-text-embedding",
+          "anchor": "qwen37-text-embedding-4",
+          "unified_diff": "+#### qwen3.7-text-embedding\n+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).\n+[Model details](https://modelstudio.console.alibabacloud.com/cn-hongkong/model/market/detail/qwen3.7-text-embedding?serviceSite=global)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### qwen3.7-text-embedding",
+            "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+            "[Model details](https://modelstudio.console.alibabacloud.com/cn-hongkong/model/market/detail/qwen3.7-text-embedding?serviceSite=global)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-31",
+          "anchor": "2026-12-31-3",
+          "unified_diff": "+### 2026-12-31\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-31",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen3.7-text-embedding",
+          "anchor": "qwen37-text-embedding-5",
+          "unified_diff": "+#### qwen3.7-text-embedding\n+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).\n+[Model details](https://modelstudio.console.alibabacloud.com/eu-central-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### qwen3.7-text-embedding",
+            "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+            "[Model details](https://modelstudio.console.alibabacloud.com/eu-central-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] 2026-12-31",
+          "anchor": "2026-12-31-4",
+          "unified_diff": "+### 2026-12-31\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change"
+          ],
+          "added_lines": [
+            "### 2026-12-31",
+            ""
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "[Added] qwen3.7-text-embedding",
+          "anchor": "qwen37-text-embedding-6",
+          "unified_diff": "+#### qwen3.7-text-embedding\n+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).\n+[Model details](https://modelstudio.console.alibabacloud.com/ap-northeast-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)\n+",
+          "triggers": [
+            "API_SURFACE",
+            "API_SURFACE:heading_change",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "#### qwen3.7-text-embedding",
+            "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+            "[Model details](https://modelstudio.console.alibabacloud.com/ap-northeast-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)",
+            ""
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "newly_released_models",
+        "doc_target_label": "Newly Released Models",
+        "triggers": [
+          "API_SURFACE",
+          "API_SURFACE:heading_change",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T07:28:15Z",
+      "discovered_at": "2026-12-31T07:28:15Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.044/M\n+ cache_read_mtok: $0.038/M\n- input_mtok: $0.087/M\n+ input_mtok: $0.076/M\n- output_mtok: $0.146/M\n+ output_mtok: $0.127/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.038/M",
+            "+ input_mtok: $0.076/M",
+            "+ output_mtok: $0.127/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.044/M",
+            "- input_mtok: $0.087/M",
+            "- output_mtok: $0.146/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-31T07:28:15Z",
+      "discovered_at": "2026-12-31T07:28:15Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.015/M",
+            "+ input_mtok: $0.15/M",
+            "+ output_mtok: $0.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0075/M",
+            "- input_mtok: $0.075/M",
+            "- output_mtok: $0.3/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "6dcf378d7e701407",
       "title": "Google AI Context Caching Guide changed: Opt out of cache writes",
@@ -693,126 +2212,6 @@
       }
     },
     {
-      "id": "b9bdd2871959f502",
-      "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash (cache_read_mtok)",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-      "canonical_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash#oracle-b9bdd2871959f502",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "DeepSeek",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-31T00:41:38Z",
-      "discovered_at": "2026-12-31T00:41:38Z",
-      "summary": "Changed on OpenRouter for deepseek/deepseek-v4.1-flash: cache_read_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "deepseek-v4.1",
-        "deepseek-v4.1-flash",
-        "deepseek-v4.1-flash-1017",
-        "deepseek-v4.1-flash-1214"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.018/M\n+ cache_read_mtok: $0.024/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.024/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.018/M"
-          ]
-        },
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1214",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0003/M\n+ cache_read_mtok: $0.003/M\n- input_mtok: $0.015/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.06/M\n+ output_mtok: $0.6/M\n+ overrides: [{\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"saturday\", \"sunday\"]}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 100, \"utc_start\": 0}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 400, \"utc_start\": 100}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 600, \"utc_start\": 400}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 1000, \"utc_start\": 600}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 0, \"utc_start\": 1000}]",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.003/M",
-            "+ input_mtok: $0.15/M",
-            "+ output_mtok: $0.6/M",
-            "+ overrides: [{\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"saturday\", \"sunday\"]}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 100, \"utc_start\": 0}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 400, \"utc_start\": 100}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 600, \"utc_start\": 400}, {\"completion\": \"0.0000012\", \"input_cache_read\": \"0.000000006\", \"prompt\": \"0.0000003\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 1000, \"utc_start\": 600}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000003\", \"prompt\": \"0.00000015\", \"utc_days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"], \"utc_end\": 0, \"utc_start\": 1000}]"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0003/M",
-            "- input_mtok: $0.015/M",
-            "- output_mtok: $0.06/M"
-          ]
-        },
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash-1017",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.0029/M\n+ cache_read_mtok: $0.0111/M\n- input_mtok: $0.098/M\n+ input_mtok: $0.04/M\n- output_mtok: $0.294/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0111/M",
-            "+ input_mtok: $0.04/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.0029/M",
-            "- input_mtok: $0.098/M",
-            "- output_mtok: $0.294/M"
-          ]
-        }
-      ],
-      "corroborations": [
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1214 (cache_read_mtok, input_mtok, output_mtok)",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "lane": "critical",
-          "kind": "corroboration"
-        },
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash 1017 (cache_read_mtok, input_mtok, output_mtok)",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-          "lane": "critical",
-          "kind": "corroboration"
-        }
-      ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "97e98dc509996907",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 3 4B (cache_read_mtok, input_mtok, output_mtok)",
       "url": "https://openrouter.ai/google/gemma-3-4b-it",
@@ -1495,137 +2894,6 @@
       }
     },
     {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-30T19:39:24Z",
-      "discovered_at": "2026-12-30T19:39:24Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.031/M\n+ cache_read_mtok: $0.044/M\n- input_mtok: $0.061/M\n+ input_mtok: $0.087/M\n- output_mtok: $0.103/M\n+ output_mtok: $0.146/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.044/M",
-            "+ input_mtok: $0.087/M",
-            "+ output_mtok: $0.146/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.031/M",
-            "- input_mtok: $0.061/M",
-            "- output_mtok: $0.103/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-30T19:39:24Z",
-      "discovered_at": "2026-12-30T19:39:24Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0075/M",
-            "+ input_mtok: $0.075/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.015/M",
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "9c93b62aba476061",
       "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 30B A3B Instruct 2507 (cache_read_mtok, input_mtok, output_mtok)",
       "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
@@ -2118,136 +3386,6 @@
       }
     },
     {
-      "id": "7ef5192a9b78c1ed",
-      "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.3 (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/z-ai/glm-5.3",
-      "canonical_url": "https://openrouter.ai/z-ai/glm-5.3#oracle-7ef5192a9b78c1ed",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "GLM / Z.ai",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-30T03:48:16Z",
-      "discovered_at": "2026-12-30T03:48:16Z",
-      "summary": "Changed on OpenRouter for z-ai/glm-5.3: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "glm-5.3"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: z-ai/glm-5.3",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0\n+ cache_read_mtok: $0.0765/M\n- input_mtok: $0.45/M\n+ input_mtok: $0.0774/M\n- output_mtok: $2/M\n+ output_mtok: $1.554/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0765/M",
-            "+ input_mtok: $0.0774/M",
-            "+ output_mtok: $1.554/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0",
-            "- input_mtok: $0.45/M",
-            "- output_mtok: $2/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "2a83301a2543a136",
-      "title": "GLM / Z.ai OpenRouter pricing/limits changed for Z.ai: GLM 5.2 (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/z-ai/glm-5.2",
-      "canonical_url": "https://openrouter.ai/z-ai/glm-5.2#oracle-2a83301a2543a136",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "GLM / Z.ai",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-29T23:44:25Z",
-      "discovered_at": "2026-12-29T23:44:25Z",
-      "summary": "Changed on OpenRouter for z-ai/glm-5.2: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "glm-5.2"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: z-ai/glm-5.2",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.14/M\n+ cache_read_mtok: $0.055/M\n- input_mtok: $0.62/M\n+ input_mtok: $0.065/M\n- output_mtok: $2.42/M\n+ output_mtok: $5.2/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.055/M",
-            "+ input_mtok: $0.065/M",
-            "+ output_mtok: $5.2/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.14/M",
-            "- input_mtok: $0.62/M",
-            "- output_mtok: $2.42/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "9efc319bf1089693",
       "title": "Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
@@ -2465,247 +3603,6 @@
       "metadata": {
         "oracle": "openrouter_models",
         "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "3a7c5e6f4c18ca0f",
-      "title": "Moonshot / Kimi Context Caching changed: FAQ",
-      "url": "https://platform.kimi.ai/docs/guide/context-caching.md#faq",
-      "canonical_url": "https://platform.kimi.ai/docs/guide/context-caching#diff-4e1365c0aa84",
-      "source_id": "kimi_docs_watch",
-      "source_name": "Moonshot / Kimi Docs (Context Caching)",
-      "entity": "Moonshot / Kimi",
-      "entity_type": "organization",
-      "tier": "first_party_doc",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Semantic doc diff detected in 1 section(s) of Context Caching [API_SURFACE, BEHAVIORAL_BILLING]. Inspect before/after diff hunk below.",
-      "tags": [
-        "CHINA_AI",
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "kimi-k3",
-        "kimi-k3.1",
-        "qwen3",
-        "qwen3.5",
-        "qwen3.8",
-        "qwen3.8-max",
-        "qwen4-35b",
-        "qwen4-35b-a3b",
-        "qwen4-max"
-      ],
-      "categories": [],
-      "score": 200,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:first_party_doc",
-          "delta": 25,
-          "reason": "Source tier boost (first_party_doc)"
-        },
-        {
-          "rule": "impact:COST_CACHE_BILLING",
-          "delta": 45,
-          "reason": "Matched COST_CACHE_BILLING rule"
-        },
-        {
-          "rule": "corroboration:qwen_docs_watch",
-          "delta": 15,
-          "reason": "Corroborated by Qwen Docs (Context Cache) (tier2_model_impact:kimi-k3)"
-        },
-        {
-          "rule": "corroboration:oracle_openrouter_models",
-          "delta": 15,
-          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:qwen4-35b)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "FAQ",
-          "anchor": "faq",
-          "unified_diff": "@@ -3,5 +3,5 @@\n > [accordion] Which models support Cache Write?\n >\n-> `kimi-k3.1-pro` and `kimi-k3` support Cache Write.\n+> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates.\n \n > [accordion] How are cache hits billed? Does renewal cost extra?",
-          "triggers": [
-            "API_SURFACE",
-            "BEHAVIORAL_BILLING"
-          ],
-          "added_lines": [
-            "> K3 series models support Cache Write. See [Model Inference Pricing](https://platform.kimi.ai/docs/pricing/chat.md) for rates."
-          ],
-          "removed_lines": [
-            "> `kimi-k3.1-pro` and `kimi-k3` support Cache Write."
-          ]
-        },
-        {
-          "section": "How billing works",
-          "anchor": "how-billing-works",
-          "unified_diff": "@@ -4,4 +4,4 @@\n - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.\n - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.\n-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console.\n+- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply.\n ",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply."
-          ],
-          "removed_lines": [
-            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console."
-          ]
-        },
-        {
-          "section": "Singapore",
-          "anchor": "singapore-49",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
-          ]
-        },
-        {
-          "section": "China (Beijing)",
-          "anchor": "china-beijing-46",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Input unit price | Output unit price |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Input unit price** | **Output unit price** |"
-          ]
-        },
-        {
-          "section": "United States (Virginia)",
-          "anchor": "united-states-virginia-30",
-          "unified_diff": "@@ -1,5 +1,5 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** |\n+| Model ID | Service Deployment Scope | Input unit price |\n | --- | --- | --- |\n | qwen3-asr-flash | United States | $0.000035/second |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price** |"
-          ]
-        },
-        {
-          "section": "Qwen3-TTS-Flash",
-          "anchor": "qwen3-tts-flash",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | International | $0.1 | No free quota |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ]
-        },
-        {
-          "section": "Qwen-TTS",
-          "anchor": "qwen-tts-1",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Billed by input tokens and output tokens.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |"
-          ]
-        },
-        {
-          "section": "Qwen3-TTS-Flash-Realtime",
-          "anchor": "qwen3-tts-flash-realtime",
-          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | International | $0.13 | No free quota |",
-          "triggers": [
-            "BEHAVIORAL_BILLING",
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ],
-          "removed_lines": [
-            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
-          ]
-        },
-        {
-          "section": "OpenRouter: qwen/qwen4-35b-a3b",
-          "anchor": "",
-          "unified_diff": "+ cache_read_mtok: $0.003/M\n- input_mtok: $0.02/M\n+ input_mtok: $0.06/M\n- output_mtok: $0.15/M\n+ output_mtok: $0.36/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.003/M",
-            "+ input_mtok: $0.06/M",
-            "+ output_mtok: $0.36/M"
-          ],
-          "removed_lines": [
-            "- input_mtok: $0.02/M",
-            "- output_mtok: $0.15/M"
-          ]
-        }
-      ],
-      "corroborations": [
-        {
-          "source_id": "qwen_docs_watch",
-          "source_name": "Qwen Docs (Context Cache)",
-          "entity": "Qwen",
-          "title": "Qwen Context Cache changed: How billing works",
-          "url": "https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works",
-          "lane": "critical",
-          "kind": "corroboration"
-        },
-        {
-          "source_id": "qwen_docs_watch",
-          "source_name": "Qwen Docs (Model Pricing)",
-          "entity": "Qwen",
-          "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Singapore",
-          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
-          "lane": "critical",
-          "kind": "corroboration"
-        },
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "Qwen",
-          "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen4 35B A3B (cache_read_mtok, input_mtok, output_mtok)",
-          "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-          "lane": "critical",
-          "kind": "corroboration"
-        }
-      ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "doc_target_key": "context_caching",
-        "doc_target_label": "Context Caching",
-        "triggers": [
-          "API_SURFACE",
-          "BEHAVIORAL_BILLING"
-        ],
-        "diff_kind": "semantic_doc_diff"
       }
     },
     {
@@ -3150,205 +4047,6 @@
       "quarantine_reason": "",
       "metadata": {
         "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "798ca96b44f8d723",
-      "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3 Coder 30B A3B Instruct (input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-      "canonical_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct#oracle-798ca96b44f8d723",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Qwen",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T19:28:43Z",
-      "discovered_at": "2026-12-28T19:28:43Z",
-      "summary": "Changed on OpenRouter for qwen/qwen3-coder-30b-a3b-instruct: input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "qwen3-coder",
-        "qwen3-coder-30b-a3b-instruct"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: qwen/qwen3-coder-30b-a3b-instruct",
-          "anchor": "",
-          "unified_diff": "- input_mtok: $0.15/M\n+ input_mtok: $0.07/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.28/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ input_mtok: $0.07/M",
-            "+ output_mtok: $0.28/M"
-          ],
-          "removed_lines": [
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "0e3045a681a33fd7",
-      "title": "DeepSeek cache pricing changed for DeepSeek Chat ([start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok)",
-      "url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "canonical_url": "https://api-docs.deepseek.com/quick_start/pricing#oracle-0e3045a681a33fd7",
-      "source_id": "oracle_genai_prices",
-      "source_name": "pydantic/genai-prices v3",
-      "entity": "DeepSeek",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-28T08:21:13Z",
-      "discovered_at": "2026-12-28T08:21:13Z",
-      "summary": "Updated fields in genai-prices v3 for deepseek-chat: [start_date=2025-09-05].cache_read_mtok, [start_date=2025-09-05].input_mtok, [start_date=2025-09-05].output_mtok, [start_date=2025-09-29].cache_read_mtok, [start_date=2025-09-29].input_mtok, [start_date=2025-09-29].output_mtok, [start_date=2026-04-24].cache_read_mtok, [start_date=2026-04-24].input_mtok, [start_date=2026-04-24].output_mtok, [start_date=2026-04-26].cache_read_mtok, [start_date=2026-04-26].input_mtok, [start_date=2026-04-26].output_mtok, price_comments. Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.d",
-      "tags": [
-        "BREAKING_DEPRECATION",
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "deepseek-chat",
-        "deepseek-reasoner",
-        "deepseek-v4",
-        "deepseek-v4-pro"
-      ],
-      "categories": [],
-      "score": 185,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        },
-        {
-          "rule": "impact:BREAKING_DEPRECATION",
-          "delta": 45,
-          "reason": "Matched BREAKING_DEPRECATION rule"
-        },
-        {
-          "rule": "corroboration:oracle_openrouter_models",
-          "delta": 15,
-          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:deepseek-v4)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "genai-prices v3: deepseek/deepseek-chat",
-          "anchor": "",
-          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821) and the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929). `start_date` has day granularity, so the new prices apply from 00:00 UTC on those days: 2025-09-05 before 16:00 UTC is overpriced and 2025-09-29 before 10:00 UTC is underpriced. From 2026-04-24 until its retirement on 2026-07-24 DeepSeek routed this name to `deepseek-v4-flash` (https://api-docs.deepseek.com/updates), so it has that model's rates: https://web.archive.org/web/20260425165822/https://api-docs.deepseek.com/quick_start/pricing. Cache hits were cut to a tenth at 2026-04-26 12:15 UTC, so they are underpriced earlier that day.",
-          "triggers": [
-            "NUMERIC_RATE_TABLE",
-            "BEHAVIORAL_BILLING"
-          ],
-          "added_lines": [
-            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
-            "+ [start_date=2025-09-05].input_mtok: 0.56",
-            "+ [start_date=2025-09-05].output_mtok: 1.68",
-            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
-            "+ [start_date=2025-09-29].input_mtok: 0.28",
-            "+ [start_date=2025-09-29].output_mtok: 0.42",
-            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
-            "+ [start_date=2026-04-24].input_mtok: 0.14",
-            "+ [start_date=2026-04-24].output_mtok: 0.28",
-            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
-            "+ [start_date=2026-04-26].input_mtok: 0.14",
-            "+ [start_date=2026-04-26].output_mtok: 0.28"
-          ],
-          "removed_lines": []
-        },
-        {
-          "section": "genai-prices v3: deepseek/deepseek-reasoner",
-          "anchor": "",
-          "unified_diff": "+ [start_date=2025-09-05].cache_read_mtok: 0.07\n+ [start_date=2025-09-05].input_mtok: 0.56\n+ [start_date=2025-09-05].output_mtok: 1.68\n+ [start_date=2025-09-29].cache_read_mtok: 0.028\n+ [start_date=2025-09-29].input_mtok: 0.28\n+ [start_date=2025-09-29].output_mtok: 0.42\n+ [start_date=2026-04-24].cache_read_mtok: 0.028\n+ [start_date=2026-04-24].input_mtok: 0.14\n+ [start_date=2026-04-24].output_mtok: 0.28\n+ [start_date=2026-04-26].cache_read_mtok: 0.0028\n+ [start_date=2026-04-26].input_mtok: 0.14\n+ [start_date=2026-04-26].output_mtok: 0.28\n+ comment: Same price history as `deepseek-chat`: off-peak pricing ended at 2025-09-05 16:00 UTC (https://api-docs.deepseek.com/news/news250821), the price was cut at 2025-09-29 10:00 UTC (https://api-docs.deepseek.com/news/news250929), and `deepseek-v4-flash` served it from 2026-04-24 until its retirement on 2026-07-24 (https://api-docs.deepseek.com/updates).",
-          "triggers": [
-            "NUMERIC_RATE_TABLE",
-            "BEHAVIORAL_BILLING"
-          ],
-          "added_lines": [
-            "+ [start_date=2025-09-05].cache_read_mtok: 0.07",
-            "+ [start_date=2025-09-05].input_mtok: 0.56",
-            "+ [start_date=2025-09-05].output_mtok: 1.68",
-            "+ [start_date=2025-09-29].cache_read_mtok: 0.028",
-            "+ [start_date=2025-09-29].input_mtok: 0.28",
-            "+ [start_date=2025-09-29].output_mtok: 0.42",
-            "+ [start_date=2026-04-24].cache_read_mtok: 0.028",
-            "+ [start_date=2026-04-24].input_mtok: 0.14",
-            "+ [start_date=2026-04-24].output_mtok: 0.28",
-            "+ [start_date=2026-04-26].cache_read_mtok: 0.0028",
-            "+ [start_date=2026-04-26].input_mtok: 0.14",
-            "+ [start_date=2026-04-26].output_mtok: 0.28"
-          ],
-          "removed_lines": []
-        },
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4-pro",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.07448/M\n+ cache_read_mtok: $0.08/M\n- output_mtok: $1.798/M\n+ output_mtok: $1.7/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.08/M",
-            "+ output_mtok: $1.7/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.07448/M",
-            "- output_mtok: $1.798/M"
-          ]
-        }
-      ],
-      "corroborations": [
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4 Pro 0423 (cache_read_mtok, output_mtok)",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-          "lane": "critical",
-          "kind": "corroboration"
-        }
-      ],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "genai_prices",
         "diff_kind": "pricing_oracle_diff"
       }
     },
@@ -3939,6 +4637,186 @@
       "metadata": {
         "oracle": "openrouter_models",
         "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c3c645ccd9f51a64",
+      "title": "Qwen Context Cache changed: How billing works",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/context-cache#how-billing-works",
+      "canonical_url": "https://alibabacloud.com/help/en/model-studio/context-cache#diff-786e1cbe0eb4",
+      "source_id": "qwen_docs_watch",
+      "source_name": "Qwen Docs (Context Cache)",
+      "entity": "Qwen",
+      "entity_type": "organization",
+      "tier": "first_party_doc",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2026-12-26T15:44:36Z",
+      "discovered_at": "2026-12-26T15:44:36Z",
+      "summary": "Semantic doc diff detected in 1 section(s) of Context Cache [BEHAVIORAL_BILLING, NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.",
+      "tags": [
+        "CHINA_AI",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "kimi-k3",
+        "kimi-k3.1",
+        "qwen3",
+        "qwen3.5",
+        "qwen3.8",
+        "qwen3.8-max",
+        "qwen4-35b",
+        "qwen4-max"
+      ],
+      "categories": [],
+      "score": 170,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:first_party_doc",
+          "delta": 25,
+          "reason": "Source tier boost (first_party_doc)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "How billing works",
+          "anchor": "how-billing-works",
+          "unified_diff": "@@ -4,4 +4,4 @@\n - **Cache hit**: Billed at 10% of the standard input unit price. The number of cache hit tokens can be viewed through the `cached_tokens` parameter.\n - **Other tokens**: Tokens that neither hit nor create a cache are billed at the original price.\n-- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console.\n+- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply.\n ",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console. In Singapore, creating a 5-minute explicit cache in thinking mode costs a fixed USD 4 per million tokens for both mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra. The standard rate of 125% of the input price does not apply."
+          ],
+          "removed_lines": [
+            "- **Exceptions**: The Explicit Cache unit prices of the following models do not follow the general ratios above. For specific prices, see the Bailian console. qwen4-max, qwen4-35b-a3b: The Explicit Cache creation and hit prices do not follow the general ratios above. For specific prices, see the Bailian console. qwen3.8-max, qwen3.8-max-0902, qwen3.8-2.4t-a95b: Cache creation is billed at 125% of the standard input unit price, but the cache hit price is not 10% of the standard input unit price. qwen3.8-flash: **The cache creation price is not 125% of the standard input unit price**, and the cache hit price is not 10% of the standard input unit price either; the ratios also vary by region. kimi-k3.1-pro, kimi-k3: The cache validity period can be 5 minutes or 1 hour. Cache hits are billed at 10% of the standard input unit price; cache creation is billed at 100% of the standard input unit price for 5 minutes and 200% for 1 hour. Macaron (MindLab deployment): Cache creation and cache hits for mindlab/macaron-v1-tall, mindlab/macaron-v1.1-venti, mindlab/macaron-v1.1-coding-venti, mindlab/macaron-v1.1-venti-pro, mindlab/macaron-v1.1-venti-max, and mindlab/macaron-v1.1-venti-ultra are all billed at fixed unit prices that do not follow the general ratios above. For specific prices, see the model information pages ([mindlab/macaron-v1-tall](/help/en/model-studio/macaron-v1-tall-by-mindlab), [mindlab/macaron-v1.1-venti](/help/en/model-studio/macaron-v1-1-venti-by-mindlab), [mindlab/macaron-v1.1-coding-venti](/help/en/model-studio/macaron-v1-1-coding-venti-by-mindlab), [mindlab/macaron-v1.1-venti-pro](/help/en/model-studio/macaron-v1-1-venti-pro-by-mindlab), [mindlab/macaron-v1.1-venti-max](/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab), [mindlab/macaron-v1.1-venti-ultra](/help/en/model-studio/macaron-v1-1-venti-ultra-by-mindlab)) or the Bailian console."
+          ]
+        },
+        {
+          "section": "Singapore",
+          "anchor": "singapore-49",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### Singapore\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |\n | --- | --- | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | International | 0.15 USD/million tokens | 0.47 USD/million tokens | 1 million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |"
+          ]
+        },
+        {
+          "section": "China (Beijing)",
+          "anchor": "china-beijing-46",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### China (Beijing)\n \n-| **Model ID** | **Input unit price** | **Output unit price** |\n+| Model ID | Input unit price | Output unit price |\n | --- | --- | --- |\n | qwen-audio-3.1-asr-flash | 0.113 USD/million tokens | 0.382 USD/million tokens |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Input unit price | Output unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Input unit price** | **Output unit price** |"
+          ]
+        },
+        {
+          "section": "United States (Virginia)",
+          "anchor": "united-states-virginia-30",
+          "unified_diff": "@@ -1,5 +1,5 @@\n #### United States (Virginia)\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price** |\n+| Model ID | Service Deployment Scope | Input unit price |\n | --- | --- | --- |\n | qwen3-asr-flash | United States | $0.000035/second |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash",
+          "anchor": "qwen3-tts-flash",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash | International | $0.1 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        },
+        {
+          "section": "Qwen-TTS",
+          "anchor": "qwen-tts-1",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Billed by input tokens and output tokens.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |\n+| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |\n | --- | --- | --- | --- |\n | qwen-tts-flash | the Chinese mainland | $0.23 | $1.434 |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per million tokens) | Output unit price (per million tokens) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** |"
+          ]
+        },
+        {
+          "section": "Qwen3-TTS-Flash-Realtime",
+          "anchor": "qwen3-tts-flash-realtime",
+          "unified_diff": "@@ -2,5 +2,5 @@\n Billing rule: Fees are charged based on the number of characters in the input text. Output is not billed.\n \n-| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n+| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |\n | --- | --- | --- | --- |\n | qwen3-tts-flash-realtime | International | $0.13 | No free quota |",
+          "triggers": [
+            "BEHAVIORAL_BILLING",
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ],
+          "removed_lines": [
+            "| **Model ID** | **Service Deployment Scope** | **Input unit price (per 10,000 characters)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "qwen_docs_watch",
+          "source_name": "Qwen Docs (Model Pricing)",
+          "entity": "Qwen",
+          "title": "Qwen Model Pricing changed: Singapore, China (Beijing), Singapore",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-49",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "doc_target_key": "context_cache",
+        "doc_target_label": "Context Cache",
+        "triggers": [
+          "BEHAVIORAL_BILLING",
+          "NUMERIC_RATE_TABLE"
+        ],
+        "diff_kind": "semantic_doc_diff"
       }
     },
     {

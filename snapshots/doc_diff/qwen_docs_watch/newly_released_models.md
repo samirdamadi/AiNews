@@ -1241,6 +1241,12 @@ The general text vectorization model is a multilingual unified text vectorizatio
 
 ## 2026
 
+### 2026-12-31
+
+#### qwen3.7-text-embedding
+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).
+[Model details](https://modelstudio.console.alibabacloud.com/us-east-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)
+
 ### 2026-12-30
 
 #### qwen-image-3.5
@@ -1795,6 +1801,12 @@ Achieves effective integration of thinking and non-thinking modes, allowing mode
 #### China (Beijing)
 
 ## 2026
+
+### 2026-12-31
+
+#### qwen3.7-text-embedding
+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).
+[Model details](https://modelstudio.console.alibabacloud.com/cn-beijing/model/market/detail/qwen3.7-text-embedding)
 
 ### 2026-12-30
 
@@ -3182,6 +3194,12 @@ Image erasure and completion tool removing specified elements (people, objects, 
 
 ## 2026
 
+### 2026-12-31
+
+#### qwen3.7-text-embedding
+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).
+[Model details](https://modelstudio.console.alibabacloud.com/cn-hongkong/model/market/detail/qwen3.7-text-embedding?serviceSite=global)
+
 ### 2026-12-30
 
 #### qwen-image-3.5
@@ -3400,6 +3418,12 @@ The General Text Vector V4 version is a multi-language text vector model develop
 #### Germany (Frankfurt)
 
 ## 2026
+
+### 2026-12-31
+
+#### qwen3.7-text-embedding
+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).
+[Model details](https://modelstudio.console.alibabacloud.com/eu-central-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)
 
 ### 2026-12-30
 
@@ -3900,6 +3924,12 @@ Achieves effective integration of thinking and non-thinking modes, allowing mode
 #### Japan (Tokyo)
 
 ## 2026
+
+### 2026-12-31
+
+#### qwen3.7-text-embedding
+Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).
+[Model details](https://modelstudio.console.alibabacloud.com/ap-northeast-1/model/market/detail/qwen3.7-text-embedding?serviceSite=global)
 
 ### 2026-12-30
 

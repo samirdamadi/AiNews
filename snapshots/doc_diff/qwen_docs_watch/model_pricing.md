@@ -591,17 +591,6 @@ Billing rule: Billed by input tokens and output tokens.
 | 32K<Token≤128K | $0.3 | $2.4 |
 | 128K<Token≤256K | $0.6 | $4.8 |
 
-#### Germany (Frankfurt)
-
-| **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |
-| --- | --- | --- | --- | --- | --- |
-| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | Global | Non-thinking and thinking modes | 0<Token≤32K | $0.143 | $1.434 |
-| 32K<Token≤128K | $0.215 | $2.15 |
-| 128K<Token≤256K | $0.43 | $4.301 |
-| qwen3-vl-plus [Context cache](/help/en/model-studio/context-cache) enjoys discounts | European Union | Non-thinking and thinking modes | 0<Token≤32K | $0.2 | $1.6 |
-| 32K<Token≤128K | $0.3 | $2.4 |
-| 128K<Token≤256K | $0.6 | $4.8 |
-
 #### United States (Virginia)
 
 | **Model ID** | **Service Deployment Scope** | **Mode** | **Number of input tokens per request** | **Input unit price (per million tokens)** | **Output unit price (per million tokens)** **Chain-of-thought + response** |
@@ -2546,29 +2535,23 @@ Billing rule: qwen-audio-3.1-tts-flash is billed separately based on the number 
 
 #### Singapore
 
-| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
-| --- | --- | --- | --- |
-| qwen-audio-3.1-tts-flash | 0.23 USD | 1.87 USD | 1 million tokens |
-
-| Model ID | Service Deployment Scope | Input unit price (per 10,000 characters) | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |
-| --- | --- | --- | --- |
-| qwen-audio-4-tts | International | $0.2 | 10,000 characters |
-| qwen-audio-3.1-tts-plus | International | $0.3 | 10,000 characters |
-| qwen-audio-3.0-tts-plus | International | $0.2 | None |
-| qwen-audio-3.0-tts-flash | International | $0.15 | None |
+| Model ID | Service Deployment Scope | Input unit price | Output unit price | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| --- | --- | --- | --- | --- |
+| qwen-audio-4-tts | International | $0.2/10,000 characters | Not billed | 10,000 characters |
+| qwen-audio-3.1-tts-plus | International | $0.3/10,000 characters | Not billed | 10,000 characters |
+| qwen-audio-3.1-tts-flash | International | 0.23 USD/million tokens | 1.87 USD/million tokens | 1 million tokens |
+| qwen-audio-3.0-tts-plus | International | $0.2/10,000 characters | Not billed | None |
+| qwen-audio-3.0-tts-flash | International | $0.15/10,000 characters | Not billed | None |
 
 #### China (Beijing)
 
-| Model ID | Input unit price (per million tokens) | Output unit price (per million tokens) |
+| Model ID | Input unit price | Output unit price |
 | --- | --- | --- |
-| qwen-audio-3.1-tts-flash | 0.212 USD | 1.696 USD |
-
-| Model ID | Input unit price (per 10,000 characters) | **Free quota** [(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: within 90 days from the date you activate Model Studio, the model is released, or your application is approved (whichever is later) |
-| --- | --- | --- |
-| qwen-audio-4-tts | $0.197866 |  |
-| qwen-audio-3.1-tts-plus | $0.2 |  |
-| qwen-audio-3.0-tts-plus | $0.19253 |  |
-| qwen-audio-3.0-tts-flash | $0.137521 |  |
+| qwen-audio-4-tts | $0.197866/10,000 characters | Not billed |
+| qwen-audio-3.1-tts-plus | $0.2/10,000 characters | Not billed |
+| qwen-audio-3.1-tts-flash | 0.212 USD/million tokens | 1.696 USD/million tokens |
+| qwen-audio-3.0-tts-plus | $0.19253/10,000 characters | Not billed |
+| qwen-audio-3.0-tts-flash | $0.137521/10,000 characters | Not billed |
 
 #### Germany (Frankfurt)
 
@@ -2811,13 +2794,14 @@ Billing rule: billed by the number of seconds of output audio; input is not bill
 
 ## Text Embedding
 Billing rule: billed by input tokens; output is not billed.
+Factors that affect billing: When using [Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai) with a supported model, input tokens are billed at 50% of the real-time inference price.
 
 #### Singapore
 
-| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Model Studio activation/model release/application approval (whichever is later) |
 | --- | --- | --- | --- |
-| qwen3.7-text-embedding | International | $0.07 | 1 million tokens |
-| qwen3.7-text-embedding | Global | $0.069 | 1 million tokens |
+| qwen3.7-text-embedding | International | $0.07 | None |
+| qwen3.7-text-embedding | Global | $0.069 | None |
 | text-embedding-v4 | International | $0.07 | No free quota |
 | text-embedding-v3 | International | $0.07 | None |
 
@@ -2825,13 +2809,33 @@ Billing rule: billed by input tokens; output is not billed.
 
 | **Model ID** | **Input unit price (per million tokens)** |
 | --- | --- |
+| qwen3.7-text-embedding[Batch calls](/help/en/model-studio/batch-interfaces-compatible-with-openai): $0.035 per million tokens (50% off) | $0.069 |
 | text-embedding-v4 | $0.072 |
 
 #### Hong Kong (China)
 
 | **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |
 | --- | --- | --- |
+| qwen3.7-text-embedding | Global | $0.069 |
 | text-embedding-v4 | Hong Kong (China) | $0.07 |
+
+#### United States (Virginia)
+
+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |
+| --- | --- | --- |
+| qwen3.7-text-embedding | Global | $0.069 |
+
+#### Germany (Frankfurt)
+
+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |
+| --- | --- | --- |
+| qwen3.7-text-embedding | Global | $0.069 |
+
+#### Japan (Tokyo)
+
+| **Model ID** | **Service Deployment Scope** | **Input unit price (per million tokens)** |
+| --- | --- | --- |
+| qwen3.7-text-embedding | Global | $0.069 |
 
 ## Multimodal Embedding
 Billing rule: billed by input tokens; output is not billed.
