@@ -9391,5 +9391,20 @@
     "max_input_tokens": 4096,
     "max_output_tokens": null,
     "costs_mtok": {}
+  },
+  "xai/grok-5-beta": {
+    "model_id": "grok-5-beta",
+    "provider": "xai",
+    "entity": "xAI",
+    "deprecation_date": "",
+    "successor_model": "",
+    "deprecation_source": "",
+    "max_input_tokens": 576000,
+    "max_output_tokens": 128000,
+    "costs_mtok": {
+      "input_cost_per_token": 1.0,
+      "output_cost_per_token": 3.0,
+      "cache_read_input_token_cost": 0.1
+    }
   }
 }
