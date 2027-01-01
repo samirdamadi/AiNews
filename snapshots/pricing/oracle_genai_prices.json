@@ -1397,7 +1397,7 @@
       "output_mtok": 2.5,
       "output_image_mtok": 30
     },
-    "price_comments": "Deprecated. Gemini API pricing page announces \"Gemini 2.5 Flash Image / Nano Banana (DEPRECATED — shut down Oct 2, 2026); migrate to Gemini 3.1 Flash Image or 3.1 Flash Lite Image.\" (https://ai.google.dev/gemini-api/docs/pricing). Image output is priced at $30 per 1M tokens, with each 1024x1024 image = 1290 tokens = $0.039/image. Cache pricing is not available for this model. Text output uses the Gemini 2.5 Flash $2.50 rate and is the aggregate remainder when modality details omit text.",
+    "price_comments": "Deprecated. The Gemini API pricing page (https://ai.google.dev/gemini-api/docs/pricing) says it will be shut down on 2027-03-15 and to migrate to Gemini 3.1 Flash Lite Image. Image output is priced at $30 per 1M tokens, with each 1024x1024 image = 1290 tokens = $0.039/image. Cache pricing is not available for this model. Text output uses the Gemini 2.5 Flash $2.50 rate and is the aggregate remainder when modality details omit text.",
     "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   "google/gemini-2.5-flash-lite": {
@@ -1888,6 +1888,19 @@
     "price_comments": "See https://ai.google.dev/gemini-api/docs/pricing - Gemini 4 Live's token prices match Gemini 3.8 Live's, with thinking tokens included in the output price. Audio and image/video are also offered per minute, which has no unit here; the per-token prices are shown.",
     "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
+  "google/gemini-4-live-translate": {
+    "provider_id": "google",
+    "entity": "Google AI",
+    "model_id": "gemini-4-live-translate",
+    "name": "Gemini 4 Live Translate",
+    "context_window": 16384,
+    "prices": {
+      "input_mtok": 3.5,
+      "output_mtok": 21
+    },
+    "price_comments": "See https://aistudio.google.com/docs/pricing#gemini-4-live-translate. Input and output are audio. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
+    "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
   "google/gemini-4-neon": {
     "provider_id": "google",
     "entity": "Google AI",
@@ -1997,6 +2010,28 @@
     "price_comments": "See https://ai.google.dev/gemini-api/docs/pricing#gemini-helium. Released 2026-12-18 (https://ai.google.dev/gemini-api/docs/changelog). Standard tier shown. Flat across the 1M context, with no prompt-size tiers, no promotional period and no separate audio input rate. Batch and Flex are half of standard; Priority is 1.8x. All four tiers launched with the model, so the variants carry no start date. Implicit caching only; explicit caching is not supported. Vertex lists a global cache-write rate of $1.875 per 1M tokens effective 2027-01-12 (https://cloud.google.com/vertex-ai/generative-ai/pricing); it is not scheduled here, because this card is shared with the Gemini API, which publishes no cache-write price. Vertex global rates match these figures; multi-region endpoints add a 10% premium and are not encoded. Grounding is $14 per 1,000 search queries.",
     "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
+  "google/gemini-live-1": {
+    "provider_id": "google",
+    "entity": "Google AI",
+    "model_id": "gemini-live-1",
+    "name": "Gemini Live 1",
+    "context_window": 131072,
+    "prices": {
+      "input_mtok": 0.75,
+      "cache_read_mtok": 0.0375,
+      "output_mtok": 4.5,
+      "input_audio_mtok": 3,
+      "cache_audio_read_mtok": 0.15,
+      "output_audio_mtok": 12,
+      "input_image_mtok": 1,
+      "input_video_mtok": 1,
+      "cache_image_read_mtok": 0.05,
+      "cache_video_read_mtok": 0.05,
+      "web_searches_kcount": 14
+    },
+    "price_comments": "See https://aistudio.google.com/docs/pricing#gemini-live-1. Thinking tokens are included in the output price. Implicit caching only, at a 95% discount per modality. Audio and image/video are also offered per minute, which has no unit here; the per-token prices are shown.",
+    "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
   "google/gemini-live-2.5-flash": {
     "provider_id": "google",
     "entity": "Google AI",
@@ -2027,6 +2062,21 @@
       "web_searches_kcount": 14
     },
     "price_comments": "See https://ai.google.dev/gemini-api/docs/pricing. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the aggregate remainder when modality details omit text. Batch halves input, text output and image output. Google Web and Image Search grounding is $14 per 1,000 billable search queries; callers supply the count after account-wide free allowances.",
+    "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "google/gemini-nano-banana-3": {
+    "provider_id": "google",
+    "entity": "Google AI",
+    "model_id": "gemini-nano-banana-3",
+    "name": "Gemini Nano Banana 3",
+    "context_window": null,
+    "prices": {
+      "input_mtok": 1.5,
+      "output_mtok": 7.5,
+      "output_image_mtok": 30,
+      "web_searches_kcount": 14
+    },
+    "price_comments": "See https://aistudio.google.com/docs/pricing#gemini-nano-banana-3. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the aggregate remainder when modality details omit text. Batch halves input, text output and image output, and launched with the model, so the variant carries no start date. Google Web and Image Search grounding is $14 per 1,000 billable search queries; callers supply the count after account-wide free allowances.",
     "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   "google/gemini-omni-1.1-flash": {
@@ -2132,6 +2182,32 @@
       "[start_date=2027-01-01].web_searches_kcount": 14
     },
     "price_comments": "Rates from https://ai.google.dev/gemini-api/docs/pricing (Gemini Robotics ER 2 Streaming): input $1 / 1M tokens and output $5 / 1M tokens through 2026-12-31, rising to $2 and $10 from 2027-01-01. No context-caching section is published for the streaming endpoint. Grounding with Google Search is $14 per 1,000 search requests at both rate levels; the page lists it undated, at the rate shared by all Gemini 3 and newer models, so it is not a rate change. First recorded here on 2026-11-25.",
+    "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "google/gemini-transcribe-1": {
+    "provider_id": "google",
+    "entity": "Google AI",
+    "model_id": "gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "context_window": 1048576,
+    "prices": {
+      "input_mtok": 1.25,
+      "output_mtok": 7.5
+    },
+    "price_comments": "See https://aistudio.google.com/docs/pricing#gemini-transcribe-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
+    "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "google/gemini-transcribe-live-1": {
+    "provider_id": "google",
+    "entity": "Google AI",
+    "model_id": "gemini-transcribe-live-1",
+    "name": "Gemini Transcribe Live 1",
+    "context_window": 32768,
+    "prices": {
+      "input_mtok": 2.5,
+      "output_mtok": 15
+    },
+    "price_comments": "See https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
     "doc_url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   "google/gemma-2-27b-it": {
@@ -2551,6 +2627,26 @@
     },
     "price_comments": "Standard mode pricing: $4 input, $0.20 cached input, $20 output per million tokens, plus $2.50 per 1,000 web search queries. The usage response has no documented billable-search count, so callers provide web_searches. No Messages extractor is defined because the docs do not consistently confirm Wonder support. https://dev.meta.ai/docs/pricing-rate-limits",
     "doc_url": "https://dev.meta.ai/docs/pricing-rate-limits"
+  },
+  "minimax/DeepSeek-Flash": {
+    "provider_id": "minimax",
+    "entity": "MiniMax",
+    "model_id": "DeepSeek-Flash",
+    "name": "DeepSeek V4.1 Flash",
+    "context_window": 1000000,
+    "prices": {
+      "input_mtok": 0.15,
+      "cache_read_mtok": 0.003,
+      "output_mtok": 0.6,
+      "[end_time=04:00:00Z,start_time=01:00:00Z].input_mtok": 0.3,
+      "[end_time=04:00:00Z,start_time=01:00:00Z].cache_read_mtok": 0.006,
+      "[end_time=04:00:00Z,start_time=01:00:00Z].output_mtok": 1.2,
+      "[end_time=10:00:00Z,start_time=06:00:00Z].input_mtok": 0.3,
+      "[end_time=10:00:00Z,start_time=06:00:00Z].cache_read_mtok": 0.006,
+      "[end_time=10:00:00Z,start_time=06:00:00Z].output_mtok": 1.2
+    },
+    "price_comments": "Peak is 01:00-04:00 and 06:00-10:00 UTC Monday to Friday, everything else is off-peak. Weekends and Chinese public holidays are off-peak all day, which needs a day-of-week condition, so on those days the peak prices here are an upper bound. See https://platform.minimax.io/docs/pricing/overview and https://github.com/pydantic/genai-prices/issues/582.",
+    "doc_url": "https://platform.minimax.io/docs/pricing/overview"
   },
   "minimax/M2-her": {
     "provider_id": "minimax",
@@ -5898,6 +5994,20 @@
       "output_mtok": "{\"base\": 6, \"tiers\": [{\"price\": 12, \"start\": 199999}]}"
     },
     "price_comments": "Prompts at or above 200k tokens are billed at the higher rate for every token in the request, not just the tokens past the threshold. xAI's pricing table labels the long-context column \"Long context >= 200k tokens\", while a tier here fires on `tokens > start`, so the start is 199999 and a 200000-token prompt lands on the higher rate. Refs: https://docs.x.ai/developers/pricing, https://docs.x.ai/developers/models/grok-4.7",
+    "doc_url": "https://docs.x.ai/docs/models"
+  },
+  "x-ai/grok-5-beta": {
+    "provider_id": "x-ai",
+    "entity": "xAI",
+    "model_id": "grok-5-beta",
+    "name": "Grok 5 Beta",
+    "context_window": 576000,
+    "prices": {
+      "input_mtok": "{\"base\": 1, \"tiers\": [{\"price\": 2, \"start\": 255999}]}",
+      "cache_read_mtok": "{\"base\": 0.1, \"tiers\": [{\"price\": 0.2, \"start\": 255999}]}",
+      "output_mtok": "{\"base\": 3, \"tiers\": [{\"price\": 6, \"start\": 255999}]}"
+    },
+    "price_comments": "Promotional rates: xAI charges 50% off the list price during the beta and publishes no end date. The list price is $2 input, $0.20 cached input and $6 output per 1M tokens, doubled for long context. API access is limited to selected enterprise teams. Prompts at or above 256k tokens are billed at the higher rate for every token in the request, while a tier here fires on `tokens > start`, so the start is 255999. Refs: https://docs.x.ai/developers/pricing, https://docs.x.ai/developers/models/grok-5-beta",
     "doc_url": "https://docs.x.ai/docs/models"
   },
   "x-ai/grok-build-0.1": {

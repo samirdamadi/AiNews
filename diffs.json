@@ -1,8 +1,1212 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:48:24Z",
-  "total_diffs": 37,
+  "generated_at": "2027-01-01T11:16:06Z",
+  "total_diffs": 49,
   "items": [
+    {
+      "id": "d5e2ce2932552f04",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemini 3.6 Flash (cache_read_mtok, cache_write_mtok, input_mtok)",
+      "url": "https://openrouter.ai/google/gemini-3.6-flash",
+      "canonical_url": "https://openrouter.ai/google/gemini-3.6-flash#oracle-d5e2ce2932552f04",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemini-3.6-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-3.6-flash"
+      ],
+      "categories": [],
+      "score": 185,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        },
+        {
+          "rule": "corroboration:oracle_litellm_prices",
+          "delta": 15,
+          "reason": "Corroborated by LiteLLM Pricing & Deprecations Registry (tier2_model_impact:gemini-3.6-flash)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemini-3.6-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.075/M\n+ cache_read_mtok: $0.15/M\n- cache_write_mtok: $0.04167/M\n+ cache_write_mtok: $0.08333/M\n- input_mtok: $0.75/M\n+ input_mtok: $1.5/M\n- output_mtok: $3.75/M\n+ output_mtok: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.15/M",
+            "+ cache_write_mtok: $0.08333/M",
+            "+ input_mtok: $1.5/M",
+            "+ output_mtok: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.075/M",
+            "- cache_write_mtok: $0.04167/M",
+            "- input_mtok: $0.75/M",
+            "- output_mtok: $3.75/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-3.6-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.075/M\n+ cache_read_input_token_cost: $0.15/M\n- input_cost_per_token: $0.75/M\n+ input_cost_per_token: $1.5/M\n- output_cost_per_token: $3.75/M\n+ output_cost_per_token: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.15/M",
+            "+ input_cost_per_token: $1.5/M",
+            "+ output_cost_per_token: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.075/M",
+            "- input_cost_per_token: $0.75/M",
+            "- output_cost_per_token: $3.75/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "oracle_litellm_prices",
+          "source_name": "LiteLLM Pricing & Deprecations Registry",
+          "entity": "Google AI",
+          "title": "Google AI pricing/cache tier changed for gemini-3.6-flash (cache_read_input_token_cost, input_cost_per_token)",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "b69088f80145d9d8",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemini 3.8 Flash (cache_read_mtok, cache_write_mtok, input_mtok)",
+      "url": "https://openrouter.ai/google/gemini-3.8-flash",
+      "canonical_url": "https://openrouter.ai/google/gemini-3.8-flash#oracle-b69088f80145d9d8",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemini-3.8-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-3.8-flash",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-3.8-flash-tts"
+      ],
+      "categories": [],
+      "score": 185,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        },
+        {
+          "rule": "corroboration:oracle_litellm_prices",
+          "delta": 15,
+          "reason": "Corroborated by LiteLLM Pricing & Deprecations Registry (tier2_model_impact:gemini-3.8-flash)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemini-3.8-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0825/M\n+ cache_read_mtok: $0.165/M\n- cache_write_mtok: $0.04167/M\n+ cache_write_mtok: $0.08333/M\n- input_mtok: $0.825/M\n+ input_mtok: $1.65/M\n- output_mtok: $4.125/M\n+ output_mtok: $8.25/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.165/M",
+            "+ cache_write_mtok: $0.08333/M",
+            "+ input_mtok: $1.65/M",
+            "+ output_mtok: $8.25/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0825/M",
+            "- cache_write_mtok: $0.04167/M",
+            "- input_mtok: $0.825/M",
+            "- output_mtok: $4.125/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-3.8-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.075/M\n+ cache_read_input_token_cost: $0.15/M\n- input_cost_per_token: $0.75/M\n+ input_cost_per_token: $1.5/M\n- output_cost_per_token: $3.75/M\n+ output_cost_per_token: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.15/M",
+            "+ input_cost_per_token: $1.5/M",
+            "+ output_cost_per_token: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.075/M",
+            "- input_cost_per_token: $0.75/M",
+            "- output_cost_per_token: $3.75/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-3.8-flash-lite-tts",
+          "anchor": "",
+          "unified_diff": "- input_cost_per_token: $0.5/M\n+ input_cost_per_token: $1/M\n- output_cost_per_token: $6/M\n+ output_cost_per_token: $12/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_cost_per_token: $1/M",
+            "+ output_cost_per_token: $12/M"
+          ],
+          "removed_lines": [
+            "- input_cost_per_token: $0.5/M",
+            "- output_cost_per_token: $6/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-3.8-flash-tts",
+          "anchor": "",
+          "unified_diff": "- input_cost_per_token: $0.5/M\n+ input_cost_per_token: $1/M\n- output_cost_per_token: $9/M\n+ output_cost_per_token: $18/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_cost_per_token: $1/M",
+            "+ output_cost_per_token: $18/M"
+          ],
+          "removed_lines": [
+            "- input_cost_per_token: $0.5/M",
+            "- output_cost_per_token: $9/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "oracle_litellm_prices",
+          "source_name": "LiteLLM Pricing & Deprecations Registry",
+          "entity": "Google AI",
+          "title": "Google AI pricing/cache tier changed for gemini-3.8-flash (cache_read_input_token_cost, input_cost_per_token)",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "dd8feba2de69f0c8",
+      "title": "Google AI pricing/limits changed for Gemini 2.5 Flash Image (price_comments)",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-dd8feba2de69f0c8",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Updated fields in genai-prices v3 for gemini-2.5-flash-image: price_comments. Deprecated. The Gemini API pricing page (https://ai.google.dev/gemini-api/docs/pricing) says it will be shut down on 2027-03-15 and to migrate to Gemini 3.1 Fla",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-image",
+        "gemini-2.5-flash-lite",
+        "gemini-3.1",
+        "gemini-3.1-flash"
+      ],
+      "categories": [],
+      "score": 170,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:BREAKING_DEPRECATION",
+          "delta": 45,
+          "reason": "Matched BREAKING_DEPRECATION rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-2.5-flash-image",
+          "anchor": "",
+          "unified_diff": "- comment: Deprecated. Gemini API pricing page announces \"Gemini 2.5 Flash Image / Nano Banana (DEPRECATED — shut down Oct 2, 2026); migrate to Gemini 3.1 Flash Image or 3.1 Flash Lite Image.\" (https://ai.google.dev/gemini-api/docs/pricing). Image output is priced at $30 per 1M tokens, with each 1024x1024 image = 1290 tokens = $0.039/image. Cache pricing is not available for this model. Text output uses the Gemini 2.5 Flash $2.50 rate and is the aggregate remainder when modality details omit text.\n+ comment: Deprecated. The Gemini API pricing page (https://ai.google.dev/gemini-api/docs/pricing) says it will be shut down on 2027-03-15 and to migrate to Gemini 3.1 Flash Lite Image. Image output is priced at $30 per 1M tokens, with each 1024x1024 image = 1290 tokens = $0.039/image. Cache pricing is not available for this model. Text output uses the Gemini 2.5 Flash $2.50 rate and is the aggregate remainder when modality details omit text.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [],
+          "removed_lines": []
+        },
+        {
+          "section": "genai-prices v3: google/gemini-2.5-flash-lite",
+          "anchor": "",
+          "unified_diff": "- comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.\n+ comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c1889540fb691082",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemini 3.7 Flash (cache_read_mtok, cache_write_mtok, input_mtok)",
+      "url": "https://openrouter.ai/google/gemini-3.7-flash",
+      "canonical_url": "https://openrouter.ai/google/gemini-3.7-flash#oracle-c1889540fb691082",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemini-3.7-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-3.7-flash"
+      ],
+      "categories": [],
+      "score": 170,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemini-3.7-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.075/M\n+ cache_read_mtok: $0.15/M\n- cache_write_mtok: $0.04167/M\n+ cache_write_mtok: $0.08333/M\n- input_mtok: $0.75/M\n+ input_mtok: $1.5/M\n- output_mtok: $3.75/M\n+ output_mtok: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.15/M",
+            "+ cache_write_mtok: $0.08333/M",
+            "+ input_mtok: $1.5/M",
+            "+ output_mtok: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.075/M",
+            "- cache_write_mtok: $0.04167/M",
+            "- input_mtok: $0.75/M",
+            "- output_mtok: $3.75/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "fbb7794c1d613966",
+      "title": "Google AI pricing added for Gemini 4 Live Translate",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-fbb7794c1d613966",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Added to genai-prices v3: input=3.5/M, output=21/M. See https://aistudio.google.com/docs/pricing#gemini-4-live-translate. Input and output are audio. Google also quotes per-minute prices, which have no unit here;",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-4",
+        "gemini-4-live-translate"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-4-live-translate",
+          "anchor": "",
+          "unified_diff": "+ Model added: Gemini 4 Live Translate (`gemini-4-live-translate`)\n+ context_window: 16,384\n+ input_mtok: 3.5\n+ output_mtok: 21\n+ comment: See https://aistudio.google.com/docs/pricing#gemini-4-live-translate. Input and output are audio. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Gemini 4 Live Translate (`gemini-4-live-translate`)",
+            "+ context_window: 16,384",
+            "+ input_mtok: 3.5",
+            "+ output_mtok: 21",
+            "+ comment: See https://aistudio.google.com/docs/pricing#gemini-4-live-translate. Input and output are audio. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "b84798b89e20b5c4",
+      "title": "Google AI pricing added for Gemini Live 1",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-b84798b89e20b5c4",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Added to genai-prices v3: input=0.75/M, output=4.5/M. See https://aistudio.google.com/docs/pricing#gemini-live-1. Thinking tokens are included in the output price. Implicit caching only, at a 95% discount per modal",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-live-1"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-live-1",
+          "anchor": "",
+          "unified_diff": "+ Model added: Gemini Live 1 (`gemini-live-1`)\n+ context_window: 131,072\n+ cache_audio_read_mtok: 0.15\n+ cache_image_read_mtok: 0.05\n+ cache_read_mtok: 0.0375\n+ cache_video_read_mtok: 0.05\n+ input_audio_mtok: 3\n+ input_image_mtok: 1\n+ input_mtok: 0.75\n+ input_video_mtok: 1\n+ output_audio_mtok: 12\n+ output_mtok: 4.5\n+ web_searches_kcount: 14\n+ comment: See https://aistudio.google.com/docs/pricing#gemini-live-1. Thinking tokens are included in the output price. Implicit caching only, at a 95% discount per modality. Audio and image/video are also offered per minute, which has no unit here; the per-token prices are shown.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Gemini Live 1 (`gemini-live-1`)",
+            "+ context_window: 131,072",
+            "+ cache_audio_read_mtok: 0.15",
+            "+ cache_image_read_mtok: 0.05",
+            "+ cache_read_mtok: 0.0375",
+            "+ cache_video_read_mtok: 0.05",
+            "+ input_audio_mtok: 3",
+            "+ input_image_mtok: 1",
+            "+ input_mtok: 0.75",
+            "+ input_video_mtok: 1",
+            "+ output_audio_mtok: 12",
+            "+ output_mtok: 4.5",
+            "+ web_searches_kcount: 14",
+            "+ comment: See https://aistudio.google.com/docs/pricing#gemini-live-1. Thinking tokens are included in the output price. Implicit caching only, at a 95% discount per modality. Audio and image/video are also offered per minute, which has no unit here; the per-token prices are shown."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "3cb63c808b6a1105",
+      "title": "Google AI pricing added for Gemini Nano Banana 3",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-3cb63c808b6a1105",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Added to genai-prices v3: input=1.5/M, output=7.5/M. See https://aistudio.google.com/docs/pricing#gemini-nano-banana-3. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-nano-banana-3"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-nano-banana-3",
+          "anchor": "",
+          "unified_diff": "+ Model added: Gemini Nano Banana 3 (`gemini-nano-banana-3`)\n+ input_mtok: 1.5\n+ output_image_mtok: 30\n+ output_mtok: 7.5\n+ web_searches_kcount: 14\n+ comment: See https://aistudio.google.com/docs/pricing#gemini-nano-banana-3. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the aggregate remainder when modality details omit text. Batch halves input, text output and image output, and launched with the model, so the variant carries no start date. Google Web and Image Search grounding is $14 per 1,000 billable search queries; callers supply the count after account-wide free allowances.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Gemini Nano Banana 3 (`gemini-nano-banana-3`)",
+            "+ input_mtok: 1.5",
+            "+ output_image_mtok: 30",
+            "+ output_mtok: 7.5",
+            "+ web_searches_kcount: 14",
+            "+ comment: See https://aistudio.google.com/docs/pricing#gemini-nano-banana-3. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the aggregate remainder when modality details omit text. Batch halves input, text output and image output, and launched with the model, so the variant carries no start date. Google Web and Image Search grounding is $14 per 1,000 billable search queries; callers supply the count after account-wide free allowances."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "8194828f418655d5",
+      "title": "Google AI pricing added for Gemini Transcribe 1",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-8194828f418655d5",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Added to genai-prices v3: input=1.25/M, output=7.5/M. See https://aistudio.google.com/docs/pricing#gemini-transcribe-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit he",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-transcribe-1"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-transcribe-1",
+          "anchor": "",
+          "unified_diff": "+ Model added: Gemini Transcribe 1 (`gemini-transcribe-1`)\n+ context_window: 1,048,576\n+ input_mtok: 1.25\n+ output_mtok: 7.5\n+ comment: See https://aistudio.google.com/docs/pricing#gemini-transcribe-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Gemini Transcribe 1 (`gemini-transcribe-1`)",
+            "+ context_window: 1,048,576",
+            "+ input_mtok: 1.25",
+            "+ output_mtok: 7.5",
+            "+ comment: See https://aistudio.google.com/docs/pricing#gemini-transcribe-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "975be542a14da3e7",
+      "title": "Google AI pricing added for Gemini Transcribe Live 1",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-975be542a14da3e7",
+      "source_id": "oracle_genai_prices",
+      "source_name": "pydantic/genai-prices v3",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Added to genai-prices v3: input=2.5/M, output=15/M. See https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1. Input is audio and output is text. Google also quotes per-minute prices, which have no un",
+      "tags": [
+        "COST_CACHE_BILLING",
+        "NEW_MODEL"
+      ],
+      "model_ids": [
+        "gemini-transcribe-live-1"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "genai-prices v3: google/gemini-transcribe-live-1",
+          "anchor": "",
+          "unified_diff": "+ Model added: Gemini Transcribe Live 1 (`gemini-transcribe-live-1`)\n+ context_window: 32,768\n+ input_mtok: 2.5\n+ output_mtok: 15\n+ comment: See https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Gemini Transcribe Live 1 (`gemini-transcribe-live-1`)",
+            "+ context_window: 32,768",
+            "+ input_mtok: 2.5",
+            "+ output_mtok: 15",
+            "+ comment: See https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit here; the per-token prices are shown."
+          ],
+          "removed_lines": []
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "genai_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c2a157bb76cef9e4",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-26b-a4b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.009225/M\n+ cache_read_mtok: $0.02275/M\n- input_mtok: $0.03288/M\n+ input_mtok: $0.0455/M\n- output_mtok: $0.1206/M\n+ output_mtok: $0.221/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.02275/M",
+            "+ input_mtok: $0.0455/M",
+            "+ output_mtok: $0.221/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.009225/M",
+            "- input_mtok: $0.03288/M",
+            "- output_mtok: $0.1206/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "5921b99d66036a09",
+      "title": "Meta OpenRouter pricing/limits changed for Meta: Llama 3.1 8B Instruct (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+      "canonical_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct#oracle-5921b99d66036a09",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Meta",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for meta-llama/llama-3.1-8b-instruct: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "llama-3.1-8b",
+        "llama-3.1-8b-instruct"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: meta-llama/llama-3.1-8b-instruct",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.025/M\n- input_mtok: $0.05/M\n+ input_mtok: $0.02/M\n- output_mtok: $0.08/M\n+ output_mtok: $0.04/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_mtok: $0.02/M",
+            "+ output_mtok: $0.04/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.025/M",
+            "- input_mtok: $0.05/M",
+            "- output_mtok: $0.08/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.039/M\n+ cache_read_mtok: $0.029/M\n- input_mtok: $0.079/M\n+ input_mtok: $0.059/M\n- output_mtok: $0.132/M\n+ output_mtok: $0.098/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.029/M",
+            "+ input_mtok: $0.059/M",
+            "+ output_mtok: $0.098/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.039/M",
+            "- input_mtok: $0.079/M",
+            "- output_mtok: $0.132/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "735dbc9bf8e3b020",
+      "title": "OpenAI OpenRouter pricing/limits changed for OpenAI: gpt-oss-safeguard-20b (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
+      "canonical_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b#oracle-735dbc9bf8e3b020",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "OpenAI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for openai/gpt-oss-safeguard-20b: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gpt-oss-safeguard-20b"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: openai/gpt-oss-safeguard-20b",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.09/M\n- input_mtok: $0.17/M\n+ input_mtok: $0.07/M\n- output_mtok: $0.36/M\n+ output_mtok: $0.2/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_mtok: $0.07/M",
+            "+ output_mtok: $0.2/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.09/M",
+            "- input_mtok: $0.17/M",
+            "- output_mtok: $0.36/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "a6f1cb9270f42b8d",
+      "title": "Google AI pricing/cache tier changed for gemini-flash-latest (cache_read_input_token_cost, input_cost_per_token)",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "canonical_url": "https://aistudio.google.com/docs/pricing#oracle-a6f1cb9270f42b8d",
+      "source_id": "oracle_litellm_prices",
+      "source_name": "LiteLLM Pricing & Deprecations Registry",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "LiteLLM first-party cost fields updated for `gemini-flash-latest`: cache_read_input_token_cost, input_cost_per_token, output_cost_per_token.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-flash-latest"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "LiteLLM Registry: gemini-flash-latest",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.075/M\n+ cache_read_input_token_cost: $0.15/M\n- input_cost_per_token: $0.75/M\n+ input_cost_per_token: $1.5/M\n- output_cost_per_token: $3.75/M\n+ output_cost_per_token: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.15/M",
+            "+ input_cost_per_token: $1.5/M",
+            "+ output_cost_per_token: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.075/M",
+            "- input_cost_per_token: $0.75/M",
+            "- output_cost_per_token: $3.75/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-flash-latest",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.075/M\n+ cache_read_input_token_cost: $0.15/M\n- input_cost_per_token: $0.75/M\n+ input_cost_per_token: $1.5/M\n- output_cost_per_token: $3.75/M\n+ output_cost_per_token: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.15/M",
+            "+ input_cost_per_token: $1.5/M",
+            "+ output_cost_per_token: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.075/M",
+            "- input_cost_per_token: $0.75/M",
+            "- output_cost_per_token: $3.75/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "litellm_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "e6c922045e54fa11",
+      "title": "Google AI pricing/cache tier changed for gemini-robotics-er-2-preview (cache_read_input_token_cost, input_cost_per_token)",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "canonical_url": "https://aistudio.google.com/docs/pricing#oracle-e6c922045e54fa11",
+      "source_id": "oracle_litellm_prices",
+      "source_name": "LiteLLM Pricing & Deprecations Registry",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "LiteLLM first-party cost fields updated for `gemini-robotics-er-2-preview`: cache_read_input_token_cost, input_cost_per_token, output_cost_per_token.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-robotics-er-2-preview"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "LiteLLM Registry: gemini/gemini-robotics-er-2-preview",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.1/M\n+ cache_read_input_token_cost: $0.2/M\n- input_cost_per_token: $1/M\n+ input_cost_per_token: $2/M\n- output_cost_per_token: $5/M\n+ output_cost_per_token: $10/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.2/M",
+            "+ input_cost_per_token: $2/M",
+            "+ output_cost_per_token: $10/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.1/M",
+            "- input_cost_per_token: $1/M",
+            "- output_cost_per_token: $5/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "litellm_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "f1f06d273fd63a8b",
+      "title": "Google AI pricing/cache tier changed for gemini-robotics-er-2-streaming-preview (input_cost_per_token, output_cost_per_token)",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "canonical_url": "https://aistudio.google.com/docs/pricing#oracle-f1f06d273fd63a8b",
+      "source_id": "oracle_litellm_prices",
+      "source_name": "LiteLLM Pricing & Deprecations Registry",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "LiteLLM first-party cost fields updated for `gemini-robotics-er-2-streaming-preview`: input_cost_per_token, output_cost_per_token.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-robotics-er-2-streaming-preview"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "LiteLLM Registry: gemini/gemini-robotics-er-2-streaming-preview",
+          "anchor": "",
+          "unified_diff": "- input_cost_per_token: $1/M\n+ input_cost_per_token: $2/M\n- output_cost_per_token: $5/M\n+ output_cost_per_token: $10/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ input_cost_per_token: $2/M",
+            "+ output_cost_per_token: $10/M"
+          ],
+          "removed_lines": [
+            "- input_cost_per_token: $1/M",
+            "- output_cost_per_token: $5/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "litellm_prices",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "538c8fd4bd6deacf",
       "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
@@ -134,136 +1338,6 @@
       }
     },
     {
-      "id": "c2a157bb76cef9e4",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it#oracle-c2a157bb76cef9e4",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-01T02:48:24Z",
-      "discovered_at": "2027-01-01T02:48:24Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-26b-a4b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-26b-a4b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.02275/M\n+ cache_read_mtok: $0.009225/M\n- input_mtok: $0.0455/M\n+ input_mtok: $0.03288/M\n- output_mtok: $0.221/M\n+ output_mtok: $0.1206/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.009225/M",
-            "+ input_mtok: $0.03288/M",
-            "+ output_mtok: $0.1206/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.02275/M",
-            "- input_mtok: $0.0455/M",
-            "- output_mtok: $0.221/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "5921b99d66036a09",
-      "title": "Meta OpenRouter pricing/limits changed for Meta: Llama 3.1 8B Instruct (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-      "canonical_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct#oracle-5921b99d66036a09",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Meta",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-01T02:48:24Z",
-      "discovered_at": "2027-01-01T02:48:24Z",
-      "summary": "Changed on OpenRouter for meta-llama/llama-3.1-8b-instruct: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "llama-3.1-8b",
-        "llama-3.1-8b-instruct"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: meta-llama/llama-3.1-8b-instruct",
-          "anchor": "",
-          "unified_diff": "+ cache_read_mtok: $0.025/M\n- input_mtok: $0.02/M\n+ input_mtok: $0.05/M\n- output_mtok: $0.04/M\n+ output_mtok: $0.08/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.025/M",
-            "+ input_mtok: $0.05/M",
-            "+ output_mtok: $0.08/M"
-          ],
-          "removed_lines": [
-            "- input_mtok: $0.02/M",
-            "- output_mtok: $0.04/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "2ddfd9f65fd3a346",
       "title": "Qwen OpenRouter pricing/limits changed for Qwen: Qwen3.6 27B (cache_read_mtok, input_mtok)",
       "url": "https://openrouter.ai/qwen/qwen3.6-27b",
@@ -349,10 +1423,11 @@
         "grok-4",
         "grok-4.7",
         "grok-4.7-fast",
-        "grok-5"
+        "grok-5",
+        "grok-5-beta"
       ],
       "categories": [],
-      "score": 205,
+      "score": 220,
       "score_breakdown": [
         {
           "rule": "base:critical",
@@ -378,6 +1453,11 @@
           "rule": "corroboration:xai_llms_index",
           "delta": 15,
           "reason": "Corroborated by xAI / Grok Docs llms.txt (tier2_model_impact:grok-5)"
+        },
+        {
+          "rule": "corroboration:oracle_genai_prices",
+          "delta": 15,
+          "reason": "Corroborated by pydantic/genai-prices v3 (tier2_model_impact:grok-5)"
         },
         {
           "rule": "corroboration:voice_simon_willison",
@@ -418,6 +1498,24 @@
             ""
           ],
           "removed_lines": []
+        },
+        {
+          "section": "genai-prices v3: x-ai/grok-5-beta",
+          "anchor": "",
+          "unified_diff": "+ Model added: Grok 5 Beta (`grok-5-beta`)\n+ context_window: 576,000\n+ cache_read_mtok: {\"base\": 0.1, \"tiers\": [{\"price\": 0.2, \"start\": 255999}]}\n+ input_mtok: {\"base\": 1, \"tiers\": [{\"price\": 2, \"start\": 255999}]}\n+ output_mtok: {\"base\": 3, \"tiers\": [{\"price\": 6, \"start\": 255999}]}\n+ comment: Promotional rates: xAI charges 50% off the list price during the beta and publishes no end date. The list price is $2 input, $0.20 cached input and $6 output per 1M tokens, doubled for long context. API access is limited to selected enterprise teams. Prompts at or above 256k tokens are billed at the higher rate for every token in the request, while a tier here fires on `tokens > start`, so the start is 255999. Refs: https://docs.x.ai/developers/pricing, https://docs.x.ai/developers/models/grok-5-beta",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: Grok 5 Beta (`grok-5-beta`)",
+            "+ context_window: 576,000",
+            "+ cache_read_mtok: {\"base\": 0.1, \"tiers\": [{\"price\": 0.2, \"start\": 255999}]}",
+            "+ input_mtok: {\"base\": 1, \"tiers\": [{\"price\": 2, \"start\": 255999}]}",
+            "+ output_mtok: {\"base\": 3, \"tiers\": [{\"price\": 6, \"start\": 255999}]}",
+            "+ comment: Promotional rates: xAI charges 50% off the list price during the beta and publishes no end date. The list price is $2 input, $0.20 cached input and $6 output per 1M tokens, doubled for long context. API access is limited to selected enterprise teams. Prompts at or above 256k tokens are billed at the higher rate for every token in the request, while a tier here fires on `tokens > start`, so the start is 255999. Refs: https://docs.x.ai/developers/pricing, https://docs.x.ai/developers/models/grok-5-beta"
+          ],
+          "removed_lines": []
         }
       ],
       "corroborations": [
@@ -445,6 +1543,15 @@
           "entity": "xAI",
           "title": "xAI new doc published: Models and pricing — Grok 5 Beta",
           "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta.md",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_genai_prices",
+          "source_name": "pydantic/genai-prices v3",
+          "entity": "xAI",
+          "title": "xAI pricing added for Grok 5 Beta",
+          "url": "https://docs.x.ai/docs/models",
           "lane": "critical",
           "kind": "corroboration"
         },
@@ -493,71 +1600,6 @@
       }
     },
     {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-31T21:54:24Z",
-      "discovered_at": "2026-12-31T21:54:24Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.029/M\n+ cache_read_mtok: $0.039/M\n- input_mtok: $0.059/M\n+ input_mtok: $0.079/M\n- output_mtok: $0.098/M\n+ output_mtok: $0.132/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.039/M",
-            "+ input_mtok: $0.079/M",
-            "+ output_mtok: $0.132/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.029/M",
-            "- input_mtok: $0.059/M",
-            "- output_mtok: $0.098/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "2170411ee5dfc49c",
       "title": "Qwen Context Cache changed: Overview, Explicit cache, [Added] Explicit caching examples",
       "url": "https://www.alibabacloud.com/help/en/model-studio/context-cache",
@@ -581,6 +1623,7 @@
         "NEW_MODEL"
       ],
       "model_ids": [
+        "deepseek-flash",
         "deepseek-v4",
         "deepseek-v4-pro",
         "deepseek-v4.1",
@@ -658,14 +1701,14 @@
           "reason": "Corroborated by Moonshot / Kimi Docs (Context Caching) (tier2_model_impact:kimi-k3)"
         },
         {
-          "rule": "corroboration:oracle_openrouter_models",
+          "rule": "corroboration:oracle_genai_prices",
           "delta": 15,
-          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:qwen3.5-27b)"
+          "reason": "Corroborated by pydantic/genai-prices v3 (tier2_model_impact:deepseek-v4.1)"
         },
         {
-          "rule": "corroboration:aws_bedrock_changelog",
+          "rule": "corroboration:oracle_openrouter_models",
           "delta": 15,
-          "reason": "Corroborated by AWS Bedrock Changelog (tier2_model_impact:kimi-k3.2)"
+          "reason": "Corroborated by OpenRouter Models & Cache API (tier2_model_impact:deepseek-v4.1)"
         }
       ],
       "diff_hunks": [
@@ -2645,6 +3688,48 @@
           "removed_lines": []
         },
         {
+          "section": "genai-prices v3: minimax/DeepSeek-Flash",
+          "anchor": "",
+          "unified_diff": "+ Model added: DeepSeek V4.1 Flash (`DeepSeek-Flash`)\n+ context_window: 1,000,000\n+ [end_time=04:00:00Z,start_time=01:00:00Z].cache_read_mtok: 0.006\n+ [end_time=04:00:00Z,start_time=01:00:00Z].input_mtok: 0.3\n+ [end_time=04:00:00Z,start_time=01:00:00Z].output_mtok: 1.2\n+ [end_time=10:00:00Z,start_time=06:00:00Z].cache_read_mtok: 0.006\n+ [end_time=10:00:00Z,start_time=06:00:00Z].input_mtok: 0.3\n+ [end_time=10:00:00Z,start_time=06:00:00Z].output_mtok: 1.2\n+ cache_read_mtok: 0.003\n+ input_mtok: 0.15\n+ output_mtok: 0.6\n+ comment: Peak is 01:00-04:00 and 06:00-10:00 UTC Monday to Friday, everything else is off-peak. Weekends and Chinese public holidays are off-peak all day, which needs a day-of-week condition, so on those days the peak prices here are an upper bound. See https://platform.minimax.io/docs/pricing/overview and https://github.com/pydantic/genai-prices/issues/582.",
+          "triggers": [
+            "NUMERIC_RATE_TABLE",
+            "ORACLE_NEW_MODEL"
+          ],
+          "added_lines": [
+            "+ Model added: DeepSeek V4.1 Flash (`DeepSeek-Flash`)",
+            "+ context_window: 1,000,000",
+            "+ [end_time=04:00:00Z,start_time=01:00:00Z].cache_read_mtok: 0.006",
+            "+ [end_time=04:00:00Z,start_time=01:00:00Z].input_mtok: 0.3",
+            "+ [end_time=04:00:00Z,start_time=01:00:00Z].output_mtok: 1.2",
+            "+ [end_time=10:00:00Z,start_time=06:00:00Z].cache_read_mtok: 0.006",
+            "+ [end_time=10:00:00Z,start_time=06:00:00Z].input_mtok: 0.3",
+            "+ [end_time=10:00:00Z,start_time=06:00:00Z].output_mtok: 1.2",
+            "+ cache_read_mtok: 0.003",
+            "+ input_mtok: 0.15",
+            "+ output_mtok: 0.6",
+            "+ comment: Peak is 01:00-04:00 and 06:00-10:00 UTC Monday to Friday, everything else is off-peak. Weekends and Chinese public holidays are off-peak all day, which needs a day-of-week condition, so on those days the peak prices here are an upper bound. See https://platform.minimax.io/docs/pricing/overview and https://github.com/pydantic/genai-prices/issues/582."
+          ],
+          "removed_lines": []
+        },
+        {
+          "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.024/M\n+ cache_read_mtok: $0.002/M\n- input_mtok: $0.05/M\n+ input_mtok: $0.13/M\n- output_mtok: $0.24/M\n+ output_mtok: $0.59/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.002/M",
+            "+ input_mtok: $0.13/M",
+            "+ output_mtok: $0.59/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.024/M",
+            "- input_mtok: $0.05/M",
+            "- output_mtok: $0.24/M"
+          ]
+        },
+        {
           "section": "OpenRouter: qwen/qwen3.5-27b",
           "anchor": "",
           "unified_diff": "- input_mtok: $0.26/M\n+ input_mtok: $0.195/M\n- output_mtok: $2.6/M\n+ output_mtok: $1.56/M",
@@ -2711,20 +3796,6 @@
             "- cache_read_mtok: $0.08/M",
             "- input_mtok: $0.9/M",
             "- output_mtok: $1.7/M"
-          ]
-        },
-        {
-          "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.018/M\n+ cache_read_mtok: $0.024/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.024/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.018/M"
           ]
         },
         {
@@ -2836,6 +3907,24 @@
           "kind": "corroboration"
         },
         {
+          "source_id": "oracle_genai_prices",
+          "source_name": "pydantic/genai-prices v3",
+          "entity": "MiniMax",
+          "title": "MiniMax pricing added for DeepSeek V4.1 Flash",
+          "url": "https://platform.minimax.io/docs/pricing/overview",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
+          "source_id": "oracle_openrouter_models",
+          "source_name": "OpenRouter Models & Cache API",
+          "entity": "DeepSeek",
+          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "lane": "critical",
+          "kind": "corroboration"
+        },
+        {
           "source_id": "oracle_openrouter_models",
           "source_name": "OpenRouter Models & Cache API",
           "entity": "Qwen",
@@ -2868,15 +3957,6 @@
           "entity": "DeepSeek",
           "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4 Pro 0423 (cache_read_mtok, input_mtok, output_mtok)",
           "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-          "lane": "critical",
-          "kind": "corroboration"
-        },
-        {
-          "source_id": "oracle_openrouter_models",
-          "source_name": "OpenRouter Models & Cache API",
-          "entity": "DeepSeek",
-          "title": "DeepSeek OpenRouter pricing/limits changed for DeepSeek: DeepSeek V4.1 Flash (cache_read_mtok)",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
           "lane": "critical",
           "kind": "corroboration"
         },
@@ -4674,69 +5754,6 @@
           "NUMERIC_RATE_TABLE"
         ],
         "diff_kind": "semantic_doc_diff"
-      }
-    },
-    {
-      "id": "9efc319bf1089693",
-      "title": "Google AI pricing/limits changed for Gemini 2.5 Flash Lite (price_comments)",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "canonical_url": "https://ai.google.dev/gemini-api/docs/pricing#oracle-9efc319bf1089693",
-      "source_id": "oracle_genai_prices",
-      "source_name": "pydantic/genai-prices v3",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2026-12-29T18:07:48Z",
-      "discovered_at": "2026-12-29T18:07:48Z",
-      "summary": "Updated fields in genai-prices v3 for gemini-2.5-flash-lite: price_comments. Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority ra",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemini-2.5-flash",
-        "gemini-2.5-flash-lite"
-      ],
-      "categories": [],
-      "score": 170,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        },
-        {
-          "rule": "impact:COST_CACHE_BILLING",
-          "delta": 45,
-          "reason": "Matched COST_CACHE_BILLING rule"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "genai-prices v3: google/gemini-2.5-flash-lite",
-          "anchor": "",
-          "unified_diff": "- comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.\n+ comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [],
-          "removed_lines": []
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "genai_prices",
-        "diff_kind": "pricing_oracle_diff"
       }
     },
     {

@@ -1897,9 +1897,9 @@
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 1.0,
-      "output_cost_per_token": 5.0,
-      "cache_read_input_token_cost": 0.1
+      "input_cost_per_token": 2.0,
+      "output_cost_per_token": 10.0,
+      "cache_read_input_token_cost": 0.2
     }
   },
   "gemini/gemini-embedding-001": {
@@ -2140,9 +2140,9 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 0.75,
-      "output_cost_per_token": 3.75,
-      "cache_read_input_token_cost": 0.075
+      "input_cost_per_token": 1.5,
+      "output_cost_per_token": 7.5,
+      "cache_read_input_token_cost": 0.15
     }
   },
   "gemini/gemini-flash-lite-latest": {
@@ -2277,9 +2277,9 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 0.75,
-      "output_cost_per_token": 3.75,
-      "cache_read_input_token_cost": 0.075
+      "input_cost_per_token": 1.5,
+      "output_cost_per_token": 7.5,
+      "cache_read_input_token_cost": 0.15
     }
   },
   "gemini/gemini-3.7-flash": {
@@ -2307,9 +2307,9 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 0.75,
-      "output_cost_per_token": 3.75,
-      "cache_read_input_token_cost": 0.075
+      "input_cost_per_token": 1.5,
+      "output_cost_per_token": 7.5,
+      "cache_read_input_token_cost": 0.15
     }
   },
   "gemini/gemini-omni-flash-preview": {
@@ -6958,8 +6958,8 @@
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "costs_mtok": {
-      "input_cost_per_token": 0.5,
-      "output_cost_per_token": 9.0
+      "input_cost_per_token": 1.0,
+      "output_cost_per_token": 18.0
     }
   },
   "gemini/gemini-3.8-flash-lite-tts": {
@@ -6972,8 +6972,8 @@
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "costs_mtok": {
-      "input_cost_per_token": 0.5,
-      "output_cost_per_token": 6.0
+      "input_cost_per_token": 1.0,
+      "output_cost_per_token": 12.0
     }
   },
   "gemini-2.5-flash-preview-tts": {
@@ -7000,9 +7000,9 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 0.75,
-      "output_cost_per_token": 3.75,
-      "cache_read_input_token_cost": 0.075
+      "input_cost_per_token": 1.5,
+      "output_cost_per_token": 7.5,
+      "cache_read_input_token_cost": 0.15
     }
   },
   "gemini-flash-lite-latest": {
@@ -7370,8 +7370,8 @@
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "costs_mtok": {
-      "input_cost_per_token": 1.0,
-      "output_cost_per_token": 5.0
+      "input_cost_per_token": 2.0,
+      "output_cost_per_token": 10.0
     }
   },
   "mistral/mistral-small-2603": {
