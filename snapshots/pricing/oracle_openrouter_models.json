@@ -95,9 +95,9 @@
     "context_length": 1048576,
     "created": 1797522689,
     "prices": {
-      "input_mtok": 0.084,
-      "output_mtok": 0.24,
-      "cache_read_mtok": 0.01
+      "input_mtok": 0.168,
+      "output_mtok": 0.48,
+      "cache_read_mtok": 0.02
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-5-flash"
   },
@@ -109,9 +109,9 @@
     "context_length": 1048576,
     "created": 1797522689,
     "prices": {
-      "input_mtok": 0.042,
-      "output_mtok": 0.12,
-      "cache_read_mtok": 0.005
+      "input_mtok": 0.084,
+      "output_mtok": 0.24,
+      "cache_read_mtok": 0.01
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-5-nano"
   },
@@ -545,9 +545,9 @@
     "context_length": 1048576,
     "created": 1792379569,
     "prices": {
-      "input_mtok": 0.15,
-      "output_mtok": 0.6,
-      "cache_read_mtok": 0.015,
+      "input_mtok": 0.075,
+      "output_mtok": 0.3,
+      "cache_read_mtok": 0.0075,
       "overrides": "[{\"completion\": \"0.0000003\", \"input_cache_read\": \"0.0000000075\", \"prompt\": \"0.000000075\", \"utc_end\": 100, \"utc_start\": 1500}, {\"completion\": \"0.0000006\", \"input_cache_read\": \"0.000000015\", \"prompt\": \"0.00000015\", \"utc_end\": 1500, \"utc_start\": 100}]"
     },
     "doc_url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
@@ -1764,9 +1764,9 @@
     "context_length": 262144,
     "created": 1775148486,
     "prices": {
-      "input_mtok": 0.059,
-      "output_mtok": 0.098,
-      "cache_read_mtok": 0.029
+      "input_mtok": 0.079,
+      "output_mtok": 0.132,
+      "cache_read_mtok": 0.039
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-31b-it"
   },

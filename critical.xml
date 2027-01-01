@@ -4,8 +4,71 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 11:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:56:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Fri, 01 Jan 2027 18:55:35 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.029/M
++ cache_read_mtok: $0.039/M
+- input_mtok: $0.059/M
++ input_mtok: $0.079/M
+- output_mtok: $0.098/M
++ output_mtok: $0.132/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Fri, 01 Jan 2027 18:55:35 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.015/M
++ cache_read_mtok: $0.0075/M
+- input_mtok: $0.15/M
++ input_mtok: $0.075/M
+- output_mtok: $0.6/M
++ output_mtok: $0.3/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Mistral AI OpenRouter pricing/limits changed for Mistral: Mistral 5 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/mistralai/mistral-5-flash</link>
+      <guid isPermaLink="false">52c41f5a167d14fe</guid>
+      <pubDate>Fri, 01 Jan 2027 18:55:35 +0000</pubDate>
+      <category>critical</category>
+      <category>Mistral AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Mistral AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for mistralai/mistral-5-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: mistralai/mistral-5-flash ---
+- cache_read_mtok: $0.01/M
++ cache_read_mtok: $0.02/M
+- input_mtok: $0.084/M
++ input_mtok: $0.168/M
+- output_mtok: $0.24/M
++ output_mtok: $0.48/M
+
+--- OpenRouter: mistralai/mistral-5-nano ---
+- cache_read_mtok: $0.005/M
++ cache_read_mtok: $0.01/M
+- input_mtok: $0.042/M
++ input_mtok: $0.084/M
+- output_mtok: $0.12/M
++ output_mtok: $0.24/M</pre>
+<p>Corroborated by: <a href="https://openrouter.ai/mistralai/mistral-5-nano">OpenRouter Models &amp; Cache API</a></p>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemini 3.6 Flash (cache_read_mtok, cache_write_mtok, input_mtok)</title>
       <link>https://openrouter.ai/google/gemini-3.6-flash</link>
@@ -79,9 +142,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 170 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 170 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>Updated fields in genai-prices v3 for gemini-2.5-flash-image: price_comments. Deprecated. The Gemini API pricing page (https://ai.google.dev/gemini-api/docs/pricing) says it will be shut down on 2027-03-15 and to migrate to Gemini 3.1 Fla</p>
 <pre>--- genai-prices v3: google/gemini-2.5-flash-image ---
 - comment: Deprecated. Gemini API pricing page announces &quot;Gemini 2.5 Flash Image / Nano Banana (DEPRECATED — shut down Oct 2, 2026); migrate to Gemini 3.1 Flash Image or 3.1 Flash Lite Image.&quot; (https://ai.google.dev/gemini-api/docs/pricing). Image output is priced at $30 per 1M tokens, with each 1024x1024 image = 1290 tokens = $0.039/image. Cache pricing is not available for this model. Text output uses the Gemini 2.5 Flash $2.50 rate and is the aggregate remainder when modality details omit text.
@@ -118,9 +181,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=3.5/M, output=21/M. See https://aistudio.google.com/docs/pricing#gemini-4-live-translate. Input and output are audio. Google also quotes per-minute prices, which have no unit here;</p>
 <pre>--- genai-prices v3: google/gemini-4-live-translate ---
 + Model added: Gemini 4 Live Translate (`gemini-4-live-translate`)
@@ -136,9 +199,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=0.75/M, output=4.5/M. See https://aistudio.google.com/docs/pricing#gemini-live-1. Thinking tokens are included in the output price. Implicit caching only, at a 95% discount per modal</p>
 <pre>--- genai-prices v3: google/gemini-live-1 ---
 + Model added: Gemini Live 1 (`gemini-live-1`)
@@ -163,9 +226,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=1.5/M, output=7.5/M. See https://aistudio.google.com/docs/pricing#gemini-nano-banana-3. Image output is $30 per 1M tokens; text and thinking output is $7.50 per 1M tokens and is the</p>
 <pre>--- genai-prices v3: google/gemini-nano-banana-3 ---
 + Model added: Gemini Nano Banana 3 (`gemini-nano-banana-3`)
@@ -182,9 +245,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=1.25/M, output=7.5/M. See https://aistudio.google.com/docs/pricing#gemini-transcribe-1. Input is audio and output is text. Google also quotes per-minute prices, which have no unit he</p>
 <pre>--- genai-prices v3: google/gemini-transcribe-1 ---
 + Model added: Gemini Transcribe 1 (`gemini-transcribe-1`)
@@ -200,9 +263,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>NEW_MODEL</category>
       <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: NEW_MODEL, COST_CACHE_BILLING</strong></p>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, NEW_MODEL</strong></p>
 <p>Added to genai-prices v3: input=2.5/M, output=15/M. See https://aistudio.google.com/docs/pricing#gemini-transcribe-live-1. Input is audio and output is text. Google also quotes per-minute prices, which have no un</p>
 <pre>--- genai-prices v3: google/gemini-transcribe-live-1 ---
 + Model added: Gemini Transcribe Live 1 (`gemini-transcribe-live-1`)
@@ -247,24 +310,6 @@
 + output_mtok: $0.04/M</pre>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.039/M
-+ cache_read_mtok: $0.029/M
-- input_mtok: $0.079/M
-+ input_mtok: $0.059/M
-- output_mtok: $0.132/M
-+ output_mtok: $0.098/M</pre>]]></description>
-    </item>
-    <item>
       <title>OpenAI OpenRouter pricing/limits changed for OpenAI: gpt-oss-safeguard-20b (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/openai/gpt-oss-safeguard-20b</link>
       <guid isPermaLink="false">735dbc9bf8e3b020</guid>
@@ -288,9 +333,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>LiteLLM first-party cost fields updated for `gemini-flash-latest`: cache_read_input_token_cost, input_cost_per_token, output_cost_per_token.</p>
 <pre>--- LiteLLM Registry: gemini-flash-latest ---
 - cache_read_input_token_cost: $0.075/M
@@ -315,9 +360,9 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>LiteLLM first-party cost fields updated for `gemini-robotics-er-2-preview`: cache_read_input_token_cost, input_cost_per_token, output_cost_per_token.</p>
 <pre>--- LiteLLM Registry: gemini/gemini-robotics-er-2-preview ---
 - cache_read_input_token_cost: $0.1/M
@@ -334,33 +379,15 @@
       <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
       <category>BREAKING_DEPRECATION</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: BREAKING_DEPRECATION, COST_CACHE_BILLING</strong></p>
 <p>LiteLLM first-party cost fields updated for `gemini-robotics-er-2-streaming-preview`: input_cost_per_token, output_cost_per_token.</p>
 <pre>--- LiteLLM Registry: gemini/gemini-robotics-er-2-streaming-preview ---
 - input_cost_per_token: $1/M
 + input_cost_per_token: $2/M
 - output_cost_per_token: $5/M
 + output_cost_per_token: $10/M</pre>]]></description>
-    </item>
-    <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Fri, 01 Jan 2027 02:48:24 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.0075/M
-+ cache_read_mtok: $0.015/M
-- input_mtok: $0.075/M
-+ input_mtok: $0.15/M
-- output_mtok: $0.3/M
-+ output_mtok: $0.6/M</pre>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 3 4B (cache_read_mtok, input_mtok, output_mtok)</title>
