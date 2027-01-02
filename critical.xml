@@ -4,8 +4,26 @@
     <title>AI Signal Tracker — Critical &amp; API Alerts (Lane 1)</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Zero-beta silent pricing, prompt caching, deprecation, SDK breaking &amp; security alerts.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 07:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:41:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/critical.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Sat, 02 Jan 2027 14:40:43 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.029/M
++ cache_read_mtok: $0.042/M
+- input_mtok: $0.059/M
++ input_mtok: $0.083/M
+- output_mtok: $0.098/M
++ output_mtok: $0.14/M</pre>]]></description>
+    </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
@@ -23,24 +41,6 @@
 + input_mtok: $0.03288/M
 - output_mtok: $0.086/M
 + output_mtok: $0.1206/M</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Sat, 02 Jan 2027 07:16:31 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.039/M
-+ cache_read_mtok: $0.029/M
-- input_mtok: $0.079/M
-+ input_mtok: $0.059/M
-- output_mtok: $0.132/M
-+ output_mtok: $0.098/M</pre>]]></description>
     </item>
     <item>
       <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -1493,9 +1493,9 @@
       <pubDate>Thu, 05 Feb 2026 06:59:30 +0000</pubDate>
       <category>critical</category>
       <category>Johann Rehberger</category>
-      <category>SECURITY</category>
       <category>RESEARCH</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 197 · Tags: SECURITY, RESEARCH</strong></p>
+      <category>SECURITY</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Johann Rehberger · Score 197 · Tags: RESEARCH, SECURITY</strong></p>
 <p>Last week I saw this paper from OpenAI called “Preventing URL-Based Data Exfiltration in Language-Model Agents”, which goes into detail on new mitigations they’ve added. This is a great read. I like this transparency. Initial Disclosure in 2023 Nearly three years ago I reported the zero-click data exfiltration exploit to OpenAI. Back in early 2023 OpenAI…</p>]]></description>
     </item>
   </channel>

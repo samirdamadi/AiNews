@@ -1,8 +1,73 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T07:16:31Z",
+  "generated_at": "2027-01-02T14:40:43Z",
   "total_diffs": 50,
   "items": [
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-02T14:40:43Z",
+      "discovered_at": "2027-01-02T14:40:43Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.029/M\n+ cache_read_mtok: $0.042/M\n- input_mtok: $0.059/M\n+ input_mtok: $0.083/M\n- output_mtok: $0.098/M\n+ output_mtok: $0.14/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.042/M",
+            "+ input_mtok: $0.083/M",
+            "+ output_mtok: $0.14/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.029/M",
+            "- input_mtok: $0.059/M",
+            "- output_mtok: $0.098/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
     {
       "id": "c2a157bb76cef9e4",
       "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)",
@@ -55,71 +120,6 @@
             "- cache_read_mtok: $0.012/M",
             "- input_mtok: $0.024/M",
             "- output_mtok: $0.086/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-02T07:16:31Z",
-      "discovered_at": "2027-01-02T07:16:31Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.039/M\n+ cache_read_mtok: $0.029/M\n- input_mtok: $0.079/M\n+ input_mtok: $0.059/M\n- output_mtok: $0.132/M\n+ output_mtok: $0.098/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.029/M",
-            "+ input_mtok: $0.059/M",
-            "+ output_mtok: $0.098/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.039/M",
-            "- input_mtok: $0.079/M",
-            "- output_mtok: $0.132/M"
           ]
         }
       ],
@@ -3940,19 +3940,19 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.024/M\n+ cache_read_mtok: $0.002/M\n- input_mtok: $0.05/M\n+ input_mtok: $0.13/M\n- output_mtok: $0.24/M\n+ output_mtok: $0.59/M",
+          "unified_diff": "- cache_read_mtok: $0.002/M\n+ cache_read_mtok: $0.024/M\n- input_mtok: $0.13/M\n+ input_mtok: $0.05/M\n- output_mtok: $0.59/M\n+ output_mtok: $0.24/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.002/M",
-            "+ input_mtok: $0.13/M",
-            "+ output_mtok: $0.59/M"
+            "+ cache_read_mtok: $0.024/M",
+            "+ input_mtok: $0.05/M",
+            "+ output_mtok: $0.24/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.024/M",
-            "- input_mtok: $0.05/M",
-            "- output_mtok: $0.24/M"
+            "- cache_read_mtok: $0.002/M",
+            "- input_mtok: $0.13/M",
+            "- output_mtok: $0.59/M"
           ]
         },
         {
