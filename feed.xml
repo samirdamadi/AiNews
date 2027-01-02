@@ -4,25 +4,108 @@
     <title>AI Signal Tracker — All Lanes</title>
     <link>https://samirdamadi.github.io/AiNews/</link>
     <description>Deterministic AI news, frontier model launches, API/pricing diffs &amp; high-signal voices.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 00:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:17:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/samirdamadi/AiNews/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 26B A4B  (cache_read_mtok, input_mtok, output_mtok)</title>
       <link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
       <guid isPermaLink="false">c2a157bb76cef9e4</guid>
-      <pubDate>Sat, 02 Jan 2027 00:47:14 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 07:16:31 +0000</pubDate>
       <category>critical</category>
       <category>Google AI</category>
       <category>COST_CACHE_BILLING</category>
       <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
 <p>Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.</p>
 <pre>--- OpenRouter: google/gemma-4-26b-a4b-it ---
-- cache_read_mtok: $0.02275/M
-+ cache_read_mtok: $0.012/M
-- input_mtok: $0.0455/M
-+ input_mtok: $0.024/M
-- output_mtok: $0.221/M
-+ output_mtok: $0.086/M</pre>]]></description>
+- cache_read_mtok: $0.012/M
++ cache_read_mtok: $0.009225/M
+- input_mtok: $0.024/M
++ input_mtok: $0.03288/M
+- output_mtok: $0.086/M
++ output_mtok: $0.1206/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
+      <guid isPermaLink="false">78fad7880a6b89b9</guid>
+      <pubDate>Sat, 02 Jan 2027 07:16:31 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemma-4-31b-it ---
+- cache_read_mtok: $0.039/M
++ cache_read_mtok: $0.029/M
+- input_mtok: $0.079/M
++ input_mtok: $0.059/M
+- output_mtok: $0.132/M
++ output_mtok: $0.098/M</pre>]]></description>
+    </item>
+    <item>
+      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
+      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
+      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
+      <pubDate>Sat, 02 Jan 2027 07:16:31 +0000</pubDate>
+      <category>critical</category>
+      <category>MiniMax</category>
+      <category>COST_CACHE_BILLING</category>
+      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
+<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
+- cache_read_mtok: $0.0075/M
++ cache_read_mtok: $0.015/M
+- input_mtok: $0.075/M
++ input_mtok: $0.15/M
+- output_mtok: $0.3/M
++ output_mtok: $0.6/M</pre>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: SDK TypeScript Release v0.1.68 (sdk-typescript-v0.1.68)</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68</link>
+      <guid isPermaLink="false">65f05734e0027a0a</guid>
+      <pubDate>Sat, 02 Jan 2027 05:07:20 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Bundled CLI Version This SDK release bundles CLI version: 0.36.1 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.36.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same…</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen Code CLI: Release v0.36.1</title>
+      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1</link>
+      <guid isPermaLink="false">bb06317e58d34715</guid>
+      <pubDate>Sat, 02 Jan 2027 04:35:10 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Qwen</category>
+      <category>API_SDK</category>
+      <category>CHINA_AI</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
+<p>## Highlights - Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ([#23616](https://github.com/QwenLM/qwen-code/pull/23616)) - Managed drafts preserve worktree isolation and first-turn approval, Plan, and attachment choices, and switching away from a…</p>]]></description>
+    </item>
+    <item>
+      <title>NVIDIA open-weight release: gr00t2-robodojo</title>
+      <link>https://huggingface.co/nvidia/gr00t2-robodojo</link>
+      <guid isPermaLink="false">7045b49c4f8f795e</guid>
+      <pubDate>Sat, 02 Jan 2027 04:00:19 +0000</pubDate>
+      <category>models_labs</category>
+      <category>NVIDIA</category>
+      <category>OPEN_WEIGHTS</category>
+      <category>NEW_MODEL</category>
+      <description><![CDATA[<p><strong>[MODELS_LABS] NVIDIA · Score 77 · Tags: OPEN_WEIGHTS, NEW_MODEL</strong></p>
+<p>New Hugging Face model repo `nvidia/gr00t2-robodojo` [robotics]. (2 likes)</p>]]></description>
+    </item>
+    <item>
+      <title>My AI bingo card for 2027</title>
+      <link>https://blog.redwoodresearch.org/p/my-ai-bingo-card-for-2027</link>
+      <guid isPermaLink="false">a92b4988f84ead4a</guid>
+      <pubDate>Sat, 02 Jan 2027 01:29:19 +0000</pubDate>
+      <category>papers</category>
+      <category>Redwood Research</category>
+      <category>RESEARCH</category>
+      <description><![CDATA[<p><strong>[PAPERS] Redwood Research · Score 49 · Tags: RESEARCH</strong></p>
+<p>A lot of crazy stuff happened in AI in 2026, and I didn’t see much of it coming.</p>]]></description>
     </item>
     <item>
       <title>Meta OpenRouter pricing/limits changed for Meta: Llama 3.1 8B Instruct (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -68,40 +151,25 @@
 + cache_read_mtok: $0.15/M</pre>]]></description>
     </item>
     <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/google/gemma-4-31b-it</link>
-      <guid isPermaLink="false">78fad7880a6b89b9</guid>
-      <pubDate>Fri, 01 Jan 2027 18:55:35 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemma-4-31b-it ---
-- cache_read_mtok: $0.029/M
-+ cache_read_mtok: $0.039/M
-- input_mtok: $0.059/M
-+ input_mtok: $0.079/M
-- output_mtok: $0.098/M
-+ output_mtok: $0.132/M</pre>]]></description>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">f194ed76a2ad03b3</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <category>voices</category>
+      <category>Simon Willison</category>
+      <description><![CDATA[<p><strong>[VOICES] Simon Willison · Score 73</strong></p>
+<p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics,…</p>
+<p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51154827">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
-      <title>MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
-      <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-      <guid isPermaLink="false">538c8fd4bd6deacf</guid>
-      <pubDate>Fri, 01 Jan 2027 18:55:35 +0000</pubDate>
-      <category>critical</category>
-      <category>MiniMax</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] MiniMax · Score 125 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: minimax/minimax-m3.1-flash ---
-- cache_read_mtok: $0.015/M
-+ cache_read_mtok: $0.0075/M
-- input_mtok: $0.15/M
-+ input_mtok: $0.075/M
-- output_mtok: $0.6/M
-+ output_mtok: $0.3/M</pre>]]></description>
+      <title>The Year Coding Became Content</title>
+      <link>https://www.dbreunig.com/2027/01/01/the-year-coding-became-content.html</link>
+      <guid isPermaLink="false">f9b919e2bb44ce6f</guid>
+      <pubDate>Fri, 01 Jan 2027 20:09:00 +0000</pubDate>
+      <category>agents_infra</category>
+      <category>Drew Breunig</category>
+      <description><![CDATA[<p><strong>[AGENTS_INFRA] Drew Breunig · Score 44</strong></p>
+<p>In 2026, programming became performance. What changes when software gets an audience to go with the user base?</p>]]></description>
     </item>
     <item>
       <title>Mistral AI OpenRouter pricing/limits changed for Mistral: Mistral 5 Flash (cache_read_mtok, input_mtok, output_mtok)</title>
@@ -147,8 +215,8 @@
       <pubDate>Fri, 01 Jan 2027 17:37:41 +0000</pubDate>
       <category>community</category>
       <category>Hacker News</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (265 pts, 83 comments) — https://news.ycombinator.com/item?id=51149357</p>]]></description>
+      <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
+<p>Hacker News (300 pts, 93 comments) — https://news.ycombinator.com/item?id=51149357</p>]]></description>
     </item>
     <item>
       <title>Newer Claude seems more willing to implement user tracking</title>
@@ -158,7 +226,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 53</strong></p>
-<p>Hacker News (251 pts, 88 comments) — https://news.ycombinator.com/item?id=51148557</p>]]></description>
+<p>Hacker News (291 pts, 106 comments) — https://news.ycombinator.com/item?id=51148557</p>]]></description>
     </item>
     <item>
       <title>Tell HN: You can't ever change your Anthropic email</title>
@@ -168,7 +236,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (414 pts, 271 comments) — https://news.ycombinator.com/item?id=51145835</p>]]></description>
+<p>Hacker News (424 pts, 287 comments) — https://news.ycombinator.com/item?id=51145835</p>]]></description>
     </item>
     <item>
       <title>Google AI OpenRouter pricing/limits changed for Google: Gemini 3.6 Flash (cache_read_mtok, cache_write_mtok, input_mtok)</title>
@@ -192,6 +260,36 @@
 + output_mtok: $7.5/M
 
 --- LiteLLM Registry: gemini/gemini-3.6-flash ---
+- cache_read_input_token_cost: $0.075/M
++ cache_read_input_token_cost: $0.15/M
+- input_cost_per_token: $0.75/M
++ input_cost_per_token: $1.5/M
+- output_cost_per_token: $3.75/M
++ output_cost_per_token: $7.5/M</pre>
+<p>Corroborated by: <a href="https://aistudio.google.com/docs/pricing">LiteLLM Pricing &amp; Deprecations Registry</a></p>]]></description>
+    </item>
+    <item>
+      <title>Google AI OpenRouter pricing/limits changed for Google: Gemini 3.7 Flash (cache_read_mtok, cache_write_mtok, input_mtok)</title>
+      <link>https://openrouter.ai/google/gemini-3.7-flash</link>
+      <guid isPermaLink="false">c1889540fb691082</guid>
+      <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
+      <category>critical</category>
+      <category>Google AI</category>
+      <category>COST_CACHE_BILLING</category>
+      <category>BREAKING_DEPRECATION</category>
+      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 185 · Tags: COST_CACHE_BILLING, BREAKING_DEPRECATION</strong></p>
+<p>Changed on OpenRouter for google/gemini-3.7-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.</p>
+<pre>--- OpenRouter: google/gemini-3.7-flash ---
+- cache_read_mtok: $0.075/M
++ cache_read_mtok: $0.15/M
+- cache_write_mtok: $0.04167/M
++ cache_write_mtok: $0.08333/M
+- input_mtok: $0.75/M
++ input_mtok: $1.5/M
+- output_mtok: $3.75/M
++ output_mtok: $7.5/M
+
+--- LiteLLM Registry: gemini/gemini-3.7-flash ---
 - cache_read_input_token_cost: $0.075/M
 + cache_read_input_token_cost: $0.15/M
 - input_cost_per_token: $0.75/M
@@ -254,26 +352,6 @@
 --- genai-prices v3: google/gemini-2.5-flash-lite ---
 - comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Batch halves input and output; context caching stays at the standard rate.
 + comment: Batch rates verified on 2026-10-14 at https://ai.google.dev/gemini-api/docs/pricing (Batch tab); batch history before then is not modelled. Flex and Priority rates verified on the same page on 2026-12-28. Batch and Flex halve input and output; context caching stays at the standard rate. Priority is 1.8x every standard token rate. Vertex AI (https://cloud.google.com/vertex-ai/generative-ai/pricing) lists Flex and Batch audio input at $0.05 instead.</pre>]]></description>
-    </item>
-    <item>
-      <title>Google AI OpenRouter pricing/limits changed for Google: Gemini 3.7 Flash (cache_read_mtok, cache_write_mtok, input_mtok)</title>
-      <link>https://openrouter.ai/google/gemini-3.7-flash</link>
-      <guid isPermaLink="false">c1889540fb691082</guid>
-      <pubDate>Fri, 01 Jan 2027 11:16:06 +0000</pubDate>
-      <category>critical</category>
-      <category>Google AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Google AI · Score 170 · Tags: COST_CACHE_BILLING</strong></p>
-<p>Changed on OpenRouter for google/gemini-3.7-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.</p>
-<pre>--- OpenRouter: google/gemini-3.7-flash ---
-- cache_read_mtok: $0.075/M
-+ cache_read_mtok: $0.15/M
-- cache_write_mtok: $0.04167/M
-+ cache_write_mtok: $0.08333/M
-- input_mtok: $0.75/M
-+ input_mtok: $1.5/M
-- output_mtok: $3.75/M
-+ output_mtok: $7.5/M</pre>]]></description>
     </item>
     <item>
       <title>Google AI pricing added for Gemini 4 Live Translate</title>
@@ -475,7 +553,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (969 pts, 2 comments) — https://news.ycombinator.com/item?id=51143884</p>]]></description>
+<p>Hacker News (972 pts, 2 comments) — https://news.ycombinator.com/item?id=51143884</p>]]></description>
     </item>
     <item>
       <title>Qwen Code CLI: Release v0.36.0</title>
@@ -560,7 +638,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 47</strong></p>
-<p>Hacker News (155 pts, 144 comments) — https://news.ycombinator.com/item?id=51140488</p>]]></description>
+<p>Hacker News (156 pts, 144 comments) — https://news.ycombinator.com/item?id=51140488</p>]]></description>
     </item>
     <item>
       <title>Grok 5 and River-1-Base</title>
@@ -580,7 +658,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (535 pts, 346 comments) — https://news.ycombinator.com/item?id=51139409</p>]]></description>
+<p>Hacker News (542 pts, 351 comments) — https://news.ycombinator.com/item?id=51139409</p>]]></description>
     </item>
     <item>
       <title>xAI Release Notes changed: Grok 4.7</title>
@@ -644,7 +722,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (410 pts, 164 comments) — https://news.ycombinator.com/item?id=51138850</p>]]></description>
+<p>Hacker News (411 pts, 165 comments) — https://news.ycombinator.com/item?id=51138850</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: @ai-sdk/deepgram@2.1.3</title>
@@ -665,7 +743,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1202 pts, 838 comments) — https://news.ycombinator.com/item?id=51138528</p>]]></description>
+<p>Hacker News (1212 pts, 847 comments) — https://news.ycombinator.com/item?id=51138528</p>]]></description>
     </item>
     <item>
       <title>Vercel AI SDK: @ai-sdk/harness-opencode@2.0.18</title>
@@ -697,7 +775,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 56</strong></p>
-<p>Hacker News (338 pts, 177 comments) — https://news.ycombinator.com/item?id=51137223</p>]]></description>
+<p>Hacker News (339 pts, 177 comments) — https://news.ycombinator.com/item?id=51137223</p>]]></description>
     </item>
     <item>
       <title>River-1-Base: 2.66T-parameter open-weight model</title>
@@ -708,7 +786,7 @@
       <category>Hacker News</category>
       <category>OPEN_WEIGHTS</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 82 · Tags: OPEN_WEIGHTS</strong></p>
-<p>Hacker News (1075 pts, 263 comments) — https://news.ycombinator.com/item?id=51136885</p>]]></description>
+<p>Hacker News (1106 pts, 267 comments) — https://news.ycombinator.com/item?id=51136885</p>]]></description>
     </item>
     <item>
       <title>FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett</title>
@@ -728,7 +806,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (964 pts, 620 comments) — https://news.ycombinator.com/item?id=51134890</p>
+<p>Hacker News (968 pts, 622 comments) — https://news.ycombinator.com/item?id=51134890</p>
 <p>Corroborated by: <a href="https://news.ycombinator.com/item?id=51130170">Hacker News (150+ pts AI)</a></p>]]></description>
     </item>
     <item>
@@ -809,7 +887,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1478 pts, 738 comments) — https://news.ycombinator.com/item?id=51133672</p>]]></description>
+<p>Hacker News (1489 pts, 741 comments) — https://news.ycombinator.com/item?id=51133672</p>]]></description>
     </item>
     <item>
       <title>2026 my recursive self-introspection</title>
@@ -927,7 +1005,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (621 pts, 162 comments) — https://news.ycombinator.com/item?id=51127182</p>]]></description>
+<p>Hacker News (622 pts, 162 comments) — https://news.ycombinator.com/item?id=51127182</p>]]></description>
     </item>
     <item>
       <title>Google AI Context Caching Guide changed: Opt out of cache writes</title>
@@ -1140,7 +1218,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (570 pts, 447 comments) — https://news.ycombinator.com/item?id=51121955</p>]]></description>
+<p>Hacker News (571 pts, 447 comments) — https://news.ycombinator.com/item?id=51121955</p>]]></description>
     </item>
     <item>
       <title>How LLMs work, an intuitive and visual guide</title>
@@ -1150,7 +1228,7 @@
       <category>community</category>
       <category>Hacker News</category>
       <description><![CDATA[<p><strong>[COMMUNITY] Hacker News · Score 62</strong></p>
-<p>Hacker News (1148 pts, 247 comments) — https://news.ycombinator.com/item?id=51120884</p>]]></description>
+<p>Hacker News (1150 pts, 248 comments) — https://news.ycombinator.com/item?id=51120884</p>]]></description>
     </item>
     <item>
       <title>Qwen Newly Released Models changed: [Added] 2026-12-30, [Added] qwen-image-3.5, [Added] 2026-12-30</title>
@@ -1175,102 +1253,6 @@
 --- [Added] 2026-12-30 ---
 +### 2026-12-30
 +</pre>]]></description>
-    </item>
-    <item>
-      <title>Qwen Model Pricing changed: Singapore, China (Beijing), Hong Kong (China)</title>
-      <link>https://www.alibabacloud.com/help/en/model-studio/model-pricing#singapore-18</link>
-      <guid isPermaLink="false">091042497dbc1ee6</guid>
-      <pubDate>Wed, 30 Dec 2026 11:57:10 +0000</pubDate>
-      <category>critical</category>
-      <category>Qwen</category>
-      <category>CHINA_AI</category>
-      <category>COST_CACHE_BILLING</category>
-      <description><![CDATA[<p><strong>[CRITICAL] Qwen · Score 125 · Tags: CHINA_AI, COST_CACHE_BILLING</strong></p>
-<p>Semantic doc diff detected in 6 section(s) of Model Pricing [NUMERIC_RATE_TABLE]. Inspect before/after diff hunk below.</p>
-<pre>--- Singapore ---
-@@ -3,4 +3,8 @@
- | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** | **Free quota**[(Note)](/help/en/model-studio/new-free-quota#591f3dfedfyzj)Validity: Within 90 days from the date of Bailian activation/model release/application approval (whichever is later) |
- | --- | --- | --- | --- | --- | --- |
-+| qwen-image-3.5 | International | 1K | $0.008/image | $0.012/image | 10 images total across input and output |
-+| 2K | $0.024/image |
-+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
-+| 2K | $0.022613/image |
- | qwen-image-3.0-pro | International | 1k | $0.003/image | $0.04/image | 10 images in total (input and output) |
- | 2k | $0.075/image |
-
---- China (Beijing) ---
-@@ -3,4 +3,6 @@
- | **Model ID** | **Output image resolution** | **Input unit price** | **Output unit price** |
- | --- | --- | --- | --- |
-+| qwen-image-3.5 | 1K | $0.007067/image | $0.011307/image |
-+| 2K | $0.022613/image |
- | qwen-image-3.0-pro | 1k | $0.002750/image | $0.034380/image |
- | 2k | $0.068761/image |
-
---- Hong Kong (China) ---
-@@ -3,4 +3,6 @@
- | **Model ID** | **Service Deployment Scope** | **Output image resolution** | **Input unit price** | **Output unit price** |
- | --- | --- | --- | --- | --- |
-+| qwen-image-3.5 | Global | 1K | $0.007067/image | $0.011307/image |
-+| 2K | $0.022613/image |
- | qwen-image-3.0-pro | Global | 1k | $0.002750/image | $0.034380/image |
- | 2k | $0.068761/image |</pre>]]></description>
-    </item>
-    <item>
-      <title>[AINews] AI Engineer Europe: the Major Themes of 2027</title>
-      <link>https://latent.space/p/ainews-gemini-4-breach/</link>
-      <guid isPermaLink="false">4bdbbe30f16982a5</guid>
-      <pubDate>Wed, 30 Dec 2026 10:40:07 +0000</pubDate>
-      <category>community</category>
-      <category>Latent Space</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Latent Space · Score 30</strong></p>
-<p>December 29, 2026 — CFP closes tomorrow!</p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic's hidden tracking tool in Claude</title>
-      <link>https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool</link>
-      <guid isPermaLink="false">32262624c6805603</guid>
-      <pubDate>Wed, 30 Dec 2026 08:09:29 +0000</pubDate>
-      <category>community</category>
-      <category>Lobste.rs</category>
-      <description><![CDATA[<p><strong>[COMMUNITY] Lobste.rs · Score 38</strong></p>
-<p>Comments</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Qwen Code Desktop v0.35.0 (desktop-v0.35.0)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0</link>
-      <guid isPermaLink="false">a53e01a5f7d688c8</guid>
-      <pubDate>Wed, 30 Dec 2026 05:43:32 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## What&#x27;s Changed * test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22801 * feat(serve): let create_sub_session specify reasoning effort by @callmeYe in https://github.com/QwenLM/qwen-code/pull/22558 * feat(managed): Cache verified workspace pull request lists and…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: SDK TypeScript Release v0.1.65 (sdk-typescript-v0.1.65)</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65</link>
-      <guid isPermaLink="false">427a2b49c850f4eb</guid>
-      <pubDate>Wed, 30 Dec 2026 05:43:12 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same…</p>]]></description>
-    </item>
-    <item>
-      <title>Qwen Code CLI: Release v0.35.0</title>
-      <link>https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0</link>
-      <guid isPermaLink="false">f68059329214c5b9</guid>
-      <pubDate>Wed, 30 Dec 2026 05:02:05 +0000</pubDate>
-      <category>agents_infra</category>
-      <category>Qwen</category>
-      <category>API_SDK</category>
-      <category>CHINA_AI</category>
-      <description><![CDATA[<p><strong>[AGENTS_INFRA] Qwen · Score 50 · Tags: API_SDK, CHINA_AI</strong></p>
-<p>## Highlights - Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([#22923](https://github.com/QwenLM/qwen-code/pull/22923)) - Managed Agent sessions now offer Send now and Send all now for queued messages, interrupting the in-flight model stream to…</p>]]></description>
     </item>
   </channel>
 </rss>

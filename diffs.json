@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:47:14Z",
+  "generated_at": "2027-01-02T07:16:31Z",
   "total_diffs": 50,
   "items": [
     {
@@ -15,8 +15,8 @@
       "tier": "oracle",
       "lane": "critical",
       "original_lane": "critical",
-      "published_at": "2027-01-02T00:47:14Z",
-      "discovered_at": "2027-01-02T00:47:14Z",
+      "published_at": "2027-01-02T07:16:31Z",
+      "discovered_at": "2027-01-02T07:16:31Z",
       "summary": "Changed on OpenRouter for google/gemma-4-26b-a4b-it: cache_read_mtok, input_mtok, output_mtok.",
       "tags": [
         "COST_CACHE_BILLING"
@@ -42,19 +42,150 @@
         {
           "section": "OpenRouter: google/gemma-4-26b-a4b-it",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.02275/M\n+ cache_read_mtok: $0.012/M\n- input_mtok: $0.0455/M\n+ input_mtok: $0.024/M\n- output_mtok: $0.221/M\n+ output_mtok: $0.086/M",
+          "unified_diff": "- cache_read_mtok: $0.012/M\n+ cache_read_mtok: $0.009225/M\n- input_mtok: $0.024/M\n+ input_mtok: $0.03288/M\n- output_mtok: $0.086/M\n+ output_mtok: $0.1206/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.012/M",
-            "+ input_mtok: $0.024/M",
-            "+ output_mtok: $0.086/M"
+            "+ cache_read_mtok: $0.009225/M",
+            "+ input_mtok: $0.03288/M",
+            "+ output_mtok: $0.1206/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.02275/M",
-            "- input_mtok: $0.0455/M",
-            "- output_mtok: $0.221/M"
+            "- cache_read_mtok: $0.012/M",
+            "- input_mtok: $0.024/M",
+            "- output_mtok: $0.086/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "78fad7880a6b89b9",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-02T07:16:31Z",
+      "discovered_at": "2027-01-02T07:16:31Z",
+      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemma-4-31b-it"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemma-4-31b-it",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.039/M\n+ cache_read_mtok: $0.029/M\n- input_mtok: $0.079/M\n+ input_mtok: $0.059/M\n- output_mtok: $0.132/M\n+ output_mtok: $0.098/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.029/M",
+            "+ input_mtok: $0.059/M",
+            "+ output_mtok: $0.098/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.039/M",
+            "- input_mtok: $0.079/M",
+            "- output_mtok: $0.132/M"
+          ]
+        }
+      ],
+      "corroborations": [],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "538c8fd4bd6deacf",
+      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
+      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "MiniMax",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-02T07:16:31Z",
+      "discovered_at": "2027-01-02T07:16:31Z",
+      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "minimax-m3.1",
+        "minimax-m3.1-flash"
+      ],
+      "categories": [],
+      "score": 125,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: minimax/minimax-m3.1-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.0075/M\n+ cache_read_mtok: $0.015/M\n- input_mtok: $0.075/M\n+ input_mtok: $0.15/M\n- output_mtok: $0.3/M\n+ output_mtok: $0.6/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.015/M",
+            "+ input_mtok: $0.15/M",
+            "+ output_mtok: $0.6/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.0075/M",
+            "- input_mtok: $0.075/M",
+            "- output_mtok: $0.3/M"
           ]
         }
       ],
@@ -255,137 +386,6 @@
       }
     },
     {
-      "id": "78fad7880a6b89b9",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemma 4 31B (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/google/gemma-4-31b-it",
-      "canonical_url": "https://openrouter.ai/google/gemma-4-31b-it#oracle-78fad7880a6b89b9",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-01T18:55:35Z",
-      "discovered_at": "2027-01-01T18:55:35Z",
-      "summary": "Changed on OpenRouter for google/gemma-4-31b-it: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemma-4-31b-it"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemma-4-31b-it",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.029/M\n+ cache_read_mtok: $0.039/M\n- input_mtok: $0.059/M\n+ input_mtok: $0.079/M\n- output_mtok: $0.098/M\n+ output_mtok: $0.132/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.039/M",
-            "+ input_mtok: $0.079/M",
-            "+ output_mtok: $0.132/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.029/M",
-            "- input_mtok: $0.059/M",
-            "- output_mtok: $0.098/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "538c8fd4bd6deacf",
-      "title": "MiniMax OpenRouter pricing/limits changed for MiniMax: MiniMax M3.1 Flash (cache_read_mtok, input_mtok, output_mtok)",
-      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-      "canonical_url": "https://openrouter.ai/minimax/minimax-m3.1-flash#oracle-538c8fd4bd6deacf",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "MiniMax",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-01T18:55:35Z",
-      "discovered_at": "2027-01-01T18:55:35Z",
-      "summary": "Changed on OpenRouter for minimax/minimax-m3.1-flash: cache_read_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "minimax-m3.1",
-        "minimax-m3.1-flash"
-      ],
-      "categories": [],
-      "score": 125,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: minimax/minimax-m3.1-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.015/M\n+ cache_read_mtok: $0.0075/M\n- input_mtok: $0.15/M\n+ input_mtok: $0.075/M\n- output_mtok: $0.6/M\n+ output_mtok: $0.3/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.0075/M",
-            "+ input_mtok: $0.075/M",
-            "+ output_mtok: $0.3/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.015/M",
-            "- input_mtok: $0.15/M",
-            "- output_mtok: $0.6/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
       "id": "52c41f5a167d14fe",
       "title": "Mistral AI OpenRouter pricing/limits changed for Mistral: Mistral 5 Flash (cache_read_mtok, input_mtok, output_mtok)",
       "url": "https://openrouter.ai/mistralai/mistral-5-flash",
@@ -572,6 +572,112 @@
           "source_name": "LiteLLM Pricing & Deprecations Registry",
           "entity": "Google AI",
           "title": "Google AI pricing/cache tier changed for gemini-3.6-flash (cache_read_input_token_cost, input_cost_per_token)",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "lane": "critical",
+          "kind": "corroboration"
+        }
+      ],
+      "analysis_links": [],
+      "is_paywalled": false,
+      "quarantined": false,
+      "quarantine_reason": "",
+      "metadata": {
+        "oracle": "openrouter_models",
+        "diff_kind": "pricing_oracle_diff"
+      }
+    },
+    {
+      "id": "c1889540fb691082",
+      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemini 3.7 Flash (cache_read_mtok, cache_write_mtok, input_mtok)",
+      "url": "https://openrouter.ai/google/gemini-3.7-flash",
+      "canonical_url": "https://openrouter.ai/google/gemini-3.7-flash#oracle-c1889540fb691082",
+      "source_id": "oracle_openrouter_models",
+      "source_name": "OpenRouter Models & Cache API",
+      "entity": "Google AI",
+      "entity_type": "organization",
+      "tier": "oracle",
+      "lane": "critical",
+      "original_lane": "critical",
+      "published_at": "2027-01-01T11:16:06Z",
+      "discovered_at": "2027-01-01T11:16:06Z",
+      "summary": "Changed on OpenRouter for google/gemini-3.7-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.",
+      "tags": [
+        "BREAKING_DEPRECATION",
+        "COST_CACHE_BILLING"
+      ],
+      "model_ids": [
+        "gemini-3.7-flash"
+      ],
+      "categories": [],
+      "score": 185,
+      "score_breakdown": [
+        {
+          "rule": "base:critical",
+          "delta": 100,
+          "reason": "Lane baseline (critical)"
+        },
+        {
+          "rule": "tier:oracle",
+          "delta": 25,
+          "reason": "Source tier boost (oracle)"
+        },
+        {
+          "rule": "impact:COST_CACHE_BILLING",
+          "delta": 45,
+          "reason": "Matched COST_CACHE_BILLING rule"
+        },
+        {
+          "rule": "corroboration:oracle_litellm_prices",
+          "delta": 15,
+          "reason": "Corroborated by LiteLLM Pricing & Deprecations Registry (tier2_model_impact:gemini-3.7-flash)"
+        }
+      ],
+      "diff_hunks": [
+        {
+          "section": "OpenRouter: google/gemini-3.7-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_mtok: $0.075/M\n+ cache_read_mtok: $0.15/M\n- cache_write_mtok: $0.04167/M\n+ cache_write_mtok: $0.08333/M\n- input_mtok: $0.75/M\n+ input_mtok: $1.5/M\n- output_mtok: $3.75/M\n+ output_mtok: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_mtok: $0.15/M",
+            "+ cache_write_mtok: $0.08333/M",
+            "+ input_mtok: $1.5/M",
+            "+ output_mtok: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_mtok: $0.075/M",
+            "- cache_write_mtok: $0.04167/M",
+            "- input_mtok: $0.75/M",
+            "- output_mtok: $3.75/M"
+          ]
+        },
+        {
+          "section": "LiteLLM Registry: gemini/gemini-3.7-flash",
+          "anchor": "",
+          "unified_diff": "- cache_read_input_token_cost: $0.075/M\n+ cache_read_input_token_cost: $0.15/M\n- input_cost_per_token: $0.75/M\n+ input_cost_per_token: $1.5/M\n- output_cost_per_token: $3.75/M\n+ output_cost_per_token: $7.5/M",
+          "triggers": [
+            "NUMERIC_RATE_TABLE"
+          ],
+          "added_lines": [
+            "+ cache_read_input_token_cost: $0.15/M",
+            "+ input_cost_per_token: $1.5/M",
+            "+ output_cost_per_token: $7.5/M"
+          ],
+          "removed_lines": [
+            "- cache_read_input_token_cost: $0.075/M",
+            "- input_cost_per_token: $0.75/M",
+            "- output_cost_per_token: $3.75/M"
+          ]
+        }
+      ],
+      "corroborations": [
+        {
+          "source_id": "oracle_litellm_prices",
+          "source_name": "LiteLLM Pricing & Deprecations Registry",
+          "entity": "Google AI",
+          "title": "Google AI pricing/cache tier changed for gemini-3.7-flash (cache_read_input_token_cost, input_cost_per_token)",
           "url": "https://aistudio.google.com/docs/pricing",
           "lane": "critical",
           "kind": "corroboration"
@@ -800,78 +906,6 @@
       "quarantine_reason": "",
       "metadata": {
         "oracle": "genai_prices",
-        "diff_kind": "pricing_oracle_diff"
-      }
-    },
-    {
-      "id": "c1889540fb691082",
-      "title": "Google AI OpenRouter pricing/limits changed for Google: Gemini 3.7 Flash (cache_read_mtok, cache_write_mtok, input_mtok)",
-      "url": "https://openrouter.ai/google/gemini-3.7-flash",
-      "canonical_url": "https://openrouter.ai/google/gemini-3.7-flash#oracle-c1889540fb691082",
-      "source_id": "oracle_openrouter_models",
-      "source_name": "OpenRouter Models & Cache API",
-      "entity": "Google AI",
-      "entity_type": "organization",
-      "tier": "oracle",
-      "lane": "critical",
-      "original_lane": "critical",
-      "published_at": "2027-01-01T11:16:06Z",
-      "discovered_at": "2027-01-01T11:16:06Z",
-      "summary": "Changed on OpenRouter for google/gemini-3.7-flash: cache_read_mtok, cache_write_mtok, input_mtok, output_mtok.",
-      "tags": [
-        "COST_CACHE_BILLING"
-      ],
-      "model_ids": [
-        "gemini-3.7-flash"
-      ],
-      "categories": [],
-      "score": 170,
-      "score_breakdown": [
-        {
-          "rule": "base:critical",
-          "delta": 100,
-          "reason": "Lane baseline (critical)"
-        },
-        {
-          "rule": "tier:oracle",
-          "delta": 25,
-          "reason": "Source tier boost (oracle)"
-        },
-        {
-          "rule": "impact:COST_CACHE_BILLING",
-          "delta": 45,
-          "reason": "Matched COST_CACHE_BILLING rule"
-        }
-      ],
-      "diff_hunks": [
-        {
-          "section": "OpenRouter: google/gemini-3.7-flash",
-          "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.075/M\n+ cache_read_mtok: $0.15/M\n- cache_write_mtok: $0.04167/M\n+ cache_write_mtok: $0.08333/M\n- input_mtok: $0.75/M\n+ input_mtok: $1.5/M\n- output_mtok: $3.75/M\n+ output_mtok: $7.5/M",
-          "triggers": [
-            "NUMERIC_RATE_TABLE"
-          ],
-          "added_lines": [
-            "+ cache_read_mtok: $0.15/M",
-            "+ cache_write_mtok: $0.08333/M",
-            "+ input_mtok: $1.5/M",
-            "+ output_mtok: $7.5/M"
-          ],
-          "removed_lines": [
-            "- cache_read_mtok: $0.075/M",
-            "- cache_write_mtok: $0.04167/M",
-            "- input_mtok: $0.75/M",
-            "- output_mtok: $3.75/M"
-          ]
-        }
-      ],
-      "corroborations": [],
-      "analysis_links": [],
-      "is_paywalled": false,
-      "quarantined": false,
-      "quarantine_reason": "",
-      "metadata": {
-        "oracle": "openrouter_models",
         "diff_kind": "pricing_oracle_diff"
       }
     },
@@ -3906,19 +3940,19 @@
         {
           "section": "OpenRouter: deepseek/deepseek-v4.1-flash",
           "anchor": "",
-          "unified_diff": "- cache_read_mtok: $0.002/M\n+ cache_read_mtok: $0.024/M\n- input_mtok: $0.13/M\n+ input_mtok: $0.05/M\n- output_mtok: $0.59/M\n+ output_mtok: $0.24/M",
+          "unified_diff": "- cache_read_mtok: $0.024/M\n+ cache_read_mtok: $0.002/M\n- input_mtok: $0.05/M\n+ input_mtok: $0.13/M\n- output_mtok: $0.24/M\n+ output_mtok: $0.59/M",
           "triggers": [
             "NUMERIC_RATE_TABLE"
           ],
           "added_lines": [
-            "+ cache_read_mtok: $0.024/M",
-            "+ input_mtok: $0.05/M",
-            "+ output_mtok: $0.24/M"
+            "+ cache_read_mtok: $0.002/M",
+            "+ input_mtok: $0.13/M",
+            "+ output_mtok: $0.59/M"
           ],
           "removed_lines": [
-            "- cache_read_mtok: $0.002/M",
-            "- input_mtok: $0.13/M",
-            "- output_mtok: $0.59/M"
+            "- cache_read_mtok: $0.024/M",
+            "- input_mtok: $0.05/M",
+            "- output_mtok: $0.24/M"
           ]
         },
         {
