@@ -870,9 +870,9 @@
     "context_length": 1048576,
     "created": 1789021285,
     "prices": {
-      "input_mtok": 0.13,
-      "output_mtok": 0.59,
-      "cache_read_mtok": 0.002
+      "input_mtok": 0.05,
+      "output_mtok": 0.24,
+      "cache_read_mtok": 0.024
     },
     "doc_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
   },
@@ -1565,7 +1565,8 @@
     "created": 1777570439,
     "prices": {
       "input_mtok": 1.5,
-      "output_mtok": 7.5
+      "output_mtok": 7.5,
+      "cache_read_mtok": 0.15
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-medium-3-5"
   },
@@ -1736,9 +1737,9 @@
     "context_length": 204800,
     "created": 1775578025,
     "prices": {
-      "input_mtok": 1.95,
-      "output_mtok": 6.2,
-      "cache_read_mtok": 0.312
+      "input_mtok": 1.19,
+      "output_mtok": 3.74,
+      "cache_read_mtok": 0.6
     },
     "doc_url": "https://openrouter.ai/z-ai/glm-5.1"
   },
@@ -1750,9 +1751,9 @@
     "context_length": 262144,
     "created": 1775227989,
     "prices": {
-      "input_mtok": 0.0455,
-      "output_mtok": 0.221,
-      "cache_read_mtok": 0.02275
+      "input_mtok": 0.024,
+      "output_mtok": 0.086,
+      "cache_read_mtok": 0.012
     },
     "doc_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
   },
@@ -2369,7 +2370,8 @@
     "created": 1764624472,
     "prices": {
       "input_mtok": 0.5,
-      "output_mtok": 1.5
+      "output_mtok": 1.5,
+      "cache_read_mtok": 0.05
     },
     "doc_url": "https://openrouter.ai/mistralai/mistral-large-2512"
   },
@@ -2732,8 +2734,8 @@
     "context_length": 262144,
     "created": 1753972379,
     "prices": {
-      "input_mtok": 0.07,
-      "output_mtok": 0.28
+      "input_mtok": 0.15,
+      "output_mtok": 0.6
     },
     "doc_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
   },
@@ -3232,8 +3234,9 @@
     "context_length": 131072,
     "created": 1721692800,
     "prices": {
-      "input_mtok": 0.02,
-      "output_mtok": 0.04
+      "input_mtok": 0.05,
+      "output_mtok": 0.08,
+      "cache_read_mtok": 0.025
     },
     "doc_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct"
   },
